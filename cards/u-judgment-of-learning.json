@@ -1,0 +1,160 @@
+{
+  "id": "u-judgment-of-learning",
+  "kind": "habit",
+  "name": "Will I remember this later?",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Judge whether you will recall material when you need it, by testing yourself after a delay rather than trusting how familiar it feels now.",
+  "tags": [
+    "learning-assessment",
+    "retention-prediction",
+    "study-regulation",
+    "monitoring",
+    "meta-cognitive",
+    "call-preparation",
+    "new-practice-area",
+    "self-testing"
+  ],
+  "when_to_use": [
+    "Preparing for a negotiation call or client meeting where the documents will not be at hand and deal terms and positions come from memory",
+    "Deciding whether you have learned something well enough to stop",
+    "Getting up to speed on a new product, industry or regulation with only a few days before advice on it is due",
+    "After reading a long agreement once, deciding whether you know its key terms well enough to summarize them for the client"
+  ],
+  "when_not": [
+    "Material you can check on the page at the moment of use, such as a notice address or a clause you will read aloud",
+    "When the question is whether you understand a clause's effect, not whether you will recall it: test the analysis, not your memory"
+  ],
+  "key_ideas": [
+    "Easy recall right now tells you little about recall tomorrow; a judgment of learning should predict future performance, not current accessibility.",
+    "Judgments made right after study tend to be overconfident; judgments made after a delay are more accurate.",
+    "Familiarity is not recall: being able to recognize material is different from retrieving it without cues.",
+    "Testing yourself both checks learning and strengthens it, more than rereading does; the sense of learning tends to miss this.",
+    "Spend study time unevenly: more on items you judge weaker, and account for how hard each item really is.",
+    "Decide first what you must hold in memory and what can sit on a page: recall matters most where you will have to respond live."
+  ],
+  "misconceptions": [
+    "I understand it now, so I will remember it.",
+    "If it feels familiar, I have learned it.",
+    "Study time should be spread evenly across the material."
+  ],
+  "criteria": [
+    {
+      "id": "study-termination",
+      "statement": "Moves on only when a delayed judgment of learning is high and confirmed by a self-test, and tests first when an immediate sense of learning is high but untested.",
+      "nudge": "Before you stop, find out whether you can retrieve it, not whether it feels known.",
+      "smaller_steps": [
+        "Can you state this from memory without looking?",
+        "How long ago did you last see the material?"
+      ],
+      "reasoning": "A verified, delayed judgment is a more reliable sign of learning than an immediate feeling. Testing before moving on costs little and catches the items that only felt learned. Before a call, the test is simple: state the key positions aloud with the documents closed, an hour after you last read them."
+    },
+    {
+      "id": "restudy-allocation",
+      "statement": "Gives more study time to items judged weak, and switches to more effective methods such as self-testing and spacing for items judged middling.",
+      "nudge": "Look at which items need more time and which need a different method.",
+      "smaller_steps": [
+        "Which item are you least sure you could recall next week?",
+        "For the middling items, are you rereading or testing?"
+      ],
+      "reasoning": "Low judgments signal a need for more encoding. Middling ones often need a better method rather than more of the same. When time is short, ask which items the other side is most likely to raise and weigh study time toward those, not only toward the hardest."
+    },
+    {
+      "id": "judgment-adjustment",
+      "statement": "Discounts current predictions when past ones have run high, and applies a correction for material that typically fools the sense of learning.",
+      "nudge": "Think about how your past predictions have held up.",
+      "smaller_steps": [
+        "When did you last feel sure you knew something and then could not recall it?",
+        "Is this the kind of material that tends to feel easier than it is?"
+      ],
+      "reasoning": "Prediction accuracy varies by person and by material. Knowing your own bias lets you correct for it before it costs you."
+    },
+    {
+      "id": "strategy-selection",
+      "statement": "Switches to self-testing when a high judgment rests only on rereading, and gives more weight to a judgment based on successful retrieval.",
+      "nudge": "Check what your sense of learning is based on.",
+      "smaller_steps": [
+        "Is your confidence coming from rereading or from recalling?",
+        "What would a quick self-test on this look like?"
+      ],
+      "reasoning": "Judgments based on a test are more accurate than judgments based on study. Rereading builds familiarity, which feels like learning without being it."
+    },
+    {
+      "id": "prepare-for-the-gaps",
+      "statement": "Where recall stays uncertain close to the moment of use, plans a fallback for those points instead of hoping memory holds.",
+      "nudge": "Think about what you will do if a point does not come to mind when you need it.",
+      "smaller_steps": [
+        "Which points are you still unsure you could recall under pressure?",
+        "What could you have in front of you for those points?"
+      ],
+      "reasoning": "A calibrated judgment of learning tells you not only what to study but where you are exposed. A short reference sheet, or a plan to confirm a point after the meeting, keeps a memory gap from becoming a misstatement to the client or the other side."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who will ask you about this, and what are they most likely to ask?"
+    ],
+    "what": [
+      "What would you be able to recall about this a week from now?",
+      "What does your feeling that you have learned this rest on: rereading, or retrieving?"
+    ],
+    "when": [
+      "When will you next need this without the documents in front of you?"
+    ],
+    "how": [
+      "How have your past predictions about this kind of material held up?"
+    ],
+    "whether": [
+      "Do you know this material well enough to move on without changing how you study it?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Stopping study because the material feels familiar",
+      "remedy": "Close the material and try to recall it; stop only when recall succeeds without cues."
+    },
+    {
+      "sign": "Judging learning right after reading",
+      "remedy": "Wait, then test yourself; judge from the delayed result."
+    },
+    {
+      "sign": "Rereading the same notes again",
+      "remedy": "Switch to self-testing and space the sessions out."
+    },
+    {
+      "sign": "Spending prep time on the clauses you already know because they feel productive",
+      "remedy": "Test first, then put the time on what you could not recall."
+    }
+  ],
+  "levels": {
+    "novice": "Reads the term sheet once, feels ready for the call, and finds mid-call that the cap, term and renewal mechanics will not come to mind.",
+    "competent": "Quizzes themselves on the hard points before a call, but judges readiness right after reading and spends prep time evenly across the deal.",
+    "expert": "Tests recall of the points most likely to come up after a gap, spends prep on what failed, and keeps a page for what need not be memorized."
+  },
+  "examples": [
+    "Before a renewal negotiation, a junior lawyer reads the master agreement and feels ready. An hour later she closes it and tries to state the price-increase limit, the term and the termination rights from memory, recalls only two, and spends the rest of her prep on the third.",
+    "Asked to advise on a new marketplace product in three days, counsel lists what he must explain unaided in the client meeting and what he can look up, then self-tests only on the first list each morning.",
+    "After summarizing a reseller agreement once, an associate notices she can follow the clauses when she sees them but cannot state the exclusivity terms without looking, and treats that as not yet learned."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-break-resumption-management",
+      "u-comprehension-monitoring",
+      "u-confidence-calibration",
+      "u-effort-allocation",
+      "u-feeling-of-knowing",
+      "u-strategy-adjustment"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-judgment-of-learning",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

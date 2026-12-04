@@ -1,0 +1,163 @@
+{
+  "id": "u-adversarial-perspective-taking",
+  "kind": "habit",
+  "name": "Attack your own position",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Before relying on a position, build the other side's strongest case against it and see whether your view survives.",
+  "tags": [
+    "perspective-taking",
+    "strategic stress-testing",
+    "debiasing",
+    "planning",
+    "steel-manning",
+    "redline pushback",
+    "negotiation prep",
+    "counterparty leverage"
+  ],
+  "when_to_use": [
+    "Before sending a redline or position memo on a disputed clause that the counterparty's counsel is sure to push back on.",
+    "The client insists on a term (liability cap, IP ownership, exclusivity) that the other side has strong reason to resist.",
+    "You or the business are sure of how a contract clause reads and nobody has yet argued the other reading.",
+    "A negotiation call is coming up, and how the counterparty will answer your proposal or fallback is uncertain."
+  ],
+  "when_not": [
+    "A tentative, low-stakes position where a light check is enough and a full adversarial workup would cost more than it saves.",
+    "A cooperative fix with a long-term partner, where treating them as an opponent would sour things; ask what they need instead.",
+    "The answer turns on a fact nobody has yet, such as what the product actually does; get the fact before arguing both sides of a guess."
+  ],
+  "key_ideas": [
+    "Treat your own position as untested until it has survived the best attack you can build against it.",
+    "Steel-manning means stating the other side's view in its strongest, most charitable form, one its holder would recognize; a weak version of it only creates false confidence.",
+    "Taking the other side's perspective is intelligence gathering, not concession: knowing why reasonable people disagree tells you what they value and where they will push.",
+    "The aim is a sound position, not winning the argument: a counterargument may call for a prepared defense, a revision, or a rethink of the conclusion.",
+    "How much adversarial effort to spend depends on the stakes, how settled the position is, and how capable the opposition is.",
+    "Leverage decides what the other side's best argument will cost you: a strong point from a party that can walk away is one to plan around, not merely to rebut."
+  ],
+  "misconceptions": [
+    "Believing firmly in a position makes it strong.",
+    "Taking the other side's view seriously is a concession or a sign of weakness.",
+    "Defenses can wait until the other side raises its objections.",
+    "The objection the counterparty states is always the interest that drives it."
+  ],
+  "criteria": [
+    {
+      "id": "opponent-s-best-case-stated",
+      "statement": "States the other side's strongest argument and tests whether the position survives it before proceeding.",
+      "nudge": "Before defending your view, try making their case.",
+      "smaller_steps": [
+        "What is the strongest reason the other side has for its position?",
+        "Does your position still hold once that reason is put at full strength?"
+      ],
+      "reasoning": "Experienced counsel do not move forward on a position they cannot defend against the other side's best argument. They ask what they are assuming that the other side would deny, such as how a clause will be read or what the product does. If stating the other side's case turns up a surprise, they revise before the position goes out. A position that cannot survive an internal challenge will not survive the external one."
+    },
+    {
+      "id": "recognizable-steel-man",
+      "statement": "Puts the opposing view in a form its holder would accept as their own.",
+      "nudge": "Picture the other side's counsel reading your summary of their view.",
+      "smaller_steps": [
+        "Would the other side say that is what they mean?",
+        "What legitimate concern sits under their position?"
+      ],
+      "reasoning": "The test of a steel-man is whether the other side would recognize it. If they would say that is not what they mean, the work is not done. A weak version of their case produces confidence that the negotiation will take away."
+    },
+    {
+      "id": "revise-defend-or-reconsider",
+      "statement": "Sorts each counterargument by what it calls for: a revision, a prepared defense, or a rethink of the conclusion.",
+      "nudge": "Ask what each objection, if it held, would do to your conclusion.",
+      "smaller_steps": [
+        "Does this objection expose a real flaw, or one you can answer?",
+        "If it holds, does the conclusion still stand?"
+      ],
+      "reasoning": "A counterargument that exposes a real flaw leads to revising the position. One that can be answered leads to preparing the answer. One that goes to the root sends counsel back to reconsider the conclusion itself. The aim is a sound position, not a win."
+    },
+    {
+      "id": "effort-matched-to-stakes",
+      "statement": "Matches the depth of the stress test to the stakes, how settled the position is, and how capable the opposition is.",
+      "nudge": "Weigh what is at stake before deciding how hard to test.",
+      "smaller_steps": [
+        "How costly would it be if this position failed?",
+        "How capable is the person who will attack it?"
+      ],
+      "reasoning": "High stakes justify a heavy investment in attacking one's own position. A tentative view needs only a light check, and a view resting on a missing fact needs the fact first. Against sophisticated opposition, counsel work to match its level. A full workup is also worth repeating when the facts or the other side's team change."
+    },
+    {
+      "id": "leverage-and-likely-response",
+      "statement": "Weighs the other side's strongest argument against the parties' leverage to forecast what they will hold to and where each path is likely to end.",
+      "nudge": "Consider what each side can afford to walk away from.",
+      "smaller_steps": [
+        "What alternative does the other side have if this term does not move?",
+        "Which of their objections will they still hold at signing?"
+      ],
+      "reasoning": "A strong argument from a party with little leverage may be dropped near the end; a modest one from a party that can walk away will be held. Experienced counsel ask who has the better alternative to this deal, who faces the deadline, and who needs the other more. That turns the steel-man into a forecast: which objections to plan around, which to answer, and which will fade. It also shows where a concession buys the most."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who on the other side can concede this point, and what do they care about most?"
+    ],
+    "what": [
+      "What is the strongest argument the other side could make against this position?",
+      "What assumption in your client's position would the other side challenge first?",
+      "What does the other side need from this deal that your client's position puts at risk?",
+      "What fact, if you learned it, would change how strong their argument is?"
+    ],
+    "why": [
+      "Why might a reasonable person on the other side disagree?"
+    ],
+    "how": [
+      "How would the other side's counsel describe their own position?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Summarizing the other side's view in a form they would not recognize.",
+      "remedy": "Rewrite it until their counsel would accept it as their view."
+    },
+    {
+      "sign": "Dismissing the other side's position as uninformed or unreasonable.",
+      "remedy": "Ask what information or values lead a reasonable person to their view."
+    },
+    {
+      "sign": "Preparing a response only after the objection arrives.",
+      "remedy": "List the likely objections now and decide how to meet each one."
+    },
+    {
+      "sign": "Rebutting the other side's opening demand while ignoring the interest behind it.",
+      "remedy": "Ask what problem the demand solves for them; a different term may solve it at lower cost to the client."
+    }
+  ],
+  "levels": {
+    "novice": "Argues only the client's side of the clause, treats the counterparty's pushback as unreasonable, and is caught off guard when it arrives.",
+    "competent": "Lists the counterparty's objections and drafts replies, but states them more weakly than their counsel would and does not ask what they need.",
+    "expert": "States the other side's best case as they would, weighs it against who has leverage, revises where it holds, and goes in with likely responses and fallbacks ready."
+  },
+  "examples": [
+    "Counsel at Brightwell Software is sure its draft license gives the customer no rights in extensions the customer builds. Before sending it, she argues the customer's side: it paid to build them and will read the ownership clause as taking its work. That case is strong, so she adds a license back to the customer instead of waiting for the objection.",
+    "Before a call on a data-processing addendum, an associate for a vendor writes out the customer's best case for broad audit rights, then the vendor's: on-site audits by every customer would be costly and could expose other customers' data. He prepares an offer of independent audit reports as a fallback, and the call moves straight to it.",
+    "Counsel for Larkspur Analytics, a young vendor, builds the strongest case for a large customer's demand for unlimited liability for data breaches. Weighing leverage, she sees the customer can buy elsewhere and Larkspur needs the account, so she plans around the argument with a separate, higher breach cap backed by insurance, rather than a rebuttal the customer has no reason to accept."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-analogy-selection",
+      "u-assumption-surfacing",
+      "u-belief-revision",
+      "u-confidence-calibration",
+      "u-contingency-planning",
+      "u-contradiction-detection",
+      "u-overconfidence-detection",
+      "u-representation-choice"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-adversarial-perspective-taking",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

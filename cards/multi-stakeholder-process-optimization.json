@@ -1,0 +1,180 @@
+{
+  "id": "multi-stakeholder-process-optimization",
+  "kind": "habit",
+  "name": "Test efficiency claims against quality",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When a process change promises speed without lowering standards, separate process from standard, test it against real practice, and gate it on readiness.",
+  "tags": [
+    "process-redesign",
+    "quality-efficiency-trade-offs",
+    "revealed-preferences",
+    "implementation-readiness",
+    "multi-stakeholder",
+    "policy-calibration",
+    "legal-review-thresholds",
+    "pilot-rollout"
+  ],
+  "when_to_use": [
+    "Sales or procurement proposes skipping legal or security review below a deal size or for form contracts, promising no added risk.",
+    "Several groups with different risk tolerances are affected by a proposed change to how work is screened or reviewed.",
+    "The written policy and what the organization has actually done diverge, and a proposal leans on one of them.",
+    "Leadership must decide on a recommendation from a team whose incentives differ from the decision maker's."
+  ],
+  "when_not": [
+    "A purely administrative change, such as a new intake form, that leaves what is reviewed and the standard applied untouched.",
+    "A one-off exception for a single deal, where the question is whether to grant it now, not whether to change the process.",
+    "A live dispute or hard legal deadline, where the question is what to do today, not how to redesign the review route."
+  ],
+  "key_ideas": [
+    "Separate changes to how work flows from changes to the standard applied; a faster route can quietly drop a quality check.",
+    "What the organization has actually done predicts outcomes better than what its policy says; compare the proposal with past exceptions and how they turned out.",
+    "A proposal is either a genuine improvement that harms nothing or a trade-off; name which, and who bears the cost.",
+    "A policy change without its operational prerequisites in place tends to fail; readiness is a gate, not an afterthought.",
+    "Ask who is proposing and how they are measured: a team judged on speed sees savings clearly and quality costs dimly. Uncertain gains should not outweigh concrete risks.",
+    "The answer is rarely a flat approve or reject; a modified, piloted version with review points often beats both."
+  ],
+  "misconceptions": [
+    "If the proposing team says quality will be maintained, it will be.",
+    "Only the direct effect of a change matters; effects on other groups' workload and training can be set aside.",
+    "Once approved, a change will roll out as planned.",
+    "The only choices are to approve or reject the proposal as written."
+  ],
+  "criteria": [
+    {
+      "id": "separate-standard-from-process",
+      "statement": "Distinguishes changes to what is evaluated from changes to how work flows, and asks for an explicit quality safeguard where the standard itself moves.",
+      "nudge": "Look at what the change does to the check itself, not just to the time it takes.",
+      "smaller_steps": [
+        "Which part of this proposal changes what gets reviewed, and which part only changes the route?",
+        "What would catch a problem that the old step used to catch?"
+      ],
+      "reasoning": "Speed proposals often bundle a routing change with a quiet change to the standard. Counsel pulls them apart so the routing change can be judged on efficiency alone. Before agreeing, counsel asks what they are assuming about the matters that will skip the step, and samples recent ones to see what the old step actually caught. Where the standard itself moves, counsel asks what replaces the check."
+    },
+    {
+      "id": "test-against-actual-practice",
+      "statement": "Checks whether the proposal formalizes exceptions already being made, judging it by how those turned out, or is a genuine shift that needs more validation.",
+      "nudge": "Look at what has actually happened, not what the policy says should happen.",
+      "smaller_steps": [
+        "How often has this step already been skipped, and what followed?",
+        "Is this proposal writing down an existing habit or starting a new one?"
+      ],
+      "reasoning": "Past behavior shows the organization's real priorities and constraints. If the change formalizes something already done, the track record is the evidence, but counsel asks whether exceptions that went badly were ever recorded. If the change is new, there is no track record, so counsel asks for a test before relying on assurances."
+    },
+    {
+      "id": "weigh-winners-and-losers",
+      "statement": "Identifies which groups gain and which bear cost or lose capacity, and proposes mitigation where the split is significant or resources are already stretched.",
+      "nudge": "Follow the work: where does the removed step's burden land?",
+      "smaller_steps": [
+        "Which group picks up the work or risk this change takes off someone else?",
+        "Which affected group is already at capacity?"
+      ],
+      "reasoning": "A change can look efficient to the team proposing it while shifting workload, training value or risk onto another group. Counsel maps those cascades and the resource dependencies they create. Counsel also asks who can block or quietly ignore the change, since a group that bears the cost and can resist it will shape the outcome. Where one group loses heavily, a mitigation belongs in the recommendation."
+    },
+    {
+      "id": "gate-on-readiness",
+      "statement": "Names the operational prerequisites a change needs and holds rollout until they are in place, with time allowed for building new capabilities.",
+      "nudge": "Ask what has to exist on day one for this to work.",
+      "smaller_steps": [
+        "What training, tool or process must be ready before the change takes effect?",
+        "How will anyone know whether it is working?"
+      ],
+      "reasoning": "Policy changes fail without operational support behind them. Counsel lists what must be built or changed first and builds that time into the plan. A change approved before it can be carried out tends to be applied unevenly."
+    },
+    {
+      "id": "proportion-benefit-to-risk",
+      "statement": "Weighs projected benefits against costs and risks, asks for more validation when benefits are uncertain and risks concrete, and modifies or rejects when costs exceed benefits.",
+      "nudge": "Compare how sure you are of the gain with how sure you are of the risk.",
+      "smaller_steps": [
+        "What evidence supports the projected time savings?",
+        "Which assumption, if it turned out false, would flip the result?"
+      ],
+      "reasoning": "Losses are felt more than equal gains, so uncertain savings should not outweigh concrete risks. Counsel checks how sensitive the outcome is to the key assumptions. When the case is thin, the answer is often a smaller, measured trial rather than a yes or no."
+    },
+    {
+      "id": "design-the-reversible-path",
+      "statement": "Proposes a limited pilot with a named measure of success, a review date and a stated signal for pulling the change back, and says who decides.",
+      "nudge": "Think about how you would undo this if it goes badly.",
+      "smaller_steps": [
+        "What would you measure in the first month to know it is working?",
+        "Who has authority to pull it back, and on what signal?"
+      ],
+      "reasoning": "Counsel rarely holds a veto over a business process, so the stronger move is a version the proposer can accept that limits the downside. A pilot on a narrow slice, with a named measure and a review date, turns a debate about assurances into a test. Without one, the likely outcome is a full rollout nobody measures, and problems surface only when a claim or an audit finds them."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who gains from this change, and who bears its cost?",
+      "Who could block or quietly ignore this change, and what would they need to accept it?"
+    ],
+    "what": [
+      "What has the organization actually done in cases like this, set beside what its rules say it should do?",
+      "What does this change do to what gets checked, as opposed to the route work takes?",
+      "What evidence would you need to see to change the view you are forming of this proposal's benefits and risks?"
+    ],
+    "how": [
+      "How would you know whether this change is working as intended?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The review relies on the proposing team's assurance that quality will hold.",
+      "remedy": "Separate the process change from any change to the standard and check the claim against past practice."
+    },
+    {
+      "sign": "Only the proposing team's own workload is counted.",
+      "remedy": "Map effects on every affected group, including training value and capacity."
+    },
+    {
+      "sign": "The plan assumes rollout goes exactly as written.",
+      "remedy": "List the prerequisites and model realistic failure modes before approval."
+    },
+    {
+      "sign": "The recommendation is a flat yes or no.",
+      "remedy": "Propose modifications and a staged rollout that improve the trade-off."
+    },
+    {
+      "sign": "Counsel objects on principle but offers no version the business can live with.",
+      "remedy": "Bring a counterproposal sized to counsel's actual leverage, such as a narrower threshold, a spot-check or a pilot, with a date to revisit."
+    }
+  ],
+  "levels": {
+    "novice": "Accepts the assurance that quality will hold and approves or rejects the proposal as written.",
+    "competent": "Separates changes to the process from changes to the standard and checks the proposal against what has actually been done.",
+    "expert": "Asks what would change the answer and who can make it stick, then offers a modified, piloted version with metrics and a stop trigger."
+  },
+  "examples": [
+    "A sales operations lead at Bramblecrest Software proposes letting account managers sign nondisclosure agreements on the company form without legal review. Counsel separates the routing change from any change to the form's terms, looks at how recent form agreements were actually edited, and asks what will stop a manager signing the other side's form instead.",
+    "A hiring committee at a mid-sized firm proposes dropping a degree requirement to widen its pool. Counsel distinguishes the automatic screening filter from the performance standard and asks how candidates from different backgrounds will show the same competencies, and which interviewers need guidance first.",
+    "Procurement at Halvern Health proposes skipping security review for vendors below a spend level. Counsel notes that spend says little about data access, proposes the exemption only for vendors that touch no customer data, runs it for one quarter with spot-checks, and agrees in advance who can end it."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-precedent-based-assessment",
+        "adds": "Compare the proposal with the exceptions already being made in practice and how they turned out, since actual practice predicts outcomes better than the written policy does.",
+        "reviewed": true
+      },
+      {
+        "card": "u-process-optimization-competing-interests",
+        "adds": "Split the routing change from any change to the standard applied, ask how the proposing team is measured, and offer a limited pilot with a review date and a signal for pulling it back.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "multi-stakeholder-process-optimization",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

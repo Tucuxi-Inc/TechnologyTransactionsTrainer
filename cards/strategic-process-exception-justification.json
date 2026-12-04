@@ -1,0 +1,174 @@
+{
+  "id": "strategic-process-exception-justification",
+  "kind": "habit",
+  "name": "Justify a process exception",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When a standard internal process cannot meet a specialized need, build the exception case on precedent, structural mismatch and benefit to the organization.",
+  "tags": [
+    "process-exception",
+    "precedent-analysis",
+    "specialized-hiring",
+    "internal-approvals",
+    "stakeholder-mapping",
+    "escalation-planning",
+    "exception-scoping",
+    "legal-department-operations"
+  ],
+  "when_to_use": [
+    "A central process, such as hiring, procurement or resource allocation, will not deliver the specialized person or resource a unit needs",
+    "Other units have already received exceptions to the same process and a comparable case can be cited",
+    "An exception request faces likely pushback and needs a plan for who decides and who can override a refusal",
+    "In-house legal wants to bypass a central hiring rotation or standard vendor intake to get a specialist for a regulated product"
+  ],
+  "when_not": [
+    "The standard process is only slow or inconvenient and would still produce a workable result",
+    "The exception would route around a legal or compliance control, such as a required approval or conflict check: change the control through its owner"
+  ],
+  "key_ideas": [
+    "Earlier exceptions are precedent. Their weight depends on how similar the circumstances were, how consistently exceptions were granted, who approved them, and what distinguishes your case.",
+    "Show the structural mismatch: how much training time the unit can absorb, how its team is built, its pace, and what a poor fit would cost compared with units the standard process serves.",
+    "A process sends a signal. A generic, randomly allocated process may not attract the specialist the unit needs, because strong candidates read the process as a sign of how much the role matters.",
+    "Specify the requirement precisely, including the mix of breadth and depth needed, and how likely a chance-based allocation is to meet it.",
+    "Make the case in the organization's interest: lower total cost, better fit, and consistency with principles already applied, rather than a request for special treatment.",
+    "Map who can grant the exception, who supports it, who may oppose it and why, and who can override a first refusal."
+  ],
+  "misconceptions": [
+    "An exception request is strongest when it stresses how unique and special the unit's circumstances are.",
+    "Pushback on an exception request is just resistance to an obvious need.",
+    "Once the exception is granted, the work is done; it needs no limits, record or review."
+  ],
+  "criteria": [
+    {
+      "id": "weighs-available-precedent",
+      "statement": "Leads with comparable earlier exceptions when they exist, and shifts to the structural mismatch when precedent is weak or distinguishable.",
+      "nudge": "Look for who has been allowed this before.",
+      "smaller_steps": [
+        "Which earlier exception is closest to this request?",
+        "What might an opponent say makes that case different?"
+      ],
+      "reasoning": "Precedent carries legitimacy and makes the request look like consistent treatment rather than a favor, so an expert leads with a close precedent when one exists, and otherwise relies on the structural mismatch. Before leaning on precedent, the expert tests it as an opponent would: is the approver still in role, do the old conditions still hold, and did that exception work out? A precedent that went badly is evidence against the request."
+    },
+    {
+      "id": "matches-argument-to-specialization",
+      "statement": "Argues scarcity and lasting value when the need is for a rare combination of skills, and operational efficiency when it is only moderately specialized.",
+      "nudge": "Ask how hard this person or resource would be to find another way.",
+      "smaller_steps": [
+        "How rare is this combination of skills in the usual candidate pool?"
+      ],
+      "reasoning": "The more specialized the need, the more process customization it can justify. For a rare skill combination, an expert argues that the resource is valuable, scarce and hard to replace, so a targeted process is worth its cost. For a moderate need, the expert keeps the argument to efficiency and fit."
+    },
+    {
+      "id": "fits-the-organization-s-culture",
+      "statement": "Frames the request around consistent treatment where the organization prizes precedent, and around competitive advantage where it prizes innovation.",
+      "nudge": "Consider what kind of argument usually moves this organization.",
+      "smaller_steps": [
+        "What reasons were accepted for exceptions here before?"
+      ],
+      "reasoning": "An argument lands when it matches how the organization already makes decisions. An expert reads whether the decision-makers value consistency or flexibility and frames the same facts accordingly."
+    },
+    {
+      "id": "scales-to-expected-resistance",
+      "statement": "Uses a short, precedent-led request when little resistance is expected and a fuller, multi-part case when strong opposition is likely.",
+      "nudge": "Gauge the opposition before deciding how much to write.",
+      "smaller_steps": [
+        "Who is likely to object, and on what ground?"
+      ],
+      "reasoning": "Argument complexity should match the opposition. An expert keeps an easy request short and precedent-led, and saves the full case, covering cost, legitimacy and strategic value, for determined pushback. The expert also asks what the objector stands to lose, such as workload, control or a fairness complaint from other units, because answering that concern often does more than adding argument."
+    },
+    {
+      "id": "plans-around-the-timeline",
+      "statement": "Prepares the escalation path immediately when time is short, and works through standard channels first when it is not.",
+      "nudge": "Check how long you can wait for a first answer.",
+      "smaller_steps": [
+        "Who can override a first refusal?"
+      ],
+      "reasoning": "Time pressure changes the political strategy. An expert facing an urgent need readies the route to a higher decision-maker from the start, while one with time to spare lets the normal channel run first. Escalating over a process owner's head has a cost, since the unit will work with that owner again, so the expert asks whether the deadline is real before using it."
+    },
+    {
+      "id": "bounds-the-exception",
+      "statement": "Proposes an exception with a defined scope, conditions, review point and written reasons, or asks instead whether the process itself should change.",
+      "nudge": "Think about what worries the person who has to say yes.",
+      "smaller_steps": [
+        "What limit on this exception would make it easier to approve?",
+        "Would a change to the process serve better than an exception for one unit?"
+      ],
+      "reasoning": "An approver's main fear is that granting one exception invites many more. An expert eases it by naming the scope, conditions and a review date, and by writing down the job-related reasons, which also helps if the decision is later questioned as unfair treatment. If several units hit the same barrier, the expert asks whether to fix the process rather than carve out an exception."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has the authority to grant this exception?"
+    ],
+    "what": [
+      "What earlier exceptions to this process, if any, come closest to this request?",
+      "What would an opponent say sets this request apart from any case where an exception was allowed?",
+      "What would the process owner lose by saying yes?"
+    ],
+    "why": [
+      "Why might the approver fear this exception more than the cost of refusing it?"
+    ],
+    "how": [
+      "How is the standard process likely to fall short of what this unit needs?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The request rests on preference or on the standard process being slow or inconvenient.",
+      "remedy": "Show the organizational benefit through precedent, structural mismatch and the cost of a poor fit."
+    },
+    {
+      "sign": "The exception is framed as special treatment for unique circumstances.",
+      "remedy": "Present it as consistent application of principles the organization has already applied to similar cases."
+    },
+    {
+      "sign": "The case covers only the unit's own operational needs.",
+      "remedy": "Add how the exception strengthens the wider organization: legitimacy, efficiency and strategic value."
+    },
+    {
+      "sign": "Pushback is dismissed as unreasonable.",
+      "remedy": "Anticipate objections by mapping stakeholders, and prepare a fuller case for each level of escalation."
+    },
+    {
+      "sign": "The request seeks an open-ended exception with no limits, record or review point.",
+      "remedy": "Propose scope, conditions and a review date, and record the reasons so later requests can be judged against them."
+    }
+  ],
+  "levels": {
+    "novice": "Asks for the exception as a matter of preference or convenience, stresses how unique the unit is, and treats pushback as unreasonable.",
+    "competent": "Cites comparable earlier exceptions and explains why the standard process structurally fails this unit's need.",
+    "expert": "Tests whether the standard process truly fails, frames the exception as consistent with existing principles, offers a bounded exception the approver can defend, and plans escalation."
+  },
+  "examples": [
+    "The product legal team at the invented Halverson Medical Software receives new lawyers through a company-wide rotation that places hires at random. The team needs someone who can handle regulatory questions about software used in patient care from the first week. Its lead finds that the security team was allowed to hire directly for a similar reason, shows that a rotation hire would need months of training the team cannot absorb, and brings the request to the head of talent with support from the general counsel."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-stakeholder-ecosystem-mapping",
+        "adds": "Counsel maps who can grant the exception, who can override a refusal and what each objector stands to lose, such as workload or control, since answering that concern often moves them more than argument.",
+        "reviewed": true
+      },
+      {
+        "card": "u-transfer-evaluation",
+        "adds": "Before citing an earlier exception, counsel checks whether its approver is still in role, its conditions still hold and it worked out, since a precedent that went badly counts against the request.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "strategic-process-exception-justification",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

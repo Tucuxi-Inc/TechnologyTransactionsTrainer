@@ -1,0 +1,149 @@
+{
+  "id": "u-scenario-construction-contingency-planning",
+  "kind": "habit",
+  "name": "Pick a plan robust across futures",
+  "layer": "universal",
+  "tier": 1,
+  "one_line": "Build a few plausible futures from the key uncertainties, find a plan that holds across them, and prepare triggers and responses for each.",
+  "tags": [
+    "scenario-planning",
+    "contingency",
+    "uncertainty-management",
+    "exit-and-transition",
+    "change-of-control",
+    "long-term-vendor-deal"
+  ],
+  "when_to_use": [
+    "Negotiating a multi-year vendor or licensing deal where volumes, the product's direction or the vendor's future are unsettled.",
+    "A client asks what happens if the other side is acquired, fails, changes its product or loses a key supplier.",
+    "A pending regulation, lawsuit or funding event could go several ways and the contract has to work whichever way it goes.",
+    "Drafting exit, transition, termination or step-in terms, where the question is which futures they must handle."
+  ],
+  "when_not": [
+    "A short, low-value deal on standard paper that is easy to exit: building scenarios costs more than any surprise could.",
+    "The client needs a decision today on a known fact; scenario work would delay an answer the facts already give."
+  ],
+  "key_ideas": [
+    "The future is not predictable but it is preparable: prepare for the range of plausible futures instead of betting on one.",
+    "Start from the uncertainties that most affect the outcome, and build scenarios from plausible combinations of how they resolve.",
+    "A strategy that works across scenarios is often worth more than one that is best in the expected case and fails in others.",
+    "Keeping options open has value while it is unclear which future is arriving.",
+    "Each scenario has early signals; watching for them lets you respond before the future is obvious.",
+    "In a contract, a contingency is only as good as its trigger: it must name an event both sides can observe and agree has happened."
+  ],
+  "misconceptions": [
+    "Predict the most likely future and plan for that.",
+    "The best plan is the one that does best in the expected case.",
+    "Writing down a contingency is the same as being ready for it.",
+    "It is enough to react once the future becomes clear."
+  ],
+  "criteria": [
+    {
+      "id": "cover-the-plausible-futures",
+      "statement": "Builds scenarios that cover the major plausible futures and expands them when an important one is missing.",
+      "nudge": "Look for a future that would hurt and that no scenario yet describes.",
+      "smaller_steps": [
+        "Which uncertainty most affects how this turns out?",
+        "What plausible future have you not described yet?"
+      ],
+      "reasoning": "When the major plausible futures are covered, the set is adequate; when an important one is missing, expand it. An experienced counsel doubts her own list by asking the business what keeps them up at night and what has gone badly in similar deals. Three or four scenarios that differ on the one or two uncertainties that matter usually beat a long list nobody can act on."
+    },
+    {
+      "id": "prefer-robust-strategies",
+      "statement": "Tests a strategy across the scenarios and prefers one that holds up in most of them over one that is best in only one.",
+      "nudge": "Run your plan through each scenario, not just the likely one.",
+      "smaller_steps": [
+        "How does your plan perform in the worst plausible scenario?",
+        "Which part of your plan works in every scenario?"
+      ],
+      "reasoning": "A strategy that works across scenarios is more robust; one that is best for one future and fails in the others is risky. Leverage limits what you can secure, so you will rarely be protected in every scenario. Spend negotiating capital on the scenarios that are both plausible and most damaging, and accept the rest knowingly, with the business's sign-off."
+    },
+    {
+      "id": "make-contingencies-actionable",
+      "statement": "Defines what triggers each contingency and prepares the response in advance.",
+      "nudge": "Ask what would have to be true for you to act on each contingency tomorrow.",
+      "smaller_steps": [
+        "Could both sides tell, without arguing, that this trigger has happened?",
+        "What must be prepared now so the response is quick?"
+      ],
+      "reasoning": "With triggers defined and responses prepared, you are ready; a contingency on paper that is not prepared gives false security. In a contract that means a trigger both sides can observe, a remedy that works without the other side's cooperation, and a timeline. Ask whether the remedy is still usable at the moment it is needed: a transition right is worth little if the data cannot be exported then."
+    },
+    {
+      "id": "watch-for-early-signals",
+      "statement": "Identifies the signals that would show which scenario is emerging and sets up a way to watch for them.",
+      "nudge": "Think about what you would see first if each scenario began to unfold.",
+      "smaller_steps": [
+        "What early sign would show this scenario is arriving?",
+        "Who will be watching for that sign?"
+      ],
+      "reasoning": "If you are watching for scenario signals, you can respond early; if you are not, you will be surprised. Some signals can be built into the contract: notice of a change of control, financial reporting, service-level reports, or a duty to tell you about a lost supplier. Each signal needs an owner on the client side, or nobody acts on it."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who on the client side would be the first to know if a damaging future for this deal began to unfold?"
+    ],
+    "what": [
+      "What key factors here are uncertain?",
+      "What would each plausible future for this deal look like concretely?",
+      "What protection against a bad future would the other side resist most here?"
+    ],
+    "when": [
+      "When should the client stop following its main path here and switch to a fallback?"
+    ],
+    "how": [
+      "How would the client's position change across the futures this deal could plausibly face?"
+    ],
+    "whether": [
+      "Would this deal still work for the client if the other side's ownership, product or finances changed sharply during the term?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "A single forecast drives the whole plan.",
+      "remedy": "Name at least two other plausible futures and test the plan against them."
+    },
+    {
+      "sign": "Contingency plans exist but nobody has prepared to carry them out.",
+      "remedy": "Pre-position the resources and pre-design the response for each trigger."
+    },
+    {
+      "sign": "A contingency clause turns on a vague event, such as a material decline in service.",
+      "remedy": "Tie the trigger to something measurable, like a missed service level for a set period."
+    },
+    {
+      "sign": "Trying to protect against every scenario and spending all leverage on unlikely ones.",
+      "remedy": "Rank scenarios by plausibility and harm and negotiate for the top few."
+    }
+  ],
+  "levels": {
+    "novice": "Assumes a single future, does no scenario thinking, and is surprised when things change.",
+    "competent": "Sketches a few scenarios but protects mostly against the likely one, with contingency terms that name no clear trigger.",
+    "expert": "Builds scenarios from the uncertainties that matter most, secures terms that hold up across them, ties each remedy to an observable trigger, and spends leverage on the worst cases."
+  },
+  "examples": [
+    "A company is choosing a five-year platform vendor while its own product direction is unsettled. Counsel sketches three futures (fast growth, flat use, a pivot) and pushes for terms that work in all three rather than pricing that only pays off with growth.",
+    "A team relying on a single data provider identifies a sign that the provider may exit the market and prepares a switch plan, so that when the sign appears it can move within weeks.",
+    "Licensing a core component from a small vendor, counsel sees three futures: the vendor thrives, is bought by a rival, or fails. She secures a change-of-control termination right, a source code escrow with a defined release event, and a transition period that applies in all three."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-adaptive-strategy-design",
+      "u-contingency-planning",
+      "u-creative-option-generation",
+      "u-crisis-resource-triage",
+      "u-multi-dimensional-risk-assessment"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-scenario-construction-contingency-planning",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

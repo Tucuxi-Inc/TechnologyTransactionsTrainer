@@ -1,0 +1,132 @@
+{
+  "id": "insurance",
+  "kind": "topic",
+  "name": "Insurance requirements",
+  "what_it_is": "A clause that makes a party, usually the vendor, carry named kinds and amounts of insurance during the contract and for a set period after it, often with added terms: naming the customer as an additional insured, waiving subrogation, delivering certificates, giving notice of cancellation, using well-rated insurers, capping deductibles and handling claims-made policies.",
+  "why_business_cares": "Insurance is a way of moving risk: it makes sure the party best placed to prevent a harm has money to pay for the damage. An indemnity or a liability cap is only as good as the funds behind it, and the vendor's insurance is often the real source of recovery. But a vendor's limits are usually shared by every customer and every claim in the policy year, so one large incident can use them up before your claim arrives.",
+  "usual_positions": [
+    "A customer asks for coverage listed by type and limit (general liability, professional liability, cyber, workers' compensation, auto and umbrella), kept in place during the term and for a period after it.",
+    "A vendor offers 'commercially reasonable insurance appropriate for its business' with one modest floor and certificates only on request.",
+    "The middle ground scales limits to risk: higher for sensitive data, regulated industries, high-risk services and large deals, sometimes with a step-up once a period passes or contract value crosses a threshold.",
+    "On additional insured status, the customer asks for general liability, umbrella and auto, primary and non-contributory, with completed operations; the vendor limits it to claims from its own negligent performance.",
+    "On waiver of subrogation, the customer wants a full waiver confirmed by endorsement; the vendor limits it to the customer's ordinary negligence and to where it is available without material cost.",
+    "For claims-made professional and cyber policies, the customer asks for a retroactive date no later than the effective date and a tail of several years at the vendor's cost; the vendor resists any tail.",
+    "Leverage decides much: a customer with leverage gets higher limits, full additional insured status, a waiver, rated carriers and a tail; a vendor with leverage keeps standard limits. A small vendor may simply be unable to buy what is asked."
+  ],
+  "what_to_ask": [
+    "Which risks does this deal actually create: injury on site, professional error, a data breach, theft of funds, vehicles?",
+    "What would a realistic loss here cost, and how does that compare with the liability cap and its carve-outs (the claims the cap does not reach)?",
+    "Should the customer be an additional insured, on which policies, and should that coverage be primary and non-contributory?",
+    "Is a waiver of subrogation needed, and will the vendor's insurer give one?",
+    "Are the professional and cyber policies claims-made, and what retroactive date and tail period cover claims made after the contract ends?",
+    "Would the vendor's cyber policy actually respond to this deal's losses, including liability it takes on by contract and any regulatory fines that the law lets an insurer pay?",
+    "How high may deductibles and self-insured retentions go, and who pays them?",
+    "Before negotiating, what does the vendor already carry, shown by its broker or the declarations page (the policy's summary page), and is the aggregate shared across all its customers?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The insurance clause and the liability cap were negotiated apart, so cap carve-outs reach far past any coverage, or the coverage far exceeds the cap.",
+      "remedy": "Read insurance, indemnity and the cap side by side, and set limits so the coverage funds the promises the contract actually makes."
+    },
+    {
+      "sign": "Limits are far below what a realistic loss would cost.",
+      "remedy": "Size the gap, then choose: require higher limits, accept the retained risk, buy your own coverage, or align the liability cap with the coverage."
+    },
+    {
+      "sign": "A key risk has no matching coverage, such as a data-heavy service with no cyber policy.",
+      "remedy": "Map each risk the deal creates to a coverage type before agreeing the list."
+    },
+    {
+      "sign": "Nothing requires notice before a policy is cancelled or cut.",
+      "remedy": "Require advance written notice of cancellation, nonrenewal or material reduction, with a shorter period for nonpayment of premium."
+    },
+    {
+      "sign": "Any insurer will do, however weak its finances.",
+      "remedy": "Set a minimum rating from a rating agency and require replacement coverage if a carrier falls below it."
+    },
+    {
+      "sign": "A claims-made policy can lapse at termination with no tail.",
+      "remedy": "Fix a retroactive date no later than the effective date and require a tail for a set period after the contract ends."
+    },
+    {
+      "sign": "A certificate of insurance is treated as proof of coverage terms.",
+      "remedy": "Treat the certificate as information only and ask for the endorsements that actually grant additional insured status and the waiver."
+    },
+    {
+      "sign": "The insurance limits are read as a cap on the vendor's liability.",
+      "remedy": "State that the insurance requirements do not limit liability and that the vendor stays liable above limits and for uninsured claims."
+    }
+  ],
+  "check_questions": [
+    "A vendor holds a $2 million cyber policy, and a realistic breach could cost the customer $5 million. What are the customer's options for the $3 million gap?",
+    "Why does a claims-made professional liability policy need a retroactive date and a tail when an occurrence general liability policy does not?",
+    "What does a certificate of insurance show, and what does it not do?",
+    "Why might a vendor refuse to name the customer as an additional insured on its professional liability policy?",
+    "You act for a small vendor, and a large bank's form asks for $10 million in cyber coverage. What would you find out before answering?"
+  ],
+  "glossary": [
+    {
+      "term": "Commercial general liability (CGL)",
+      "meaning": "Insurance for third-party bodily injury, property damage, and personal and advertising injury."
+    },
+    {
+      "term": "Professional liability (errors and omissions, E&O)",
+      "meaning": "Insurance for claims arising from errors, omissions or negligent acts in performing professional services."
+    },
+    {
+      "term": "Cyber liability",
+      "meaning": "Insurance for data breaches and cyber incidents; first-party parts pay the insured's own costs, such as breach response, and third-party parts pay claims others bring."
+    },
+    {
+      "term": "Additional insured",
+      "meaning": "A party, such as the customer, added to another's policy so it can claim under that policy for covered losses."
+    },
+    {
+      "term": "Primary and non-contributory",
+      "meaning": "The vendor's policy pays first, and the customer's own insurance is not asked to share the loss."
+    },
+    {
+      "term": "Waiver of subrogation",
+      "meaning": "The insurer gives up its right, after paying a claim, to sue the customer to recover what it paid."
+    },
+    {
+      "term": "Certificate of insurance",
+      "meaning": "A summary of a party's policies and limits; it does not change the policies themselves."
+    },
+    {
+      "term": "Claims-made policy",
+      "meaning": "A policy covering claims made during the policy period, whenever the act happened, so long as it was after the retroactive date; an occurrence policy covers acts during the period, whenever the claim comes."
+    },
+    {
+      "term": "Tail (extended reporting period)",
+      "meaning": "Added time after a claims-made policy ends during which claims about earlier acts can still be reported."
+    },
+    {
+      "term": "Self-insured retention",
+      "meaning": "An amount the insured must pay itself on a claim before the insurer pays, much like a deductible."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "dynamic-legal-framework-construction",
+      "economic-incentive-design-practical-enforceability",
+      "indemnification",
+      "limitation-of-liability",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "professional-services-agreements",
+      "systematic-risk-assessment-regulatory-overlay"
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "insurance",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "id": "economic-incentive-design-practical-enforceability",
+  "kind": "habit",
+  "name": "Make compliance pay better",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Structure a deal so performing pays the other side more than breaching, instead of relying on a lawsuit the client would never bring.",
+  "tags": [
+    "incentive-alignment",
+    "positive-incentives",
+    "self-enforcing-mechanisms",
+    "practical-enforceability",
+    "game-theory",
+    "earnouts",
+    "sla-credits",
+    "exclusivity-milestones"
+  ],
+  "when_to_use": [
+    "Designing a deal where the remedies clause would leave the client suing over a breach worth less than the legal fees",
+    "The other side could quietly underperform or breach on purpose because the client cannot see its effort, usage or compliance",
+    "A long-running vendor, partnership or license relationship matters more to the client than winning any single dispute",
+    "Parties of unequal size or sophistication, where one side could not realistically enforce its rights on paper"
+  ],
+  "when_not": [
+    "A close, trust-based relationship where heavy incentive mechanics would signal distrust and cost more goodwill than they protect",
+    "A low-priority deal where taking the other side's standard terms or the client's own template is the sensible use of time",
+    "Consumer or regulated terms where automatic suspension, forfeiture or clawback is limited by statute or by required notice and cure periods"
+  ],
+  "key_ideas": [
+    "The most useful provision is often one nobody has to enforce, because each side earns more by performing than by breaching.",
+    "A right to sue has little practical value when legal cost, delay, proof problems or an uncollectible judgment would outweigh the recovery.",
+    "Consequences that happen automatically and soon, such as a fee adjustment or lost exclusivity, deter better than damages proven years later.",
+    "When one side knows more about its own effort, usage or quality, pay for observable outcomes or make that side carry some of the risk.",
+    "Escalating responses, from warning to lost bonus to structural change to exit, let the client answer a small lapse without ending the relationship.",
+    "A rational counterparty weighs the odds of being pursued against what it would owe; a low liability cap or a client unwilling to sue can make breach the cheaper path."
+  ],
+  "misconceptions": [
+    "A strong remedies clause protects the client even if the client would never actually sue.",
+    "A token bonus on a large contract will change how the other side behaves.",
+    "More metrics and a more detailed formula make an incentive more precise and so more effective.",
+    "Calling a deduction a forfeited bonus settles whether a court will enforce it."
+  ],
+  "criteria": [
+    {
+      "id": "map-each-side-s-economics",
+      "statement": "Identifies what each party wants and fears economically, and where those interests pull apart, before choosing a mechanism.",
+      "nudge": "Start from what each side is trying to gain and to avoid, not from the clause.",
+      "smaller_steps": [
+        "What would count as a financial win for the other side in this deal?",
+        "Which side would lose more if this deal fell apart tomorrow?"
+      ],
+      "reasoning": "An experienced counsel writes down each side's real economic goals and the risks it wants to avoid, then marks where they pull apart, because that is where underperformance will come from. They then ask who needs the deal more: a counterparty with many other customers will refuse a bespoke structure that a dependent one would accept. The mechanism is chosen to close a named gap that the client's leverage can actually buy."
+    },
+    {
+      "id": "test-whether-you-would-sue",
+      "statement": "Tests each key obligation by asking what enforcing it would really cost and whether the client would actually do it.",
+      "nudge": "Picture the breach happening next quarter and follow what the client would really do.",
+      "smaller_steps": [
+        "What would it cost, in money, time and relationship, to recover for this breach?",
+        "Does the liability cap leave the other side better off breaching than performing?"
+      ],
+      "reasoning": "For each obligation that matters, the expert estimates legal cost, time, odds of winning and net recovery, then answers honestly whether the client would sue or walk away. Before answering, they check the facts that change it: the liability cap and damages exclusions, whether the counterparty could pay a judgment, and where a judgment would have to be enforced. Where the honest answer is no, the provision needs a consequence that works without a lawsuit."
+    },
+    {
+      "id": "make-consequences-automatic-and-graduated",
+      "statement": "Builds consequences that take effect on an observable trigger without a lawsuit, and that escalate with how often or how badly performance falls short.",
+      "nudge": "Look for a consequence the contract itself can carry out.",
+      "smaller_steps": [
+        "What could change on its own, such as price, exclusivity or volume, when the trigger is missed?"
+      ],
+      "reasoning": "The expert prefers consequences that need no enforcement decision: a fee that adjusts, exclusivity that lapses, a share of volume that may move to another supplier. A ladder of responses, from warning and cure to an economic hit to a structural change to exit, keeps one lapse from forcing a choice between doing nothing and terminating. Three or four steps usually suffice; they also ask what happens if a trigger fires by mistake, since a wrongful suspension can become the client's own breach."
+    },
+    {
+      "id": "use-observable-verifiable-metrics",
+      "statement": "Ties each incentive to a metric that is objective, measured by a defined method, and checkable by the other side or a neutral third party.",
+      "nudge": "Ask who would measure the metric and how the other side could check it.",
+      "smaller_steps": [
+        "Who controls the data that decides whether the target was met?"
+      ],
+      "reasoning": "An incentive tied to a vague standard such as high quality or satisfaction invites a dispute over whether it was earned. The expert picks metrics already tracked in the business, defines the method in the contract, and adds audit or third-party measurement where one side controls the data. Where effort cannot be seen, they pay for outcomes or make the better-informed side carry some risk, as an earnout does, while asking whether whoever runs the business after closing can move the number."
+    },
+    {
+      "id": "reward-at-a-size-that-matters",
+      "statement": "Frames consequences as rewards that can be lost rather than only penalties, and sizes them so they would actually change the other side's behavior.",
+      "nudge": "Ask whether the amount at stake would change anyone's decision on the other side.",
+      "smaller_steps": [
+        "Would the person deciding how to staff this account notice this amount?"
+      ],
+      "reasoning": "People work harder to keep money they expect than to avoid an equal penalty, so the expert converts pure penalties into earned amounts forfeited on a miss and checks that the sum is material to the other side, not a token. A payment that simply adjusts also spares the client from claiming a credit and arguing about it. The label does not by itself settle whether a court would treat a forfeiture as an unenforceable penalty, so check the governing state's liquidated-damages rule."
+    },
+    {
+      "id": "stress-test-for-gaming-and-change",
+      "statement": "Tests the structure against scenarios: both sides perform, each underperforms, conditions shift, a party games the metric, and results land just either side of a threshold.",
+      "nudge": "Try to beat the structure the way a clever counterparty would.",
+      "smaller_steps": [
+        "How could the other side hit this number without delivering what the client needs?",
+        "What happens to these incentives if volume halves or a key cost doubles next year?"
+      ],
+      "reasoning": "A metric that becomes a target can be met without the value behind it, so the expert looks for ways to game it and adds quality gates or a second metric. They check for cliffs, where just missing a threshold creates a perverse push, and for risk landing on the party least able to manage it. In long or volatile deals they add review points, index-based adjustments or exit ramps so the incentives stay aligned as conditions change."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who needs this deal more, and what structure will that leverage actually let the client get?"
+    ],
+    "what": [
+      "What does each party actually need to get out of this deal financially?",
+      "What does any limit on liability in this deal do to the other side's math on whether to breach?"
+    ],
+    "how": [
+      "How could this deal be structured so that performing pays the other side more than breaching?"
+    ],
+    "whether": [
+      "Would the client actually sue if the other side fell short on its key obligation, or just walk away?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Every economic term in the draft runs one way: penalties, indemnities and damages, with nothing that rewards good performance.",
+      "remedy": "Convert key penalties into earned amounts forfeited on a miss, and add upside for exceptional delivery."
+    },
+    {
+      "sign": "An incentive turns on a word like quality, satisfaction or best efforts, measured by one side alone.",
+      "remedy": "Define an objective metric and method, use data already tracked, and add a right to verify."
+    },
+    {
+      "sign": "The bonus is trivial next to the contract value or the effort needed to earn it.",
+      "remedy": "Scale the incentive to the other side's economics and ask whether it would change their behavior."
+    },
+    {
+      "sign": "Working out the payout needs a spreadsheet, several variables or data nobody collects.",
+      "remedy": "Cut to two or three metrics in a simple if-then form and include a worked example in the contract."
+    },
+    {
+      "sign": "A multi-year deal fixes pricing and revenue splits with no way to adjust.",
+      "remedy": "Add index-based adjustments, a periodic review or options that respond to changed conditions."
+    }
+  ],
+  "levels": {
+    "novice": "Lists the remedies the contract gives for breach, such as damages, termination and indemnity, and treats having those rights as the protection.",
+    "competent": "Asks whether enforcing would be worth it and adds some automatic consequences, such as fee adjustments or lapsing exclusivity, tied to measurable triggers.",
+    "expert": "Doubts its first design: maps each side's interests and leverage, checks whether the cap makes breach cheap, then builds observable, graduated consequences and tests them for gaming."
+  },
+  "examples": [
+    "A clinic network buying scheduling software fears the vendor will close the sale and move on. Counsel proposes per-active-user pricing, a lower fee during rollout, and a vendor bonus if most licensed staff use the system by month six, so the vendor profits from adoption.",
+    "A small app developer grants a distributor exclusive rights. Rather than relying on a suit if the distributor sits on the product, exclusivity lapses on its own if sales stay below an agreed floor for two straight years, and the developer may then appoint others.",
+    "A buyer of a startup cannot confirm its technology is ready for production. Part of the price is paid at closing and the rest once the system handles an agreed volume in the buyer's environment within a set error rate; how readily the seller accepts that split tells the buyer how confident the seller is."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "multi-domain-expertise-synthesis",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-adversarial-perspective-taking",
+        "adds": "Attack your own incentive design by looking for ways to hit the metric without the value behind it and for cliffs just short of a threshold, then add a quality gate or a second metric.",
+        "reviewed": true
+      },
+      {
+        "card": "u-incentive-alignment-design",
+        "adds": "Ask honestly whether the client would ever sue given the liability cap, legal cost and collectability, and where it would not, use automatic, graduated consequences tied to metrics the other side cannot control alone.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "economic-incentive-design-practical-enforceability",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

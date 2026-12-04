@@ -1,0 +1,131 @@
+{
+  "id": "acquisition-agreement",
+  "kind": "topic",
+  "name": "Acquisition agreements",
+  "what_it_is": "The contract by which one company buys a business: as an asset purchase, a stock or equity purchase, or a merger. It sets the price and how it is paid and adjusted, the parties' representations, the conditions to closing, the conduct of the business between signing and closing, indemnification, and obligations after closing. The usual order runs: definitions, purchase and sale, price, closing, seller and buyer representations, covenants, closing conditions, indemnification, termination, post-closing obligations, general terms. Its terms allocate the risks due diligence found, so the drafting follows the diligence, not the other way round.",
+  "why_business_cares": "The agreement decides which liabilities the buyer inherits, how much of the price the seller actually keeps, and whether either side can walk away before closing. Gaps such as no escrow, no survival periods, missing schedules or a loose earnout leave the buyer without recovery or set up a post-closing dispute over money.",
+  "usual_positions": [
+    "Structure drives liability. In an asset purchase the buyer takes the listed assets and only the liabilities it agrees to assume, with excluded assets carved out; in a stock purchase or merger the company comes with all its liabilities. Tax treatment differs, so tax advisors shape the choice. Structure also decides whether key contracts need consent to assign (asset deal) or trigger change-of-control clauses (stock deal or merger).",
+    "The price is a base figure adjusted after closing, usually for working capital against an agreed target, and paid partly at closing and partly through an escrow, a seller note or an earnout.",
+    "An earnout ties extra payments to revenue or earnings milestones over a set period, with a duty on the buyer to run the business in good faith and in the ordinary course, regular reports, and an independent accountant to settle disputes.",
+    "The seller gives broad representations: organization, authority, no conflicts, financial statements, no material adverse change, title, IP, material contracts, litigation, compliance, employees, taxes and environmental matters. The buyer's are narrower: organization, authority, no conflicts and financing.",
+    "Closing conditions: for both sides, no injunction, required regulatory approvals and expiry of any antitrust waiting period (check the current premerger filing thresholds, which the FTC adjusts each year); for the buyer, the seller's representations still true at closing, covenants performed, no material adverse change, third-party consents, key employee agreements and a signed non-compete; for the seller, the buyer's representations true and payment delivered.",
+    "Indemnification covers breaches, excluded liabilities and pre-closing taxes, limited by a basket and a cap, with fraud, intentional breach, fundamental representations and taxes outside those limits. General representations survive about 18 to 24 months; fundamental and tax representations survive until the statute of limitations runs, plus a short tail.",
+    "Between signing and closing the seller runs the business in the ordinary course and needs the buyer's consent for major moves. An escrow secures the indemnity; representation and warranty insurance can replace much of it, leaving the seller liable only up to the policy's retention."
+  ],
+  "what_to_ask": [
+    "Asset purchase, stock purchase or merger, and why?",
+    "Is the price fixed, adjusted after closing, or partly an earnout?",
+    "What did diligence turn up on IP ownership, open-source use, customer contracts and personal data, and which findings need a specific indemnity rather than a general representation?",
+    "What basket, cap and survival periods apply to indemnification?",
+    "How large should the escrow be, and for how long?",
+    "What events count as a material adverse change?",
+    "Which side needs this deal to close more, and is there a competing bidder?",
+    "Which employees transfer, and on what terms?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "No definition of material adverse change.",
+      "remedy": "Closing risk is unclear; define what counts, with the usual carve-outs negotiated explicitly."
+    },
+    {
+      "sign": "No escrow or holdback.",
+      "remedy": "The buyer has no ready source of recovery; size an escrow or holdback to the indemnity exposure."
+    },
+    {
+      "sign": "No survival periods for representations.",
+      "remedy": "Claims may be cut off early; set general, fundamental and tax survival periods."
+    },
+    {
+      "sign": "No basket or cap.",
+      "remedy": "Exposure is unlimited in amount; agree a basket, a cap and the exceptions to each."
+    },
+    {
+      "sign": "Missing disclosure schedules.",
+      "remedy": "Disclosure is incomplete and the representations cannot be read; finish the schedules before signing."
+    },
+    {
+      "sign": "No bring-down of representations at closing.",
+      "remedy": "The representations go stale between signing and closing; make their accuracy at closing a condition."
+    },
+    {
+      "sign": "Vague earnout terms.",
+      "remedy": "Disputes over manipulation follow; define the metrics, accounting rules, operating duties, reporting and dispute process."
+    },
+    {
+      "sign": "Treating an asset purchase as a guarantee that no unassumed liability follows the buyer.",
+      "remedy": "Check the governing state's successor-liability doctrines and any statutes that follow the assets, such as tax and employee-benefit rules, and price or indemnify for them."
+    }
+  ],
+  "check_questions": [
+    "The buyer proposes an asset purchase and the seller wants a stock sale. What does each side gain, and what would you ask before advising?",
+    "The seller accepts a 24-month revenue earnout, but the draft places no limits on how the buyer runs the business. What would you add?",
+    "A draft has a cap and a basket but no survival periods. What problem follows, and what periods would you propose?",
+    "The buyer will buy representation and warranty insurance, and the seller asks for no escrow. What exposure remains for each side?",
+    "The target's three largest customer contracts bar assignment without consent, and the deal is an asset purchase. What would you do before signing, and would a stock purchase solve the problem?"
+  ],
+  "glossary": [
+    {
+      "term": "Asset purchase",
+      "meaning": "A deal in which the buyer acquires listed assets and only the liabilities it agrees to assume."
+    },
+    {
+      "term": "Stock purchase",
+      "meaning": "A deal in which the buyer acquires the target's shares, and with them the company and all its liabilities."
+    },
+    {
+      "term": "Working capital adjustment",
+      "meaning": "A post-closing change to the price when working capital at closing differs from an agreed target."
+    },
+    {
+      "term": "Earnout",
+      "meaning": "Extra purchase price paid later if the business hits agreed milestones."
+    },
+    {
+      "term": "Material adverse change (MAC)",
+      "meaning": "A significant negative change in the business that lets the buyer refuse to close, as the agreement defines it."
+    },
+    {
+      "term": "Bring-down",
+      "meaning": "The requirement that representations made at signing are still true at closing."
+    },
+    {
+      "term": "Basket",
+      "meaning": "A threshold of losses that must be reached before indemnification is owed."
+    },
+    {
+      "term": "Cap",
+      "meaning": "The maximum total indemnification a party can owe."
+    },
+    {
+      "term": "Escrow",
+      "meaning": "Part of the price held by a third party after closing to secure the seller's indemnity."
+    },
+    {
+      "term": "Fundamental representations",
+      "meaning": "Core representations, such as authority, ownership of shares and capitalization, that survive longer and sit outside the basket and cap."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "economic-incentive-design-practical-enforceability",
+      "hierarchical-due-diligence",
+      "indemnification",
+      "multi-domain-expertise-synthesis",
+      "non-compete",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay",
+      "warranties-and-representations"
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "acquisition-agreement",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

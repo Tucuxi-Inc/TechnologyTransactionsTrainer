@@ -1,0 +1,187 @@
+{
+  "id": "strategic-timing-window-recognition-enhanced",
+  "kind": "habit",
+  "name": "Judge timing and bandwidth together",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Decide whether to act now, wait or pass by weighing how long a real window stays open against the urgency claimed and the bandwidth you actually have.",
+  "tags": [
+    "timing-strategy",
+    "urgency-management",
+    "resource-triage",
+    "bandwidth-optimization",
+    "process-orchestration",
+    "regulatory-change",
+    "quarter-end-pressure",
+    "scope-tradeoffs"
+  ],
+  "when_to_use": [
+    "A court ruling, new regulation or competitor move opens a short chance to change a position before others' positions harden.",
+    "Sales wants customer paper signed by quarter-end, and it is unclear whether the deadline is real and what review it leaves room for.",
+    "Several urgent requests land at once and there is not enough bandwidth to do all of them thoroughly.",
+    "A deal needs sign-off from security, finance and the business before the counterparty's deadline, and their calendars are full."
+  ],
+  "when_not": [
+    "A routine matter with no deadline pressure and ample capacity: do the work at its normal depth.",
+    "A fixed court, filing or regulator deadline: confirm the date and meet it; the question is how to staff it, not whether it is real.",
+    "Your manager or the client has already set the priority order: raise the load with them instead of re-ranking the work yourself."
+  ],
+  "key_ideas": [
+    "Strategic windows close faster than they open: when an outside event gives legitimate cover to change a position, assess it quickly, before positions harden.",
+    "Urgency can be real or perceived. Look for a dated outside trigger and a stated cost of delay, and ask who benefits from the rush: a counterparty's deadline is often leverage, and a quarter-end push serves the seller's clock.",
+    "Your own bandwidth is part of the timing decision: overload degrades analysis, so know your load before you commit.",
+    "Match the depth of analysis to the stakes and the time available; a quick directional view, labeled as such, can beat a late thorough one.",
+    "When overloaded, negotiate scope or timing openly rather than quietly delivering weaker work.",
+    "Route work to whoever has both the bandwidth and the domain, and stay available if it needs escalation."
+  ],
+  "misconceptions": [
+    "Every urgent request deserves maximum effort right away.",
+    "Holding full thoroughness on everything is the responsible choice under pressure.",
+    "Taking on every request shows commitment, whatever the total load.",
+    "Timing is about the outside deadline only, not about your own capacity."
+  ],
+  "criteria": [
+    {
+      "id": "assess-your-load-first",
+      "statement": "Checks current workload and capacity before committing, and decides what can be delayed, delegated or simplified when overloaded.",
+      "nudge": "Look at what is already on your plate before saying yes.",
+      "smaller_steps": [
+        "What else is due this week, and which of those carries higher stakes?"
+      ],
+      "reasoning": "An experienced counsel treats their own capacity as a fact of the situation, like the deadline. Overloaded, they sort what can wait, move or shrink; at a sustainable pace, they keep to the highest-impact work; with slack, they consider taking on more. Working past capacity is where quality quietly slides."
+    },
+    {
+      "id": "size-the-window",
+      "statement": "Identifies what outside change opens an option, how long it will stay open and what is lost if it is missed, and scales the response to the time and resources available.",
+      "nudge": "Ask what makes now different from a month from now.",
+      "smaller_steps": [
+        "What happens if nothing is done until the window closes?"
+      ],
+      "reasoning": "Counsel first ask whether an outside event has created a new option, then how long it will last. A short window with little capacity calls for a minimum viable response; a window that outlasts the time needed to free up capacity allows a phased approach. The ambition of the response matches what can realistically be delivered."
+    },
+    {
+      "id": "test-the-urgency",
+      "statement": "Verifies claimed urgency against more than one signal and, when capacity is short, negotiates scope or timing or pushes back with a reason.",
+      "nudge": "Consider what would actually happen if the deadline slipped a week.",
+      "smaller_steps": [
+        "Who set this deadline, and what is it tied to?",
+        "If the date slipped, what would actually be lost, and how many years would a term given up to meet it stay in the contract?"
+      ],
+      "reasoning": "Claimed urgency is checked against several signals: escalation, a stated consequence, a dated outside event. Counsel also ask whose clock it is: a counterparty that sets a tight date often needs the deal more, and saying so can win time or terms. If the urgency is real but capacity is short, they negotiate scope or timeline; if nothing backs it, they push back and explain the load."
+    },
+    {
+      "id": "calibrate-depth-to-stakes",
+      "statement": "Sets the depth of analysis by the stakes and the time available, and states the trade-off openly.",
+      "nudge": "Think about what depth this decision actually needs.",
+      "smaller_steps": [
+        "Would a short directional answer change what the business does next?",
+        "If the quick answer turns out to be off, could the mistake be fixed after signing?"
+      ],
+      "reasoning": "High stakes with capacity justify thorough analysis; medium stakes under constraint call for good-enough work with the reasoning stated; low stakes under constraint can be delegated or deferred. Depth follows the stakes, not habit."
+    },
+    {
+      "id": "rank-and-sequence-the-stack",
+      "statement": "Ranks competing urgent items by stakes, orders them by what depends on what, and manages expectations on what moves.",
+      "nudge": "Look for the item others are waiting on.",
+      "smaller_steps": [
+        "Which item, if late, holds up someone else's work?"
+      ],
+      "reasoning": "Several urgent items get ranked by stakes and ordered by their dependencies. Lasting overload calls for delegation and simplification; a temporary spike calls for telling people what will slip and when. The aim is the most impact over time, not just this week."
+    },
+    {
+      "id": "hand-the-trade-off-over",
+      "statement": "Tells the person who owns the decision what depth of review they are getting, what was left out and when any follow-up will come, so they accept the remaining risk knowingly.",
+      "nudge": "Think about who carries the risk of what you did not review.",
+      "smaller_steps": [
+        "What did this review leave out, and does the requester know?"
+      ],
+      "reasoning": "A trimmed review is safe only if the business knows what was not checked. Experienced counsel put the depth, the gaps and the follow-up date in writing, so the risk decision sits with the person who owns it. They also expect that a deadline sometimes moves once its cost is plain to the person who set it."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who benefits from treating this as urgent?",
+      "Whose clock is driving this deadline: yours, the client's or the other side's?"
+    ],
+    "what": [
+      "What, if anything, makes acting now different from acting next month?",
+      "What happens if this waits a week?",
+      "What would make you move this request ahead of, or behind, the other work already waiting on you?"
+    ],
+    "how": [
+      "How much of your week is already committed?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Answers every urgent request at full effort, whatever else is due.",
+      "remedy": "Check the urgency and your load first, then set the depth."
+    },
+    {
+      "sign": "Holds perfectionist standards while deadlines slip.",
+      "remedy": "Set the quality each item needs and say what trade-off you made."
+    },
+    {
+      "sign": "Keeps saying yes until work starts to drop.",
+      "remedy": "Manage the priority stack and negotiate scope or timing when capacity runs short."
+    },
+    {
+      "sign": "Times a move only by the outside deadline.",
+      "remedy": "Line up the outside window with when you actually have capacity."
+    },
+    {
+      "sign": "Quietly trims a review to make the deadline and signs off as usual.",
+      "remedy": "Write down what was not checked and let the business owner accept that risk."
+    }
+  ],
+  "levels": {
+    "novice": "Reacts to every urgent request the same way and does not notice or manage limits on time and capacity.",
+    "competent": "Spots obvious deadlines and bandwidth limits, but is sometimes swamped by competing priorities.",
+    "expert": "Asks whose clock drives each deadline and who gains from the rush, ranks the stack by stakes, and tells the owner what depth each item gets and what waits."
+  },
+  "examples": [
+    "A court ruling changes how a common limitation clause is read. Counsel at Brightwell Software proposes revisiting the company's standard terms that week, while customers are already asking about it.",
+    "With two deals due on the same Friday, counsel focuses on the one with higher stakes and a tighter window and tells the other business team its review moves to Tuesday.",
+    "Asked for a quick read on a vendor's revised liability cap, counsel gives a short directional view, labeled as such, and offers a fuller review if the deal goes ahead."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "behavioral-trajectory-forecasting",
+      "coalition-possibility-mapping",
+      "cross-functional-constraint-synthesis",
+      "expertise-authority-boundary-recognition-enhanced",
+      "multi-dimensional-risk-architecture",
+      "precedent-based-reasoning",
+      "strategic-communication-framing",
+      "strategic-multi-objective-optimization",
+      "temporal-sequencing-window-management"
+    ],
+    "general_moves": [
+      {
+        "card": "u-depth-calibration",
+        "adds": "When time is short, give a quick directional view labeled as such, then tell the business owner in writing what was not checked and when a follow-up comes, so they accept that risk knowingly.",
+        "reviewed": true
+      },
+      {
+        "card": "u-strategic-priority-setting",
+        "adds": "Check your own load before saying yes, then rank competing urgent items by stakes and by which one others are waiting on, and tell the teams whose work moves when it will happen.",
+        "reviewed": true
+      },
+      {
+        "card": "u-temporal-strategic-analysis",
+        "adds": "Ask whose clock sets the deadline and who gains from the rush; a counterparty's tight date often means it needs the deal more, which can win time or terms, and a court or regulator date is simply met.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "strategic-timing-window-recognition-enhanced",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

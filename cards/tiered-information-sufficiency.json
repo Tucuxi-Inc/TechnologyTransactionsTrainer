@@ -1,0 +1,185 @@
+{
+  "id": "tiered-information-sufficiency",
+  "kind": "habit",
+  "name": "Scale diligence to the decision",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Match how much you investigate to the stakes and reversibility of the decision, then gather more or proceed and say what is still unknown.",
+  "tags": [
+    "information sufficiency",
+    "due diligence calibration",
+    "decision readiness",
+    "knowledge gaps",
+    "evidence thresholds",
+    "reversibility",
+    "sign now or wait"
+  ],
+  "when_to_use": [
+    "Scoping how much diligence a vendor review, partnership or acquisition needs before the work starts.",
+    "A business lead wants to sign now, and it is undecided whether to proceed on what is known or ask for more.",
+    "Several diligence workstreams compete for limited time, and which gaps to close first is not settled.",
+    "A client or executive is waiting to hear how confident the advice is and what it rests on."
+  ],
+  "when_not": [
+    "The depth of review is fixed by law, regulation or client policy, so it is not yours to calibrate.",
+    "The open point would make the deal unlawful or unenforceable, such as missing authority to sign: no stakes tier makes proceeding acceptable.",
+    "You do not yet know what is missing: list the gaps first, then use this habit to size them."
+  ],
+  "key_ideas": [
+    "Over-investigating and under-investigating both cost something: analysis paralysis burns time and budget, and premature decisions lock in avoidable mistakes.",
+    "Classify the decision first by stakes, reversibility and time pressure; together they set how much certainty you need.",
+    "Higher tiers demand stronger evidence: one credible source can do for a routine NDA, while an acquisition needs expert validation, documents and independent checks.",
+    "Sort what you have into three piles: known with confidence, believed but unverified, and explicitly unknown.",
+    "More information is worth getting only if it is likely to improve the decision by more than it costs, including delay. Ask first whether any plausible answer would change what you do; if not, stop.",
+    "When you proceed with gaps, write down the basis: what you relied on, what you did not know, the risks that follow and the fallback plan."
+  ],
+  "misconceptions": [
+    "Thorough diligence on every matter is always the safe choice.",
+    "If the deadline has arrived, the information must be good enough.",
+    "Feeling confident about a fact and having verified it are the same thing.",
+    "The dollar value of the deal alone sets how much checking it needs."
+  ],
+  "criteria": [
+    {
+      "id": "classifies-stakes-and-reversibility",
+      "statement": "Places the decision in a stakes tier using its size, how hard it is to undo, and the deadline and cost of delay.",
+      "nudge": "Ask how bad it would be to be mistaken, and for how long.",
+      "smaller_steps": [
+        "If this decision turns out badly, can it be undone, and at what cost?",
+        "What does each week of delay cost the client?"
+      ],
+      "reasoning": "Counsel sizes the decision before sizing the review. A large contract with an easy exit can need less certainty than a smaller one that cannot be unwound, so reversibility and interim checkpoints matter as much as the dollar figure."
+    },
+    {
+      "id": "sets-a-matching-evidence-bar",
+      "statement": "Sets the confidence and kind of evidence the tier calls for, from a single credible source for routine matters to independent verification for critical ones.",
+      "nudge": "Decide what would count as enough before you start looking.",
+      "smaller_steps": [
+        "What evidence would you need before signing this, and who would supply it?"
+      ],
+      "reasoning": "Fixing the bar first keeps the review from expanding to fill the time available or stopping at the first comfortable answer. As a rough guide, the bar runs from about 60% confidence on one source for low, reversible stakes, through documents and expert validation, to about 95% with independent verification and stress testing for critical decisions."
+    },
+    {
+      "id": "separates-known-from-assumed",
+      "statement": "Maps the current information into what is known with confidence, what is believed but unverified, and what is unknown, and estimates the effort to close each gap.",
+      "nudge": "Look for what you are treating as fact without having checked it.",
+      "smaller_steps": [
+        "Which of these facts came only from the other side's own statements?",
+        "How long would it take to confirm the most important unverified point?"
+      ],
+      "reasoning": "Experts are wary of beliefs that feel like knowledge, especially claims the other side made while selling. Estimating the effort to close each gap turns a vague worry into a choice the client can make."
+    },
+    {
+      "id": "decides-to-gather-or-proceed",
+      "statement": "Proceeds when the gap is small and costly to close, gathers more when it is large and cheap to close, and proceeds with the risk stated when the deadline binds.",
+      "nudge": "Compare the size of the gap with the price of closing it.",
+      "smaller_steps": [
+        "Is the remaining gap large or small compared with the bar you set?",
+        "What would closing it cost in time and money?"
+      ],
+      "reasoning": "This is a judgment about the value of information: more is worth getting only if it is likely to improve the decision by more than it costs. Before chasing a fact, experts ask whether any plausible answer would change the decision or the terms; if none would, it is not worth the delay. A binding deadline does not make the information sufficient; it makes proceeding a conscious risk to be named."
+    },
+    {
+      "id": "documents-the-decision-basis",
+      "statement": "Records the sufficiency assessment, the gaps acknowledged and their risks, and contingency plans for surprises, and tells the decision-maker how confident the advice is.",
+      "nudge": "Write down what you did not know when you decided.",
+      "smaller_steps": [
+        "What would you tell the executive about the confidence behind this advice?",
+        "What will you do if the unverified point turns out to be false?"
+      ],
+      "reasoning": "A written basis lets the client see the bet it is making and lets a later review judge the process rather than the outcome. It also prompts contingency planning while there is still time to act on it."
+    },
+    {
+      "id": "moves-unclosed-gaps-into-terms",
+      "statement": "Where a gap cannot be closed before the decision, considers carrying its risk in the deal terms or in a staged commitment.",
+      "nudge": "Ask whether the contract can carry a risk you cannot investigate away.",
+      "smaller_steps": [
+        "Which open fact could a warranty or a condition to closing cover?",
+        "Could the commitment be staged so you learn more before paying more?"
+      ],
+      "reasoning": "Diligence and drafting can substitute for each other: a representation (a contractual statement of fact) backed by an indemnity, a pilot phase or a termination right can make an unverified point tolerable. How much of that you can get depends on leverage; a seller with other bidders will refuse what one with no alternatives accepts. If neither the facts nor the protection can be had, that refusal is itself information about the deal."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who bears the loss if a fact nobody has checked turns out to be false?"
+    ],
+    "what": [
+      "What do you know here, as opposed to what you have been told and not checked?",
+      "What would it cost to close the biggest remaining gap?",
+      "What fact, if it came back differently, would change the view you are forming?"
+    ],
+    "why": [
+      "Why is the information you have enough for a decision of this size?"
+    ],
+    "how": [
+      "How hard would this decision be to undo if it proves to be a mistake?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Every matter gets the same checklist, whatever its size.",
+      "remedy": "Classify stakes and reversibility first and scale the review to the tier."
+    },
+    {
+      "sign": "The review keeps expanding with no stated bar for 'enough'.",
+      "remedy": "Set the confidence and evidence standard before gathering, and stop when it is met."
+    },
+    {
+      "sign": "The deal is signed because the date arrived, with no record of what went unchecked.",
+      "remedy": "Proceed with the risk stated: document the gaps, their risks and the contingency plans."
+    },
+    {
+      "sign": "Advice carries the same certainty whether or not the facts were verified.",
+      "remedy": "Tell stakeholders which points are known, which believed and which unknown."
+    },
+    {
+      "sign": "Time goes into gaps whose answer would not change the decision either way.",
+      "remedy": "Before investigating, ask whether any plausible answer would change the recommendation or the terms."
+    }
+  ],
+  "levels": {
+    "novice": "Applies the same depth of review to every decision, or signs once the deadline arrives without saying what went unchecked.",
+    "competent": "Sorts the decision by stakes and reversibility, sets a matching evidence bar, and lists what is known, believed and unknown.",
+    "expert": "Weighs the gap against the cost and time to close it, asks whether any answer would change the decision, decides, and records the gaps, risks and fallbacks."
+  },
+  "examples": [
+    "Counsel at Brightwater Labs is asked to sign a mutual NDA with a prospective vendor by end of day. It is low stakes and easy to exit, so a quick read of the key terms is enough, and she signs.",
+    "A client plans a five-year exclusive distribution partnership that would be costly to unwind. Counsel sets a high bar before commitment: documented revenue figures, an expert review of the partner's technology, and independent reference checks.",
+    "Days before a vendor contract must be signed, the vendor's security audit report is still missing. The deadline binds, so counsel proceeds, records the gap and its risk, and secures a right to terminate if the report, when delivered, shows serious findings."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "hierarchical-due-diligence",
+      "systematic-information-gap-identification"
+    ],
+    "general_moves": [
+      {
+        "card": "u-information-gap-analysis",
+        "adds": "When the deadline binds, counsel proceeds with the gap written down along with its risk and fallback, rather than treating the arrival of the date as proof the information was enough.",
+        "reviewed": true
+      },
+      {
+        "card": "u-information-sufficiency-calibration",
+        "adds": "Counsel sets the evidence bar before looking, weighting how hard the deal is to unwind as much as its dollar size, and where a gap cannot be closed in time, carries it in a warranty, termination right or staged commitment.",
+        "reviewed": true
+      },
+      {
+        "card": "u-uncertainty-tracking",
+        "adds": "Look hardest at claims the other side made while selling, since they feel like knowledge, and put the effort to confirm each point beside it so the client can choose which to buy down.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "tiered-information-sufficiency",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

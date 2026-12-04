@@ -1,0 +1,120 @@
+{
+  "id": "data-privacy-regulations",
+  "kind": "topic",
+  "name": "Data privacy regulations",
+  "what_it_is": "The main data protection laws a technology product meets: the EU's General Data Protection Regulation (GDPR), California's Consumer Privacy Act as amended by the California Privacy Rights Act (CCPA/CPRA), and Asia-Pacific laws such as Singapore's Personal Data Protection Act (PDPA), Australia's Privacy Act and China's Personal Information Protection Law (PIPL). Counsel's work is testing each claim about them: does the regime apply, is there a lawful basis, and are rights requests, transfers, breaches and vendors handled. The laws supply the questions; the answer turns on facts counsel usually has to go and get (what data, whose, where it goes, for what purpose, and whether the company decides the purpose or only processes for someone else), and on the current text of each law, which changes often.",
+  "why_business_cares": "Privacy fines can be large and some laws let consumers sue after a data breach (check the current regimes); and a localization or transfer rule can keep a product out of a market. In day-to-day deals, privacy terms decide how long an enterprise sale takes: a large customer's data processing addendum, security questionnaire and audit rights often matter more to closing than the price.",
+  "usual_positions": [
+    "Scope comes first. Each privacy law reaches only some organizations: GDPR's reach turns on where an organization is established and what it does toward people in the EU, the CCPA's on size and data-volume thresholds adjusted over time; check the current scope rules and figures.",
+    "Under GDPR every processing purpose needs a lawful basis, such as consent, contract or legitimate interests; check the current list. Legitimate interests needs a documented balancing test, and health, biometric and other special-category data needs a further condition.",
+    "Consent standards differ: GDPR consent is opt-in, freely given, specific, informed and unambiguous; the CCPA works mainly through notice and a right to opt out of sale. Check the current rules.",
+    "Moving personal data out of the EU needs a transfer mechanism, such as an adequacy decision, standard contractual clauses or binding corporate rules. Clauses usually come with a transfer impact assessment and, where needed, supplementary measures such as encryption; check current law. For a U.S. recipient, also check the current status of the EU-U.S. Data Privacy Framework and whether the recipient is certified under it.",
+    "Anyone processing data for the company needs a contract that meets the regime: a data processing agreement under GDPR, and service-provider terms under the CCPA that limit use to the business purpose; check the current law for what each must contain.",
+    "A company in several markets chooses a program: apply the strictest rules everywhere (simpler, more restrictive), tailor by user location (complex, optimized), or a global core with local add-ons.",
+    "Risk rises with sensitive data, large scale, automated decisions about people, transfers to countries without adequacy, and weak consent; properly anonymized data, not merely pseudonymized, falls outside most regimes."
+  ],
+  "what_to_ask": [
+    "In this data flow, is the company deciding why and how the data is used (a controller or business), or processing it for someone else (a processor or service provider)?",
+    "What lawful basis supports each processing purpose, and does it hold up?",
+    "How are access, deletion and portability requests handled, and on what timeline?",
+    "What makes each cross-border transfer lawful, and was a transfer impact assessment done?",
+    "If there is a breach, who must be notified, by when, and what is documented?",
+    "How is consent obtained: opt-in or opt-out, granular, and can it be withdrawn?",
+    "Whose data protection terms will govern this contract, ours or a larger counterparty's, and which of them can the company actually perform?",
+    "Is any sensitive or special-category data involved, and does it get heightened protection?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "Consent buried in the terms of service.",
+      "remedy": "Where consent is the basis, seek separate, specific, informed, freely given opt-in consent, with no pre-checked boxes."
+    },
+    {
+      "sign": "Legitimate interests claimed for any processing the business wants.",
+      "remedy": "Run and document the balancing test of business need against the person's rights, and offer an opt-out."
+    },
+    {
+      "sign": "Assuming every erasure request means deleting everything at once.",
+      "remedy": "Check the exemptions, such as legal obligations and the establishment or defense of legal claims, and respond within the GDPR's deadline; check the current period and any extension."
+    },
+    {
+      "sign": "Relying on the old EU-U.S. Privacy Shield for transfers.",
+      "remedy": "It was struck down in Schrems II. Check which mechanism is available today: the current standard contractual clauses with a transfer impact assessment, or the Data Privacy Framework if it is still in force and the recipient is certified."
+    },
+    {
+      "sign": "Saying the company does not sell data because no money changes hands.",
+      "remedy": "The CCPA defines sale broadly, covering disclosure for any valuable consideration, which can include ad targeting."
+    },
+    {
+      "sign": "Using a generic vendor agreement for a CCPA service provider.",
+      "remedy": "Add CCPA-specific limits: no retaining, using or disclosing the data outside the direct business purpose."
+    },
+    {
+      "sign": "Assuming all data can sit on U.S. servers while operating in China.",
+      "remedy": "Find out whether the company is a critical information infrastructure operator or otherwise caught by localization and transfer-assessment rules."
+    },
+    {
+      "sign": "Treating California as the only U.S. privacy law that matters.",
+      "remedy": "Check which other states' comprehensive privacy laws reach the company, and whether a sector law such as HIPAA, GLBA or COPPA applies to the data."
+    }
+  ],
+  "check_questions": [
+    "A software-as-a-service company says it complies with privacy law worldwide because users accept its privacy policy at signup. What would you check first, and what facts would you need?",
+    "A client wants to train a machine-learning model on EU patients' health data on the basis of legitimate interests. What does GDPR require beyond a lawful basis?",
+    "A client plans to move EU customer data to its U.S. servers under standard contractual clauses. What else must be in place?",
+    "A client says the CCPA does not apply because it is under the revenue threshold. What else would you test?",
+    "A much larger customer sends its own data processing addendum and calls it non-negotiable. What would you want to know about the deal before deciding which terms to accept?"
+  ],
+  "glossary": [
+    {
+      "term": "Lawful basis",
+      "meaning": "One of the six legal grounds GDPR requires for processing personal data, such as consent, contract or legitimate interests."
+    },
+    {
+      "term": "Data subject",
+      "meaning": "The identifiable person the personal data is about."
+    },
+    {
+      "term": "Special category data",
+      "meaning": "GDPR's sensitive data, such as health, biometric and genetic data, which needs an extra condition to process."
+    },
+    {
+      "term": "DPIA",
+      "meaning": "Data protection impact assessment: a documented review GDPR requires before high-risk processing."
+    },
+    {
+      "term": "DPO",
+      "meaning": "Data protection officer: a role GDPR requires certain organizations to appoint."
+    },
+    {
+      "term": "Standard contractual clauses (SCCs)",
+      "meaning": "Contract terms approved by the European Commission that can make a transfer of personal data out of the EU lawful."
+    },
+    {
+      "term": "Transfer impact assessment (TIA)",
+      "meaning": "An assessment of whether the destination country's law, including government access, undercuts the protection a transfer mechanism promises."
+    },
+    {
+      "term": "Adequacy decision",
+      "meaning": "A European Commission finding that a country protects personal data well enough for transfers to flow without further safeguards."
+    },
+    {
+      "term": "Service provider",
+      "meaning": "Under the CCPA, a vendor that processes personal information for a business under a contract restricting its own use of the data."
+    },
+    {
+      "term": "Controller and processor",
+      "meaning": "Under GDPR, the controller decides why and how personal data is processed; the processor handles it on the controller's instructions."
+    }
+  ],
+  "links": {
+    "works_with": []
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "data-privacy-regulations",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

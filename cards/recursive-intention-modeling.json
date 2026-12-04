@@ -1,0 +1,174 @@
+{
+  "id": "recursive-intention-modeling",
+  "kind": "habit",
+  "name": "Model their model of you",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "With an experienced counterparty, ask what they think your client wants and knows, how that shapes their next move, and how deep to take it.",
+  "tags": [
+    "recursive-reasoning",
+    "strategic-interaction",
+    "game-theory",
+    "high-stakes-negotiation",
+    "represented-counterparty",
+    "repeat-dealings",
+    "signaling"
+  ],
+  "when_to_use": [
+    "A high-stakes negotiation, settlement or board discussion with an experienced counterparty who is clearly anticipating your moves.",
+    "Both sides hold information the other lacks, and the relationship or reputation will outlast this one exchange.",
+    "The other side's offer or redline looks built around a guess about what your client needs most, such as a deadline or a must-have clause.",
+    "Before a client move a regulator, board or key customer will watch, asking how they will read it and what it says about the client."
+  ],
+  "when_not": [
+    "The other side is inexperienced or short of time, so a simple read of what they want is enough and deeper modeling adds nothing.",
+    "A routine deal on the other side's standard terms they will not negotiate, such as an online click-through, where your choice is to accept or walk.",
+    "A deadline so close that a decision is needed now; act on your current read rather than building another level."
+  ],
+  "key_ideas": [
+    "Work in levels: what they want; what they think you want and know; what they think you think of them; what moves that leads them to expect; how you should respond.",
+    "Match the depth of the modeling to the other side: one level for an inexperienced party, two for a competent one, three or more for an expert.",
+    "With experienced counterparts, go one level deeper than seems necessary, but stop when another level adds little; over-modeling stalls action.",
+    "Where their picture of you is detectably off, that gap is an opening; where it is accurate, you need a genuine advantage instead.",
+    "Saying plainly what you do and do not know helps others read you accurately, which can make working together easier.",
+    "Your model of them is a guess. Test it against what they ask about, what they drop, and what their drafts protect, and revise it when the evidence disagrees."
+  ],
+  "misconceptions": [
+    "A sophisticated counterparty cannot see your strategy unless you reveal it.",
+    "It is enough to know what you want and what they want.",
+    "The deeper you model, the better the strategy.",
+    "Using a gap in their picture of you means you may say whatever keeps the gap open."
+  ],
+  "criteria": [
+    {
+      "id": "sets-depth-to-opponent",
+      "statement": "The answer judges how experienced the other side is and how much is at stake, and models their thinking to a matching depth.",
+      "nudge": "Size up the person across the table before deciding how far to think ahead.",
+      "smaller_steps": [
+        "How experienced is the other side at this kind of negotiation?",
+        "How much is at stake for each party?"
+      ],
+      "reasoning": "Analytical depth should match the opponent's capability and the stakes. An inexperienced or rushed party is usually reacting to its own wants, so one level is enough; a seasoned negotiator with much at stake is likely modeling you. Ask also who is really deciding, since outside counsel and the business owner may read you differently, and who has the better alternative if talks fail."
+    },
+    {
+      "id": "knows-when-to-stop",
+      "statement": "The answer stops adding levels of analysis once they yield little new insight or start to cost time needed for action, and acts on its current read.",
+      "nudge": "Notice when another round of guessing stops changing what you would do.",
+      "smaller_steps": [
+        "Would one more level of analysis change your next move?",
+        "If your current read of them is off, what would you see first?"
+      ],
+      "reasoning": "Over-modeling causes paralysis, and at some point a move must be made. When another level of analysis brings diminishing returns, or the time it takes is time needed to act, act on the current model."
+    },
+    {
+      "id": "uses-gaps-in-their-view",
+      "statement": "The answer checks whether the other side's picture of the client is accurate, uses a detectable gap, and seeks a genuine advantage where there is none.",
+      "nudge": "Compare what they seem to believe about your side with what is actually true.",
+      "smaller_steps": [
+        "What does the other side seem to believe your client wants most?"
+      ],
+      "reasoning": "Gaps between their picture of you and the reality create openings, but first confirm the gap from their questions and drafts rather than assuming it. Using one usually means choosing what to emphasize, not making a false statement, since the conduct rules on truthfulness to others still apply; check your state's version. If their read of you is accurate, the strategy has to rest on a real advantage."
+    },
+    {
+      "id": "considers-being-unpredictable",
+      "statement": "Facing an opponent who models deeply, the answer considers whether a less predictable approach would serve better than a counter-model.",
+      "nudge": "Ask what an opponent who has fully mapped you would least expect.",
+      "smaller_steps": [
+        "Is the other side spending its effort predicting your next move?"
+      ],
+      "reasoning": "Sometimes the best counter to deep modeling is to stop being predictable, because an opponent who has mapped you loses that edge when your moves break the pattern. Weigh the cost first: with a counterparty you will deal with again, a reputation for being consistent and credible may be worth more than one surprise."
+    },
+    {
+      "id": "manages-what-you-signal",
+      "statement": "The answer considers what the client's words, questions and drafts tell the other side about what the client knows and wants, and chooses those signals with purpose.",
+      "nudge": "Read your own next message as the other side will read it.",
+      "smaller_steps": [
+        "What will the other side conclude about your client's priorities from this request?",
+        "Would saying plainly what you do not yet know help or hurt here?"
+      ],
+      "reasoning": "Every ask, concession and question tells the other side something about your client. Experienced counsel decide what they want the other side to believe and check that their messages support it. In a cooperative deal, being open about what you do not know can speed agreement; in a tense one, the same openness may reveal a weak point."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who on the other side actually decides, and how do they see your client?"
+    ],
+    "what": [
+      "What does the other side think your client wants most?",
+      "What moves does the other side expect from you, given how they see you?"
+    ],
+    "how": [
+      "How does the other side think you are reading them?"
+    ],
+    "whether": [
+      "Does anything the other side has said or drafted contradict your read of them?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Planning only around your own goals and the other side's stated goals.",
+      "remedy": "Add the next level: what they believe you want and know, and how that shapes their offer."
+    },
+    {
+      "sign": "Assuming an experienced counterparty has not anticipated your strategy.",
+      "remedy": "Assume they are modeling you, and adjust your plan for that."
+    },
+    {
+      "sign": "Layering guess upon guess until no move feels safe.",
+      "remedy": "Set the depth to the opponent, then act on the current model."
+    },
+    {
+      "sign": "Building a strategy on a guess about the other side's view without checking it.",
+      "remedy": "Name the facts that would confirm or upset the guess, and look for them before committing."
+    }
+  ],
+  "levels": {
+    "novice": "Focuses on the client's own objectives and does not consider how the other side is reading the client.",
+    "competent": "Considers what the other side wants and takes its stated positions at face value, without asking what it believes the client wants or knows.",
+    "expert": "Models how the other side reads the client, tests that read against what they say and draft, weighs who can walk away, and stops at the depth the opponent warrants."
+  },
+  "examples": [
+    "Before a payments client turns on a feature its regulator has not yet reviewed, counsel asks how the regulator would read the launch: as a sign that the client treats review as optional, which could cost it the regulator's trust for years.",
+    "Before a client offers the highest fee for an exclusive data license, counsel asks how rival bidders read the market and expect it to bid, and concludes that outspending them is unlikely to hold, so the client should compete on other terms.",
+    "A vendor's counsel pushes hard on a quarter-end signing date, assuming the customer is desperate to launch. Counsel for the customer, whose launch has in fact slipped, does not volunteer that, and trades the date for a stronger service-level commitment without saying anything untrue."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "adversarial-perspective-taking",
+      "behavioral-trajectory-forecasting",
+      "document-lifecycle-intelligence",
+      "information-revelation-strategy",
+      "stakeholder-mental-model-construction",
+      "stakeholder-mental-state-inference",
+      "strategic-communication-framing",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-diminishing-returns-detection",
+        "adds": "Counsel stops adding levels once one more would not change the next move, and acts on the current read when a deal deadline needs a decision.",
+        "reviewed": true
+      },
+      {
+        "card": "u-multi-perspective-analysis",
+        "adds": "Counsel adds a second level, what the other side believes your client wants and knows, and sets how many levels to model by how experienced the counterparty is and how much rides on the deal.",
+        "reviewed": true
+      },
+      {
+        "card": "u-stakeholder-assessment-validation",
+        "adds": "Counsel tests the read of the counterparty against what its counsel asks about, drops and protects in each redline, and treats a gap in their picture of the client as an opening only once it is confirmed.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "recursive-intention-modeling",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

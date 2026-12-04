@@ -1,0 +1,142 @@
+{
+  "id": "u-attention-allocation",
+  "kind": "habit",
+  "name": "Weigh interruptions and notice drift",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Treat attention as the scarcest resource: point it at the clauses and requests that carry the risk, weigh interruptions, and notice when it drifts.",
+  "tags": [
+    "contract review triage",
+    "issue spotting",
+    "request intake",
+    "deep reading",
+    "distraction resistance",
+    "late-night redlines"
+  ],
+  "when_to_use": [
+    "A long agreement lands with a short deadline, and which clauses get a close read and which a skim is undecided.",
+    "Several business teams send urgent-sounding requests at once, and what to work first is not settled.",
+    "An email or call interrupts a complex drafting task, and whether to switch is an open question.",
+    "A redline is being turned late at night or after hours of review, and accuracy is starting to slip."
+  ],
+  "when_not": [
+    "Every available target is low-value; the better question is whether to disengage altogether.",
+    "A live incident or breach is underway; the response plan sets priorities, not a fresh weighing of each item.",
+    "A short, standard document every line of which can be read closely in minutes."
+  ],
+  "key_ideas": [
+    "The question is never whether you can attend to something, but whether it is the highest-value use of your attention right now. Many attention problems are priority problems in disguise.",
+    "Attention has modes: focused on one target, scanning broadly, alternating between targets, or divided, which works only to a limited degree. Match the mode to what the task demands.",
+    "Not every interruption is a cost: weigh each one against what you are doing, shift if it is worth more, and protect your focus if it is not.",
+    "You cannot control attention you are not monitoring: check whether it is where you meant it to be, and whether it is sharp or fading.",
+    "Depleted attention is not efficient attention; manage it as a renewable resource and plan for recovery.",
+    "In a contract review, a quick scan first finds where risk concentrates, such as liability, indemnity, IP, data and termination, and close reading goes there; the scan can miss a term buried in an odd place, so check definitions."
+  ],
+  "misconceptions": [
+    "Whatever is loudest or most recent deserves attention first.",
+    "It is possible to attend to everything at once.",
+    "All distractions are bad and should be blocked.",
+    "Pushing through fatigue is always the most efficient choice."
+  ],
+  "criteria": [
+    {
+      "id": "attention-tracks-value",
+      "statement": "Directs attention to the highest-value target available, and considers disengaging when every option is low-value.",
+      "nudge": "Ask which item would suffer most if ignored.",
+      "smaller_steps": [
+        "Which item here has the most riding on it?",
+        "What fact would tell you whether the urgent-sounding request is really urgent?"
+      ],
+      "reasoning": "Attention should track value, not salience. Counsel separates urgent from important by asking a fact or two, such as when the deal must sign and what it is worth, rather than taking the requester's urgency at face value. The first ranking is a guess, so it is revisited when those facts arrive."
+    },
+    {
+      "id": "mode-fits-the-task",
+      "statement": "Chooses focused attention for deep work, scanning for surveying threats and opportunities, and alternation when targets are equally important.",
+      "nudge": "Think about whether this task needs depth or breadth.",
+      "smaller_steps": [
+        "Does this task need close reading or a broad sweep?",
+        "Which clauses would change the deal's risk if they read differently than you expect?"
+      ],
+      "reasoning": "Different tasks need different kinds of attention. On a contract, counsel usually scans the whole first to map where risk sits, then reads closely only there, and alternates deliberately between two live negotiations rather than half-attending to both. The scan is checked against the defined terms, which can move risk into a clause that looked harmless."
+    },
+    {
+      "id": "interruptions-are-weighed",
+      "statement": "Weighs each interruption against current work: shifts for higher value, protects focus against lower value, and takes a quick look then returns when unsure.",
+      "nudge": "Compare the interruption with what it would displace.",
+      "smaller_steps": [
+        "Is this interruption worth more than what you are doing now?"
+      ],
+      "reasoning": "Not all interruptions are costs. A message that the other side has accepted a key term, or that a regulator has called, can reorder the whole day; a routine question can wait for a batch. Counsel takes a brief look at an unclear one and returns, and tells the requester when they will hear back."
+    },
+    {
+      "id": "fatigue-is-managed",
+      "statement": "Notices when attention quality is degrading and takes a break or switches tasks, accepting lower quality only when forced to continue.",
+      "nudge": "Check how sharp your attention is right now.",
+      "smaller_steps": [
+        "Is your attention as sharp as it was an hour ago?",
+        "Who could give this a fresh read before it goes out?"
+      ],
+      "reasoning": "Depleted attention is not efficient attention. Errors in late redlines tend to land in numbers, cross-references and defined terms, so when continuing is unavoidable counsel accepts the lower quality and plans a fresh check of exactly those."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who decides what gets your attention first here, and on what basis?"
+    ],
+    "what": [
+      "What is most important to attend to right now?",
+      "What will suffer most if you ignore it?",
+      "What among the things in front of you would hurt the client most if you missed it?"
+    ],
+    "whether": [
+      "Is your attention actually where you intend it to be?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The most recent message always gets handled first, whatever it is.",
+      "remedy": "Compare its value with the work it would displace before switching."
+    },
+    {
+      "sign": "Trying to work every item in parallel, with none getting real depth.",
+      "remedy": "Accept the limit and choose the one target that needs focus."
+    },
+    {
+      "sign": "Working on through fading concentration on demanding work.",
+      "remedy": "Take a break or switch tasks, or allow for the lower quality if you must continue."
+    },
+    {
+      "sign": "Every clause of a long agreement gets the same careful read, and the deadline arrives before the risky ones are done.",
+      "remedy": "Scan first, mark where risk concentrates, and read those closely before anything else."
+    }
+  ],
+  "levels": {
+    "novice": "Reacts to whatever is most noticeable, reads every clause with equal care or none, and does not notice when attention has drifted.",
+    "competent": "Sustains focus and notices major distractions, but ranks work by who asked loudest rather than by what is at stake.",
+    "expert": "Ranks work by stakes after checking its own assumptions, reads closely where risk concentrates, defers low-value interruptions, and knows when its attention is spent."
+  },
+  "examples": [
+    "A professional facing a full queue picks the one item that will suffer most if ignored, gives it focused time, and defers the rest after a quick scan for anything urgent.",
+    "Counsel at Larchmont Health gets a 70-page data-processing agreement due tomorrow plus three urgent requests; after asking each requester one question, two can wait, and the agreement's data, security and liability clauses get the close read."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-break-resumption-management",
+      "u-cognitive-load-sensing",
+      "u-effort-allocation",
+      "u-progress-monitoring",
+      "u-strategic-priority-setting"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-attention-allocation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "offer-a-yes-if",
+  "kind": "habit",
+  "name": "Offer a yes-if",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "Instead of a flat yes or no, say what would have to be true for you to agree.",
+  "tags": ["negotiation", "alternatives", "business partnering"],
+  "when_to_use": [
+    "The business asks for something you would not give as asked",
+    "A flat no would stall the deal and a flat yes would expose the company"
+  ],
+  "when_not": [
+    "The request is unlawful or breaks a rule the company will not bend"
+  ],
+  "key_ideas": [
+    "A conditional yes keeps the deal moving and keeps the risk in view.",
+    "A condition is only useful if the business can act on it.",
+    "The aim is a path forward, not a trade for its own sake."
+  ],
+  "misconceptions": [
+    "Believing that the lawyer's only choices are to approve or to block."
+  ],
+  "criteria": [
+    {
+      "id": "a-condition",
+      "statement": "Offers a conditional yes that names what would make the request acceptable.",
+      "nudge": "Between a flat yes and a flat no, what would have to be true for you to agree?",
+      "smaller_steps": [
+        "What is the smallest change that would let you say yes?"
+      ],
+      "reasoning": "A flat no sends the salesperson back with nothing. A conditional yes hands them something to take to the customer. Experienced counsel keeps the conversation going by naming the price of agreement."
+    },
+    {
+      "id": "an-actionable-condition",
+      "statement": "Makes the condition concrete enough that the business can act on it today.",
+      "nudge": "Could the person who asked take your condition to the customer this afternoon and know exactly what to ask for?",
+      "smaller_steps": [
+        "How would you word the condition so that it fits in one sentence?"
+      ],
+      "reasoning": "Conditions such as 'subject to a risk review' help nobody. A usable condition names a number, a limit or an action. It lets the business go back to the customer with a specific counter-offer."
+    }
+  ],
+  "question_stems": {
+    "what": ["What would have to be true for us to say yes?"],
+    "how": ["How could we give them most of what they want and keep the exposure small?"]
+  },
+  "pitfalls": [
+    { "sign": "Your reply is a flat no with a clause number attached.", "remedy": "Add one sentence that begins 'We could agree if'." }
+  ],
+  "levels": {
+    "novice": "Says yes or no, and cites the policy.",
+    "competent": "Suggests an alternative when asked.",
+    "expert": "Offers a short, specific condition up front and says why it matters."
+  },
+  "examples": [
+    "Instead of refusing an unlimited promise, counsel offers a higher cap for this customer in return for a longer term."
+  ],
+  "links": {
+    "comes_after": ["who-else-is-affected", "why-now"],
+    "works_with": [],
+    "general_moves": []
+  },
+  "provenance": { "origin": "model_drafted", "reviewed": true, "reviewer": "Kevin Keller", "reviewed_on": "2026-11-26", "source_skill": "draft" },
+  "depth": "teaching",
+  "sample_only": true
+}

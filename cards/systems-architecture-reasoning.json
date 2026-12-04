@@ -1,0 +1,179 @@
+{
+  "id": "systems-architecture-reasoning",
+  "kind": "habit",
+  "name": "Trace a change's ripple effects",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Before changing one part of a connected system, map what it touches, predict how the change spreads, and look for the connection to change instead.",
+  "tags": [
+    "ripple effects",
+    "policy rollout",
+    "defect spread",
+    "information flow failure",
+    "template change",
+    "flow-down obligations",
+    "terms of service update"
+  ],
+  "when_to_use": [
+    "A proposed change will spread through connected products, versions, processes or teams",
+    "A quality problem in one shipment or release may point to a shared cause in others",
+    "Information did not reach the right people in time and the cause is unclear",
+    "Counsel is asked to change a standard contract term or online policy that other agreements refer to"
+  ],
+  "when_not": [
+    "The change is contained in one component with no meaningful connections to others",
+    "An urgent, reversible fix is needed now and can be traced fully once the immediate problem is handled",
+    "The risk analysis is the main question, and the cascade of liability across parties is better handled by risk mapping"
+  ],
+  "key_ideas": [
+    "Fixing one part in isolation can break others; look at the whole system before acting.",
+    "The best fix often lies in changing a connection between parts rather than a part itself.",
+    "Look for leverage points, where a small change has a large effect.",
+    "Your map of the system is a model, not the system: check it with the people who run each part before relying on its predictions.",
+    "A policy change spreads through how people actually work; predict how it will be carried out, not only what it says.",
+    "A defect in one batch may signal a shared cause that reaches other batches."
+  ],
+  "misconceptions": [
+    "Improving each part separately improves the whole.",
+    "A failure is best explained by the part where it showed up.",
+    "A defect found in one batch always means every batch is affected."
+  ],
+  "criteria": [
+    {
+      "id": "maps-affected-components",
+      "statement": "Identifies every component, process or party a decision will touch.",
+      "nudge": "Widen the view beyond the part being changed.",
+      "smaller_steps": [
+        "What else relies on the part you are about to change?"
+      ],
+      "reasoning": "The effects that hurt are usually in parts no one listed. Counsel starts by naming everything connected to the change."
+    },
+    {
+      "id": "traces-the-connections",
+      "statement": "Shows how the components depend on and interact with each other.",
+      "nudge": "Look at the links, not just the parts.",
+      "smaller_steps": [
+        "Which of these parts would notice first if this one changed?"
+      ],
+      "reasoning": "Knowing the parts is not enough; the dependencies between them decide where a change travels. Mapping them shows the paths a cascade could take. In contracts, the links are often written down: references to a template, flow-down terms and order-of-precedence clauses."
+    },
+    {
+      "id": "predicts-the-cascade",
+      "statement": "Predicts how a change will spread through the connections, including feedback loops that amplify or damp it.",
+      "nudge": "Follow the change a few steps out.",
+      "smaller_steps": [
+        "After the first effect, what happens next, and does it come back around?"
+      ],
+      "reasoning": "Many effects arrive second or third hand, and loops can make them grow. Following the change forward catches them before they arrive."
+    },
+    {
+      "id": "finds-the-leverage-point",
+      "statement": "Identifies where a small change, often to a connection, would have a large effect.",
+      "nudge": "Ask whether a link could be changed instead of a part.",
+      "smaller_steps": [
+        "Is there one connection whose change would fix several problems at once?"
+      ],
+      "reasoning": "Local fixes tend to multiply; changing how parts connect can solve several problems with one move. Counsel looks for that point before proposing a fix."
+    },
+    {
+      "id": "designs-containment-boundaries",
+      "statement": "Proposes how to limit a harmful cascade if the change goes badly.",
+      "nudge": "Plan the firebreak before the fire.",
+      "smaller_steps": [
+        "What would stop a bad effect from spreading past the first part it hits?"
+      ],
+      "reasoning": "Not every cascade can be predicted, so counsel plans boundaries that limit the damage. A staged rollout or a clear way back are common forms."
+    },
+    {
+      "id": "tests-the-system-model",
+      "statement": "Checks its picture of the system against people and records that know each part, and names what it has not yet confirmed.",
+      "nudge": "Ask who would know if your map is missing a link.",
+      "smaller_steps": [
+        "Who runs the part you understand least, and what would they add to your map?",
+        "Which of your predicted effects rests on a link you have not confirmed?"
+      ],
+      "reasoning": "A system map drawn from the legal side often misses how operations actually run. Counsel asks the people closest to each part before relying on a prediction. Naming the unconfirmed links shows which prediction is weakest and what to find out first."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who runs the part of the system you understand least?"
+    ],
+    "what": [
+      "What other agreements, products or teams lean on the part at issue here, and would any of them break if it changed?",
+      "What will the people who carry out any change here actually do differently?"
+    ],
+    "where": [
+      "Where in this system could changing a link between parts do more good than changing the part itself?"
+    ],
+    "why": [
+      "Why would an effect of a change here show up in one part of the system before any other?"
+    ],
+    "how": [
+      "How would a change to one part of this system travel to the rest?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The fix addresses only the part where the problem appeared.",
+      "remedy": "Trace what that part connects to and whether the cause sits in a connection."
+    },
+    {
+      "sign": "A policy is drafted without asking how teams will carry it out.",
+      "remedy": "Walk through how the policy will be applied day to day before finalizing it."
+    },
+    {
+      "sign": "A standard term is changed without checking which existing agreements incorporate it.",
+      "remedy": "List the agreements and documents that refer to the term before changing it."
+    }
+  ],
+  "levels": {
+    "novice": "Fixes the component in front of it without asking what else depends on it.",
+    "competent": "Lists the components a change touches but treats each effect as separate.",
+    "expert": "Predicts how a change cascades, fixes a connection rather than a part where it can, and tests its own map by asking the people who run each part what it missed."
+  },
+  "examples": [
+    "Quillon Software plans to change its standard liability terms. Counsel checks which order forms, reseller agreements and customer amendments refer to those terms before the change goes out.",
+    "A customer reports a defect in one shipment from Ardent Components. Counsel asks whether the cause is shared with other shipments before deciding what to tell other customers.",
+    "A security incident was not reported to counsel for a week. Instead of blaming one person, counsel traces how incident reports flow and changes the reporting path."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "document-lifecycle-intelligence",
+      "epistemic-validation-reconciliation",
+      "information-architecture-flow",
+      "multi-dimensional-risk-architecture",
+      "post-task-reflection-process-improvement",
+      "structural-problem-reframing",
+      "temporal-sequencing-window-management",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-contingency-planning",
+        "adds": "For a change to connected terms or processes, the fallback takes the form of a firebreak: a staged rollout or a clear way back that stops a bad effect from spreading past the first part it hits.",
+        "reviewed": true
+      },
+      {
+        "card": "u-dependency-cascade-mapping",
+        "adds": "Before changing a standard term or online policy, counsel lists every order form, reseller agreement and amendment that refers to it, reading flow-down and order-of-precedence clauses as the written links a change will travel.",
+        "reviewed": true
+      },
+      {
+        "card": "u-systemic-impact-tracing",
+        "adds": "Counsel predicts how people will actually carry the change out, not only what it says, and looks for one connection, such as a reporting path, whose change fixes several problems instead of patching each part.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "systems-architecture-reasoning",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

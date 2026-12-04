@@ -1,0 +1,17 @@
+{
+  "about": "As point-before-task-59-hashes.json, except that the 'do less' point's own prompt is the one the design session's last ruling gives: rule 1 is a point in full's rule 1 whole (lead-in clause included) followed by the line 'The question never states, assumes or prices the answer: doing the whole habit or doing less must both fit it.'. The 'own' hash was taken from this tree's own build, so it is a regression pin and not an independent oracle; that the change from the older prompt is rule 1 alone was checked by diffing the two prompts. The look-alike hashes are those of the older files, unchanged, because no point in full changed.",
+  "hashes": {
+    "own|guided": "8f014ca02f5faf8e522a701344d58aed29fa6d550efa05c007ab261575540b9d",
+    "look-alike|guided|0": "a65ed55e8a74de8d00e8809947fa4627a27f8d96a19ebbc1aabc1be120b98dba",
+    "look-alike|guided|1": "e96d5b91ec48225b4857649c4fc33686d2dc791122df53a8b4a59a54e82a13bb",
+    "look-alike|guided|2": "3ae40313ad9a0473b1562a7e7219a9b92a787fde08fa773cd3864ec605626688",
+    "own|supported": "8f014ca02f5faf8e522a701344d58aed29fa6d550efa05c007ab261575540b9d",
+    "look-alike|supported|0": "a65ed55e8a74de8d00e8809947fa4627a27f8d96a19ebbc1aabc1be120b98dba",
+    "look-alike|supported|1": "e96d5b91ec48225b4857649c4fc33686d2dc791122df53a8b4a59a54e82a13bb",
+    "look-alike|supported|2": "3ae40313ad9a0473b1562a7e7219a9b92a787fde08fa773cd3864ec605626688",
+    "own|independent": "8f014ca02f5faf8e522a701344d58aed29fa6d550efa05c007ab261575540b9d",
+    "look-alike|independent|0": "a65ed55e8a74de8d00e8809947fa4627a27f8d96a19ebbc1aabc1be120b98dba",
+    "look-alike|independent|1": "e96d5b91ec48225b4857649c4fc33686d2dc791122df53a8b4a59a54e82a13bb",
+    "look-alike|independent|2": "3ae40313ad9a0473b1562a7e7219a9b92a787fde08fa773cd3864ec605626688"
+  }
+}

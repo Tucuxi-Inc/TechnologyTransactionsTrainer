@@ -1,0 +1,171 @@
+{
+  "id": "precedent-based-reasoning",
+  "kind": "habit",
+  "name": "Check how it went before",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Before inventing an approach, find how similar matters were handled, test whether the context still matches, and use that history to calibrate risk.",
+  "tags": [
+    "precedent-analysis",
+    "risk-calibration",
+    "institutional-memory",
+    "position-consistency",
+    "prior-deal-terms",
+    "regulatory-response"
+  ],
+  "when_to_use": [
+    "A decision carries uncertainty that the client's past experience with similar matters could reduce.",
+    "The client wants to change a position it has held, and the change could look opportunistic without the history behind it.",
+    "A new proposal or unfamiliar approach needs credibility, and a proven example would help it land.",
+    "The other side says your client accepted a term in an earlier deal, or you want to cite what this counterparty accepted before."
+  ],
+  "when_not": [
+    "The context differs so much from any past matter that only general principles, not the precedent itself, can carry over.",
+    "The law, the regulator's priorities or the market have shifted since the earlier matter, so its outcome no longer predicts this one.",
+    "The client has decided to break with how it used to handle this, and the task is to set a new precedent rather than follow the old one."
+  ],
+  "key_ideas": [
+    "Before inventing a new approach, ask how the matter was handled last time.",
+    "Past successes provide templates for implementation; past failures calibrate how much risk to accept.",
+    "Precedent transfers when the underlying dynamics match; where the context differs, carry over the principles only.",
+    "A position change framed within its history reads as consistent evolution rather than opportunism.",
+    "Record what worked and what did not, so the next decision has a precedent to draw on.",
+    "Precedent cuts both ways: a term the client gave in one deal can be cited against it in the next. Know the client's history before the other side raises it, and why each concession was made."
+  ],
+  "misconceptions": [
+    "Every matter is unique, so past matters have little to teach.",
+    "Your own memory is a sufficient record of precedent.",
+    "A precedent that worked once should be applied as it stands.",
+    "If a past approach caused no trouble, it was sound and will be again."
+  ],
+  "criteria": [
+    {
+      "id": "tests-precedent-fit",
+      "statement": "The answer compares the context of a precedent with the current one and weights it heavily only where the underlying dynamics match.",
+      "nudge": "List what is the same and what is different between then and now.",
+      "smaller_steps": [
+        "What factors made the earlier matter turn out as it did?",
+        "What has changed in the law, the market or the client's leverage since then?"
+      ],
+      "reasoning": "Precedents transfer when the underlying dynamics match, so weight one heavily only when they do and otherwise carry over the principles alone. Ask what has moved since: the law or guidance, the regulator's priorities, the client's size and leverage, and the people on the other side. A precedent set when the client was a small player may not hold now that it is the market leader."
+    },
+    {
+      "id": "learns-from-both-outcomes",
+      "statement": "The answer considers repeating a precedent that succeeded and studies how a failed one failed in order to avoid it.",
+      "nudge": "Look for the times it went badly, not only the times it went well.",
+      "smaller_steps": [
+        "Has a similar approach ever failed, and why?"
+      ],
+      "reasoning": "Learn from both successes and failures: a success is a candidate for replication, and a failure's mode is a guide to what to avoid. Doubt the label first. An approach that drew no complaint may simply never have been tested, so ask whether it succeeded on its merits or because no one looked."
+    },
+    {
+      "id": "grounds-changes-in-history",
+      "statement": "Where a position change might look opportunistic, or an approach is novel, the answer sets it in its history and anchors it in precedent where possible.",
+      "nudge": "Think about how this change will look to someone who knows the client's past positions.",
+      "smaller_steps": [
+        "What has the client said on this point before?"
+      ],
+      "reasoning": "Historical consistency enables strategic flexibility, and a clear narrative connecting past and present lets the client evolve while showing it is consistent. Before citing an earlier deal to anyone outside the client, check whether that deal's terms are confidential. Point to the principle the client applied rather than another party's terms."
+    },
+    {
+      "id": "records-the-outcome",
+      "statement": "The answer provides for recording the current approach and its result, success or lessons learned, as precedent for later decisions.",
+      "nudge": "Picture the next person who faces this question.",
+      "smaller_steps": [
+        "What should be written down now for the next time this comes up?"
+      ],
+      "reasoning": "Build institutional memory for future decisions. If the approach succeeds, document it as precedent; if it fails, document the lessons learned."
+    },
+    {
+      "id": "anticipates-precedent-used-against",
+      "statement": "The answer anticipates how the other side may cite the client's earlier terms or positions, and prepares the reasons the current matter differs.",
+      "nudge": "Ask what in the client's history the other side could hold up.",
+      "smaller_steps": [
+        "Which earlier concession might the other side cite here?",
+        "What made that earlier deal different from this one?"
+      ],
+      "reasoning": "A counterparty that knows the client gave a term before will ask for it again, and the request is hard to refuse without a reason. Experienced counsel know why each past concession was made, such as a larger deal, a strategic customer or a weaker bargaining position. Where those reasons do not apply now, they say so plainly."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has handled matters like this one for the client before, and what do they know that the files do not say?"
+    ],
+    "what": [
+      "What is different now from the time the closest earlier matter was handled, if there was one?",
+      "What principle from any earlier matter like this one carries over, and what was specific to that matter?"
+    ],
+    "how": [
+      "How has the client handled matters like this one in the past, if it has faced any?"
+    ],
+    "whether": [
+      "Could the other side point to anything in the client's past deals or positions to resist what the client wants here?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Building an approach from scratch without checking for a past one.",
+      "remedy": "Search the client's records and ask colleagues who handled similar matters."
+    },
+    {
+      "sign": "Changing the client's position without acknowledging what it said before.",
+      "remedy": "Frame the change within its history to keep credibility."
+    },
+    {
+      "sign": "Applying a past solution unchanged to a different situation.",
+      "remedy": "Extract the principles that transfer and adapt the rest."
+    },
+    {
+      "sign": "Relying on how a regulator or counterparty acted years ago without asking what has changed.",
+      "remedy": "Check current guidance, recent actions and the parties' leverage before leaning on the precedent."
+    }
+  ],
+  "levels": {
+    "novice": "Is unaware of precedents and reinvents the approach each time.",
+    "competent": "Recalls obvious precedents and applies them somewhat rigidly, without checking whether the facts, law or people behind them have changed.",
+    "expert": "Finds precedents by habit, tests whether they still fit and could be turned against the client, adapts what transfers, records the outcome, and breaks from precedent on purpose."
+  },
+  "examples": [
+    "A fitness app wants to let users erase single workout records from their history. Counsel points to the client's photo app, which already lets users erase single items, and uses its rules and wording as the template.",
+    "Counsel estimating how a regulator will respond to a labeling slip compares it with past matters and concludes a product recall is unlikely, since such sanctions have been reserved for safety issues."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "document-lifecycle-intelligence",
+      "epistemic-validation-reconciliation",
+      "post-task-reflection-process-improvement",
+      "regulatory-path-optimization",
+      "reputation-credibility-maintenance",
+      "stakeholder-mental-model-construction",
+      "strategic-communication-framing",
+      "strategic-timing-window-recognition-enhanced"
+    ],
+    "general_moves": [
+      {
+        "card": "u-adversarial-perspective-taking",
+        "adds": "Know why each past concession was made, such as a larger deal or a weaker position, so that when the other side cites it you can say plainly why those reasons do not apply now.",
+        "reviewed": true
+      },
+      {
+        "card": "u-precedent-based-assessment",
+        "adds": "Study failed precedents as closely as successful ones, and doubt an approach that drew no complaint, since it may never have been tested rather than having worked.",
+        "reviewed": true
+      },
+      {
+        "card": "u-transfer-evaluation",
+        "adds": "Ask what has moved since the earlier matter, including the law, the regulator's priorities, the client's size and leverage, and the people across the table; where the dynamics differ, carry over only the principles.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "precedent-based-reasoning",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

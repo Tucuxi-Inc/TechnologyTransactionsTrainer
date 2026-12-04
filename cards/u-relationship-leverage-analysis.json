@@ -1,0 +1,150 @@
+{
+  "id": "u-relationship-leverage-analysis",
+  "kind": "habit",
+  "name": "Map leverage in a relationship",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Work out what each party needs from the other and what alternatives each has, to see who holds leverage, how it may shift, and what that means for strategy.",
+  "tags": [
+    "relationship-management",
+    "leverage",
+    "power-dynamics",
+    "dependency",
+    "renewal-negotiation",
+    "vendor-lock-in",
+    "switching-costs",
+    "batna"
+  ],
+  "when_to_use": [
+    "Planning an approach to a party in an ongoing relationship, where what each side needs from the other shapes what is achievable.",
+    "A software or services renewal is near and the business wants better terms, or the vendor is pushing a price rise or new paper.",
+    "A customer asks for a concession, such as a higher liability cap or a custom term, and sales wants to know how hard to resist.",
+    "A performance problem arises with a partner the business still depends on, and counsel must weigh pressing contract rights against keeping the relationship."
+  ],
+  "when_not": [
+    "A one-off exchange where neither side depends on the other and the terms are fixed; there is no leverage to map.",
+    "The terms are set by law or a regulator, or by a take-it-or-leave-it online form, so leverage cannot move them.",
+    "An incident needs action now; act on what is known, and map leverage once the immediate risk is handled."
+  ],
+  "key_ideas": [
+    "Leverage grows out of alternatives: whichever side depends less on the relationship holds more power in it.",
+    "Know both your own side's leverage and the other side's; a one-sided view misjudges the balance.",
+    "Leverage is not fixed. It shifts over time as needs and alternatives change, and strategy should move with it.",
+    "Your side's best option if no deal is reached (often called a BATNA, best alternative to a negotiated agreement) sets a floor: terms worse than it are terms to walk away from.",
+    "Leverage has a cost when spent: pressing hard on a partner the business will still need can win a term and lose cooperation later."
+  ],
+  "misconceptions": [
+    "Leverage belongs to the bigger or richer party."
+  ],
+  "criteria": [
+    {
+      "id": "dependency-mapping",
+      "statement": "Sets out what each party needs from the other.",
+      "nudge": "Look at the relationship from both sides.",
+      "smaller_steps": [
+        "What does the other party need from your client?"
+      ],
+      "reasoning": "Leverage starts with dependency. An expert lists needs on both sides, because a one-sided list hides the other party's exposure."
+    },
+    {
+      "id": "alternative-assessment",
+      "statement": "Identifies the alternatives each party has to this relationship.",
+      "nudge": "Ask what each side would do if this relationship ended.",
+      "smaller_steps": [
+        "What could your client do instead if the other party walked away?",
+        "How long would it really take, and what would it cost, to replace this party?"
+      ],
+      "reasoning": "Alternatives are where leverage comes from, so the expert tests them rather than assuming them. How long and costly would a switch really be, counting data migration, integrations, retraining and notice periods? They also ask what they do not know about the other side's options and seek it from the business before relying on a guess."
+    },
+    {
+      "id": "leverage-calculation",
+      "statement": "Concludes who has leverage and roughly how much.",
+      "nudge": "Weigh the needs and the alternatives together.",
+      "smaller_steps": [
+        "Which side would be hurt more if the relationship ended?"
+      ],
+      "reasoning": "The party that needs the relationship less holds more power. The expert turns the map into a conclusion rather than leaving it as a list."
+    },
+    {
+      "id": "leverage-dynamics",
+      "statement": "Considers how leverage may shift over time.",
+      "nudge": "Picture the relationship a year from now.",
+      "smaller_steps": [
+        "What event could change who needs whom more?"
+      ],
+      "reasoning": "Leverage moves as needs and alternatives change. A customer's leverage is often highest before signing and falls once its systems and data are moved in, while a vendor's tends to rise at renewal. The expert times asks for the points where their side is strongest, such as before signature or before a renewal notice date."
+    },
+    {
+      "id": "strategy-adjustment",
+      "statement": "Uses the leverage picture to shape the strategy.",
+      "nudge": "Let the leverage conclusion change what you ask for and how.",
+      "smaller_steps": [
+        "How should the approach differ given who holds leverage?"
+      ],
+      "reasoning": "Leverage analysis earns its keep only when it changes the plan. With strong leverage, the expert still asks what pressing every point would cost in goodwill. With weak leverage, they focus on the few terms that matter most and build alternatives for next time, such as a second source, a termination right or data export."
+    },
+    {
+      "id": "test-your-own-read",
+      "statement": "Tests the leverage conclusion against how the other side is likely to see the same facts.",
+      "nudge": "Look at the leverage map from the other side's chair.",
+      "smaller_steps": [
+        "What does the other party believe your client's alternatives are?"
+      ],
+      "reasoning": "Leverage works through belief: an alternative the other side does not credit moves nothing. The expert asks what evidence would change their own conclusion and how the other side reads the same facts. A claimed alternative that is tested and found hollow usually costs more than it gained."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Which side holds the stronger hand in this relationship, and what makes it so?"
+    ],
+    "what": [
+      "What alternatives does each party have?",
+      "What fact about the other party's needs or alternatives are you assuming that, if untrue, would flip who holds leverage?"
+    ],
+    "when": [
+      "When will your client's leverage be at its highest in this relationship?"
+    ],
+    "how": [
+      "How might leverage shift over time?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Assessing only your own side's needs and options.",
+      "remedy": "Map what the other party needs from your client and what it could do instead."
+    },
+    {
+      "sign": "Treating the other side's size as proof it holds all the leverage.",
+      "remedy": "Ask what it would lose if your client left, such as revenue, a reference customer or a foothold in a market."
+    },
+    {
+      "sign": "Spending leverage on minor terms early in a negotiation.",
+      "remedy": "Rank the asks and save leverage for the terms that carry the most risk or value."
+    }
+  ],
+  "levels": {
+    "novice": "Plans an approach without asking what each party needs from the other or what else each could do.",
+    "competent": "Maps what each side needs and its alternatives, and says who has leverage and roughly how much.",
+    "expert": "Maps needs and alternatives on both sides, tests its own assumptions about the other side's options, times asks to shifts in leverage, and weighs what spending it costs."
+  },
+  "examples": [
+    "Halberd Logistics wants its software vendor, Corvan Systems, to raise a liability cap a few months before renewal. Counsel maps dependency: Halberd's routing runs on Corvan, and switching would take most of a year. But Corvan is entering Halberd's sector and wants a named reference customer. Counsel advises asking for the cap alongside an offer to serve as a reference, timed before the renewal notice date, rather than threatening to leave."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-multi-perspective-analysis",
+      "u-stakeholder-ecosystem-mapping"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-relationship-leverage-analysis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

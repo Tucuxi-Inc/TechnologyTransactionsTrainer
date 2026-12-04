@@ -1,0 +1,193 @@
+{
+  "id": "urgency-driven-coordination",
+  "kind": "habit",
+  "name": "Coordinate fast without losing control",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "When a hard deadline compresses the work, map what must happen in what order, run work in parallel, and decide openly where good enough will do.",
+  "tags": [
+    "deadline-pressure",
+    "critical-path",
+    "parallel-workstreams",
+    "quality-triage",
+    "deal-closing",
+    "approval-escalation",
+    "quarter-end"
+  ],
+  "when_to_use": [
+    "A hard external deadline, such as a filing date or a signing date, controls when the work must be done.",
+    "Several people must review or approve within days, and one slow responder could hold up everything.",
+    "Thoroughness is being traded against time, and what can be good enough for now is undecided.",
+    "A customer or sales team wants a contract signed by quarter-end while redlines, approvals and signatures are still open."
+  ],
+  "when_not": [
+    "There is no real deadline, so urgency would only be manufactured pressure that spends goodwill.",
+    "The question is when to act for advantage, not how to finish in time; that is a timing decision, a different habit.",
+    "A key item cannot be made good enough in the time, such as an unreviewed liability term; move the date rather than rush it."
+  ],
+  "key_ideas": [
+    "Under time pressure, first map the critical path, meaning the chain of dependent steps that sets the earliest finish, and who along it can block progress.",
+    "Ask with a specific deadline, its reason and the consequence of missing it, not general urgency; name the time zone when people are spread out.",
+    "Start everything that does not depend on other inputs now, and line up approvers before the document reaches them.",
+    "Decide openly which quality elements are non-negotiable and where good enough will do, and record each shortcut for later fixing.",
+    "When several items are urgent, say which comes first; equal urgency on everything is no priority at all.",
+    "Doubt the deadline before spending goodwill on it: who set it, what happens if it slips, and whose deadline it really is."
+  ],
+  "misconceptions": [
+    "Telling people something is urgent is enough to get it done fast.",
+    "Work has to be done in order, one step after another.",
+    "Quality cuts made under time pressure need no tracking, because everyone knows the work was rushed.",
+    "The other side's deadline is your deadline too."
+  ],
+  "criteria": [
+    {
+      "id": "map-the-critical-path",
+      "statement": "Faced with a hard external deadline, maps the critical path and gives each person a specific date.",
+      "nudge": "Work backward from the deadline.",
+      "smaller_steps": [
+        "What has to be finished before the deadline, and in what order?",
+        "Which step, if late, would make the whole deadline slip?"
+      ],
+      "reasoning": "Experienced counsel start from the date and the consequence of missing it, then lay out the steps that depend on one another. That chain shows where a delay costs the deadline and where it does not. Each person then gets a specific date, reason and action."
+    },
+    {
+      "id": "test-soft-deadlines",
+      "statement": "Faced with a soft internal deadline, checks how firm it really is before creating urgency.",
+      "nudge": "Ask what actually happens if the date moves.",
+      "smaller_steps": [
+        "Who set this date, and why?",
+        "What would it cost if the work landed a week later?"
+      ],
+      "reasoning": "Manufactured urgency spends goodwill and trains people to ignore the next real deadline. Experienced counsel find out who set the date and what slipping would cost before pressing anyone. If the date is flexible, they say so and pace the work to fit."
+    },
+    {
+      "id": "run-work-in-parallel",
+      "statement": "With several dependencies, starts independent work at once and identifies the people most likely to become bottlenecks.",
+      "nudge": "Look for work that does not have to wait.",
+      "smaller_steps": [
+        "What can start now without waiting for anyone else?",
+        "Whose response is most likely to hold things up?"
+      ],
+      "reasoning": "Running steps in sequence by default wastes days the deadline does not have. Experienced counsel start every independent task at once, send drafts to approvers early, and give the likely bottleneck the most notice. They also prepare a fallback in case the main path stalls."
+    },
+    {
+      "id": "triage-quality-openly",
+      "statement": "When quality is at risk, decides explicitly what is essential and what can be good enough, and records each shortcut for later fixing.",
+      "nudge": "Separate what must be right now from what can be fixed later.",
+      "smaller_steps": [
+        "Which parts of this must be fully right before the deadline?",
+        "Where will you record what was cut, and who will fix it?"
+      ],
+      "reasoning": "Under pressure, quality slips somewhere whether or not anyone decides where, so experienced counsel choose the place and keep the essentials intact. They write down each shortcut with an owner and a date, because fixes promised for after the deadline rarely happen otherwise. They also ask what would make an item non-negotiable, such as a term that shifts major liability, since rushing it can cost more than missing the date."
+    },
+    {
+      "id": "escalate-silence-early",
+      "statement": "When a stakeholder is unresponsive, escalates early and offers alternatives instead of waiting.",
+      "nudge": "Think about who can speed this up.",
+      "smaller_steps": [
+        "Who has the authority to move this person's response along?",
+        "What alternative could you offer if this person stays silent?"
+      ],
+      "reasoning": "Waiting politely on a silent approver turns them into the critical path. Experienced counsel raise it early with someone who can expedite and offer a way forward, such as a short call or a delegate. Early escalation costs less goodwill than late panic."
+    },
+    {
+      "id": "watch-deadline-leverage",
+      "statement": "Notices who benefits from the deadline and keeps time pressure from turning into unplanned concessions.",
+      "nudge": "Consider whose deadline this really is.",
+      "smaller_steps": [
+        "Which side loses more if this deal misses the date?",
+        "What would you concede only because the clock is running?"
+      ],
+      "reasoning": "A deadline is leverage for whichever side can live without it. When the other side needs the deal signed by its quarter-end, counsel can hold firm on key terms; when their own sales team needs it, the other side may press for concessions late. Experienced counsel name that dynamic early, decide in advance which terms they will not trade for speed, and tell the business what slipping the date would likely cost."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who could block progress, and who has the authority to speed them up?"
+    ],
+    "what": [
+      "What is the chain of steps that ends at the deadline, and which link in it is most likely to give?",
+      "What might the client give up under time pressure that it would refuse if it had more time, and is that worth it?"
+    ],
+    "when": [
+      "When would any corner cut to meet this deadline be put right, and who would own that?"
+    ],
+    "how": [
+      "How can you ask for a faster response while keeping goodwill?"
+    ],
+    "whether": [
+      "Is this deadline truly fixed, or is there room to move it?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Sending messages marked urgent with no date, reason or consequence.",
+      "remedy": "Give a specific deadline, the reason for it and what happens if it is missed."
+    },
+    {
+      "sign": "Treating every open item as equally urgent.",
+      "remedy": "Say which item comes first and why."
+    },
+    {
+      "sign": "Cutting corners under pressure without recording them.",
+      "remedy": "Record each shortcut and plan when it will be revisited."
+    },
+    {
+      "sign": "Waiting on a silent approver until the day before the deadline.",
+      "remedy": "Escalate early to someone who can expedite, and offer an alternative."
+    },
+    {
+      "sign": "Giving up a key term late in a deal because the sales team needs to close this quarter.",
+      "remedy": "Decide in advance which terms will not be traded for speed, and show the business the cost of slipping."
+    }
+  ],
+  "levels": {
+    "novice": "Signals vague urgency, works through tasks one after another, and strains relationships by pressing everyone the same way.",
+    "competent": "Gives specific deadlines, finds the critical path and keeps relationships intact, but runs the work mostly in sequence.",
+    "expert": "Tests whether the deadline is real, runs work in parallel, lines up approvers early, triages quality with shortcuts recorded, and keeps time pressure from turning into concessions."
+  },
+  "examples": [
+    "A software license must be signed before a customer's budget year closes on Friday. Counsel lists the open steps, sees that the security questionnaire and the pricing approval do not depend on each other, starts both that morning, and gives the finance approver a specific time and the reason for it.",
+    "Facing a tight launch date, a product team asks counsel to finish a data processing agreement review in a day. Counsel decides the security and breach-notice terms must be fully reviewed, accepts the customer's form on lower-risk boilerplate, and records the accepted items to revisit at renewal.",
+    "A customer's procurement lead insists the deal close by the customer's quarter-end and sends a late change to the liability cap. Counsel recognizes the deadline is the customer's, holds the cap, and offers a quick call to settle the remaining points, and the deal closes on time."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "cross-functional-constraint-synthesis",
+      "document-lifecycle-intelligence",
+      "multi-dimensional-risk-architecture",
+      "post-task-reflection-process-improvement",
+      "strategic-communication-framing",
+      "strategic-multi-objective-optimization",
+      "strategic-timing-window-recognition-enhanced",
+      "temporal-sequencing-window-management"
+    ],
+    "general_moves": [
+      {
+        "card": "u-cross-functional-decision-coordination",
+        "adds": "Under a hard date, start every review that does not wait on another at once, send drafts to approvers early, give the likely bottleneck the most notice, and escalate silence early with a short call or a delegate.",
+        "reviewed": true
+      },
+      {
+        "card": "u-quality-efficiency-tradeoff-navigation",
+        "adds": "Counsel names the terms that must be fully right before the date, such as one that shifts major liability, and logs each shortcut with an owner and a revisit date, since fixes promised for later rarely happen otherwise.",
+        "reviewed": true
+      },
+      {
+        "card": "u-temporal-strategic-analysis",
+        "adds": "Before spending goodwill on urgency, counsel asks who set the date and what a slip would cost, and when the deadline is the other side's quarter-end, holds key terms instead of trading them for speed.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "urgency-driven-coordination",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

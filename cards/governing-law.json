@@ -1,0 +1,131 @@
+{
+  "id": "governing-law",
+  "kind": "topic",
+  "name": "Governing law and forum clauses",
+  "what_it_is": "A governing-law clause (choice of law) picks which jurisdiction's substantive law interprets the contract. A forum-selection clause (jurisdiction) picks which courts may hear a dispute, and a venue clause picks the location within that court system. Around them sit consent to personal jurisdiction, service of process (how a lawsuit is formally delivered), jury waiver, attorneys' fees, a shortened time to sue and, in cross-border sales, exclusion of the UN sales convention.",
+  "why_business_cares": "These clauses decide which rules interpret the deal and where a fight happens, which drives the cost of suing, how predictable the outcome is, and whether a win can be enforced. They sit unread until a dispute, then decide whether a claim is worth bringing at all, so the side more likely to sue usually gains most from a forum near home.",
+  "usual_positions": [
+    "With strong leverage, a vendor keeps its home-state law and courts, exclusive jurisdiction, an arbitration requirement and a class action waiver.",
+    "With strong leverage, a customer asks for its home-state law and courts, exclusive jurisdiction and a preference for federal court.",
+    "With balanced leverage, the parties pick a neutral law such as Delaware or New York, the defendant's home forum, or non-exclusive jurisdiction. A defendant's-home forum makes every claimant travel, which favors whichever side expects to be sued.",
+    "A split: one side's preferred law for substance, the defendant's home state for venue, and any competent court for injunctive relief.",
+    "International deals tend toward English or New York law or arbitration, with the UN sales convention (CISG) excluded where goods are sold.",
+    "By contract type: software and SaaS often use the vendor's home state or Delaware; services a neutral or customer choice; finance New York; employment the employee's location.",
+    "Consumer contracts usually point to the consumer's state and courts, since some states refuse to enforce other choices against consumers."
+  ],
+  "what_to_ask": [
+    "Which state's substantive law should apply, and does the clause shut out conflict-of-laws rules?",
+    "Should the forum be exclusive, locking in one set of courts, or non-exclusive, keeping options open?",
+    "Which side is more likely to sue, and for what: unpaid fees, failed performance, or misuse of IP or data?",
+    "If goods cross borders, should the CISG be excluded?",
+    "Should the parties waive a jury trial, and will the chosen forum enforce a waiver signed before any dispute arises?",
+    "Should the prevailing party recover attorneys' fees, or should each side bear its own?",
+    "Should the time to bring a claim be shortened by contract?",
+    "Where does the other side hold its assets, and could a judgment from the chosen forum be collected there?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The clause names a state's law but says nothing about conflict-of-laws rules.",
+      "remedy": "State that the chosen state's own rules apply and its choice-of-law doctrine is set aside, so a court has no path to a different state's law."
+    },
+    {
+      "sign": "Different sections, order forms or schedules name different laws or forums.",
+      "remedy": "Align every governing-law, forum and arbitration reference across the main agreement and every document it incorporates."
+    },
+    {
+      "sign": "The chosen law has no connection to either party or to the deal.",
+      "remedy": "Check whether the likely forum requires a reasonable relation to the chosen state, and whether that state has a statute honoring its law for larger contracts; confirm any current dollar threshold before relying on it."
+    },
+    {
+      "sign": "The clause names a state's courts but not the county or city.",
+      "remedy": "Add a venue clause naming the location within the court system."
+    },
+    {
+      "sign": "No jury waiver in a contract likely to produce complex technical disputes.",
+      "remedy": "Consider a conspicuous jury waiver, set in capitals or bold, after asking which side a jury would likely favor; check that the forum enforces waivers signed before a dispute."
+    },
+    {
+      "sign": "A cross-border sale of goods is silent on the CISG.",
+      "remedy": "Exclude the CISG expressly if the parties want the chosen domestic law to govern."
+    },
+    {
+      "sign": "The clause assumes the chosen law displaces every local rule.",
+      "remedy": "Identify local laws that cannot be waived, such as consumer, employment, franchise and privacy rules where the customer operates, and add a local-law overlay for them."
+    },
+    {
+      "sign": "Consent to a forum with no waiver of the inconvenient-forum objection.",
+      "remedy": "Add irrevocable consent to personal jurisdiction and a waiver of any forum non conveniens objection."
+    }
+  ],
+  "check_questions": [
+    "If your client is the party more likely to be sued, which matters more to it here: the governing law or the forum?",
+    "Why does a governing-law clause usually exclude the chosen state's conflict-of-laws rules?",
+    "When does an exclusive forum help a party, and when does it limit its options?",
+    "Why might a customer accept the vendor's governing law in return for its own home forum?",
+    "When should a contract exclude the CISG?"
+  ],
+  "glossary": [
+    {
+      "term": "choice of law",
+      "meaning": "The clause naming which jurisdiction's substantive law interprets the contract; also called governing law."
+    },
+    {
+      "term": "forum selection",
+      "meaning": "The clause naming which courts may hear disputes under the contract."
+    },
+    {
+      "term": "exclusive jurisdiction",
+      "meaning": "Only the named courts may hear disputes; a suit filed elsewhere should not proceed there. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "non-exclusive jurisdiction",
+      "meaning": "The named courts may hear disputes, but so may other courts that have jurisdiction."
+    },
+    {
+      "term": "venue",
+      "meaning": "The particular location, such as a county or city, within a court system where a case is heard."
+    },
+    {
+      "term": "forum non conveniens",
+      "meaning": "Latin for 'inconvenient forum': an objection asking a court to decline a case better heard elsewhere. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "renvoi",
+      "meaning": "French for 'sending back': a court's conflict rules pointing it to another jurisdiction's law, which the conflict-of-laws exclusion prevents. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "CISG",
+      "meaning": "A UN treaty that can govern cross-border sales of goods unless the contract excludes it; check whether each party's country has joined it."
+    },
+    {
+      "term": "jury waiver",
+      "meaning": "Each party's advance agreement to give up its right to a jury, so a judge decides the facts."
+    },
+    {
+      "term": "service of process",
+      "meaning": "The formal delivery of a lawsuit to the party being sued; a contract may name methods or an agent to receive it."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "cross-jurisdictional-complexity-analysis",
+      "dispute-resolution",
+      "economic-incentive-design-practical-enforceability",
+      "limitation-of-liability",
+      "multi-domain-expertise-synthesis",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification"
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "governing-law",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

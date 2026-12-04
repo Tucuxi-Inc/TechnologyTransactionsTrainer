@@ -1,0 +1,127 @@
+{
+  "id": "employment-agreement",
+  "kind": "topic",
+  "name": "Executive employment agreement clauses",
+  "what_it_is": "The clauses an employment agreement for an executive or key employee is expected to contain: role and duties, term or at-will status, pay, bonus and equity, benefits, confidentiality, assignment of inventions, noncompete and non-solicitation, termination for and without cause, severance, change-of-control protection, tax treatment of deal payments, and dispute resolution. Ordinary hires usually get a shorter offer letter instead.",
+  "why_business_cares": "The agreement fixes what the company owes when a leader leaves, keeps its confidential information and inventions, and decides whether key people stay through a sale. A missing definition, such as what counts as cause, tends to surface as a dispute at the moment of a firing or an acquisition, when it is most expensive.",
+  "usual_positions": [
+    "Executives and key employees get a full agreement; most other employees get an offer letter confirming at-will employment, meaning either side may end it at any time, with or without a reason.",
+    "Severance is paid only when the company ends employment without cause or the employee resigns for good reason, and only after the employee signs a release of claims against the company.",
+    "Base salary may rise but not fall without consent; the annual bonus is a target percentage of salary tied to goals, usually paid only if the employee is still employed on the payment date; equity vests over several years, often with a one-year cliff.",
+    "Change-of-control protection is commonly double-trigger: enhanced severance and full vesting follow only if a sale of the company is followed, within a set window, by termination without cause or a good-reason resignation.",
+    "A noncompete is limited in time, territory and the definition of a competing business, sometimes paid for with garden leave; non-solicits reach only people the employee dealt with. Whether any of it is enforceable turns on the governing state's law, so check that first.",
+    "The employee assigns inventions that relate to the business, come out of the work, or use company resources, with a carve-out for inventions made on the employee's own time and equipment; several states require that carve-out by statute, so check the governing state's.",
+    "The agreement sits on top of plan documents: equity awards follow the equity plan and award agreement, and severance may follow a company severance plan. The negotiated terms work only if those documents allow them."
+  ],
+  "what_to_ask": [
+    "Should employment be at-will or for a fixed term that renews unless one side gives notice?",
+    "How are cause and good reason defined, and what notice and cure periods apply to each?",
+    "What does severance include: months of salary, a bonus, health-coverage reimbursement, equity vesting, and is it conditioned on a release?",
+    "How is unvested equity treated on termination and on a change of control: single or double trigger, full or partial acceleration?",
+    "How broad is the noncompete in time, territory and business, and what does the employee receive for it, such as garden leave?",
+    "How will the tax on large deal-related payments under Section 280G be handled: a cutback, a gross-up, or a best-net comparison? If the company is private, could a shareholder vote remove the issue?",
+    "Is there mandatory arbitration, and a clawback that lets the company recover bonus or equity in set circumstances?",
+    "Who has leverage: is the company recruiting this person away from a secure role, or promoting from within, and what will each side walk away over?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The agreement uses the word cause but never defines it.",
+      "remedy": "Define cause by specific grounds, and give a notice-and-cure period for the curable ones, so a termination does not turn into a fight over whether severance is owed."
+    },
+    {
+      "sign": "There is no good-reason clause.",
+      "remedy": "Add defined triggers, such as a cut in pay, a demotion or a long-distance relocation, with notice and a chance to cure, so the executive is not left to choose between a hollowed-out job and walking away with nothing."
+    },
+    {
+      "sign": "The noncompete names no clear territory, period or competing business.",
+      "remedy": "Define each one narrowly enough to match a real business interest; a vague covenant invites a court to refuse to enforce it."
+    },
+    {
+      "sign": "There is no assignment of inventions.",
+      "remedy": "Include a present assignment, a duty to disclose inventions, and a promise to sign whatever is needed to record the company's ownership."
+    },
+    {
+      "sign": "Severance is payable without a release.",
+      "remedy": "Condition severance on a general release that must become irrevocable within a set period after termination."
+    },
+    {
+      "sign": "An executive likely to receive large payments in a sale has no provision on the parachute-payment tax.",
+      "remedy": "Choose a treatment in advance, cutback, gross-up or best net, so the tax does not surprise either side at closing. For a private company, check whether a shareholder vote after full disclosure can take the payments outside the tax, and the vote currently required."
+    },
+    {
+      "sign": "An agreement that covers trade secrets omits the federal whistleblower-immunity notice.",
+      "remedy": "Add the notice or a cross-reference to a policy that contains it. Under the federal trade-secret statute, an employer that omits it can lose some remedies against that employee; check which ones under current law."
+    },
+    {
+      "sign": "Severance is paid only after a release, with a release window that can straddle two tax years.",
+      "remedy": "Check the payment timing with tax counsel under the deferred-compensation rules of Section 409A; a common fix pays on a fixed date after the window closes."
+    }
+  ],
+  "check_questions": [
+    "After an acquisition, an executive keeps her pay but now reports to a division head instead of the chief executive. Which clauses decide whether she can leave with severance?",
+    "Why might a company keep paying salary to a former employee during the noncompete period?",
+    "What is the difference between single-trigger and double-trigger acceleration, and which side usually prefers each?",
+    "Before you mark up a noncompete, which facts about where the employee lives and works, and which state's law the agreement chooses, would you find out first, and why?",
+    "A candidate the company badly wants asks for single-trigger full acceleration. What would you want to know before deciding how hard to resist?"
+  ],
+  "glossary": [
+    {
+      "term": "At-will employment",
+      "meaning": "Employment either side may end at any time, with or without a reason or notice, subject to what the agreement promises on exit. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Cause",
+      "meaning": "The defined misconduct or failures that let the company end employment without paying severance."
+    },
+    {
+      "term": "Good reason",
+      "meaning": "Defined company actions, such as a pay cut or demotion, that let the employee resign and still receive severance."
+    },
+    {
+      "term": "Garden leave",
+      "meaning": "A period during which a departing employee is paid but kept out of work, often as the price of a noncompete."
+    },
+    {
+      "term": "Double trigger",
+      "meaning": "Benefits that require two events, a change of control and a qualifying termination, before they are paid."
+    },
+    {
+      "term": "Parachute payment",
+      "meaning": "A payment to an executive contingent on a change of control. Under federal tax law, once such payments reach a multiple of the base amount, the excess loses the company's deduction and carries an excise tax; check the current threshold."
+    },
+    {
+      "term": "Release",
+      "meaning": "The employee's written waiver of claims against the company, signed in exchange for severance."
+    },
+    {
+      "term": "Best net",
+      "meaning": "A 280G approach that cuts payments back below the threshold only if that leaves the executive better off after tax than taking everything and paying the tax."
+    },
+    {
+      "term": "Clawback",
+      "meaning": "A clause or policy letting the company recover bonus or equity already paid, for example after a restatement of results or misconduct."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "business-strategy-implementation-planning",
+      "confidentiality",
+      "context-aware-risk-calibration",
+      "economic-incentive-design-practical-enforceability",
+      "ip-ownership",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "non-compete",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification"
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "employment-agreement",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

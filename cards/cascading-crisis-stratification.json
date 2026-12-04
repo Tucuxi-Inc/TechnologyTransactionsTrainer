@@ -1,0 +1,181 @@
+{
+  "id": "cascading-crisis-stratification",
+  "kind": "habit",
+  "name": "Stratify a cascading crisis",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When problems cascade across teams and markets, sort root causes from symptoms, time each intervention, and give each group what it can act on.",
+  "tags": [
+    "crisis-intelligence-synthesis",
+    "root-cause-stratification",
+    "intervention-timing",
+    "sentiment-weighting",
+    "stakeholder-cascade",
+    "multi-market-coordination",
+    "product-defect-crisis",
+    "supplier-warranty-claims"
+  ],
+  "when_to_use": [
+    "A shipped device or product is failing in the field, and support, engineering, fulfillment and executives each want to know what is really causing it.",
+    "Existing crisis reports are producing overload rather than clarity, and groups need different depths of analysis.",
+    "Root causes are unclear and symptoms are spreading across hardware, software and operations.",
+    "Counsel must advise what to tell customers, and whether a supplier or regulator must hear, before the root cause is confirmed."
+  ],
+  "when_not": [
+    "A single, well-understood problem with a known cause and an owner already fixing it.",
+    "Routine reporting, where the existing dashboard already drives the right decisions.",
+    "The facts are settled and the only task is wording one customer notice: draft it rather than rebuild the picture."
+  ],
+  "key_ideas": [
+    "Separate primary root causes (such as a hardware fault) from secondary effects (software failures it triggers) and tertiary strain (support overload); fixing symptoms spends resources without ending the crisis.",
+    "Read the shape of the trend, not just its level: exponential growth, a plateau, a decline or a cycle each call for a different response.",
+    "Treat response resources as options: some problems call for action now, some for waiting until more data arrives, and timing matters most where a step cannot be undone.",
+    "Weight counts by customer experience: an issue that is rare but infuriating can matter more than a common, mild one.",
+    "Decision makers have limited attention, so give each group a few clear rules of thumb and the depth its role needs, not every metric.",
+    "Change the message as the facts change: while the cause is unclear, describe what is being investigated rather than promising a fix, since early claims about cause are hard to walk back with customers, suppliers or regulators."
+  ],
+  "misconceptions": [
+    "A comprehensive dashboard with every metric for every group leads to better decisions.",
+    "Every symptom is equally urgent and should be worked on at once.",
+    "Counts of support contacts and returns tell you how severe the crisis is.",
+    "Until engineering finds the root cause, there is nothing for counsel to do."
+  ],
+  "criteria": [
+    {
+      "id": "weigh-frequency-and-feeling",
+      "statement": "Ranks issues by combining how often they occur and how closely they track returns with how strongly they affect customers' experience.",
+      "nudge": "Look at both how often this happens and how much it hurts the customers it touches.",
+      "smaller_steps": [
+        "Does this issue rise and fall with product returns?",
+        "Which issue do customers complain about most bitterly, whatever its count?"
+      ],
+      "reasoning": "One working rule: an issue that tracks closely with replacements (a correlation above about 0.7) across more than about 100 incidents is a primary signal for engineering. An issue that draws strong negative feeling and appears in more than about a fifth of reviews is a customer-experience priority whatever its technical frequency. Combining the two avoids over-engineering low-impact issues and under-responding to the ones customers feel most."
+    },
+    {
+      "id": "time-interventions-by-trend",
+      "statement": "Chooses when to act by the trend's shape, moving fast on accelerating problems and shifting to a planned response once a problem has settled at a low level.",
+      "nudge": "Ask which way this problem is heading, and how fast.",
+      "smaller_steps": [
+        "Is the count doubling, rising steadily or flat?",
+        "How long has it stayed at about this level?"
+      ],
+      "reasoning": "One working rule: if a problem grows exponentially over 48 hours, start an immediate tactical response whatever its absolute size; if it holds below 5% of customers for 72 hours, move from tactical to strategic mode. Acceleration is the warning, not the level. An experienced counsel still asks whether a low, stable problem could cause injury or breach a customer commitment, because that can make waiting the costlier path."
+    },
+    {
+      "id": "scale-and-shift-the-message",
+      "statement": "Brings in the full set of stakeholders when reach or customer feeling crosses a set level, and changes the message from solution to investigation when the cause stays unclear.",
+      "nudge": "Consider whether what you are about to tell people matches what you actually know.",
+      "smaller_steps": [
+        "How many customers does this reach now?",
+        "Has anyone confirmed the root cause yet?"
+      ],
+      "reasoning": "One working rule: bring in the full cascade, executives included, once a problem reaches more than about 1,000 customers or customer sentiment turns clearly negative. If the technical root cause is still unclear after about a day, communications should stop promising a fix and describe the investigation instead. A promised fix that does not arrive costs trust, and a public statement about cause can later be quoted back as a representation."
+    },
+    {
+      "id": "spend-effort-where-it-pays",
+      "statement": "Puts resources first on problems with high impact for the effort and a short fix, and defers costly fixes for narrow problems to planned cycles.",
+      "nudge": "Weigh what fixing this would return against what it would take.",
+      "smaller_steps": [
+        "How many engineering days would this fix need?",
+        "What share of customers would it help?"
+      ],
+      "reasoning": "One working rule: prioritize a problem whose impact is more than about three times the effort and which can be resolved within 48 hours, and defer one that needs more than five engineering days and touches under 2% of customers to the planning cycle. This puts scarce people where they return the most. An experienced counsel first checks whether that small group includes customers with strong contract rights or any safety exposure, since either can make a narrow problem urgent."
+    },
+    {
+      "id": "trace-who-bears-the-cost",
+      "statement": "Links the root-cause finding to who bears the cost and who must be told, such as a component supplier, an insurer or a regulator, and protects those positions while the cause is still open.",
+      "nudge": "Consider who outside the company the root cause may point to.",
+      "smaller_steps": [
+        "Which supplier contract covers the component that may be at fault?",
+        "What does that contract require you to do, and by when, to keep a claim?"
+      ],
+      "reasoning": "Once a cause points to a supplier's part, the warranty and indemnity terms in the supply contract decide who pays, and many require prompt written notice to keep a claim. An experienced counsel reads those terms, any insurance notice terms and any product-safety reporting rule early, checking each trigger and deadline in the actual text rather than assuming it. They also weigh leverage: a sole-source supplier may call for a negotiated fix that keeps the relationship intact."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Which group needs real-time alerts rather than a periodic summary?",
+      "Who will bear the cost of this problem once its cause is confirmed?"
+    ],
+    "what": [
+      "Which of these problems is a root cause, and which are symptoms of it?",
+      "Which issue frustrates customers most, relative to how often it occurs?",
+      "What would you need to see before treating the root cause as confirmed?"
+    ],
+    "when": [
+      "When would waiting for more data cost more than acting now?"
+    ],
+    "how": [
+      "How is the growth curve of this problem changing from day to day?"
+    ],
+    "whether": [
+      "Would fixing this quietly, without telling customers, look like concealment later?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Every metric goes to every group on one large dashboard.",
+      "remedy": "Build role-specific views with synthesized insight matched to each group's decisions."
+    },
+    {
+      "sign": "Every symptom is treated as urgent at once, and resources fragment.",
+      "remedy": "Sort root causes from symptoms and rank them by impact and by what resolution needs."
+    },
+    {
+      "sign": "Severity is judged only from contact and return counts.",
+      "remedy": "Weight counts with sentiment and behavior signals to capture what customers experience."
+    },
+    {
+      "sign": "Report formats and update schedules stay fixed as the crisis changes.",
+      "remedy": "Adapt cadence and format to the trend's shape and to what each group now needs."
+    },
+    {
+      "sign": "Internal messages call the problem a defect or name a cause before anyone has confirmed it.",
+      "remedy": "Describe what is observed and what is under investigation, and route cause analysis through counsel."
+    }
+  ],
+  "levels": {
+    "novice": "Shows every metric to every group and treats each symptom as equally urgent.",
+    "competent": "Separates root causes from symptoms and ranks them by impact, but relies mainly on counts and updates on a fixed schedule.",
+    "expert": "Weights counts by customer impact, times interventions by the trend's shape, keeps options open until the cause is confirmed, and asks who will bear the cost once it is."
+  },
+  "examples": [
+    "An invented smart-speaker maker, Halloway Audio, sees returns, support calls and angry reviews climb in three markets. Sorting the issues shows a faulty power board is the root cause, app crashes follow from it, and the call-center backlog is strain; engineering gets the board data, executives a one-page impact view, and support a script.",
+    "A minor sync bug at an invented fitness app, Stridewell, holds steady under 2% of users for three days and would take two weeks to fix, so it moves to the planning cycle while a login fault that can be fixed in a day goes first.",
+    "When the faulty power board at Halloway Audio is traced to one supplier, counsel reads the supply agreement's warranty and notice terms, sends timely written notice to keep the claim, and checks whether any product-safety report is required before customer messaging goes out."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-confidence-calibration",
+        "adds": "When the root cause is still unconfirmed after about a day, switch customer messages from promising a fix to describing the investigation, since a stated cause can later be quoted back as a representation.",
+        "reviewed": true
+      },
+      {
+        "card": "u-crisis-resource-triage",
+        "adds": "Sort root causes from the symptoms and support strain they produce before assigning people, and check whether a small affected group includes customers with strong contract rights or a safety exposure.",
+        "reviewed": true
+      },
+      {
+        "card": "u-information-sufficiency-calibration",
+        "adds": "Let the trend's shape set the wait: act at once on a problem growing fast whatever its size, move a low, flat one to planning, and first ask whether injury or a customer commitment makes waiting costlier.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "cascading-crisis-stratification",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

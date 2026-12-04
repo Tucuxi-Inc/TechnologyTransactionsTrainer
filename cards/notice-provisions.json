@@ -1,0 +1,122 @@
+{
+  "id": "notice-provisions",
+  "kind": "topic",
+  "name": "Notice provisions",
+  "what_it_is": "The notice clause governs how parties give each other the formal notifications an agreement requires or permits: which delivery methods count, when a notice takes effect, and where it must be sent. Other clauses, such as termination, breach, dispute and indemnity claims, add their own content and timing rules.",
+  "why_business_cares": "Proper notice is often a condition precedent (something that must happen before a right can be used) to rights such as termination or starting dispute resolution. A notice sent the wrong way, to the wrong place or counted on the wrong calendar can leave a right unexercised or a deadline missed. The notices worth guarding are the ones that start or end a clock: termination, non-renewal, breach and cure, indemnity claims. The party likelier to send those wants easy methods and early effectiveness; the party likelier to receive them wants reliable methods and time to react.",
+  "usual_positions": [
+    "Standard: notices in writing, deemed given on personal delivery, one business day after deposit with an overnight courier, three business days after certified mail with return receipt, or on confirmed receipt of email sent with a courier copy; addresses as stated, changeable by notice.",
+    "Email-forward: notice goes by email to named addresses and takes effect when sent, unless the sender gets a bounce-back; each side keeps its address up to date; termination and dispute notices also travel by overnight courier.",
+    "Minimal: any commercially reasonable method that gives evidence of receipt, effective when received, with addresses in the order form updatable by email.",
+    "Effective dates range from conservative (two business days for courier, five for certified mail, email only on confirmed receipt) to aggressive (next business day, on receipt, email on transmission).",
+    "Purpose-specific content: a termination for cause notice states the grounds and the cure period and often must be in hard copy; a breach notice describes the breach, cites the provision, states the cure period and warns of termination; a dispute notice states the dispute, relief sought and a representative; an indemnity claim notice is prompt, with lateness excusing the indemnifier only to the extent it was prejudiced.",
+    "Timing: advance notice periods set per event (termination for convenience, rate increases, service changes, maintenance); 'prompt' defined as a set number of business days after awareness; the clause states whether periods run in business or calendar days and which holidays are excluded.",
+    "Softening defects: failure to give notice waives a right only if the other side is materially prejudiced; actual receipt of substantially compliant notice is effective despite technical defects; routine operational messages may go by email and service notices through a portal the customer must monitor."
+  ],
+  "what_to_ask": [
+    "Which delivery methods are permitted?",
+    "Is email alone enough, or must a backup copy go by another method?",
+    "When does each kind of notice become effective?",
+    "Is my client more likely to send the clock-starting notices or to receive them, and so does it want effectiveness early or late?",
+    "Who will actually watch the notice address and inbox after the deal team moves on, and should a copy go to counsel or a functional mailbox?",
+    "How much advance notice is needed for the key events?",
+    "Are periods counted in business days or calendar days?",
+    "What is the effect of a notice that is defective in form or delivery?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The notice address is years out of date.",
+      "remedy": "Require each party to keep its address current and give an easy, notice-based way to update it."
+    },
+    {
+      "sign": "Critical notices may be sent by email alone with no backup.",
+      "remedy": "Require a courier copy, or at least a no-bounce condition, for termination and dispute notices. A message that lands in a spam folder or the inbox of someone who has left may count as given and still never be read."
+    },
+    {
+      "sign": "The clause never says when notice takes effect.",
+      "remedy": "State a deemed-effective rule for each permitted method."
+    },
+    {
+      "sign": "Periods do not say whether they run in calendar or business days.",
+      "remedy": "Say which, and which holidays are excluded."
+    },
+    {
+      "sign": "Key people, such as in-house counsel, never see notices.",
+      "remedy": "Add copy recipients, stating whether the copy itself counts as notice."
+    },
+    {
+      "sign": "There is no way to change an address.",
+      "remedy": "Add a change-of-address mechanism with a short lag before it takes effect."
+    },
+    {
+      "sign": "Different sections set different notice rules.",
+      "remedy": "Route every notice through the one notice section and add purpose-specific content only."
+    },
+    {
+      "sign": "Your client relies on the other side having actually received a notice that was sent the wrong way.",
+      "remedy": "Do not count on a substantial-compliance argument: whether actual receipt cures a defective method varies with the clause and the governing law, so check both, and resend correctly while time remains."
+    }
+  ],
+  "check_questions": [
+    "Why can a defective notice cost a party its right to terminate?",
+    "What should a breach notice contain beyond the fact of breach?",
+    "What does 'with a copy to (which shall not constitute notice)' accomplish?",
+    "What is the trade-off between an email-on-transmission rule and an email-on-confirmed-receipt rule?",
+    "Your client must give non-renewal notice by Friday and the contract lists only a courier address that is now vacant; what would you do first?"
+  ],
+  "glossary": [
+    {
+      "term": "Condition precedent",
+      "meaning": "An event that must occur before a right or duty arises, such as proper notice before termination."
+    },
+    {
+      "term": "Deemed given",
+      "meaning": "The point at which the contract treats a notice as delivered, whether or not anyone read it."
+    },
+    {
+      "term": "Return receipt",
+      "meaning": "A postal record signed on delivery, used as proof that a mailed notice arrived."
+    },
+    {
+      "term": "Business day",
+      "meaning": "A day that is not a weekend or an excluded holiday, as the contract defines it."
+    },
+    {
+      "term": "Cure period",
+      "meaning": "The time a party in breach has after notice to fix the breach before the other side may terminate."
+    },
+    {
+      "term": "Functional address",
+      "meaning": "A role-based mailbox, such as a legal or billing inbox, rather than one person's address."
+    },
+    {
+      "term": "Actual notice",
+      "meaning": "Real awareness of the content of a notice, whether or not the formal method was followed."
+    },
+    {
+      "term": "Substantial compliance",
+      "meaning": "Following a requirement closely enough in its essentials that small defects are excused."
+    },
+    {
+      "term": "Prejudice",
+      "meaning": "Real harm to a party's position caused by the other side's failure, such as late notice of a claim."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "dispute-resolution",
+      "dynamic-legal-framework-construction",
+      "economic-incentive-design-practical-enforceability",
+      "temporal-factor-integration",
+      "termination"
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "notice-provisions",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "id": "u-performance-prediction",
+  "kind": "habit",
+  "name": "Predict how you will perform",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Before committing to a deliverable, forecast how well you will really do it from your typical record, as a range, and correct for wishful thinking.",
+  "tags": [
+    "meta-cognitive",
+    "calibration",
+    "performance-forecasting",
+    "self-assessment",
+    "outcome-prediction",
+    "deadline-commitments",
+    "client-expectations",
+    "stretch-assignments"
+  ],
+  "when_to_use": [
+    "A partner or general counsel asks whether you can take on a contract type or regulatory question you have never handled.",
+    "A business team asks you to promise a redline, review or sign-off by a fixed date.",
+    "You are about to tell a client how your review or drafting will go, before you have seen the other side's paper.",
+    "Several deliverables are due at once, and where your best work is needed is not yet clear."
+  ],
+  "when_not": [
+    "A standard NDA or order form you turn around every week, with a steady record of meeting the date.",
+    "The question is how the other side or a court will act, not how you will perform: forecast that outcome directly."
+  ],
+  "key_ideas": [
+    "Predict from your typical day on similar work, not your best day.",
+    "A forecast is a range with a confidence level, not a single point.",
+    "Wanting a result pushes predictions upward; anxiety can push them down.",
+    "Accuracy differs by kind of work, so check each kind against its own record.",
+    "Past performance guides you only if you track predictions against actual results honestly.",
+    "Who relies on your forecast, and what they will build on it, decides how much margin the promise needs."
+  ],
+  "misconceptions": [
+    "Wanting to do well will lift your performance above your usual level.",
+    "Your best past result is the right guide to your next one.",
+    "If you predict one kind of work well, you predict all kinds well.",
+    "Agreeing to an ambitious date is how you show you are capable."
+  ],
+  "criteria": [
+    {
+      "id": "fit-promise-to-forecast",
+      "statement": "Sizes a commitment by how reliable the forecast is: committing firmly on a confident, record-based forecast and underpromising when the forecast is uncertain.",
+      "nudge": "Look at what your forecast rests on before deciding what to promise.",
+      "smaller_steps": [
+        "What record of similar work supports this prediction?",
+        "What will the business do on the strength of the date I give?"
+      ],
+      "reasoning": "A commitment should match a realistic prediction, not a hoped-for one. Before setting it, the expert asks who relies on the date and what they will build on it: a launch, a board meeting, a signing. Where the forecast rests on a record, a firm commitment is fair; where it is a guess, a smaller promise with its conditions stated protects the person relying on it."
+    },
+    {
+      "id": "let-the-gap-drive-preparation",
+      "statement": "Compares predicted performance with what the task requires and prepares more where the forecast falls short.",
+      "nudge": "Set the task's demands beside what you expect to deliver.",
+      "smaller_steps": [
+        "Where does this task ask for more than I expect to bring?"
+      ],
+      "reasoning": "A prediction is most useful when it changes what you do before the task. If the forecast falls short of what is required, the answer is more preparation, help or time. If it comfortably exceeds the requirement, the remaining risk is acceptable."
+    },
+    {
+      "id": "correct-for-motivation",
+      "statement": "Applies extra skepticism to an optimistic forecast when the outcome is wanted, and checks for underprediction when anxious about the task.",
+      "nudge": "Notice how much you want this to go well, and which way that pulls the forecast.",
+      "smaller_steps": [
+        "Would I make the same forecast if I did not care about the result?"
+      ],
+      "reasoning": "Desire biases forecasts upward and anxiety can bias them downward. An experienced counsel treats a strong feeling about a task as a signal to recheck the forecast, not as evidence about performance."
+    },
+    {
+      "id": "widen-the-range-where-unproven",
+      "statement": "Trusts forecasts in kinds of work where past predictions proved accurate, and widens the range where they did not.",
+      "nudge": "Think about how your past forecasts on this kind of work turned out.",
+      "smaller_steps": [
+        "How close were my last few predictions on work like this?"
+      ],
+      "reasoning": "Prediction accuracy varies by kind of work. A lawyer may forecast contract review well and new regulatory research poorly. The range should reflect the record for this kind of work, not a general sense of competence."
+    },
+    {
+      "id": "name-what-you-cannot-see",
+      "statement": "Identifies the facts that would most change the forecast and either finds them out or names them as conditions before committing.",
+      "nudge": "Think about what you have not yet seen that would move your forecast the most.",
+      "smaller_steps": [
+        "Have I seen the other side's draft, or am I predicting from my own template?",
+        "Who besides me must review or approve before this is done?"
+      ],
+      "reasoning": "Much of counsel's performance turns on facts outside their hands: whose paper governs, how fast the other side responds, whether security or privacy review is needed, who must approve. The expert asks which unknown would move the forecast most and either finds it out with one short question or makes it a stated condition of the promise. A forecast tied to named conditions is easier to keep, and easier to revise without losing trust."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who will rely on what you predict about this work, and what will they do with it?"
+    ],
+    "what": [
+      "What is your track record on tasks like this one?",
+      "What could cause you to fall short of what you expect to deliver here?",
+      "What fact you do not yet have would most change how well you expect this work to go?"
+    ],
+    "how": [
+      "How confident could you be in any forecast of this work, and what range would it need to cover?"
+    ],
+    "whether": [
+      "Do you tend to over- or underpredict on this kind of work?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Quoting a turnaround time based on the fastest review you ever did.",
+      "remedy": "Quote from your typical time on similar work under similar conditions."
+    },
+    {
+      "sign": "Giving a client a single confident promise with no range.",
+      "remedy": "Give an expected result with a best and worst case, and say how confident you are."
+    },
+    {
+      "sign": "Never comparing past forecasts with what actually happened.",
+      "remedy": "Keep a short record of predicted and actual results for recurring kinds of work."
+    },
+    {
+      "sign": "Accepting a deadline before learning whose form governs or who must approve.",
+      "remedy": "Ask those questions first, or make the date conditional on the answers."
+    }
+  ],
+  "levels": {
+    "novice": "States a confident promise drawn from the best past result, with no check against how similar work actually went.",
+    "competent": "Gives a forecast with some sense of the risks, but as a single point and without adjusting for known bias.",
+    "expert": "Forecasts from typical results on similar work as a range, names what would push it to either end, and sets the promise and preparation to fit."
+  },
+  "examples": [
+    "Asked to turn around a cloud services agreement by Friday, counsel at Quillfeather Labs checks that her last four similar reviews took three to five days, and offers Thursday to the following Monday instead of Friday flat.",
+    "Eager to impress on a first data licensing deal, a junior counsel at Brightwater notices the pull to promise a fast turnaround and adds time for the parts that are new to him.",
+    "Before promising a launch-day sign-off, counsel at Marrowind asks whether the vendor will insist on its own paper; told yes, she gives the date on condition that a first draft arrives by Tuesday."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-confidence-calibration",
+      "u-difficulty-estimation",
+      "u-judgment-of-learning",
+      "u-overconfidence-detection",
+      "u-time-estimation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-performance-prediction",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

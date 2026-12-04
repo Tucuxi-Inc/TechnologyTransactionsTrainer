@@ -1,0 +1,193 @@
+{
+  "id": "situation-framing-stakeholder-identification",
+  "kind": "habit",
+  "name": "Map who the deal affects",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "Before working the terms, list everyone the deal touches, what each wants and can block, and state the problem from more than one seat.",
+  "tags": [
+    "stakeholder mapping",
+    "affected parties",
+    "problem framing",
+    "power and veto",
+    "data subjects",
+    "deal intake",
+    "internal approvals"
+  ],
+  "when_to_use": [
+    "A business lead asks for 'a quick contract' and you do not yet know who approves it, who will use it, or whose data moves.",
+    "A SaaS, data-sharing, licensing or partnership deal touches more parties than the two that will sign.",
+    "Opening a complex matter, before drafting terms, assessing risk or planning diligence.",
+    "A deal stalls or someone unexpected objects, and the map made at intake needs redoing."
+  ],
+  "when_not": [
+    "A routine renewal or order on approved paper, where the parties, approvers and data flows are known and unchanged.",
+    "A live incident needing action within hours: run a short census of who must act now, not the full map.",
+    "The map is settled and the question is now narrow, such as how breach liability is split: move to analysis from each party's legal position."
+  ],
+  "key_ideas": [
+    "Framing comes before terms: how you define the problem decides which issues you look for and which solutions you can see.",
+    "The signers are only the start. Users, data subjects, sub-processors (vendors that handle data for the provider), infrastructure providers, regulators and existing partners can all be affected or able to intervene.",
+    "An organization is not one stakeholder. Inside each company the budget holder, the technical evaluator, legal, security and the end users want different things.",
+    "Stakeholders do not count equally: find who has formal authority, who controls budget or approvals, and who can veto or quietly undermine the deal.",
+    "Stated interests and real incentives can differ. Ask what each decision-maker is measured and rewarded on.",
+    "The map is a working hypothesis. Mark which interests you inferred rather than heard, revisit it when people, regulators or the market move, and match its depth to the stakes."
+  ],
+  "misconceptions": [
+    "The parties to the contract are the stakeholders.",
+    "The client's description of the deal is the problem to solve.",
+    "People on the same side of the table want the same outcome.",
+    "A stakeholder map made at kickoff holds for the life of the deal."
+  ],
+  "criteria": [
+    {
+      "id": "census-beyond-the-signers",
+      "statement": "Identifies parties beyond the signatories: users, people whose data is processed, vendors and infrastructure the deal depends on, affected partners, and regulators with jurisdiction.",
+      "nudge": "Look past the signature blocks.",
+      "smaller_steps": [
+        "Whose data will move or be stored under this deal?",
+        "Which regulator would take an interest if this went badly?"
+      ],
+      "reasoning": "An experienced counsel runs the census in rings: signers and their affiliates, then users and data subjects, then the vendors underneath, then regulators. The people who are not at the table are often the ones whose rights or complaints later reshape the deal."
+    },
+    {
+      "id": "decomposes-each-organization",
+      "statement": "Breaks each organization into the functions and people who matter, such as the budget holder, technical evaluator, legal, security and end users, and notes where they disagree.",
+      "nudge": "Ask which part of the customer wants this.",
+      "smaller_steps": [
+        "Who inside the customer controls the budget for this purchase?",
+        "Which internal team would be relieved if this deal fell through?"
+      ],
+      "reasoning": "Much deal friction is internal. When procurement, security and the business sponsor want different things, the other side's position moves as their internal argument resolves, so knowing who is arguing tells you what is negotiable."
+    },
+    {
+      "id": "assesses-power-and-veto",
+      "statement": "Assesses who holds formal authority, budget, approvals, needed information or a veto, and weights concerns by that power rather than treating all as equal.",
+      "nudge": "Find who can say no.",
+      "smaller_steps": [
+        "Whose sign-off does this deal need before it can close?",
+        "Who must act after signing for the deal to work at all?"
+      ],
+      "reasoning": "Experts separate who can block from who must implement, because either can sink a deal in a different way. They also ask how much leverage each side has: a customer with good alternatives can insist on terms a locked-in one cannot. That sets what is achievable before anyone drafts."
+    },
+    {
+      "id": "frames-from-several-perspectives",
+      "statement": "States the core problem from at least three stakeholders' points of view, names where those framings conflict, and offers one problem statement that holds them together.",
+      "nudge": "Restate the problem as someone else at the table would.",
+      "smaller_steps": [
+        "How would the customer's security team describe what this deal is for?",
+        "Is this really the kind of agreement the client asked for?"
+      ],
+      "reasoning": "Counsel tests the requested instrument against the need: a request for a license may really be a partnership, a compliance fix or a step toward an acquisition. Writing one problem statement that holds several concerns at once shows where the real trade-offs sit."
+    },
+    {
+      "id": "checks-incentives-behind-positions",
+      "statement": "Looks past stated interests to what each key decision-maker is measured and rewarded on, and flags anyone who gains nothing if the deal succeeds.",
+      "nudge": "Ask what each person is rewarded for.",
+      "smaller_steps": [
+        "What is the procurement lead's performance measured on?",
+        "Who carries the blame if implementation fails?"
+      ],
+      "reasoning": "A procurement lead rewarded only for savings may push a price that leaves the vendor unable to deliver, which hurts the buyer too. A manager who must implement but gets no credit will resist quietly; spotting that early lets you design around it."
+    },
+    {
+      "id": "validates-and-updates-the-map",
+      "statement": "Tests the map for overlooked groups, records the assumptions it rests on, and names the events that would change it.",
+      "nudge": "Ask who you have not thought about yet.",
+      "smaller_steps": [
+        "Which part of this map rests on a guess rather than something you were told?",
+        "What event would make a quiet party suddenly engage?"
+      ],
+      "reasoning": "A map built at intake goes stale as people leave, regulators act or competitors move. Experts write down which interests they inferred rather than heard, so they know what to verify first. They scale the effort to the stakes: a routine order needs a two-minute check, while a data-sharing partnership or an acquisition needs the full map."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who besides the signers will be affected if this deal goes ahead?",
+      "Who could block this deal, and on what basis?"
+    ],
+    "what": [
+      "What is the core problem from the point of view of the people who will live with this deal day to day?",
+      "What are you assuming about the other side's interests that no one has actually told you?"
+    ],
+    "why": [
+      "Why might someone this deal touches not want it to succeed?"
+    ],
+    "how": [
+      "How do the interests of the different teams on the other side of this deal differ?",
+      "How would it change who holds power here if the other side could easily get what it wants from someone else?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The map lists only the named parties; no regulators, users or data subjects appear.",
+      "remedy": "Run the census in rings and ask who else is affected when this deal is carried out."
+    },
+    {
+      "sign": "The analysis says 'the customer wants' without saying which part of the customer.",
+      "remedy": "Break each organization into functional roles and map who decides."
+    },
+    {
+      "sign": "Everyone on the map seems to want the same thing.",
+      "remedy": "For each stakeholder, ask why they might not want this outcome."
+    },
+    {
+      "sign": "A 'minor' stakeholder blocks progress and it comes as a surprise.",
+      "remedy": "Identify formal authority, resource control and veto power explicitly before negotiating."
+    },
+    {
+      "sign": "The problem statement uses only the client's own words, and drafting has already begun.",
+      "remedy": "Restate the problem from three to five perspectives and test whether the requested agreement fits the need."
+    }
+  ],
+  "levels": {
+    "novice": "Lists the two signing companies and moves straight to the terms, treating each company as if it held one view.",
+    "competent": "Lists signers, users, data subjects, vendors and regulators, breaks each company into functions, and notes who can approve or block.",
+    "expert": "Maps parties, functions and veto holders, states the problem from several seats, marks which interests are guessed, and says how leverage shapes what can be achieved."
+  },
+  "examples": [
+    "A product lead at Larkspur Analytics asks for a standard SaaS order form with a regional hospital group. A quick census turns up the hospital's privacy office, its patients as data subjects, Larkspur's cloud host as a sub-processor, and a health-privacy regulator, each of which changes what the agreement must cover.",
+    "Vendor counsel treats Corrigan Freight as one customer, then learns its IT group backs the deal while its procurement team is measured on cutting the number of vendors. Mapping both explains why procurement keeps reopening price, and offering to replace two smaller tools gives procurement a win it can report.",
+    "A client asks for a software license with a former competitor. Framing the request from each company's engineering, product and legal seats shows it is really a co-development partnership, with joint IP ownership and competition-law questions a license would miss."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "adaptive-strategy-formulation",
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "cross-jurisdictional-complexity-analysis",
+      "dynamic-legal-framework-construction",
+      "economic-incentive-design-practical-enforceability",
+      "hierarchical-due-diligence",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "scenario-based-contingency-planning",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay",
+      "systemic-legal-impact-analysis",
+      "temporal-factor-integration"
+    ],
+    "general_moves": [
+      {
+        "card": "u-multi-perspective-analysis",
+        "adds": "Counsel restates the problem from at least three seats to test whether the agreement asked for fits the real need, since a requested license may really be a partnership or a compliance fix.",
+        "reviewed": true
+      },
+      {
+        "card": "u-stakeholder-ecosystem-mapping",
+        "adds": "Counsel runs the census in rings, signers, then users and data subjects, then the vendors underneath, then regulators, and splits each company into budget holder, evaluator, security and users.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "situation-framing-stakeholder-identification",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

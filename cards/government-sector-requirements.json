@@ -1,0 +1,124 @@
+{
+  "id": "government-sector-requirements",
+  "kind": "topic",
+  "name": "Government sector requirements",
+  "what_it_is": "Selling technology to government, directly or through a prime contractor (the company holding the contract with the agency), brings rules that ordinary commercial deals do not: federal procurement regulations and the clauses that flow down to subcontractors, security programs for cloud services and for sensitive government information, accessibility rules, export controls, small business programs, and government-specific positions on liability, disputes and data rights. Which rules apply depends on the agency, the data involved and the contract vehicle.",
+  "why_business_cares": "Government work can be a large, steady market, but entry is slow and costly: a cloud security authorization can take many months and large sums, and a missing certification or an unflowed clause can block an award. A compliance statement in a bid is also a representation to the government, so an overstated one can turn a contract problem into a fraud problem. The business needs to know, before it commits, whether expected government revenue justifies the compliance cost and whether claims about its own or a partner's status hold up.",
+  "usual_positions": [
+    "Many federal procurement clauses flow down from the prime contract to subcontractors, including information safeguarding, bans on certain telecommunications equipment, small business, equal opportunity and anti-trafficking clauses; defense contracts add their own. Read the clause list in the actual prime contract rather than a standard list, since numbering and text change.",
+    "Cloud services for agencies need a FedRAMP status matching the sensitivity of the agency's data, and the program's paths and labels have been changing; confirm a service's current status on the FedRAMP Marketplace (fedramp.gov, checked November 2026). Defense work may require the Department of Defense's own cloud levels.",
+    "A FedRAMP status speeds adoption but does not settle every agency: each agency still decides whether to grant its own authority to operate and may ask for more controls. How much an agency may add has been changing, so check the target agency's current practice.",
+    "Contractors handling controlled unclassified information (sensitive but not classified) must meet the federal security requirements the contract cites; defense contractors may also face certification. Check which version the contract names, what assessment the solicitation requires, and current law.",
+    "Software data rights run from government purpose rights (broad use across government, with the contractor keeping ownership) to unlimited rights, which usually follow government funding of development; the government keeps ownership of its own data, which the vendor returns or destroys at the end.",
+    "Commercial terms often meet government limits: disputes follow federal procedures and forums, agencies often refuse open-ended indemnities on funding-law grounds, and suits against the government need its consent. Confirm each point for the agency with government contracts counsel.",
+    "Defense articles and technical data under ITAR, and dual-use items under the EAR, can limit where data is stored and which foreign persons may reach it, possibly including staff inside the United States. Classify the data first, then confirm the storage and access rules with export counsel."
+  ],
+  "what_to_ask": [
+    "Which agencies are the end customers: civilian or defense, federal or state and local?",
+    "What security authorization level does the agency's data require, and does our status match it?",
+    "Is controlled unclassified or classified information involved?",
+    "Do export controls (ITAR or EAR) apply to any data or technology in scope?",
+    "What accessibility standard applies, and is our accessibility conformance report current?",
+    "Which FAR and DFARS clauses flow down to us from the prime contract?",
+    "What data rights does the government take in the software and in its data?",
+    "What is the contract vehicle and our place in it (prime, subcontractor or reseller), and how much room does that leave us to negotiate?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "A vendor's own label for its FedRAMP status ('ready', 'in process', 'authorized', 'certified') is taken at face value.",
+      "remedy": "The program's labels have shifted over time; look the service up on the FedRAMP Marketplace and confirm its level and which agency relied on it."
+    },
+    {
+      "sign": "The vendor's authorization level is lower than the agency needs.",
+      "remedy": "Match the level before bidding; moving to a higher level takes months."
+    },
+    {
+      "sign": "A FedRAMP authorization is assumed to be accepted by every agency.",
+      "remedy": "Confirm each target agency will accept it, and budget time for that agency's own authority to operate."
+    },
+    {
+      "sign": "A subcontractor relies on a security self-assessment done by its own IT team.",
+      "remedy": "Ask for the system security plan, the plan of action and milestones for open gaps, and evidence of independent assessment; for defense work, check which CMMC level the contract requires."
+    },
+    {
+      "sign": "A sales team or partner states security compliance in a bid that the security team has not confirmed.",
+      "remedy": "Tie each compliance statement to evidence before it goes out, and ask counsel whether a misstatement could support a fraud claim, not only a contract remedy."
+    },
+    {
+      "sign": "The accessibility report is years old or was self-certified without testing.",
+      "remedy": "Update it for the current product version, test with screen readers and with users with disabilities, and disclose limitations."
+    },
+    {
+      "sign": "A cloud deployment lets foreign-national administrators reach data nobody has classified for export control.",
+      "remedy": "Classify the data before deployment; if it is controlled, get export counsel to confirm where it may be stored and who may reach it."
+    },
+    {
+      "sign": "The company pursues a FedRAMP authorization without weighing its cost against expected government revenue.",
+      "remedy": "Estimate the authorization and continuing monitoring cost and compare it with realistic government demand first."
+    }
+  ],
+  "check_questions": [
+    "A SaaS vendor says its FedRAMP authorization means any agency can start using it next week. What would you check?",
+    "A defense subcontractor says it complies with NIST SP 800-171 based on its own assessment. What would you ask it for?",
+    "Why might an agency refuse a standard commercial indemnity?",
+    "Why are the government's rights in custom-developed software usually broader than in commercial software?",
+    "A large prime insists its whole flow-down list applies to you as written. How would you sort the clauses you must accept from those you can push back on?"
+  ],
+  "glossary": [
+    {
+      "term": "Prime contractor",
+      "meaning": "The company that holds the contract directly with the government agency."
+    },
+    {
+      "term": "Flow-down clause",
+      "meaning": "A clause in the prime contract that the prime must pass on to its subcontractors."
+    },
+    {
+      "term": "FedRAMP",
+      "meaning": "The federal program that standardizes security assessment and authorization of cloud services used by agencies."
+    },
+    {
+      "term": "Authority to operate (ATO)",
+      "meaning": "An agency's formal decision that a system may process its data."
+    },
+    {
+      "term": "Controlled unclassified information (CUI)",
+      "meaning": "Government information that is not classified but must still be safeguarded."
+    },
+    {
+      "term": "System security plan (SSP)",
+      "meaning": "The document describing a system's boundary and how each required security control is met."
+    },
+    {
+      "term": "Plan of action and milestones (POA&M)",
+      "meaning": "A record of security gaps with the steps and dates for closing them."
+    },
+    {
+      "term": "VPAT",
+      "meaning": "Voluntary Product Accessibility Template: a vendor's report on how its product meets accessibility standards."
+    },
+    {
+      "term": "IDIQ",
+      "meaning": "Indefinite delivery, indefinite quantity: a master contract under which the government places task orders."
+    },
+    {
+      "term": "Set-aside",
+      "meaning": "A contract reserved for competition among qualifying small businesses."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "enterprise-governance-design-multi-stakeholder-alignment",
+      "multi-stakeholder-authority-clarification-framework",
+      "regulatory-risk-frameworks"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "government-sector-requirements",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

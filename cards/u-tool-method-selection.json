@@ -1,0 +1,152 @@
+{
+  "id": "u-tool-method-selection",
+  "kind": "habit",
+  "name": "Pick the right tool",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Find where unaided work would be slow or error-prone, choose tools and methods that close that gap at a fair cost, and check what they produce.",
+  "tags": [
+    "tool-use",
+    "method-choice",
+    "ai-assisted-review",
+    "strategic-selection",
+    "contract-comparison",
+    "obligations-tracker",
+    "confidentiality-of-tools"
+  ],
+  "when_to_use": [
+    "A review of many similar contracts (vendor forms, NDAs, renewals) where tracking terms from memory will miss things.",
+    "Deciding whether to run a document set through an AI review tool, a comparison program or a checklist.",
+    "A deal whose terms, dates or obligations are easier to see in a table, timeline or issues list than in prose.",
+    "Work split across a deal team, where a shared tracker or template decides what gets missed."
+  ],
+  "when_not": [
+    "A small, simple task where setting up a tool costs more than doing it by hand.",
+    "Confidential client or counterparty material that a tool's terms or settings would expose; settle confidentiality before choosing the tool."
+  ],
+  "key_ideas": [
+    "The best tool makes the hard parts easy without making the easy parts hard; match the tool to the task, not the task to the tool.",
+    "Start from the bottleneck: what would be slow or error-prone without help.",
+    "Tools cost time, learning and new errors; use one only when it adds net value.",
+    "Check outputs where a tool can introduce errors, and plan a fallback in case it fails.",
+    "A tool's value includes how well it fits into the existing way of working.",
+    "For a lawyer, a tool choice is also a choice about who sees the client's documents and who answers for the tool's mistakes; check the professional conduct rules and guidance where you practice."
+  ],
+  "misconceptions": [
+    "Doing everything in your head is a mark of skill; tools are crutches.",
+    "The most powerful tool available is always the best choice.",
+    "A tool's output can be trusted without checking.",
+    "A comparison or summary that flags nothing means nothing important changed."
+  ],
+  "criteria": [
+    {
+      "id": "aimed-at-the-bottleneck",
+      "statement": "Chooses tools that address the task's real limiting point and gives lower priority to tools that help where there is no bottleneck.",
+      "nudge": "Find where the work is actually hard.",
+      "smaller_steps": [
+        "Which part of this task would be slowest or most error-prone without help?"
+      ],
+      "reasoning": "Tools should address actual limits. Experienced counsel first ask where the work is likely to break down, such as memory, comparison or scale, and look for help there. They question what they assume about where errors come from: in a stack of renewals the risk may be a missed notice date, not a missed clause. A tool that speeds up the easy part leaves the risk where it was."
+    },
+    {
+      "id": "net-value-weighed",
+      "statement": "Weighs a tool's benefit against its costs in time, learning and new errors, and works without it or finds another when the costs win.",
+      "nudge": "Count the cost of the tool as well as its help.",
+      "smaller_steps": [
+        "How long would it take to set up and learn this tool for this task?"
+      ],
+      "reasoning": "Tools carry costs and must deliver net value. When the benefit exceeds the cost in time, learning and errors, use the tool; when it does not, work without it or find another. Counsel also ask who bears the cost and what the client expects: a client paying by the hour, or one whose policy limits outside software, changes the answer."
+    },
+    {
+      "id": "output-verified",
+      "statement": "Trusts reliable, checkable tools more and verifies the output of any tool that can introduce errors, especially on critical points.",
+      "nudge": "Ask how this tool could mislead you.",
+      "smaller_steps": [
+        "Which outputs here would cause harm if the tool made a mistake on them?",
+        "What part of the document set might the tool not have read?"
+      ],
+      "reasoning": "Tools can help or hurt, so a tool that can introduce errors needs its critical outputs verified. Counsel spot-check where an error would be costly and where tools are often weak, such as scanned pages, cross-references or terms defined in another document. They ask what the tool did not see as well as what it reported."
+    },
+    {
+      "id": "fits-the-workflow",
+      "statement": "Prefers tools that fit smoothly into how the work is done and counts the cost of friction when they do not.",
+      "nudge": "Picture how the tool's output reaches the next person.",
+      "smaller_steps": [
+        "Where does the tool's output get handed to the next step, and in what form?"
+      ],
+      "reasoning": "A tool's value includes how well it fits the work, and friction is a cost to count. Counsel plan the handoff points and a fallback in case the tool fails on deadline. An issues list the business team can read is often worth more than a richer report only lawyers can use."
+    },
+    {
+      "id": "confidentiality-checked-first",
+      "statement": "Checks what a tool does with the information loaded into it and whether its use fits the client's instructions and the deal's confidentiality terms before using it.",
+      "nudge": "Ask where the documents go once loaded.",
+      "smaller_steps": [
+        "Do the client's instructions or the deal's confidentiality terms limit which tools may see these documents?"
+      ],
+      "reasoning": "Loading a counterparty's draft into an outside tool can breach the deal's confidentiality terms or the client's own policies. Experienced counsel check the tool's terms on keeping and using data, and the client's instructions, before choosing it. Where in doubt, they ask the client rather than assume."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who else will rely on what this work produces, and what do they need it to show?"
+    ],
+    "what": [
+      "What part of this task is hardest to do reliably without help?",
+      "What would happen to this work if a tool you came to rely on for it failed just when you needed it?",
+      "What could a tool used on this work miss that you would still be answerable for?"
+    ],
+    "how": [
+      "How would you check the output of whatever tool or method you choose here, on the points that matter most?",
+      "How would the output of any tool or method used here fit into the way the rest of the work gets done?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Tracking many terms or dates from memory to avoid setting up a tool.",
+      "remedy": "Build a simple table or checklist once the number of items outruns memory."
+    },
+    {
+      "sign": "Reaching for the most powerful tool for a simple task.",
+      "remedy": "Match the tool's power to what the task needs."
+    },
+    {
+      "sign": "Accepting tool output without checking it.",
+      "remedy": "Verify the outputs that matter most and know the tool's limits."
+    },
+    {
+      "sign": "Loading confidential drafts into a tool without checking its data terms.",
+      "remedy": "Confirm the tool's data handling and the client's instructions first."
+    }
+  ],
+  "levels": {
+    "novice": "Knows few tools and avoids them, or picks ones that do not match the task.",
+    "competent": "Uses a comparison program or checklist when asked, but trusts the output without asking where it could miss things.",
+    "expert": "Chooses a tool for the real bottleneck, checks its output where an error would matter, and knows what it cannot see, such as a separate side letter."
+  },
+  "examples": [
+    "Asked to find every vendor contract that renews automatically next quarter, a lawyer builds a table of renewal dates and notice periods rather than relying on memory, and checks the earliest dates against the contracts by hand.",
+    "Counsel for an invented company, Pinecrest Logistics, runs a comparison program on a returned draft, then reads the definitions by hand, because the program flags changed words but not a changed meaning carried through the agreement."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-approach-selection",
+      "u-cognitive-load-sensing",
+      "u-effort-allocation",
+      "u-help-seeking-judgment",
+      "u-representation-choice",
+      "u-resource-pre-allocation",
+      "u-strategy-selection"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-tool-method-selection",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

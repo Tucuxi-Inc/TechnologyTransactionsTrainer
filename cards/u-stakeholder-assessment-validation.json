@@ -1,0 +1,154 @@
+{
+  "id": "u-stakeholder-assessment-validation",
+  "kind": "habit",
+  "name": "Test your read of stakeholders",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Before a negotiation plan or sign-off rests on what the counterparty, sponsor or other teams want, test that read and update it where it fails.",
+  "tags": [
+    "stakeholder coordination",
+    "validation",
+    "assessment",
+    "multi-perspective",
+    "negotiation planning",
+    "counterparty interests",
+    "internal sponsors",
+    "confirmation bias"
+  ],
+  "when_to_use": [
+    "You are building a negotiation plan around what you believe the counterparty values most, and nobody has tested that belief.",
+    "The business sponsor tells you what procurement, security or finance will accept, and you have not heard it from them.",
+    "A counterparty's reaction surprises you, such as rejecting a concession you expected them to welcome.",
+    "A recommendation to leadership assumes how a key customer or partner will respond to a change in terms."
+  ],
+  "when_not": [
+    "One stakeholder has stated their position in writing and nothing turns on their unstated interests, such as a routine renewal on standard terms.",
+    "The deadline is today and the decision is easily reversed; act on your best read and test it afterward.",
+    "The only route to test your read would breach a confidence or reach around the other side's lawyer; work with what you have."
+  ],
+  "key_ideas": [
+    "A model of stakeholders is only useful if it is accurate, so test it before relying on it.",
+    "Start by stating plainly what you think each stakeholder's position and interests are.",
+    "Understanding can be tested through questions, through actions, and through third parties.",
+    "The point of testing is to find where the assessment was off and update it.",
+    "Test first the assessments the plan depends on most and is least sure of; a read that changes nothing if it is off can wait.",
+    "Separate a stakeholder's stated position from the interest behind it; a test that only confirms the position can miss what would actually move them."
+  ],
+  "misconceptions": [
+    "Once you have formed a view of what a stakeholder wants, it can be relied on.",
+    "Testing your understanding means asking the stakeholder to confirm it.",
+    "If a stakeholder says yes when asked, the assessment has been validated."
+  ],
+  "criteria": [
+    {
+      "id": "assessment-stated",
+      "statement": "States what each stakeholder's position and interests are believed to be.",
+      "nudge": "Put your current view of each stakeholder into words.",
+      "smaller_steps": [
+        "What do you think this stakeholder most wants from the outcome?",
+        "What is your read of this stakeholder based on, and how firsthand is it?"
+      ],
+      "reasoning": "An assessment that stays unstated cannot be tested. Counsel writes it down for each stakeholder, with how confident it is and what the read is based on. Noting the basis, such as one call or a secondhand report, shows which reads are weakest."
+    },
+    {
+      "id": "validation-method-chosen",
+      "statement": "Picks a way to test each assessment that suits the stakeholder and the situation.",
+      "nudge": "Think about how you could find out whether your view holds.",
+      "smaller_steps": [
+        "What could you do that would show whether this view is accurate?"
+      ],
+      "reasoning": "Some views are best tested by asking, others by watching how a stakeholder reacts to a proposal, others through people who know them. Counsel chooses the method that fits and weighs leverage: a party with strong alternatives may hide its interests, so its behavior often says more than its words."
+    },
+    {
+      "id": "cross-check-carried-out",
+      "statement": "Actually tests the understanding through questions, actions or third parties.",
+      "nudge": "Move from planning the check to doing it.",
+      "smaller_steps": [
+        "Which question or step will you try first?",
+        "Which proposal could you put forward whose reception would tell you what they value?"
+      ],
+      "reasoning": "A planned check that never happens leaves the assumption in place. Counsel runs the test before the decision that depends on it, through channels that are proper: questions to the other side go through their lawyer when they have one, which counsel checks against the rules of professional conduct. A trial proposal, such as offering two packages, is often the quickest honest test."
+    },
+    {
+      "id": "discrepancies-identified",
+      "statement": "Names where the assessment turned out to be off.",
+      "nudge": "Compare what you expected with what you found.",
+      "smaller_steps": [
+        "Where did the response differ from what you expected?"
+      ],
+      "reasoning": "The value of testing lies in the surprises. Counsel looks for where the view was off rather than for confirmation, and asks what would change the answer before seeing the result. Deciding in advance what response would disprove a read guards against explaining away an awkward answer."
+    },
+    {
+      "id": "model-updated",
+      "statement": "Revises the view of the stakeholders based on what the testing showed.",
+      "nudge": "Think about what the new information changes.",
+      "smaller_steps": [
+        "What does this change about how you will approach this stakeholder?"
+      ],
+      "reasoning": "A discrepancy found but not acted on is wasted. Counsel updates the stakeholder picture and the plan that rests on it, then asks where each revised path is likely to lead. A read that failed once deserves a second look at the other reads built on the same source."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who could tell you, properly, what this stakeholder actually cares about?"
+    ],
+    "what": [
+      "What do you believe each stakeholder wants here?",
+      "What response would show that your read of this stakeholder is off?"
+    ],
+    "where": [
+      "Where is your read of these stakeholders most likely to be off, and what would reveal it?"
+    ],
+    "why": [
+      "Why might this stakeholder say one thing and want another?"
+    ],
+    "how": [
+      "How could you test whether your first read of what each stakeholder wants is accurate?",
+      "How sure are you of your first read of each stakeholder, and which of those reads matters most to what happens next?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "A plan rests on a stakeholder's assumed position that nobody has checked.",
+      "remedy": "Test the assumption before the plan depends on it."
+    },
+    {
+      "sign": "New information contradicts the stakeholder picture, but the plan stays the same.",
+      "remedy": "Update the picture and revisit the plan."
+    },
+    {
+      "sign": "Every test chosen could only confirm what counsel already believes.",
+      "remedy": "Decide in advance what answer would show the read is off, and look for it."
+    },
+    {
+      "sign": "The business sponsor's account of what another team will accept is treated as that team's view.",
+      "remedy": "Hear it from the team itself before the plan relies on it."
+    }
+  ],
+  "levels": {
+    "novice": "Assumes what each stakeholder wants and acts on it without checking.",
+    "competent": "States a view of each stakeholder's position and checks some of it, but does not change the view when the check disagrees.",
+    "expert": "States each read with how sure it is, tests the ones the plan depends on, treats surprises as the most useful data, and rebuilds the plan when a read fails."
+  },
+  "examples": [
+    "Counsel for an invented software buyer assumes the vendor cares most about price; a few questions show it cares more about a public reference, which changes the trade counsel offers.",
+    "An invented product lead says the security team will accept a vendor's weak audit report. Counsel asks the security team directly and learns it will accept only with a remediation date, which changes the contract ask."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-multi-perspective-analysis",
+      "u-stakeholder-ecosystem-mapping"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-stakeholder-assessment-validation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

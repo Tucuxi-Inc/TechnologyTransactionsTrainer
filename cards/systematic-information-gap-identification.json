@@ -1,0 +1,203 @@
+{
+  "id": "systematic-information-gap-identification",
+  "kind": "habit",
+  "name": "Find what you don't know",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "List what is missing, rank the gaps that would change the decision, and give each a plan: find out, protect by contract, or accept it.",
+  "tags": [
+    "information gaps",
+    "hidden assumptions",
+    "due diligence",
+    "unknown unknowns",
+    "missing facts",
+    "value of information",
+    "saas vendor review",
+    "pilot or phased deal"
+  ],
+  "when_to_use": [
+    "First pass on a license, SaaS, data or partnership deal, before positions are set, to list what is missing across facts, law, tech and people",
+    "The analysis leans on the other side's own assurance that it is compliant, secure or market-standard, with no document behind it",
+    "Client must decide whether to sign soon while the other side will not share audit reports, uptime history or a subcontractor list",
+    "The deal changed midstream: a new structure, a new regulator, or a newly found vendor dependency makes the earlier gap list stale"
+  ],
+  "when_not": [
+    "The open question is about the future (adoption, rules not yet written, a rival's next move); no digging will answer it, so structure the deal instead",
+    "A small, short, easy-to-exit deal where checking would cost more than the worst loss the gap could cause",
+    "The facts needed are in hand and the open question is what to concede or how to draft; move on to negotiation or drafting"
+  ],
+  "key_ideas": [
+    "Separate what you know from what you are assuming. Write each assumption down and mark which ones nobody has verified.",
+    "Search by category, not by memory: facts, law and regulation, technology, the people involved, and the wider market. Categories surface gaps you did not think to look for.",
+    "Gaps are not equal. Rank each by how much a different answer would change the decision, how uncertain it is, whether you can get it, and when you need it.",
+    "Every material gap needs a response: find it out, cover it in the contract, accept it on the record, or walk away. A gap you cannot close can be traded: accept it for a warranty, audit right or exit right.",
+    "Information has a price in fees, time, delay and goodwill. Pursue it only when knowing would likely change what you do by more than it costs.",
+    "Some uncertainty cannot be dug out, such as future adoption or future rules. Handle it with pilots, phased commitments and exit rights instead of studies."
+  ],
+  "misconceptions": [
+    "The other side's statement that it is compliant or secure is a fact the analysis can rest on.",
+    "Thorough diligence means resolving every open question before signing.",
+    "Once the gap list is made at the start of a deal, that work is done.",
+    "When important facts are uncertain, the safe advice is not to proceed."
+  ],
+  "criteria": [
+    {
+      "id": "separates-facts-from-assumptions",
+      "statement": "Names the assumptions the analysis rests on and marks which are verified and which are not.",
+      "nudge": "Look at each thing the analysis treats as true and ask how you know it.",
+      "smaller_steps": [
+        "Which statement in the analysis comes only from the other side's say-so?",
+        "What document or test would show that statement is true?"
+      ],
+      "reasoning": "An experienced counsel tags every unverified claim and asks whether anyone can point to evidence. A claim of compliance without the underlying agreement, audit report or subcontractor list is still an assumption. The critical ones are those where being off would change the approach, knock over other conclusions, or lock the client in."
+    },
+    {
+      "id": "searches-every-category",
+      "statement": "Looks for gaps across facts, law and regulation, technology, the people involved and the wider environment, not only the obvious ones.",
+      "nudge": "Think about kinds of information the analysis has not touched yet.",
+      "smaller_steps": [
+        "What is not known about how the technology works or what it depends on?",
+        "What is not known about who decides on the other side, and what else they are considering?"
+      ],
+      "reasoning": "Obvious gaps get found anyway; the costly ones sit in categories nobody walked through. Going category by category, asking colleagues from other disciplines, and asking what the other side would want you to miss turns unknown unknowns into known ones. The people category is often thinnest: who really decides, what alternatives they have, and what pressure they are under."
+    },
+    {
+      "id": "ranks-gaps-by-decision-impact",
+      "statement": "Ranks gaps by whether a different answer would change the approach, how uncertain the point is, whether the information can be obtained, and when it is needed.",
+      "nudge": "Ask of each gap what the client would do differently if the answer came back the other way.",
+      "smaller_steps": [
+        "Which gap, if answered badly, would change whether or how the client does this deal?",
+        "Which of these must be known before signing, and which can wait until after closing?"
+      ],
+      "reasoning": "The test for impact is whether a different answer would change the approach, the negotiation strategy or the risk assessment. Must-resolve gaps are high impact, quite uncertain, obtainable and needed soon; gaps to accept are low impact, unobtainable or not time-sensitive. Before trusting the ranking, an expert asks what it assumes about the client's goals and its fallback if the deal fails, since a client with no alternative vendor may proceed whatever the answer."
+    },
+    {
+      "id": "weighs-the-cost-of-finding-out",
+      "statement": "Compares the value of obtaining information with its cost in money, time, delay and goodwill, and stops where cost exceeds value.",
+      "nudge": "Consider what finding this out would cost and whether any answer could change the client's course.",
+      "smaller_steps": [
+        "If the worst came back, would the client still go ahead?",
+        "What is the most the client could lose on this point, compared with the cost of checking?"
+      ],
+      "reasoning": "Information is worth the chance it changes the decision times the difference that change makes, less the cost of getting it. A costly audit earns nothing if the client would proceed whatever it found; monthly billing, a short exit right or an escrow can do the work instead. Leverage decides what a request can buy: a small customer pressing a large vendor for deep access may spend goodwill it needs for the liability cap. Ask what the request costs in concessions elsewhere."
+    },
+    {
+      "id": "gives-each-gap-a-response",
+      "statement": "Gives every material gap a response with an owner and a deadline: obtain the information, protect by contract, phase the commitment, accept the risk on the record, or walk away.",
+      "nudge": "Look for gaps on the list that have no next step beside them.",
+      "smaller_steps": [
+        "For a gap that cannot be closed, what contract term would shift or limit its risk?",
+        "Who will chase this gap, and by when?"
+      ],
+      "reasoning": "A gap list without actions leaves the client signing with known holes. Resolvable gaps get a request, a test or an expert; gaps that cannot be closed get warranties, indemnities, conditions, audit rights or exit rights; the rest are accepted with the assumption and the approver written down. Must-resolve gaps are closed or covered before signing."
+    },
+    {
+      "id": "tells-resolvable-from-fundamental",
+      "statement": "Distinguishes uncertainty that more digging could resolve from uncertainty about the future that no study can answer, and structures the deal around the second kind.",
+      "nudge": "Ask whether any amount of work could give a reliable answer to this question.",
+      "smaller_steps": [
+        "Is this question about a present fact or a future event?",
+        "What deal term would let the client learn the answer by doing rather than predicting?"
+      ],
+      "reasoning": "Present facts such as uptime history, audit reports or open source use can be checked. Future adoption, future rules and rivals' moves cannot, and forecasts of them give false precision. Pilots, staged commitments, change-of-law renegotiation rights and termination rights let the deal adapt as the answer arrives."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who on the other side actually decides, and what else are they considering?",
+      "Who holds the information this deal is missing, and why would they share it?"
+    ],
+    "what": [
+      "What are you and the client assuming about this deal that nobody has verified?",
+      "What fact, if it turned out differently, would change what the client should do here?",
+      "What would the client give up if it pressed the other side for missing information and was refused?"
+    ],
+    "when": [
+      "When does the client truly need each missing fact: before signing, before closing, or after?"
+    ],
+    "how": [
+      "How would the client find this out, and what would that cost in time and goodwill?"
+    ],
+    "whether": [
+      "Is the biggest gap in this deal worth closing before signing, or can a contract term cover it?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The analysis rests on the other side's own assurances with no document behind them.",
+      "remedy": "Tag each unverified claim and ask what evidence would show it is true."
+    },
+    {
+      "sign": "Only the obvious gaps appear, and nobody has asked which questions are not being asked.",
+      "remedy": "Walk each category, ask colleagues from other disciplines, and ask what the other side would want you to miss."
+    },
+    {
+      "sign": "Weeks go into minor technical details while a regulatory gap that could end the deal stays open.",
+      "remedy": "Rank the gaps and spend effort on the must-resolve and should-resolve ones first."
+    },
+    {
+      "sign": "The checking costs more than the worst loss it guards against.",
+      "remedy": "Compare value with cost, and use a contract term or the deal's structure instead."
+    },
+    {
+      "sign": "The gap list was made at kickoff and has not changed though the deal has.",
+      "remedy": "Keep it as a living list and revisit it when the structure, the parties, the rules or the known facts change."
+    }
+  ],
+  "levels": {
+    "novice": "Proceeds on what is in front of it, treating the other side's claims and the obvious facts as settled, and names gaps only when prompted.",
+    "competent": "Lists gaps across facts, law, technology and people and flags unverified claims, but treats them as equally urgent and leaves some without a plan.",
+    "expert": "Asks which answer would change the decision and who holds it, chases what is worth the cost and goodwill, covers the rest by contract or phasing, and keeps the list current."
+  },
+  "examples": [
+    "A clinic group, Harbor Point Health, is licensing diagnostic software from a young vendor. Accuracy on its own cases and fit with its records system can be tested, so counsel asks for a short trial before signing. Whether doctors will use the tool, and what future rules will demand, cannot be known; counsel proposes a paid pilot with expansion tied to agreed adoption targets and a renegotiation right if new rules raise compliance costs.",
+    "A retailer, Cobalt Goods, is choosing an order-management SaaS vendor and its finance team wants a full audit of the vendor's books. Its exposure is a few months of fees and it can exit on notice. Counsel proposes monthly billing and a short termination right instead, which covers the vendor-failure risk at no diligence cost.",
+    "A startup, Larkfield Labs, is asked by a much larger partner to sit through a months-long review before a co-selling deal. Counsel sorts the partner's questions into those a short pilot would answer better and those truly needed up front, and proposes a small pilot with a decision point."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "adaptive-strategy-formulation",
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "cross-jurisdictional-complexity-analysis",
+      "dynamic-legal-framework-construction",
+      "economic-incentive-design-practical-enforceability",
+      "hierarchical-due-diligence",
+      "multi-domain-expertise-synthesis",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-risk-assessment-regulatory-overlay",
+      "systemic-legal-impact-analysis"
+    ],
+    "general_moves": [
+      {
+        "card": "u-assumption-surfacing",
+        "adds": "Tag every claim that rests only on the other side's say-so, such as compliance or security, and ask what audit report, agreement or test would show it is true before the analysis relies on it.",
+        "reviewed": true
+      },
+      {
+        "card": "u-information-gap-analysis",
+        "adds": "Walk each category of facts, law, technology, people and market, rank gaps by what the client would do if the answer came back the other way, and cover gaps you cannot close with warranties, pilots or exit rights.",
+        "reviewed": true
+      },
+      {
+        "card": "u-information-sufficiency-calibration",
+        "adds": "Before pressing for more diligence, ask whether the client would proceed whatever came back and what the request costs in leverage; monthly billing or a short exit right can do the work instead.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "systematic-information-gap-identification",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

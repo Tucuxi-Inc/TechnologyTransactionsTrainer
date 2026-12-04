@@ -1,0 +1,34 @@
+:root {
+  --font-ui: 'Figtree Variable', system-ui, sans-serif;
+  --font-voice: 'Newsreader Variable', Georgia, serif;
+}
+
+[data-theme='dawn'] {
+  --sheet: #FBFDFC;
+  --margin: #F1F7F5;
+  --line: #C5D8D2;
+  --ink: #12323A;
+  --muted: #55707A;
+  --accent: #1F5F63;
+  --bubble: #D8E8E3;
+  --lantern: #F0B24A;
+  --nudge: #C8604F;
+}
+
+[data-theme='lamplight'] {
+  --sheet: #0B1D25;
+  --margin: #07151C;
+  --line: #1F3D49;
+  --ink: #EAF3F1;
+  --muted: #93ACAF;
+  --accent: #62D2C5;
+  --bubble: #17343F;
+  --lantern: #F2A85B;
+  --nudge: #E58C7B;
+}
+
+body {
+  background: var(--sheet);
+  color: var(--ink);
+  font-family: var(--font-ui);
+}

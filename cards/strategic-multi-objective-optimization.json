@@ -1,0 +1,183 @@
+{
+  "id": "strategic-multi-objective-optimization",
+  "kind": "habit",
+  "name": "Balance competing objectives together",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Map every objective a decision must serve, set a floor for each, and find the option that meets all of them adequately rather than one perfectly.",
+  "tags": [
+    "competing objectives",
+    "trade-off mapping",
+    "risk vs friction",
+    "minimum viable compliance",
+    "negotiation package",
+    "business vs legal tension"
+  ],
+  "when_to_use": [
+    "Several stakeholders will judge the same decision by different measures of success",
+    "Legal protection pulls against speed, cost or user friction in a single decision",
+    "Fixes that maximize one goal keep failing on another goal",
+    "A business lead needs terms that ship this quarter, keep a key customer and still cap liability"
+  ],
+  "when_not": [
+    "One clear objective and an obvious path, such as confirming a notice deadline",
+    "An emergency demands immediate action on a single dimension",
+    "The constraints are so tight that only one workable option exists"
+  ],
+  "key_ideas": [
+    "Ask how much of each objective you can achieve at once, not which objective wins.",
+    "Separate hard constraints, which cannot move, from soft ones you can trade against each other.",
+    "Set a minimum acceptable level for each objective; meeting every floor usually beats perfecting one goal.",
+    "Over-performance on one objective can create slack to accept less on another.",
+    "Compliance is rarely all or nothing: look for the least burden that fully meets the requirement.",
+    "How much of each objective is achievable depends on leverage: the other side's needs and options set the ceiling on what you can win on each goal."
+  ],
+  "misconceptions": [
+    "Picking the most important objective and maximizing it is the safest course.",
+    "The objectives are independent, so each can be handled in turn.",
+    "The first option that is good enough is the one to take.",
+    "Every stakeholder must be fully satisfied for the outcome to be a good one."
+  ],
+  "criteria": [
+    {
+      "id": "maps-every-objective",
+      "statement": "Names all the objectives the decision must serve, including business goals such as speed, cost and relationships alongside legal protection.",
+      "nudge": "Look past the goal the request names.",
+      "smaller_steps": [
+        "Who else will judge this outcome, and by what measure?"
+      ],
+      "reasoning": "An experienced counsel lists the objectives before weighing any of them, because the goal left off the list is usually the one that fails. Legal protection is rarely the only aim: speed, cost, the user's experience and the relationship sit beside it."
+    },
+    {
+      "id": "sorts-hard-from-soft",
+      "statement": "Separates the requirements that cannot move from those that can be traded.",
+      "nudge": "Ask which requirements truly cannot bend.",
+      "smaller_steps": [
+        "Which of these requirements would you refuse to give up even at a high price?"
+      ],
+      "reasoning": "Treating every requirement as fixed leaves no room to trade, and treating none as fixed invites giving away something essential. Counsel sorts them first so the trading happens only among the soft ones."
+    },
+    {
+      "id": "sets-a-floor-for-each",
+      "statement": "Sets a minimum acceptable level for each objective and tests each option against all of the floors.",
+      "nudge": "Decide what counts as enough on each goal before comparing options.",
+      "smaller_steps": [
+        "What is the least you could accept on this goal and still call the outcome a success?"
+      ],
+      "reasoning": "Floors turn a vague balancing act into a test an option either passes or fails. Counsel sets each floor with the person who owns that objective, because a floor counsel invents alone is a guess. Leverage moves the floors: with a strong counterparty, some goals drop to what is achievable rather than what is ideal."
+    },
+    {
+      "id": "uses-margin-as-slack",
+      "statement": "Looks for an objective where an option already does better than needed and uses that margin to relieve pressure on another objective.",
+      "nudge": "Look for a goal you are already exceeding.",
+      "smaller_steps": [
+        "Where does this option already do more than the objective requires?"
+      ],
+      "reasoning": "Objectives are linked, so extra performance on one can pay for a concession on another. Counsel who sees that link can give ground where it costs little and hold firm where it matters."
+    },
+    {
+      "id": "finds-an-unbeaten-option",
+      "statement": "Compares options to find one that no other option beats on every objective at once.",
+      "nudge": "Test the proposed option against its nearest alternatives.",
+      "smaller_steps": [
+        "Is there an option that does at least as well on every goal and better on one?"
+      ],
+      "reasoning": "An option that another option beats on every goal should be dropped, whatever its appeal. What remains is a short list of genuine trade-offs, and the choice among them is a judgment about priorities rather than a search."
+    },
+    {
+      "id": "questions-its-own-weighting",
+      "statement": "Checks whose ranking of the objectives is being applied, what facts it rests on, and what would change the choice.",
+      "nudge": "Treat the ranking of goals as an assumption to test.",
+      "smaller_steps": [
+        "Whose priorities does this ranking of objectives reflect?",
+        "What one fact, if it turned out differently, would change which option you pick?"
+      ],
+      "reasoning": "The trade-off map is only as good as the weights placed on it, and those weights are someone's judgment. An experienced counsel names the facts the choice depends on and checks the ones that can be found out before committing. Knowing what would change the answer lets counsel revisit it quickly when a fact or the other side's position shifts."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who decides how much of each objective is enough?"
+    ],
+    "what": [
+      "What objectives does this decision need to serve besides legal protection?",
+      "What is the least this decision must achieve on each goal it has to serve?",
+      "What would the other side give in return if the client gave ground on a point that matters less to it?"
+    ],
+    "where": [
+      "Where might one way forward already exceed what one of the objectives needs?"
+    ],
+    "why": [
+      "Why would a requirement in this matter belong with the hard constraints rather than the soft ones?"
+    ],
+    "how": [
+      "How does improving one objective here affect the others?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The answer maximizes legal protection and the business team pushes back on the friction it creates.",
+      "remedy": "Agree a friction ceiling with the business and protect as much as fits under it."
+    },
+    {
+      "sign": "The objectives are handled in sequence, first one and then the next.",
+      "remedy": "Hold them side by side and check each option against all of them at once."
+    },
+    {
+      "sign": "Every requirement is treated as non-negotiable.",
+      "remedy": "Sort hard from soft constraints and trade only among the soft ones."
+    },
+    {
+      "sign": "Counsel set every floor alone and the business rejects the result.",
+      "remedy": "Confirm each floor with the person who owns that objective before comparing options."
+    }
+  ],
+  "levels": {
+    "novice": "Optimizes one objective, usually legal protection, and is surprised when the others fail.",
+    "competent": "Takes the objectives one at a time in order of importance and accepts the trade-offs that order produces without asking whose order it is.",
+    "expert": "Sets a floor for each objective with the person who owns it, uses margin on one as slack for another, and knows which fact or leverage shift would change the pick."
+  },
+  "examples": [
+    "Counsel at Brightwell Labs is asked for short developer terms. She keeps the protections that address the material risks, drops terms developers would find unusual for this kind of platform, and tests the draft with the developer relations lead.",
+    "After customers report a product defect, Harlow Devices wants public replies that slow further bad reviews, acknowledge the issue, keep customer confidence and avoid admissions. Counsel sets a floor for each goal and drafts to meet all of them.",
+    "A product team must file an application with a regulator. Counsel sets the target as the least information the regulator needs to decide, which meets the requirement while limiting what the company discloses."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "cross-functional-constraint-synthesis",
+      "expertise-authority-boundary-recognition-enhanced",
+      "multi-dimensional-risk-architecture",
+      "organizational-political-intelligence",
+      "strategic-communication-framing",
+      "strategic-timing-window-recognition-enhanced",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-assumption-surfacing",
+        "adds": "Counsel treats the ranking of goals as someone's judgment, names whose it is, and checks the one fact that would change the pick before committing.",
+        "reviewed": true
+      },
+      {
+        "card": "u-constraint-reconciliation",
+        "adds": "Counsel lists business goals such as speed, cost and the relationship beside legal protection, sorts hard from soft, and trades only among the soft ones.",
+        "reviewed": true
+      },
+      {
+        "card": "u-satisficing-vs-optimizing",
+        "adds": "Counsel sets a floor for each objective with the person who owns it, lets leverage lower a floor to what is achievable, and uses margin on one goal to pay for a concession on another.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "strategic-multi-objective-optimization",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

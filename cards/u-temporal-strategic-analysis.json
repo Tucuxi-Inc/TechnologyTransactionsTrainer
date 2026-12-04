@@ -1,0 +1,150 @@
+{
+  "id": "u-temporal-strategic-analysis",
+  "kind": "habit",
+  "name": "Use timing as leverage",
+  "layer": "universal",
+  "tier": 1,
+  "one_line": "Map the dates, dependencies and windows in a matter, and ask whose clock is ticking, before deciding when to act.",
+  "tags": [
+    "timing-strategy",
+    "deadline-management",
+    "temporal-reasoning",
+    "quarter-end-pressure",
+    "renewal-notice-window",
+    "critical-path",
+    "negotiation-leverage"
+  ],
+  "when_to_use": [
+    "The other side presses to sign by quarter-end, a launch or a board date, and whose deadline it really is remains unclear.",
+    "A deal's steps must run in order (security review, data terms, approvals, signature) and a slip in one moves the rest.",
+    "A renewal, termination-notice, option or cure window in a contract you manage is about to open or close.",
+    "Deciding whether to settle a term now or wait for a pilot, a regulation or a business decision to settle first."
+  ],
+  "when_not": [
+    "No date, window or sequence bears on the outcome, and the question is only what a clause means.",
+    "A hard legal or contractual deadline, such as a filing date or a notice cutoff, has to be met: meet it first; timing strategy comes after.",
+    "A low-value deal on standard paper where mapping each side's clock would cost more time than any leverage it could win."
+  ],
+  "key_ideas": [
+    "Time is a strategic variable, not only a constraint: whose clock runs faster shapes who has leverage.",
+    "A deadline puts pressure on whichever party needs the agreement more urgently, so who owns the deadline matters more than the date.",
+    "Waiting can be worth something when uncertainty will resolve; it costs when delay closes off options.",
+    "Mapping what must happen before what, and the critical path (the chain of steps that sets the earliest finish), shows where a delay will spread.",
+    "The best timing depends on the situation: moving first is not always better.",
+    "A stated deadline is a claim, not a fact: test it by asking what actually happens to each side if the date passes."
+  ],
+  "misconceptions": [
+    "Time is a fixed constraint you simply work within.",
+    "Acting as soon as possible is always best.",
+    "A deadline should be met as given, without asking whose deadline it is.",
+    "Agreeing to the other side's timetable costs nothing, so speed need not be traded for anything."
+  ],
+  "criteria": [
+    {
+      "id": "ask-whose-deadline-it-is",
+      "statement": "Identifies which party's deadline is tighter and treats that as a source of leverage for the other side.",
+      "nudge": "Think about who loses more if the date passes.",
+      "smaller_steps": [
+        "Whose deadline is this, yours or theirs?",
+        "What would each side actually lose if this date passed?"
+      ],
+      "reasoning": "When their deadline is tighter than yours, you hold leverage; when yours is tighter, they do. An experienced counsel then doubts the stated date: is it a real board, launch or quarter-end date, and what does each side actually lose if it passes? A tight deadline matters less to a side with good alternatives, so check those too. Leverage from the clock is spent, not just held: trade speed for a term, but pressing hard on a long-term partner's quarter-end can cost goodwill later."
+    },
+    {
+      "id": "manage-a-closing-window",
+      "statement": "Spots windows that are opening or closing and decides deliberately whether to act before one closes or to let it close.",
+      "nudge": "Look for what opens or closes and what triggers the change.",
+      "smaller_steps": [
+        "Which opportunity here is available only for a limited time?",
+        "What event would close it?"
+      ],
+      "reasoning": "A closing window forces a choice: act now or accept that it closes. A window that stays open indefinitely makes timing less critical. In contracts the windows that bite are often ones nobody is negotiating: notice before an automatic renewal, an option exercise date, a cure period. Before deciding, read the exact notice terms, since a window can close earlier than people assume."
+    },
+    {
+      "id": "weigh-waiting-against-acting",
+      "statement": "Weighs the value of waiting for uncertainty to resolve against the risk that delay closes off options.",
+      "nudge": "Ask what you would know later that you do not know now.",
+      "smaller_steps": [
+        "What uncertainty would resolve if you waited?",
+        "What option would you lose by waiting?"
+      ],
+      "reasoning": "If uncertainty will resolve with time, delay may have value; if delay forecloses options, earlier action may be better. Ask whether the uncertainty will really resolve on a timeline that matters, or whether waiting just postpones a decision. There is often a middle path: sign now with a short initial term, a pilot, or a right to reopen a term once the fact is known."
+    },
+    {
+      "id": "protect-against-cascading-delay",
+      "statement": "Maps dependencies to see whether a delay spreads to other critical deadlines, and protects the timeline where it does.",
+      "nudge": "Follow the delay forward to whatever depends on it, inside and outside the deal.",
+      "smaller_steps": [
+        "What else must wait if this step slips?",
+        "Does this delay reach another critical deadline?"
+      ],
+      "reasoning": "If a delay cascades into other critical deadlines, protect the timeline. If the delay is isolated, absorb it when doing so helps. Cascade effects make timeline risk larger than it first looks."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Whose deadline creates the pressure here?"
+    ],
+    "what": [
+      "What are the key dates, deadlines and windows in this matter?",
+      "What must happen before what?",
+      "What would a slip in the timetable cost each side here, and who would feel it first?"
+    ],
+    "when": [
+      "When is the best moment to act?"
+    ],
+    "how": [
+      "How could the time pressure on each side here be turned into a term the client needs?"
+    ],
+    "whether": [
+      "Is any date pressing on this matter fixed by something real, or could it move without much cost to anyone?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Planning each step in isolation, without mapping how the steps depend on each other.",
+      "remedy": "Lay out what must come before what and find the critical path."
+    },
+    {
+      "sign": "Rushing to act because speed feels productive.",
+      "remedy": "Ask whether waiting would reveal facts or keep options open."
+    },
+    {
+      "sign": "A renewal or termination notice date passes because nobody owned the contract calendar.",
+      "remedy": "Record every notice window with an owner and a reminder well before the cutoff."
+    },
+    {
+      "sign": "Telling the other side your own deadline early, for nothing in return.",
+      "remedy": "Disclose your timing needs only when you get something for it."
+    }
+  ],
+  "levels": {
+    "novice": "Treats the timeline as fixed and reacts to deadlines as given, without asking whose deadline it is.",
+    "competent": "Manages the deadlines and sees that timing affects leverage, but takes the other side's stated deadline at face value.",
+    "expert": "Maps dates, dependencies and windows, tests whose clock is real and what delay would cost each side, then chooses to act, wait, or trade speed for a term."
+  },
+  "examples": [
+    "A vendor's sales lead says a discount expires at the vendor's quarter-end. Counsel for the buyer notices the vendor needs the booking more than the buyer needs the date, and uses the date to win a cap on price increases.",
+    "A customer must sign a data processing agreement before its product launch. Counsel sees the security review must finish first, so starts it in parallel with the commercial terms instead of after them.",
+    "A licensee is unsure whether a pending state privacy rule will reach its planned use of customer data. Counsel signs a one-year term with a renewal option instead of a five-year commitment, keeping the choice open until the rule is settled."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-adaptive-strategy-design",
+      "u-crisis-decision-authority",
+      "u-portfolio-resource-optimization",
+      "u-scenario-construction-contingency-planning"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-temporal-strategic-analysis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

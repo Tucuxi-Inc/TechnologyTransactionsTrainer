@@ -1,0 +1,155 @@
+{
+  "id": "u-systemic-impact-tracing",
+  "kind": "habit",
+  "name": "Keep asking and then what",
+  "layer": "universal",
+  "tier": 1,
+  "one_line": "Before acting, keep asking and then what, following a decision past its immediate effects to the second- and third-order ones.",
+  "tags": [
+    "systems thinking",
+    "ripple effects",
+    "consequence mapping",
+    "second-order effects",
+    "precedent-setting concession",
+    "cross-functional impact",
+    "linked agreements"
+  ],
+  "when_to_use": [
+    "Granting one customer a concession, such as a custom liability cap or a promise of its best pricing, that others may ask for or that triggers other contracts.",
+    "A product or data-use change that flows through existing customer contracts, privacy notices, vendor terms and sales commitments.",
+    "A decision that touches several areas at once, such as technical, business and reputational.",
+    "A deal term that ties into other agreements, such as exclusivity, change of control or assignment, where a move here sets off rights elsewhere."
+  ],
+  "when_not": [
+    "A routine decision where the immediate effects are all that matter.",
+    "A live negotiation where an answer is needed in minutes; flag the one or two biggest ripples and trace the rest before signing."
+  ],
+  "key_ideas": [
+    "Keep asking and then what until you understand the full effect of a decision, not just the immediate one.",
+    "Second-order effects come from how the people affected respond; third-order effects come from how those responses spread.",
+    "Effects cross boundaries: a technical change can become a business problem, and an operational one a reputational problem.",
+    "Feedback loops can amplify an effect or let it correct itself, so an effect need not be proportional to its cause.",
+    "Trace as deep as the stakes warrant, and act only on the ripples that are material.",
+    "In contracts, ripples often run through other documents: a most-favored-customer promise (to match better terms given to others), a cross-default or an assignment clause can carry one decision into agreements nobody on the deal is reading."
+  ],
+  "misconceptions": [
+    "A decision's effects stay within the area where it was made.",
+    "Effects are proportional to their cause.",
+    "Unintended consequences cannot be anticipated.",
+    "Every possible ripple deserves equal weight."
+  ],
+  "criteria": [
+    {
+      "id": "depth-matched-to-stakes",
+      "statement": "Traces effects through more orders for high-stakes decisions and stops at first-order effects for routine ones.",
+      "nudge": "Weigh how much this decision matters before tracing far.",
+      "smaller_steps": [
+        "How much is at stake if this decision goes badly?",
+        "Is this routine, or does it set something new?"
+      ],
+      "reasoning": "Tracing depth should match the decision's importance. Experienced counsel add one question to stakes: does this set a precedent? A small concession to one customer can become the opening position in every later negotiation, so a decision that looks routine may deserve a deeper trace."
+    },
+    {
+      "id": "material-effects-weighed",
+      "statement": "Factors material ripple effects into the decision and notes minor ones without overweighting them.",
+      "nudge": "Sort the effects you found by how much they would matter.",
+      "smaller_steps": [
+        "Which of these effects would change the decision?",
+        "Which are worth noting but not acting on?"
+      ],
+      "reasoning": "Not every ripple matters. Experienced counsel ask two things of each: how likely is it, and how bad if it happens; a likely and costly effect shapes the decision, a remote and small one is noted. They also ask what they do not yet know, such as which other contracts carry a matching clause, and find out when the answer could move the decision."
+    },
+    {
+      "id": "feedback-recognized",
+      "statement": "Identifies whether feedback will amplify an effect or dampen it.",
+      "nudge": "Ask whether the effect feeds itself or meets resistance.",
+      "smaller_steps": [
+        "Does this effect make itself bigger over time?",
+        "What would push back against it?"
+      ],
+      "reasoning": "Feedback structure shapes how effects evolve. Effects that feed on themselves can grow out of proportion; effects that meet resistance may correct without intervention."
+    },
+    {
+      "id": "mitigate-or-monitor",
+      "statement": "Redesigns or mitigates where a traced effect is unacceptable, and proceeds with monitoring where it is acceptable.",
+      "nudge": "Decide what each serious effect calls for.",
+      "smaller_steps": [
+        "Is this effect acceptable as it stands?",
+        "If not, what change to the plan would contain it?"
+      ],
+      "reasoning": "Tracing exists to inform the response. An unacceptable effect calls for redesign or mitigation; an acceptable one for proceeding while watching for it."
+    },
+    {
+      "id": "other-parties-responses",
+      "statement": "Predicts how each affected party will respond, given its leverage and interests, and traces the effects of those responses.",
+      "nudge": "Stand in the shoes of each party the decision touches.",
+      "smaller_steps": [
+        "Who is affected, and what can each of them do about it?",
+        "Which of them has the leverage to make its response stick?"
+      ],
+      "reasoning": "Second-order effects are mostly other people's moves. A customer with a best-pricing promise, a vendor that can reprice at renewal, or a regulator with a complaint channel each responds with whatever leverage it has. Counsel who ask who can act, and how likely they are to, trace the ripples that will actually arrive."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who else, outside this deal, does this decision touch?"
+    ],
+    "what": [
+      "What happens next, once the people directly affected respond?",
+      "What other agreements might contain a clause that this decision could set off?"
+    ],
+    "when": [
+      "When would the first effect of this decision show up, and who would notice it?"
+    ],
+    "how": [
+      "How could an effect here cross into another part of the business?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Advising only on the clause in front of you without asking what it touches elsewhere.",
+      "remedy": "Ask and then what at least once before signing off."
+    },
+    {
+      "sign": "Treating a change as purely technical or purely legal.",
+      "remedy": "Ask how it would land with sales, finance, operations and the company's reputation."
+    },
+    {
+      "sign": "Listing every conceivable consequence, so the important ones are lost.",
+      "remedy": "Rank effects by likelihood and size, and lead with the few that matter."
+    },
+    {
+      "sign": "Granting a one-off concession without asking whether others will learn of it and claim the same.",
+      "remedy": "Ask who could find out and what they could demand, and draft to contain the concession if needed."
+    }
+  ],
+  "levels": {
+    "novice": "Names only the immediate effect of a decision and is surprised later by what follows from it.",
+    "competent": "Sees some second-order effects but keeps them within the same area, missing how they cross into others.",
+    "expert": "Traces effects through several orders and across functions, asks how each affected party will respond given its leverage, and acts on the ripples that are likely and material."
+  },
+  "examples": [
+    "A company agrees to let one large customer terminate if its service fails; counsel traces that other customers on the same platform may ask for the same right, that support must now track service levels per customer, and that finance may need to revisit how it books the contract.",
+    "A product change routes user data through a new vendor; counsel follows it from the vendor contract to the privacy notice to enterprise customer agreements that limit which subcontractors may handle their data.",
+    "Before agreeing to make a reseller exclusive in one region, counsel checks which existing partners already sell there, how each is likely to respond, and whether any contract gives them a right to object."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-dependency-cascade-mapping",
+      "u-multi-dimensional-risk-assessment",
+      "u-portfolio-resource-optimization",
+      "u-scenario-construction-contingency-planning"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-systemic-impact-tracing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

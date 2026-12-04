@@ -1,0 +1,159 @@
+{
+  "id": "u-coalition-formation-analysis",
+  "kind": "habit",
+  "name": "Build the right coalition",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "When several parties share a decision, map their interests, find who could align and how firmly, spot blocking groups, and choose a coalition to pursue.",
+  "tags": [
+    "coalition-analysis",
+    "alliance-formation",
+    "stakeholder-coordination",
+    "political-dynamics",
+    "multi-party-deals",
+    "consortium",
+    "blocking-coalition",
+    "industry-groups"
+  ],
+  "when_to_use": [
+    "Several parties have a say in an outcome and you cannot win by persuading each of them one at a time.",
+    "A joint bid, consortium or multi-vendor project where the parties must agree how to split liability, IP or revenue.",
+    "Your client is one voice in a standards body, open-source foundation or trade group drafting terms or a policy.",
+    "Inside the client, legal, product and sales disagree and a decision needs a majority of leaders behind it."
+  ],
+  "when_not": [
+    "Only two parties are involved, so there is no one else to align with.",
+    "Your client would be aligning with competitors on prices, customers or whom to deal with: stop and get antitrust advice before any coalition talk.",
+    "One party can decide alone, so allies add delay without changing the outcome."
+  ],
+  "key_ideas": [
+    "With many parties, the winning move is often building the right group of allies, not convincing everyone.",
+    "Coalitions form around shared interests, so start by mapping what each party wants.",
+    "A coalition is only as useful as it is stable; ask what holds it together and what would pull it apart.",
+    "Look for the coalitions that could block your goal as well as those that could advance it.",
+    "Allies charge a price. Each concession made to hold a coalition together is a term the client gives up, so ask whether the group is worth what it costs.",
+    "A party's stated interest is a guess until tested. Ask what each would accept in private, and who has the leverage to walk away."
+  ],
+  "misconceptions": [
+    "Success in a multi-party matter means persuading every party.",
+    "Parties who want the same outcome will stay together once they agree.",
+    "Coordinating with other companies is always a safe negotiating tactic."
+  ],
+  "criteria": [
+    {
+      "id": "maps-each-party-s-interests",
+      "statement": "The answer sets out what each party wants from the outcome.",
+      "nudge": "Start with what each party needs, not with its stated position.",
+      "smaller_steps": [
+        "What does each party most need from this outcome?",
+        "What would this party accept in private that it will not say in the meeting?"
+      ],
+      "reasoning": "Alignments come from interests, so an experienced counsel lists each party's interest before thinking about allies. A stated position often hides an interest that others share."
+    },
+    {
+      "id": "finds-aligned-parties",
+      "statement": "The answer identifies which parties share interests and could act together.",
+      "nudge": "Look for overlaps between the parties' interests.",
+      "smaller_steps": [
+        "Which two parties want the same thing for different reasons?"
+      ],
+      "reasoning": "Parties can align for different reasons as long as they want the same result. Finding the overlap shows who could stand together."
+    },
+    {
+      "id": "tests-coalition-stability",
+      "statement": "The answer judges which coalitions could form and how long each would hold.",
+      "nudge": "Ask what would make each ally walk away.",
+      "smaller_steps": [
+        "What would one member gain by leaving this group?"
+      ],
+      "reasoning": "A coalition held together by one shared goal may split once that goal is met or a better offer arrives. An experienced counsel asks what each member gains by leaving and who could offer it to them. A coalition that needs constant concessions may cost more than it delivers."
+    },
+    {
+      "id": "spots-blocking-coalitions",
+      "statement": "The answer identifies groups that could form to block the client's goal.",
+      "nudge": "Think about who might band together against your client.",
+      "smaller_steps": [
+        "Which parties would lose if your client succeeds?",
+        "What could you offer one of those parties now so the blocking group never forms?"
+      ],
+      "reasoning": "The parties who would lose from the client's goal may find each other. Seeing that early lets counsel address it before the group forms."
+    },
+    {
+      "id": "chooses-a-coalition-strategy",
+      "statement": "The answer decides which coalition the client should pursue or help form.",
+      "nudge": "Pick the smallest group that can carry the outcome.",
+      "smaller_steps": [
+        "Which group could carry the decision, and what would each member need?"
+      ],
+      "reasoning": "With the map in hand, counsel chooses which coalition to pursue or to enable from the background. The choice weighs what the group can achieve against how well it will hold and what it will cost the client. Where the allies are competitors, counsel checks the antitrust limits before anyone coordinates."
+    },
+    {
+      "id": "names-unknowns-and-fallbacks",
+      "statement": "The answer states what it is guessing about the parties' interests and loyalties, how it would find out, and what the client does if the coalition fails.",
+      "nudge": "Ask which ally you are least sure of, and what happens if they leave.",
+      "smaller_steps": [
+        "Which party's support are you assuming without having asked them?",
+        "If your strongest ally switches sides, what is your client's next best outcome?"
+      ],
+      "reasoning": "An expert treats the coalition map as a set of guesses and checks the one that matters most first. They know the client's best alternative if the coalition fails, which also tells them how much to concede to hold it together."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who else wants the same outcome as your client, even for different reasons?"
+    ],
+    "what": [
+      "What could block your client's goal if the right parties joined together?"
+    ],
+    "why": [
+      "Why would any party that backs your client stay once its own goal is met?"
+    ],
+    "how": [
+      "How much would your client give up to hold together a group of parties who back its goal?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The plan is to persuade each party one by one.",
+      "remedy": "Map who could align with whom, and work on the group that carries the decision."
+    },
+    {
+      "sign": "Every concession needed to keep allies on side is granted without counting the cost.",
+      "remedy": "Track what the coalition is costing and compare it with the client's best outcome without it."
+    },
+    {
+      "sign": "Competitors start sharing pricing or customer plans to stand together.",
+      "remedy": "Pause the discussion and get antitrust advice before going further."
+    },
+    {
+      "sign": "Support is assumed from a party nobody has spoken to.",
+      "remedy": "Confirm each ally's position directly before relying on it."
+    }
+  ],
+  "levels": {
+    "novice": "Tries to persuade every party separately and is caught out when others band together against the client.",
+    "competent": "Sees which parties share interests but does not test how stable an alignment would be or who could block.",
+    "expert": "Maps interests, tests how firmly each alignment would hold and what it costs the client, sees blocking groups before they form, and keeps a fallback if an ally peels away."
+  },
+  "examples": [
+    "A software company is one of five members negotiating the license terms of a new industry data-sharing group. Two members want broad rights to use shared data; two want narrow rights. Counsel sees that one undecided member cares most about its liability cap, and offers support on that point in exchange for backing narrow use rights.",
+    "A cloud provider, a reseller and an integrator are bidding together for a city's records system. The provider wants the integrator to carry data-breach liability. Counsel notices that the reseller also wants that, and that the integrator cares most about payment timing, so it pairs the liability ask with a faster payment schedule."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-multi-perspective-analysis",
+      "u-stakeholder-ecosystem-mapping"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-coalition-formation-analysis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

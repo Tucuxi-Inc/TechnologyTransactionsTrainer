@@ -1,0 +1,132 @@
+{
+  "id": "dispute-resolution",
+  "kind": "topic",
+  "name": "Dispute resolution clauses",
+  "what_it_is": "The provisions that decide, before any disagreement arises, how one will be handled: an escalation ladder of internal meetings, mediation (a neutral helps the parties negotiate, but cannot impose a result), arbitration (a private neutral hears the case and issues a binding decision with very narrow review), or litigation in a named court. Around that core sit governing law, carve-outs for urgent court relief, jury and class action waivers, confidentiality of proceedings, and who pays the costs.",
+  "why_business_cares": "Without a clause the default is litigation in any court that has jurisdiction over the defendant: unpredictable and high cost, public filings that can expose confidential information, and a business relationship that rarely survives. The clause sets the trade between efficiency and full due process, decides whose home forum hears the case, and determines whether a party can get an emergency court order in days. It is agreed when nobody expects a fight, so the better question is which dispute this deal is most likely to produce, and who will be bringing it: the customer over a failed service, or the vendor over unpaid fees.",
+  "usual_positions": [
+    "Standard business-to-business deals, such as enterprise software subscriptions: tiered executive escalation, then mediation, then binding arbitration under named institutional rules, with a carve-out for urgent court relief.",
+    "Vendor-favorable: a single arbitrator appointed by the institution, hearings in the vendor's city, discovery limited to document exchange, no punitive damages or damages above the liability cap, each side bears its own costs, and jury and class waivers.",
+    "Customer-favorable: court, or arbitration in the customer's city; three arbitrators for larger disputes; depositions allowed; the full range of remedies; and the prevailing party recovers its fees.",
+    "Balanced: a neutral location or the defendant's home forum, panel size tied to the amount in dispute, moderate discovery, and fee-shifting only above a set claim size.",
+    "Cross-border: institutional arbitration (such as ICC, LCIA or SIAC, or UNCITRAL rules) with a neutral seat and a stated language, because an award is generally easier to enforce abroad than a foreign judgment under the New York Convention; confirm that the countries where the counterparty holds assets are parties, on UNCITRAL's treaty status page.",
+    "Common carve-outs: court access for injunctions protecting confidential information and intellectual property; sometimes intellectual property validity disputes, small claims, and the vendor's collection of unpaid fees are kept out of arbitration.",
+    "Litigation preserved where precedent, appeal rights or broad discovery matter, such as high-value strategic deals or acquisition agreements litigated in a chosen state's courts."
+  ],
+  "what_to_ask": [
+    "Which method governs, arbitration, litigation or a hybrid, and is the path from first notice to final decision clear?",
+    "Is escalation or mediation a required first step, and at what management levels, under which rules and within what time limits?",
+    "If arbitration, which institution and rules apply, how many arbitrators, how are they chosen, and where is the seat?",
+    "Will the likely dispute turn on evidence the other side or a third party holds, and do the discovery limits let you reach it?",
+    "Can either party go to court for urgent injunctive relief, and what kinds of harm qualify?",
+    "Which law governs, is it chosen without regard to conflict-of-law rules, and does it fit the seat or court chosen?",
+    "Who pays the arbitrator's and mediator's fees and the attorneys' fees, and is any fee-shifting mutual?",
+    "Which side is more likely to be the claimant under this deal, and which process helps or hurts that party?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "No carve-out lets a party seek an emergency court order.",
+      "remedy": "Allow court applications for injunctions to protect confidential information, intellectual property and against irreparable harm, and say the underlying dispute is still arbitrated."
+    },
+    {
+      "sign": "The scope says only disputes \"arising out of\" the agreement, or the drafter has not thought about the choice of words.",
+      "remedy": "Choose the scope deliberately: \"relating to\" is broader and reaches pre-contract and tort claims, which may or may not be what your side wants."
+    },
+    {
+      "sign": "Only one party can compel arbitration, or one party may choose court or arbitration after a dispute arises.",
+      "remedy": "Make the obligation mutual, or get something real in exchange for the option."
+    },
+    {
+      "sign": "Location, rules or the method of choosing arbitrators is left unstated.",
+      "remedy": "Name the institution, its rules, the number of arbitrators, a fallback appointment process and the seat."
+    },
+    {
+      "sign": "The clause tries to let a court review the award for legal error, or the client assumes a bad award can be appealed.",
+      "remedy": "Under the Federal Arbitration Act, parties cannot contract for court review of an award beyond the statute's grounds; check current law. If error correction matters, keep litigation or adopt an institution's optional appellate rules."
+    },
+    {
+      "sign": "The clause is silent on who pays arbitration fees and attorneys' fees.",
+      "remedy": "State the split of tribunal costs and whether the prevailing party recovers fees."
+    },
+    {
+      "sign": "Governing law is one state's while the arbitration is seated in another, with no thought about which controls procedure.",
+      "remedy": "Align them, or state which law governs the arbitration agreement and its procedure."
+    },
+    {
+      "sign": "The forum is far from a small counterparty, such as requiring a small customer to travel across the country.",
+      "remedy": "Use a neutral location or the defendant's home forum, and allow hearings by video."
+    }
+  ],
+  "check_questions": [
+    "A vendor's form sends every dispute to arbitration but lets the vendor sue in court to collect unpaid fees. What does that asymmetry give the vendor?",
+    "A customer learns that a vendor engineer is leaving with its source code. Under an arbitration-only clause, how quickly can it stop the disclosure?",
+    "Before recommending arbitration over court, what one fact about the dispute this deal is likely to produce would most change your answer?",
+    "The contract chooses one state's law but seats the arbitration in another state. What does each choice control?",
+    "When would three arbitrators be worth the added cost over one?"
+  ],
+  "glossary": [
+    {
+      "term": "Mediation",
+      "meaning": "A non-binding process in which a neutral helps the parties negotiate; any settlement they sign becomes a binding contract."
+    },
+    {
+      "term": "Arbitration",
+      "meaning": "A private, binding process in which a neutral (or a panel of three) hears evidence and decides the dispute."
+    },
+    {
+      "term": "Award",
+      "meaning": "The arbitrator's decision. Under the Federal Arbitration Act a court may vacate it only on narrow statutory grounds, such as fraud or arbitrator misconduct; check the current grounds."
+    },
+    {
+      "term": "Seat",
+      "meaning": "The legal home of an arbitration, which decides the arbitration law that applies and which courts can confirm or set aside the award; hearings can be held elsewhere."
+    },
+    {
+      "term": "Escalation clause",
+      "meaning": "A required ladder of meetings between increasingly senior managers before formal proceedings can begin."
+    },
+    {
+      "term": "Injunctive relief carve-out",
+      "meaning": "An exception letting a party ask a court for an urgent order to stop harm, while the main dispute stays in arbitration."
+    },
+    {
+      "term": "Med-arb",
+      "meaning": "A hybrid in which mediation comes first and, if it fails, the dispute moves to binding arbitration, by the same neutral or a new one."
+    },
+    {
+      "term": "Baseball arbitration",
+      "meaning": "Final-offer arbitration: each side submits a number and the arbitrator must pick one without change, which pushes both toward reasonable offers."
+    },
+    {
+      "term": "Jury waiver",
+      "meaning": "An agreement that any court case will be decided by a judge alone, usually in capital letters so that it is conspicuous."
+    },
+    {
+      "term": "American Rule",
+      "meaning": "The United States default that each side pays its own lawyers, even if it wins, absent a statute or enforceable contract shifting fees (Alyeska Pipeline v. Wilderness Society, 1975; checked November 2026)."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "cross-jurisdictional-complexity-analysis",
+      "economic-incentive-design-practical-enforceability",
+      "governing-law",
+      "limitation-of-liability",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning",
+      "temporal-factor-integration"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "dispute-resolution",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

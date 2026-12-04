@@ -1,0 +1,185 @@
+{
+  "id": "cross-functional-crisis-decision-authority-framework",
+  "kind": "habit",
+  "name": "Who decides in a crisis",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When several functions claim a say in an urgent decision, map who decides, split the risks, and build options that meet each side's core interests.",
+  "tags": [
+    "cross-functional crisis",
+    "decision authority",
+    "risk stratification",
+    "precedent impact",
+    "real options",
+    "stakeholder conflict",
+    "escalation",
+    "tiered disclosure"
+  ],
+  "when_to_use": [
+    "Legal, sales, compliance and government relations each claim a veto over an urgent decision and no one can say who has the final call.",
+    "Each function's demand looks irreconcilable with the others and a hard outside deadline rules out ordinary consensus-building.",
+    "A local business team wants to depart from corporate policy or a legal requirement to save or close a deal.",
+    "The decision will set a precedent for future partners or regulators, and both acting and not acting carry serious risk."
+  ],
+  "when_not": [
+    "Positions have already hardened and the deadline has passed, leaving no room for new options; the habit pays off early.",
+    "One function plainly owns the call and the others only need to be informed; mapping authority would only slow a clear decision.",
+    "The law already dictates the outcome, such as a court order or a mandatory notice, and the only open question is how to carry it out."
+  ],
+  "key_ideas": [
+    "Map authority before weighing options: who formally decides each part, who can block it in practice, and who answers for the result. Where it is unclear, take it to the lowest level with authority over every function involved.",
+    "Stratify risk: different categories of information and parts of the decision get different treatment, such as tiered disclosure, rather than one rule for everything.",
+    "Look behind stated positions to the interests underneath; phased, conditional or hybrid options often meet core concerns on more than one side.",
+    "Flexibility has value: confidentiality and room to negotiate can be spent once, and a disclosure cannot be taken back, so count what each path gives up for the future.",
+    "When local pressure collides with policy or a precedent is being set, confirm leadership's priorities and risk tolerance before acting, and make sure the rationale could be defended to a board or regulator.",
+    "Under a fixed deadline, decide on the minimum information needed, run parts of the work in parallel, name fallback options and trigger points, and keep the decision reversible where possible."
+  ],
+  "misconceptions": [
+    "A cross-functional crisis is really one function's decision, and the others only need to be told.",
+    "Time pressure leaves no room for analysis or for hearing each function out.",
+    "One confidentiality or risk rule should apply to every document and every part of the decision.",
+    "Once legal says no, there is nothing left to design around."
+  ],
+  "criteria": [
+    {
+      "id": "authority-made-clear",
+      "statement": "Identifies who holds authority and who holds an effective veto over each part of the decision, and where that is unclear routes the decision to a level with authority over every function involved, or names a temporary decider with a review afterward.",
+      "nudge": "Before weighing any option, look at whose call this actually is.",
+      "smaller_steps": [
+        "Which functions say they can block this, and on what basis?",
+        "Who is the lowest person with authority over all of them?"
+      ],
+      "reasoning": "Unclear authority leaves gaps in accountability and in carrying out the decision, and those gaps make the crisis worse. Counsel separates formal authority from practical veto, because a function without the title can still stop implementation. Where the deadline will not allow formal escalation, a named temporary decider with an explicit review afterward keeps the decision moving and accountable."
+    },
+    {
+      "id": "risks-split-by-category",
+      "statement": "Treats different categories of information or parts of the decision differently, with disclosure or protection matched to each one's sensitivity, rather than one rule for all.",
+      "nudge": "Consider whether every piece really carries the same risk.",
+      "smaller_steps": [
+        "Which documents or terms would hurt most if disclosed, and which hardly matter?",
+        "Does any party need only part of the information rather than all of it?"
+      ],
+      "reasoning": "Uniform treatment over-protects some material and leaves other material exposed. Counsel sorts risks by type, severity and time horizon, then asks which can be reduced by a partial or phased step. A tiered disclosure often satisfies the party pressing for transparency without giving away the terms that matter most in later negotiations."
+    },
+    {
+      "id": "interests-behind-positions",
+      "statement": "Looks past each side's stated position to the interest underneath and proposes an option, such as a phased, conditional or hybrid mechanism, that meets core concerns on more than one side, drawing on how similar conflicts are handled elsewhere.",
+      "nudge": "Ask what each side is actually trying to protect.",
+      "smaller_steps": [
+        "What would each function need to be true to accept a different answer?",
+        "How have others in the industry handled a similar conflict?"
+      ],
+      "reasoning": "Conflicts that look zero-sum often hold room for both sides once the interests are visible. A demand for full disclosure may really be a need to show good faith, and a refusal may really be about one pricing term. What is achievable turns on leverage: who needs the deal more and who can walk away. Counsel tests each option against every core interest and against how easily it can be reversed."
+    },
+    {
+      "id": "leadership-alignment-checked",
+      "statement": "Where local business pressure conflicts with policy, or the choice will set a precedent, confirms leadership's priorities and risk tolerance and makes sure the precedent is understood and approved before acting.",
+      "nudge": "Think about who would have to defend this decision later.",
+      "smaller_steps": [
+        "Has anyone with authority over the policy said how much risk they will accept here?",
+        "Could the rationale be explained to a board or a regulator?"
+      ],
+      "reasoning": "Crisis decisions taken without leadership alignment often cause larger internal conflict than the crisis itself. Counsel states the precedent plainly, because a one-time exception tends to become the expected term for every similar partner. A short written confirmation of leadership's choice protects the people who carry it out."
+    },
+    {
+      "id": "deadline-managed-not-obeyed",
+      "statement": "When the deadline cannot move, splits the work to run in parallel, sets fallback options and the points that trigger them, and preserves the ability to change course where the decision allows it.",
+      "nudge": "Separate what must be decided now from what can wait.",
+      "smaller_steps": [
+        "What is the least information needed to decide acceptably?",
+        "If the preferred option falls through, what is the fallback and when does it start?"
+      ],
+      "reasoning": "Counsel first asks where the deadline comes from and whether it is truly fixed, because a deadline set by the other side is often softer than presented and asking costs little. Where a decision can be reversed, counsel favors speed and keeps room to adjust. Where it cannot, the available time goes to that part and the rest moves in parallel."
+    },
+    {
+      "id": "first-read-tested",
+      "statement": "States its working assumptions about the facts and each party's leverage, names the fact that would change the recommendation, and seeks that fact if it can be found before the decision is due.",
+      "nudge": "Look at what your recommendation quietly depends on.",
+      "smaller_steps": [
+        "Which single fact, if it turned out differently, would change your advice?",
+        "Can that fact be confirmed before the deadline, and by whom?"
+      ],
+      "reasoning": "In a crisis each function arrives with a confident account that serves its own position. Counsel treats the first picture as a working hypothesis and asks what is assumed, what is merely reported, and what has been checked. Knowing which fact would flip the answer tells counsel where to spend scarce time, and saying so to the decider is part of the advice."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who can block this decision in practice, whatever the organization chart says?",
+      "Who needs this resolved more urgently, the company or the other side, and how does that change what is achievable?"
+    ],
+    "what": [
+      "What is each function trying to protect behind its stated position?",
+      "What fact, if you learned it now, would change the view you are forming here, and could you confirm it before the deadline?"
+    ],
+    "when": [
+      "When should a fallback take over from the path the company prefers, and what would signal that moment?"
+    ],
+    "how": [
+      "How will this choice shape what others expect the next time a similar clash comes up?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Handling the crisis as a decision for one function alone.",
+      "remedy": "Map authority across functions and set up explicit coordination where authority overlaps or conflicts."
+    },
+    {
+      "sign": "Applying the same risk treatment to every part of the crisis.",
+      "remedy": "Stratify risks by type and severity and manage each category on its own terms, keeping the whole coherent."
+    },
+    {
+      "sign": "Accepting the either-or choice that the competing demands present.",
+      "remedy": "Identify the underlying interests and generate options that meet the core concerns of several sides at once."
+    },
+    {
+      "sign": "Deciding on immediate pressure alone without asking what precedent it sets.",
+      "remedy": "Ask how the choice will shape future relationships and positions, across more than one time horizon."
+    },
+    {
+      "sign": "Letting the deadline crowd out analysis and the views of each function.",
+      "remedy": "Use a structured, parallel process that keeps decision quality up and preserves flexibility where possible."
+    }
+  ],
+  "levels": {
+    "novice": "Treats the crisis as one function's call, accepts the either-or choice on offer, and applies one risk rule to every part of it.",
+    "competent": "Maps who decides and who can block, separates risks by type, and looks past the either-or choice, but gives precedent and leadership's risk appetite little weight.",
+    "expert": "Maps authority and veto, tiers risk, builds options from interests, tests its first read against what each side can force and which fact would flip it, and keeps a fallback."
+  },
+  "examples": [
+    "A regional sales lead at Corvane Systems wants to hand a signed reseller agreement to a foreign ministry within two days to keep a tender alive. Legal objects to disclosure, compliance is uneasy about the commission terms, and government relations wants to satisfy the ministry. Counsel maps who has the final call, proposes a summary of the agreement that withholds pricing, and confirms with the general counsel that this will not become the standard offer for future partners."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-contingency-planning",
+        "adds": "Check first whether the deadline is truly fixed, then run work in parallel, name the fallback and the point that triggers it, and keep the decision reversible wherever it can be.",
+        "reviewed": true
+      },
+      {
+        "card": "u-creative-option-generation",
+        "adds": "Ask what each function is trying to protect, then test phased, conditional or tiered options, such as a partial disclosure, against every core interest, each side's leverage and how easily the option can be undone.",
+        "reviewed": true
+      },
+      {
+        "card": "u-crisis-decision-authority",
+        "adds": "Separate formal authority from practical veto, take an unclear call to the lowest level over every function involved, and if the deadline will not allow that, name a temporary decider with a later review.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "cross-functional-crisis-decision-authority-framework",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

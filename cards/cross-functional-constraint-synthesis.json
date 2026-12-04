@@ -1,0 +1,178 @@
+{
+  "id": "cross-functional-constraint-synthesis",
+  "kind": "habit",
+  "name": "Reconcile constraints across teams",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Draw out each team's real constraints, translate them into common terms, and find a path that fits inside all of them.",
+  "tags": [
+    "cross-functional sign-off",
+    "conflicting team guidance",
+    "constraint vs preference",
+    "approval sequencing",
+    "product launch review",
+    "internal stakeholder alignment"
+  ],
+  "when_to_use": [
+    "A decision needs sign-off from legal, engineering, finance or communications at once",
+    "Two teams are giving conflicting guidance on the same launch or deal",
+    "A project has stalled between teams, or each team says it is not their department",
+    "Security, privacy and sales disagree on what a customer contract can promise about data handling"
+  ],
+  "when_not": [
+    "The decision sits within one team's clear authority",
+    "An emergency requires immediate action",
+    "A senior leader over all the teams has already decided and only needs the decision documented"
+  ],
+  "key_ideas": [
+    "Each team treats its constraints as obvious and universal; the real boundary is often smaller than any team claims.",
+    "Separate actual constraints from preferences: a first 'no' may be a comfortable buffer rather than a limit.",
+    "Translate each team's constraint into terms the others can compare, such as cost, time or exposure.",
+    "Legal and regulatory requirements are usually hard; traditions and preferences are usually soft.",
+    "The order of approvals matters as much as their substance; a poor sequence can stall a deal.",
+    "Understanding internal process limits lets you set realistic expectations with the other side."
+  ],
+  "misconceptions": [
+    "The first 'no' from a team is its final position.",
+    "Conflicts between teams are best resolved by escalating them upward.",
+    "Each team's timeline is fixed and must be accepted as given.",
+    "Every constraint a team states is inflated and can be pushed down."
+  ],
+  "criteria": [
+    {
+      "id": "draws-out-real-constraints",
+      "statement": "Asks each team what it actually requires, as distinct from what it prefers.",
+      "nudge": "Probe behind the first answer a team gives.",
+      "smaller_steps": [
+        "What would actually happen if this team's requirement were relaxed a little?"
+      ],
+      "reasoning": "Teams state their positions with a margin built in, because a margin is comfortable. Counsel asks what the requirement protects against, which usually reveals the real limit. Some margins are deliberate, so counsel asks why the margin exists before treating it as negotiable."
+    },
+    {
+      "id": "translates-into-common-terms",
+      "statement": "Expresses each team's constraint in terms the other teams can compare and weigh.",
+      "nudge": "Find a shared unit for the constraints.",
+      "smaller_steps": [
+        "How would the finance lead describe this engineering constraint in their own terms?",
+        "Would the team that owns this constraint agree with your translation of it?"
+      ],
+      "reasoning": "Legal speaks in risk, engineering in technical debt and finance in cost, so their constraints cannot be compared as stated. Translating them makes the overlap visible."
+    },
+    {
+      "id": "sorts-hard-from-soft",
+      "statement": "Separates constraints that cannot move, such as legal and regulatory requirements, from preferences and habits.",
+      "nudge": "Ask where each constraint comes from.",
+      "smaller_steps": [
+        "Is this requirement set by law or contract, or by a team's usual practice?"
+      ],
+      "reasoning": "A constraint from law or a signed contract binds everyone; one from habit can be negotiated inside the company. Knowing which is which tells counsel where to spend effort."
+    },
+    {
+      "id": "threads-a-feasible-path",
+      "statement": "Designs an option that fits inside every team's real constraints at once, rather than reconciling separate answers afterward.",
+      "nudge": "Look for the space all the constraints leave open.",
+      "smaller_steps": [
+        "What option would every team accept if its real constraint were met?"
+      ],
+      "reasoning": "Asking each team separately and reconciling later tends to produce a compromise no team owns. Designing within the overlap gives each team a reason to agree."
+    },
+    {
+      "id": "sequences-the-approvals",
+      "statement": "Plans the order in which teams review and approve so that decisions move between them without losing information or momentum.",
+      "nudge": "Think about who needs to see it first.",
+      "smaller_steps": [
+        "Whose approval, once given, would make the others easier to get?"
+      ],
+      "reasoning": "An approval from one team can answer another team's concern before it is raised. A poor sequence can send a deal back to the start."
+    },
+    {
+      "id": "reads-internal-leverage",
+      "statement": "Identifies who can block or speed the decision and how much weight each team's view will carry, and adjusts the plan to fit.",
+      "nudge": "Consider whose objection would stop this outright.",
+      "smaller_steps": [
+        "Which team could veto this, and what would it take to satisfy that team?"
+      ],
+      "reasoning": "Teams do not carry equal weight on every decision; a regulatory or security veto outranks a preference from sales. Counsel works out who holds that power before designing the path, because a plan that ignores the team with a veto will be redone. The same reading tells counsel which outside commitments the company can actually keep."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who can block this decision, and on what ground?"
+    ],
+    "what": [
+      "What does each team actually require, as distinct from what it prefers?",
+      "What option fits inside every team's real constraints?"
+    ],
+    "when": [
+      "When should each team weigh in on this decision, and in what order would their sign-offs move it along fastest?"
+    ],
+    "why": [
+      "Why does each team hold its position here, and what is it protecting against?"
+    ],
+    "how": [
+      "How would you describe each team's constraint in terms the other teams use?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Each team is consulted separately and the answers are stitched together at the end.",
+      "remedy": "Bring the teams' constraints together early and design within their overlap."
+    },
+    {
+      "sign": "A team's first refusal is passed on as final.",
+      "remedy": "Ask what the refusal protects against and whether a smaller change would meet it."
+    },
+    {
+      "sign": "A disagreement between teams is sent straight to senior management.",
+      "remedy": "Look for a path through the overlap of constraints before escalating."
+    },
+    {
+      "sign": "Counsel commits to a customer date before checking which internal reviews it depends on.",
+      "remedy": "Map the internal approvals and their timing before making an outside commitment."
+    }
+  ],
+  "levels": {
+    "novice": "Treats each team as a separate negotiation and accepts each team's first answer as its constraint.",
+    "competent": "Sees that each team's constraints must be translated into common terms before they can be compared.",
+    "expert": "Maps where the teams' real constraints overlap, checks its own reading of each with its owner, threads a path through, and sequences approvals to keep momentum."
+  },
+  "examples": [
+    "After a service outage at Calloway Health, legal, communications, customer support and engineering each want a different customer notice. Counsel collects each team's real limit and drafts one notice that meets all of them.",
+    "A partnership with Fenwick Logistics needs approval from three entities in different time zones. Counsel orders the approvals so that the entity whose sign-off reassures the others goes first.",
+    "Asked to commit to a fast delivery date, counsel explains which internal reviews cannot be skipped and offers a date the company can keep."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "document-lifecycle-intelligence",
+      "expertise-authority-boundary-recognition-enhanced",
+      "information-architecture-flow",
+      "multi-dimensional-risk-architecture",
+      "organizational-political-intelligence",
+      "strategic-multi-objective-optimization",
+      "strategic-timing-window-recognition-enhanced",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-constraint-reconciliation",
+        "adds": "Ask what each team's requirement protects against to find its real limit, translate every limit into a shared unit such as cost, time or exposure, and design inside the overlap before escalating.",
+        "reviewed": true
+      },
+      {
+        "card": "u-cross-functional-decision-coordination",
+        "adds": "Order the reviews so the approval that answers other teams' concerns goes first, find which team holds a veto, and map internal timing before committing a date to the other side.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "cross-functional-constraint-synthesis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

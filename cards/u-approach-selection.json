@@ -1,0 +1,147 @@
+{
+  "id": "u-approach-selection",
+  "kind": "habit",
+  "name": "Choose the approach first",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Before starting a review, negotiation or advice task, compare the ways to tackle it and pick one that fits the task, resources, leverage and stakes.",
+  "tags": [
+    "method selection",
+    "redline or issues list",
+    "whose paper",
+    "negotiation format",
+    "advice format",
+    "first-pass strategy"
+  ],
+  "when_to_use": [
+    "A counterparty's draft arrives, and it is open whether a full redline, an issues list, or a call to settle the big points first fits best.",
+    "Deciding whether to paper a deal on your template, the other side's paper, or a short-form agreement.",
+    "A business question could be answered by a quick risk call, a short memo, or full research, and time is short.",
+    "The usual playbook approach is not landing, or the deal is unlike any the team has done before."
+  ],
+  "when_not": [
+    "A well-defined task where the standard approach plainly fits and choosing would take longer than doing.",
+    "The approach is already set by a client instruction, a court order or a mandatory procurement process.",
+    "Mid-task with a checkpoint not yet reached; switching now, on a hunch, wastes the work done so far."
+  ],
+  "key_ideas": [
+    "Time spent choosing the approach is almost always less than the time lost on a poor one.",
+    "Start from the task: what makes it easy or hard, what constraints apply, and what success looks like.",
+    "An approach must fit three things: the task's features, the resources available, and the skills of the person using it.",
+    "High uncertainty favors flexible approaches; a well-defined task can be optimized for efficiency.",
+    "Commit with a stated reason, signs of success, checkpoints, and a trigger for switching if the approach is not working.",
+    "In a deal, leverage is part of the fit: a heavy redline sent to a counterparty who holds the cards can stall the deal, where a short list of must-haves might close it."
+  ],
+  "misconceptions": [
+    "The first approach that comes to mind is good enough.",
+    "A favorite method works for every task.",
+    "It is faster to start and figure out the method along the way.",
+    "Once chosen, an approach should be followed to the end without checkpoints."
+  ],
+  "criteria": [
+    {
+      "id": "task-approach-fit",
+      "statement": "Prefers an approach whose strengths match the task's key features and seeks alternatives where it mismatches on a critical one.",
+      "nudge": "Name what makes this task hard before naming a method.",
+      "smaller_steps": [
+        "What is the hardest feature of this task?",
+        "What does the client most need from this, speed or protection?"
+      ],
+      "reasoning": "Fit determines efficiency and the chance of success. Counsel first asks what success means to the client here, since a signed deal this quarter and a fully protected deal call for different approaches. A mismatch on that critical feature is a reason to look again, however familiar the first approach is."
+    },
+    {
+      "id": "resource-fit",
+      "statement": "Rules out approaches that need resources that are not available and prefers those that fit the resources at hand.",
+      "nudge": "Check what each option would need to work.",
+      "smaller_steps": [
+        "What time, people or information does this approach need?"
+      ],
+      "reasoning": "A resource mismatch causes failure regardless of how well the approach fits in theory. A full redline needs days and a subject-matter reviewer; if neither is available before the signing date, counsel picks an issues list and says what was not reviewed."
+    },
+    {
+      "id": "expertise-match",
+      "statement": "Weights approaches the person is skilled at more heavily and accounts for the learning cost of ones that need skills they lack.",
+      "nudge": "Consider who will actually carry this out.",
+      "smaller_steps": [
+        "Which of these approaches can you carry out well today?",
+        "Who could cover the part you have not done before?"
+      ],
+      "reasoning": "Personal capability affects how well an approach works in practice, not just in theory. Counsel asks whether a favored approach is chosen because it fits or because it is comfortable, and where it needs skills they lack, prices in the learning or brings in a colleague who has them."
+    },
+    {
+      "id": "robustness-to-uncertainty",
+      "statement": "Prefers flexible approaches when the task is uncertain and efficient ones when it is well defined.",
+      "nudge": "Gauge how much about this task is still unknown.",
+      "smaller_steps": [
+        "What about this task could still change?"
+      ],
+      "reasoning": "Uncertainty calls for adaptability; certainty allows optimization. When the business terms are still moving, a term sheet or a call on the big points beats a polished draft that will be redone; once terms are settled, the efficient full draft is the better tool."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who holds the leverage, and how does that change which approach can work?"
+    ],
+    "what": [
+      "What makes this task easy or hard?",
+      "What would success look like here?"
+    ],
+    "why": [
+      "Why might the first approach that comes to mind not suit this task?"
+    ],
+    "how": [
+      "How would you know early whether an approach to this task is working?"
+    ],
+    "whether": [
+      "Could a quick test show which approach fits before you commit?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Starting work with the usual method without asking whether it fits this task.",
+      "remedy": "List two or three approaches and compare them against the task's features."
+    },
+    {
+      "sign": "Committing fully with no point at which to check the choice.",
+      "remedy": "Set checkpoints and a trigger for switching approaches."
+    },
+    {
+      "sign": "Choosing an approach that needs people or time you do not have.",
+      "remedy": "Eliminate options that do not fit the resources before comparing the rest."
+    },
+    {
+      "sign": "Sending a full markup of a dominant counterparty's paper when they have said they accept only limited changes.",
+      "remedy": "Ask what changes they will consider, then choose between a targeted list of must-haves and walking away."
+    }
+  ],
+  "levels": {
+    "novice": "Uses the default approach out of habit, such as a full redline of every draft, with no sign of choosing among options.",
+    "competent": "Compares a couple of approaches when prompted but matches them to the task alone, not to leverage, resources or the client's timetable.",
+    "expert": "Matches the approach to the task, leverage and resources, tests its own first pick, and names the signal that would make it switch."
+  },
+  "examples": [
+    "Before solving a problem, a skilled performer spends a few minutes describing its structure and picks a method suited to it, instead of reaching for a habitual one.",
+    "Counsel receives Corvane Analytics' 40-page form with a request to sign in a week; learning that the vendor accepts only a short list of changes, counsel sends five must-haves instead of a full redline, with a checkpoint after the first call."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-depth-calibration",
+      "u-effort-allocation",
+      "u-goal-decomposition",
+      "u-progress-monitoring",
+      "u-resource-pre-allocation",
+      "u-strategy-selection"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-approach-selection",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

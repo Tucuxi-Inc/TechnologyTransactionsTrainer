@@ -1,0 +1,125 @@
+{
+  "id": "ip-law",
+  "kind": "topic",
+  "name": "Intellectual property basics",
+  "what_it_is": "Intellectual property is the set of legal rights in creations of the mind. Four kinds matter most in technology work: copyright (original works such as software, text and images), patents (inventions), trademarks (names, logos and other signs that tell buyers who a product comes from) and trade secrets (valuable information kept confidential, such as algorithms or customer lists).",
+  "why_business_cares": "For many technology companies IP is the core asset: it is what they license for revenue, what keeps competitors at a distance, and what investors and acquirers test when they ask whether the company owns what it sells and is free to sell it. Gaps in ownership usually surface in a financing or acquisition, when the company has the least time and leverage to fix them.",
+  "usual_positions": [
+    "Copyright arises automatically once an original work is fixed in a tangible form. Registration is not needed to own it, but a United States work must be registered before its owner can sue, and the timing of registration decides whether statutory damages and attorney's fees are available.",
+    "Custom software written by an independent contractor is generally not a work made for hire, so the customer owns it only through an assignment signed by the developer. The developer will usually keep its pre-existing tools and code, so the customer also needs a license to whatever of that ends up inside the deliverable.",
+    "Patent rights start with the inventor, not the employer. The employer needs a written assignment from each inventor, which is why employment and contractor agreements carry an IP assignment clause; wording that assigns now, rather than promising to assign later, avoids a second signature that may never come.",
+    "A software patent claim holds up when it claims a specific technical improvement, not an abstract idea carried out on a generic computer (the Supreme Court's two-step test; check current case law).",
+    "Trademark strength runs from invented words (strongest) through arbitrary and suggestive marks to descriptive terms, which need proof that buyers link them to one source, and generic terms, which are never protected.",
+    "A trade secret exists only while its owner makes reasonable efforts to keep it secret: confidentiality agreements, access controls, marking, need-to-know sharing and exit procedures. Perfect secrecy is not required.",
+    "Copyleft licenses such as the GPL can require releasing the source code of a product built on the licensed code when that product is distributed; permissive licenses mainly require attribution. Code that runs only on the provider's servers may not be distributed at all, but some licenses reach network use, so check each license's own text against how the product is delivered."
+  ],
+  "what_to_ask": [
+    "Who created the work or invention: an employee, a contractor or a founder?",
+    "Does each contributor's agreement assign the IP now, and was it signed before the work began or only afterward?",
+    "Are there joint owners, and what can each do with the IP without the other?",
+    "What third-party code, images or text are built into the product, and under what license?",
+    "Was a freedom-to-operate review done before launch, and are there third-party patents that could block the product?",
+    "Was a clearance search run on the brand name, and is the mark registered?",
+    "What measures keep the confidential information secret, and do employee agreements carry the whistleblower immunity notice?",
+    "What is the IP for in this deal (to sell, to license out, to raise money on, or to defend against a claim), and which side needs the deal more?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "Code or content delivered by a contractor or consultant with no written assignment.",
+      "remedy": "Obtain a signed assignment; do not rely on work-made-for-hire wording for custom software."
+    },
+    {
+      "sign": "GPL-licensed code incorporated into proprietary software that is distributed.",
+      "remedy": "Inventory open source components and review license obligations before release."
+    },
+    {
+      "sign": "A product launched without any review of third-party patents.",
+      "remedy": "Scale the review to the stakes: first ask whether the field is crowded with patents and whether anyone has raised a specific patent; a formal written opinion earns its cost mainly before a major launch, investment or acquisition, or once a specific patent is known."
+    },
+    {
+      "sign": "A brand launched with no search, or a name that only describes the product.",
+      "remedy": "Clear the mark before launch and prefer a distinctive name."
+    },
+    {
+      "sign": "Valuable confidential information shared without NDAs or access controls.",
+      "remedy": "Put reasonable secrecy measures in place: NDAs, access limits, marking and exit procedures."
+    },
+    {
+      "sign": "Employee or contractor confidentiality agreements that omit the whistleblower immunity notice.",
+      "remedy": "Add the notice to every agreement with an employee, contractor or consultant that governs trade secrets or confidential information; without it, the employer can lose remedies against that person under the federal statute; check the current statute."
+    },
+    {
+      "sign": "A platform hosting user uploads with no designated agent for infringement notices.",
+      "remedy": "Designate an agent with the Copyright Office, run notice-and-takedown and adopt a repeat infringer policy."
+    },
+    {
+      "sign": "Settling a joint development dispute by making both parties joint owners of the results.",
+      "remedy": "Allocate ownership by contributor or field and grant licenses back; each joint owner of a US patent may use and license it without the other's consent or any accounting."
+    }
+  ],
+  "check_questions": [
+    "A startup's app was written by a freelance developer under an invoice with no other paperwork. Who owns the copyright in the code, and what would you want to know before telling an investor the company owns it?",
+    "Why does a patent claim to carrying out a familiar business practice on a computer run into trouble on eligibility?",
+    "What makes a descriptive brand name weak, and what would make it protectable?",
+    "What would a company need to show to keep its customer list protected as a trade secret?",
+    "Your client never ships its code and runs the product only on its own servers. What would you need to know before telling it that no open source license requires it to release source code?"
+  ],
+  "glossary": [
+    {
+      "term": "work made for hire",
+      "meaning": "A work the law treats as authored by the employer or commissioning party: an employee's work within the scope of employment, or a commissioned work in a listed category with a signed written agreement. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "assignment",
+      "meaning": "A transfer of ownership of IP from one party to another; for copyright and patents it must be in writing. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "fair use",
+      "meaning": "A defense to copyright infringement weighed on four factors: the purpose and character of the use, the nature of the work, the amount used and the effect on the market for the original. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "safe harbor (DMCA)",
+      "meaning": "Protection for an online service from money damages for material its users store, if it meets the statute's conditions, which turn on handling infringement notices and repeat infringers; check the current conditions."
+    },
+    {
+      "term": "freedom-to-operate review",
+      "meaning": "An analysis of whether a product would infringe third-party patents in the markets where it will be sold."
+    },
+    {
+      "term": "abstract idea",
+      "meaning": "A category of subject matter, such as a mathematical method or a basic economic practice, that cannot be patented unless the claim adds an inventive concept. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "secondary meaning",
+      "meaning": "Proof that buyers have come to associate a descriptive term with a single source, which makes the term protectable as a trademark."
+    },
+    {
+      "term": "likelihood of confusion",
+      "meaning": "The test for trademark infringement, balancing factors such as similarity of marks and goods, strength of the mark, actual confusion and intent. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "trade secret",
+      "meaning": "Information that has economic value because it is not generally known and that its owner takes reasonable steps to keep secret."
+    },
+    {
+      "term": "background IP",
+      "meaning": "IP a party owned or developed before or outside a deal, which it usually keeps; the other side then needs a license to the part embedded in what it receives."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "confidentiality",
+      "employment-law",
+      "ip-ownership",
+      "technology-licensing"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "ip-law",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

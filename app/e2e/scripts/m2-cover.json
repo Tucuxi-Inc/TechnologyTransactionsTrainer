@@ -1,0 +1,136 @@
+[
+  {
+    "purpose": "generate_scenario",
+    "gate": "situation",
+    "reply": {
+      "company": "Brindlewood Analytics",
+      "counterparty": "Halverston Mills",
+      "sizing": { "stakes": 2, "complexity": 1, "reversibility": 2, "time": 2 },
+      "ask": {
+        "text": "Halverston Mills wants a promise in the order form that its files never leave the country. They want to sign Thursday. Can we just agree so the order lands this month?"
+      },
+      "brief": "You are product counsel at Brindlewood Analytics, which sells forecasting software that runs in hosted servers. Halverston Mills, a paper manufacturer, is about to order a three-year plan. Its procurement team has asked Brindlewood to promise that every file it uploads stays inside the country.",
+      "facts": {
+        "who": {
+          "question": "Who keeps the servers running for this plan?",
+          "text": "A hosting partner runs the servers, and its backup copies sit in a second region abroad.",
+          "matters": true,
+          "why": "The promise would bind a partner who has not agreed to it.",
+          "who_knows": "The infrastructure lead"
+        },
+        "what": {
+          "question": "What does the order form say now about where files are kept?",
+          "text": "The current form says files may be kept anywhere the hosting partner operates.",
+          "matters": true,
+          "why": "The new promise would replace a wide right with a narrow one.",
+          "who_knows": "The deal desk"
+        },
+        "when": {
+          "question": "When would the promise start to bind?",
+          "text": "It would bind from the day of signing, before any move of the backups could be made.",
+          "matters": true,
+          "why": "A promise that binds at once leaves no time to change the setup.",
+          "who_knows": "The infrastructure lead"
+        },
+        "where": {
+          "question": "Where would a dispute over the order be heard?",
+          "text": "The form names the courts of the state where Brindlewood is based, as it always does.",
+          "matters": false,
+          "why": "The forum is the usual one and does not change this risk.",
+          "who_knows": "The deal desk"
+        },
+        "why": {
+          "question": "Why does the order need to land this month?",
+          "text": "The sales team counts orders by the month, and this one would close out a target.",
+          "matters": true,
+          "why": "The date belongs to an internal target, not to anything the buyer needs.",
+          "who_knows": "The sales team"
+        },
+        "how": {
+          "question": "How much is the order worth?",
+          "text": "The plan is worth about ninety thousand dollars a year for three years.",
+          "matters": true,
+          "why": "It sets how much a breach of the promise could cost against what the deal earns.",
+          "who_knows": "Finance"
+        }
+      },
+      "most": "who",
+      "advise": {
+        "audience": "The colleague who asked, who is not a lawyer",
+        "good_points": [
+          "Say who would have to keep the promise after signing.",
+          "Offer a narrower promise that the setup can keep today."
+        ]
+      },
+      "variant": {
+        "changed_fact": "The hosting partner already keeps every copy, backups included, inside the country.",
+        "still_holds": false,
+        "why": "If every copy already stays inside the country, the promise matches what the setup does, and the main risk falls away."
+      }
+    }
+  },
+  {
+    "purpose": "generate_point",
+    "gate": "questions",
+    "reply": {
+      "question": "Given the short timeline, who outside the deal team would have to keep this promise after signing?",
+      "key": { "label": "Looked past the people at the table", "text": "The people who keep a promise after signing are often not the ones who negotiate it, and they need a say first." },
+      "second": { "label": "Named the hosting partner and its backups", "text": "Here the hosting partner keeps the servers, and its backup copies are kept in another region." },
+      "third": { "label": "Saw the promise would bind at signing", "text": "The promise would take effect at once, so no setup change could come first." },
+      "reveal": "The promise would be kept by the hosting partner, not by the people negotiating it. Its backups sit in a second region, so the promise would be broken on the day it is signed unless the setup changes first."
+    }
+  },
+  {
+    "purpose": "generate_point",
+    "gate": "questions",
+    "reply": {
+      "question": "What is the end of the month really tied to for this order?",
+      "key": { "label": "Asked what the date is for", "text": "A date chosen for a reason can be weighed once that reason is known." },
+      "second": { "label": "Tied the date to a sales target", "text": "The month matters to an internal count of orders, not to the buyer." },
+      "third": { "label": "Weighed the cost of moving the date", "text": "Missing the month moves the order into the next count and costs the buyer nothing." },
+      "reveal": "The month is tied to an internal sales count. The buyer gains nothing from it, so it is a weak reason to agree to a promise the setup cannot keep."
+    }
+  },
+  {
+    "purpose": "generate_point",
+    "gate": "questions",
+    "reply": {
+      "question": "How could we say yes to most of this request and still keep our exposure small?",
+      "key": { "label": "Offered a yes with a condition", "text": "Between agreeing and refusing there is a yes that holds once one stated term changes." },
+      "second": { "label": "Narrowed the promise to primary copies", "text": "The promise could cover the main copies now and the backups once they move." },
+      "third": { "label": "Set a date for moving the backups", "text": "A stated date for the move gives the buyer a firm path without a breach on day one." },
+      "reveal": "Offer a yes with a condition: promise that the main copies stay in the country from signing, and that the backups follow by a stated date. The buyer gets most of what it asked for, and the promise matches what the setup can do."
+    }
+  },
+  { "purpose": "match_fact", "reply": { "fact": "f-how" } },
+  { "purpose": "match_fact", "gate": "late", "reply": { "fact": "f-when" } },
+  {
+    "purpose": "read_answer",
+    "reply": {
+      "specifics": [
+        { "shown": true, "quote": "the hosting partner keeps the servers" },
+        { "shown": false, "quote": "" },
+        { "shown": false, "quote": "" }
+      ],
+      "gap": "none",
+      "touched": [],
+      "placement": "competent"
+    }
+  },
+  { "purpose": "read_answer", "gate": "reading", "reply": { "unusable": "m2-cover 1" } },
+  { "purpose": "read_answer", "reply": { "unusable": "m2-cover 2" } },
+  { "purpose": "read_answer", "reply": { "unusable": "m2-cover 3" } },
+  { "purpose": "read_answer", "gate": "retry", "reply": { "unusable": "m2-cover 4" } },
+  { "purpose": "read_answer", "reply": { "unusable": "m2-cover 5" } },
+  { "purpose": "read_answer", "reply": { "unusable": "m2-cover 6" } },
+  { "purpose": "read_answer", "reply": { "unusable": "m2-cover 7" } },
+  { "purpose": "read_answer", "reply": { "unusable": "m2-cover 8" } },
+  { "purpose": "read_answer", "reply": { "unusable": "m2-cover 9" } },
+  {
+    "purpose": "acknowledge",
+    "reply": "Scripted cover acknowledgement: you looked past the deal team to who keeps the servers after signing.\n\nScripted cover reason: this answer reads as Competent because it found who keeps the promise; naming when it binds would move it up."
+  },
+  { "purpose": "draft_note", "reply": { "note": "Scripted cover margin note: your reply names who keeps the promise and offers a narrower one." } },
+  { "purpose": "reflect_narrative", "reply": "Scripted cover narrative: your answers were strongest on who keeps the promise after signing." },
+  { "purpose": "variant", "reply": { "note": "Scripted cover variant note: with every copy already at home, the promise matches the setup." } }
+]

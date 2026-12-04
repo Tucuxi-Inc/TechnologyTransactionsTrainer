@@ -1,0 +1,14 @@
+.rail text { fill: var(--ink); font-family: var(--font-ui); font-size: 15px; }
+.rail .bed { stroke: var(--line); }
+.rail .flowed { stroke: var(--accent); }
+.rail .pool { fill: var(--sheet); stroke: var(--line); }
+.rail .pool.done { fill: var(--accent); stroke: var(--accent); }
+.rail .pool.cur { fill: var(--lantern); stroke: var(--accent); }
+.rail .halo { fill: var(--lantern); opacity: 0.38; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .rail .seg.advancing { stroke-dasharray: 100; animation: rail-flow 1s ease both; }
+  .rail .halo.advancing { animation: rail-halo 1s ease 0.6s both; }
+}
+@keyframes rail-flow { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+@keyframes rail-halo { from { transform: translateY(var(--from)); } to { transform: translateY(0); } }

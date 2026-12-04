@@ -1,0 +1,196 @@
+{
+  "id": "business-strategy-implementation-planning",
+  "kind": "habit",
+  "name": "Plan the deal's execution",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "Turn a signed deal's obligations into a plan of who does what, by when, with what resources, judged by outcomes.",
+  "tags": [
+    "implementation-roadmap",
+    "execution-planning",
+    "milestone-tracking",
+    "accountability-structures",
+    "change-management",
+    "project-management",
+    "milestone-payments",
+    "post-merger-integration"
+  ],
+  "when_to_use": [
+    "A partnership, license or services deal is near signing and nobody has said who will build, launch or integrate what after it closes.",
+    "An acquisition has closed or will close, and products, teams and customers must be integrated against cost and revenue targets.",
+    "A business owner asks for an aggressive go-live date or synergy target before anyone has mapped the work behind it.",
+    "A vendor wants most of its fee upfront for a months-long implementation, or a partner wants exclusivity before showing it can deliver."
+  ],
+  "when_not": [
+    "A one-off purchase of standard software with no integration, rollout or joint work, where a full roadmap would cost more than it saves.",
+    "The client has not yet decided whether to do the deal at all; frame the decision and its risks first, then plan how to carry it out.",
+    "A breach, outage or other crisis needs same-day action; triage first and build the longer rollout plan once the urgent harm is contained."
+  ],
+  "key_ideas": [
+    "Value from a technology deal comes from carrying it out, not from signing it: the contract says what the parties must do, the implementation plan says how they will do it.",
+    "A plan names what happens, when, who does it and who is accountable, how success is measured, and what people, money and technology it needs.",
+    "Measure outcomes tied to the deal's purpose, with leading indicators that warn early, not just activity completed.",
+    "Economic terms can make execution self-enforcing: pay on milestones, hold back part of the price, share revenue, credit delay, and allow clean exits at checkpoints.",
+    "Put each implementation risk on the party that controls it: the builder bears delivery risk, the party whose staff must adopt bears adoption risk, and joint work shares both.",
+    "Scale the plan to context: a startup accepts speed and risk with light governance; a mature company or critical deal gets staged testing and formal decision rights."
+  ],
+  "misconceptions": [
+    "A well-negotiated agreement produces the business result on its own.",
+    "A timeline is realistic because leadership has committed to it.",
+    "Green status on tasks means the deal is succeeding.",
+    "Any payment the contract attaches to a missed date will be enforced exactly as written."
+  ],
+  "criteria": [
+    {
+      "id": "defines-success-before-planning",
+      "statement": "Ties the plan to the deal's stated objectives and sets measurable outcomes, thresholds and decision triggers for continuing, adjusting, pivoting or exiting.",
+      "nudge": "Before listing tasks, ask what the deal is for and how you would know it is failing.",
+      "smaller_steps": [
+        "What result would make this deal worth having signed a year from now?",
+        "At what measured level would you recommend changing course or unwinding it?"
+      ],
+      "reasoning": "An experienced counsel starts from the business purpose because every later term depends on it. Success measures with thresholds turn a hope into decision points, and agreeing in advance on what signals adjust, pivot or exit spares the parties arguing about it once results disappoint. The expert also asks who set each target and on what evidence, since a number chosen to win internal approval may not survive contact with the work."
+    },
+    {
+      "id": "maps-work-sequence-owners",
+      "statement": "Breaks the deal into legal, technical, process and commercial work with deliverables, dependencies, a critical path and one accountable owner for each.",
+      "nudge": "Look for what must finish before anything else can start.",
+      "smaller_steps": [
+        "Which deliverable, if late, delays everything after it?",
+        "Who alone answers for that deliverable if it slips?"
+      ],
+      "reasoning": "Dependencies decide the real timeline, so the expert finds the critical path, the chain of tasks that sets the end date. Naming one accountable owner per deliverable avoids the drift where everyone is responsible and no one answers. Decision rights set by level keep committees for real escalations."
+    },
+    {
+      "id": "tests-the-timeline-s-realism",
+      "statement": "Builds the schedule bottom-up with those who will do the work, adds buffer for unknowns and outside approvals, and stages rollout through a pilot or minimum viable scope.",
+      "nudge": "Ask who estimated the dates and what they left out.",
+      "smaller_steps": [
+        "Has anyone who will build this agreed the date can be met?",
+        "What is the smallest scope that would still prove the deal works?"
+      ],
+      "reasoning": "Once a date is in the contract, missing it becomes a breach, so the expert checks estimates with the people doing the work and adds buffer for third-party and regulatory delays. They ask whose tasks sit on the critical path: vendor dates often slip because the customer is late with data, access or approvals, so those dates should depend on the customer's own deliverables. A pilot or minimum viable scope proves value before full investment."
+    },
+    {
+      "id": "makes-the-deal-self-enforcing",
+      "statement": "Uses the contract's economics so each party gains by executing: milestone payments, holdbacks or earnouts, success-based fees, delay credits and exit rights at checkpoints.",
+      "nudge": "Compare when each party gets paid with when it must deliver.",
+      "smaller_steps": [
+        "If the vendor is paid most of the fee upfront, what makes it hurry?",
+        "At which checkpoint could either side leave cleanly if the pilot fails?"
+      ],
+      "reasoning": "Front-loaded payment leaves a party little reason to finish, and delay rarely has a consequence short of a lawsuit. The expert makes money and rights follow progress, with exit rights at checkpoints so neither side is forced through a failing project. Then they doubt each mechanism: who certifies a milestone was met, and could a fixed delay payment be refused as a penalty under the governing state's law? Both should be checked before the term is relied on."
+    },
+    {
+      "id": "allocates-risk-by-control",
+      "statement": "Places each implementation risk on the party best able to control it and matches the reward to the risk that party bears.",
+      "nudge": "For each risk, ask whose people or systems decide whether it happens.",
+      "smaller_steps": [
+        "Who controls whether the users actually adopt the system?",
+        "Which side needs this deal more, and what does that let it ask for?"
+      ],
+      "reasoning": "A vendor building a system controls technical delivery; the customer controls whether its staff adopt it; in co-development neither controls the whole outcome. Matching risk to control makes the allocation defensible and gives the party bearing a risk the means to reduce it. How far the other side accepts it turns on leverage: a large vendor selling a standard product will resist delay penalties, so a smaller customer often gets further with milestone payments and an exit right."
+    },
+    {
+      "id": "governs-and-adapts-the-plan",
+      "statement": "Sets governance with defined decision rights and escalation criteria, tracks outcomes with leading and lagging indicators, and adjusts scope or resources as assumptions prove false.",
+      "nudge": "Ask what would have to happen for someone to stop or change the plan, and who could do it.",
+      "smaller_steps": [
+        "Which early signal would show the deal is off track before revenue does?",
+        "Who has authority to hold a payment or cut scope when that signal appears?"
+      ],
+      "reasoning": "A steering committee, a program office and working teams each decide at their own level, so escalation is quick and bounded. Leading indicators such as pipeline and adoption warn before lagging ones such as revenue confirm failure. Tying escalation to an economic consequence, such as holding a milestone payment pending a recovery plan, gives governance teeth."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who is accountable if the piece of work everything else waits on runs late?",
+      "Who needs this deal more, and how does that limit what you can ask the other side to carry?"
+    ],
+    "what": [
+      "What is this deal supposed to achieve, and what early measure would tell you whether it is on course?",
+      "What must happen after signing before the first dollar of value arrives?",
+      "What are you assuming about the other side's people and systems that you have not yet confirmed?"
+    ],
+    "when": [
+      "When does each party get paid compared with when it must deliver?"
+    ],
+    "how": [
+      "How would the work after signing change if the people meant to use what this deal delivers did not take it up?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The agreement is signed and nobody owns the rollout, budget or dates.",
+      "remedy": "Draft the implementation plan and name the accountable owner before signing, as part of structuring the deal."
+    },
+    {
+      "sign": "Go-live dates are committed externally before the work behind them is mapped.",
+      "remedy": "Estimate bottom-up with the people doing the work, add buffer, and validate before committing."
+    },
+    {
+      "sign": "Several committees decide the same issues and no one answers when things slip.",
+      "remedy": "Set clear decision levels and escalation criteria, with one person ultimately responsible."
+    },
+    {
+      "sign": "Status reports show tasks green while revenue or adoption targets slip.",
+      "remedy": "Track outcome measures tied to the objectives and stop activities that do not move them."
+    },
+    {
+      "sign": "Delay credits or milestone payments are drafted without saying who decides a milestone was met or whether the payment would be enforced.",
+      "remedy": "Set objective acceptance criteria and a certifier, and check the governing state's law on penalties versus liquidated damages (an amount agreed in advance)."
+    }
+  ],
+  "levels": {
+    "novice": "Treats the signed agreement as the finish line and leaves rollout, integration and adoption to the business without dates, owners or measures.",
+    "competent": "Maps activities, dependencies, owners and milestones with buffer, and sets outcome measures and contingencies, but leaves the contract's economics untied to the plan.",
+    "expert": "Tests the plan's assumptions with those doing the work, then writes it into the deal: pay, exits and risk follow milestones each party controls, scaled to stakes and leverage."
+  },
+  "examples": [
+    "A software maker signs an API partnership with Brightloom to launch a joint offering in four months; counsel builds a phased plan with a three-customer pilot, one accountable program lead, and the partner's revenue share starting only once the integration passes testing.",
+    "After Harwick Systems buys a smaller software company, counsel helps set retention bonuses tied to integration milestones, a holdback of part of the price released on customer-retention measures, and an integration office with clear escalation.",
+    "An open source project moving to paid enterprise licenses plans its rollout in stages, tracking contributor activity alongside paying customers so commercial features do not drive the community away."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "adaptive-strategy-formulation",
+      "context-aware-risk-calibration",
+      "economic-incentive-design-practical-enforceability",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay",
+      "temporal-factor-integration"
+    ],
+    "general_moves": [
+      {
+        "card": "u-incentive-alignment-design",
+        "adds": "Counsel compares when each party is paid with when it must deliver, ties milestone payments, holdbacks and exits to work that party controls, and checks who certifies a milestone and whether a delay payment would be enforced.",
+        "reviewed": true
+      },
+      {
+        "card": "u-strategy-to-execution-translation",
+        "adds": "Counsel builds the plan before signing, starting from what the deal is for, with outcome thresholds that trigger adjust, pivot or exit, one accountable owner per deliverable, and the critical path that sets the real end date.",
+        "reviewed": true
+      },
+      {
+        "card": "u-time-estimation",
+        "adds": "Counsel checks contract dates with the people doing the work, adds buffer for outside approvals, and makes vendor dates depend on the customer's own deliverables, since a missed date in the contract becomes a breach.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "business-strategy-implementation-planning",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

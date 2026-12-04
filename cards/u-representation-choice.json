@@ -1,0 +1,154 @@
+{
+  "id": "u-representation-choice",
+  "kind": "habit",
+  "name": "Choose how to frame problems",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "When a problem feels stuck or tangled, try other ways of laying it out, such as a table, timeline or diagram, and pick the one that shows the answer.",
+  "tags": [
+    "problem-representation",
+    "framing",
+    "reframing",
+    "visual-structuring",
+    "obligations-matrix",
+    "data-flow-mapping",
+    "executive-briefing"
+  ],
+  "when_to_use": [
+    "The first way you framed a problem seems awkward or is not leading anywhere.",
+    "Complex, many-sided information needs organizing before you can reason about it.",
+    "A contract's obligations, dates or defined terms interlock so tightly that reading the clauses in order does not show how they fit together.",
+    "A long redline or issues list must be put to a business leader who will decide in a few minutes."
+  ],
+  "when_not": [
+    "A routine question that the usual framing already answers clearly, where searching for alternatives only costs time.",
+    "Working out what a clause legally means: work from its exact words, and treat any chart or summary as an aid, never as the text."
+  ],
+  "key_ideas": [
+    "A problem that seems hard may be badly represented; a different layout can make the answer obvious.",
+    "Every representation reveals some things and hides others, so ask what the current one hides.",
+    "Prefer the representation that makes the path to a solution visible and fits the methods you have.",
+    "When moving a problem into a new form, check that nothing important was lost.",
+    "Different phases or aspects of a problem may need different representations.",
+    "For counsel, the audience is part of the choice: the layout that helps you analyze, such as a clause-by-clause chart, is rarely the one that helps an executive decide."
+  ],
+  "misconceptions": [
+    "The way a problem was first presented is the way to work on it.",
+    "If a problem feels hard, it simply is hard.",
+    "One representation should be used from start to finish.",
+    "A summary chart of a contract can stand in for the contract."
+  ],
+  "criteria": [
+    {
+      "id": "solution-path-visible",
+      "statement": "Prefers a representation that makes the path to a solution visible, and reconsiders one that hides it.",
+      "nudge": "Ask what the current layout makes easy and what it makes hard.",
+      "smaller_steps": [
+        "What relationship would you need to see to answer this?",
+        "What would this look like as a timeline, a table or a flow?"
+      ],
+      "reasoning": "A representation should serve the solution. An experienced counsel notices when the current framing keeps the key relationship out of view and tries another that brings it forward. Three contracts with different notice periods become clear on one timeline; a chain of who may share data with whom becomes clear as a flow diagram."
+    },
+    {
+      "id": "fits-the-reasoner",
+      "statement": "Prefers a representation that suits the reasoner's strengths and avoids one that demands hard mental operations.",
+      "nudge": "Notice where you are holding too much in your head.",
+      "smaller_steps": [
+        "Which part of the problem are you keeping in memory instead of on the page?",
+        "What form does the person who must act on this read fastest?"
+      ],
+      "reasoning": "A representation should fit the people using it, and for counsel that includes the client. An experienced counsel asks who has to understand and act on this, then lays it out for that reader: a decision table for an executive, the clause text for opposing counsel. Putting the problem on the page rather than holding it in mind helps every reader, the counsel included."
+    },
+    {
+      "id": "critical-information-preserved",
+      "statement": "Checks that the chosen representation keeps the information that matters, and uses more than one when a single form loses something important.",
+      "nudge": "Compare the new form against the original, point by point.",
+      "smaller_steps": [
+        "What did the original contain that the new form does not?",
+        "Which exceptions or defined terms did the summary flatten?"
+      ],
+      "reasoning": "A representation must capture what matters. In contract work what gets lost is usually a qualifier: an exception, a defined term, or a cross-reference that changes the obligation. An experienced counsel notes what each form drops and keeps a second view, often the text itself, where one is not enough."
+    },
+    {
+      "id": "aligned-with-available-methods",
+      "statement": "Prefers a representation that the available methods and tools can work with, and reconsiders one that needs methods not at hand.",
+      "nudge": "Think about what you will do with the representation next.",
+      "smaller_steps": [
+        "What will you do with this layout once it is built?"
+      ],
+      "reasoning": "A representation should enable action. An experienced counsel picks a form that feeds the next step, such as a table of open points that becomes the negotiation tracker."
+    },
+    {
+      "id": "framing-tested-for-slant",
+      "statement": "Asks whether a framing, its own or the other side's, steers the decision, and tries a different framing before deciding.",
+      "nudge": "Restate the same term in a different unit or from the other side's seat.",
+      "smaller_steps": [
+        "How would this term look stated as dollars at risk instead?",
+        "Whose framing are you working in right now?"
+      ],
+      "reasoning": "The same term can look different by framing: a liability cap stated as a year of fees may seem routine until shown as the exposure from a data breach. An experienced counsel notices which framing the other side chose and why, and puts the decision to the client in the framing that shows the real exposure. A frame that flatters the answer you already prefer deserves the most doubt."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who will make the decision here, and what form do they need to see it in?"
+    ],
+    "what": [
+      "What does the way this problem is now laid out make hard to see?",
+      "What would be lost if this problem were moved out of its current form into a table, timeline or diagram?"
+    ],
+    "why": [
+      "Why is this problem framed the way it is now, and whose framing is it?"
+    ],
+    "how": [
+      "How would someone expert in this kind of problem lay it out?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Struggling with a problem in the form it arrived in.",
+      "remedy": "Pause and sketch two other ways of laying it out."
+    },
+    {
+      "sign": "Turning material into a chart without checking what was dropped.",
+      "remedy": "Compare the chart against the source, point by point."
+    },
+    {
+      "sign": "Keeping one representation after it has stopped helping.",
+      "remedy": "Switch forms when moving to a new phase or aspect of the problem."
+    },
+    {
+      "sign": "Sending an executive the same clause-by-clause chart used for your own analysis.",
+      "remedy": "Rebuild it around the decision to be made and the exposure behind each option."
+    }
+  ],
+  "levels": {
+    "novice": "Works with the problem exactly as first given and does not consider other ways of laying it out.",
+    "competent": "Can use a table, timeline or diagram when prompted, but does not search for alternative layouts on purpose.",
+    "expert": "Weighs several layouts, picks the one that shows the key relationships to whoever must decide, checks nothing was lost in translation, and switches when a new phase needs a new view."
+  },
+  "examples": [
+    "A counsel reviewing a reseller agreement keeps losing track of which party must give which notice by when. Turning the notice clauses into one timeline shows that two deadlines conflict, which reading the clauses in order had hidden.",
+    "Asked whether a customer may share data with its affiliates and their vendors, a counsel draws the data flow as boxes and arrows; the diagram shows one onward transfer that no clause permits."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-approach-selection",
+      "u-goal-decomposition",
+      "u-strategy-adjustment",
+      "u-strategy-selection",
+      "u-tool-method-selection"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-representation-choice",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

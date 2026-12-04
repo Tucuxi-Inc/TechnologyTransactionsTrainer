@@ -1,0 +1,188 @@
+{
+  "id": "behavioral-trajectory-forecasting",
+  "kind": "habit",
+  "name": "Forecast how they will react",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Before you act, forecast how each party reacts at first, adjusts next, settles later, and who else their response will move.",
+  "tags": [
+    "behavioral-forecasting",
+    "negotiation-sequencing",
+    "stakeholder-reaction",
+    "cascade-effects",
+    "escalation",
+    "renewal-pricing",
+    "counterparty-leverage"
+  ],
+  "when_to_use": [
+    "You are about to send a hard position, a price increase or a termination notice and need to know how the other side reacts now and later.",
+    "A counterparty's first reaction to a proposal is sharply negative, and it is unclear whether to hold, wait or change course.",
+    "A product or policy change will reach customers, regulators or partners, and one party's response may set off others.",
+    "A competitor or counterparty has made a move that hints at what it will do next."
+  ],
+  "when_not": [
+    "A one-off exchange with a party you will not deal with again and no one else is watching, so the first answer is the only one that counts.",
+    "You know too little about what the party wants to forecast anything yet; build that picture of its interests first.",
+    "A legal deadline, such as a required notice, fixes what you must do and when; forecast the fallout to plan the message, not to decide whether to act."
+  ],
+  "key_ideas": [
+    "First reactions are not final positions; forecast the path from first reaction through adjustment to where the party settles.",
+    "A forecast has four layers: the immediate emotional and reasoned reaction, the strategic counter-moves, the longer-term position, and the effects on others.",
+    "Other parties are strategic actors who learn, adapt and reposition, not fixed positions.",
+    "Second-order effects, where one party's response sets off another's, often matter more than the direct effect.",
+    "The forecast sets timing and sequence: when to move, in what order, and whom to prepare first.",
+    "Treat a forecast as a hypothesis: name the signal that would show it is off, weigh each source of evidence by how reliable it has been, and update when the signal appears."
+  ],
+  "misconceptions": [
+    "A strong negative first reaction means the proposal has failed.",
+    "A warm first reaction means the matter is settled.",
+    "Once the counterparty accepts, no one else will react.",
+    "With enough analysis, you can always predict where a party will end up."
+  ],
+  "criteria": [
+    {
+      "id": "looks-past-the-first-reaction",
+      "statement": "When the first reaction is negative, the answer asks where the party's position is heading and, if it trends favorably, proceeds patiently while managing expectations.",
+      "nudge": "Separate the surprise from the substance.",
+      "smaller_steps": [
+        "What part of the reaction is surprise rather than a real objection?",
+        "Where is this party likely to land once the surprise fades?"
+      ],
+      "reasoning": "First reactions often carry surprise or attachment to the way things are, and that fades. Experienced counsel ask where the party will settle, not only how it feels today. They also name what would prove them off: an objection that survives a cooling-off period, or is repeated by someone senior, is a position rather than a mood."
+    },
+    {
+      "id": "weighs-knock-on-effects",
+      "statement": "When the effects on other parties could exceed what the client can accept, the answer changes the action or adds protection before going ahead.",
+      "nudge": "Follow the response one step past the party you are dealing with.",
+      "smaller_steps": [
+        "Who else will hear about this response, and how will they react?",
+        "What could limit the damage if that reaction goes badly?"
+      ],
+      "reasoning": "Second-order effects often outweigh the direct effect. A customer's complaint can reach a regulator, and one partner's concession can become every partner's demand. When that chain is too costly, experienced counsel change the action or build protection before moving."
+    },
+    {
+      "id": "plans-for-an-uncertain-path",
+      "statement": "When the forecast is highly uncertain, the answer builds in decision points and keeps options open instead of committing to one plan.",
+      "nudge": "Ask how sure you really are.",
+      "smaller_steps": [
+        "What would you need to see to know which way this is going?",
+        "Where could the plan pause or change course?"
+      ],
+      "reasoning": "An uncertain path calls for an adaptive plan rather than a committed one. Experienced counsel stage the moves, set points to reassess, and avoid steps that close off later choices."
+    },
+    {
+      "id": "tests-the-destination",
+      "statement": "When every path leads to an unfavorable settled position, the answer reconsiders the basic approach rather than refining the timing.",
+      "nudge": "Look at where every route ends, not just how to travel it.",
+      "smaller_steps": [
+        "Where does this party settle under each path you can see?",
+        "Would a different goal or approach change that endpoint?"
+      ],
+      "reasoning": "Better timing cannot rescue a bad destination. Where a party settles is driven largely by its alternatives: one with a good walk-away option lands further from you however the moves are sequenced. If every path ends somewhere unacceptable, experienced counsel rethink the goal, or change the party's alternatives, rather than the timing."
+    },
+    {
+      "id": "grounds-the-forecast-in-evidence",
+      "statement": "The answer ties its forecast to what the party has done, said and is constrained by, and names the signal that would change it.",
+      "nudge": "Ask what this forecast actually rests on.",
+      "smaller_steps": [
+        "What has this party done before in a similar spot?",
+        "What signal would tell you the forecast is off?"
+      ],
+      "reasoning": "A forecast built on how you would react is a guess about yourself. Experienced counsel ground it in the party's past conduct, incentives, internal approvals and deadlines, and weigh each source by how reliable it has been. They then name the signal that would revise it, so the forecast updates instead of hardening."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who else will react to this party's response?"
+    ],
+    "what": [
+      "What will this party's gut reaction be when it first sees this?",
+      "What counter-move will this party consider once its first reaction passes?"
+    ],
+    "when": [
+      "When would the first sign appear that this party is not reacting the way you expect?"
+    ],
+    "where": [
+      "Where will this party's position end up once its first reaction has passed?"
+    ],
+    "why": [
+      "Why might this party's public reaction differ from what it will accept in private?"
+    ],
+    "how": [
+      "How do this party's alternatives to the deal change where it will settle?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Answering the first reaction as if it were final.",
+      "remedy": "Forecast where the party will be after it has absorbed the news."
+    },
+    {
+      "sign": "Treating the other side's position as fixed.",
+      "remedy": "Ask how it will learn, adapt and reposition."
+    },
+    {
+      "sign": "Looking only at the party in front of you.",
+      "remedy": "Trace who else its response will reach and how they will respond."
+    },
+    {
+      "sign": "Letting people affected by a change learn of it by surprise.",
+      "remedy": "Give advance notice, in an order you choose, to those whose reaction matters."
+    },
+    {
+      "sign": "Holding on to a forecast after the facts have moved.",
+      "remedy": "Revisit it each time the party gives a new signal."
+    }
+  ],
+  "levels": {
+    "novice": "Responds to positions as they stand today and is caught off guard by how the other side reacts.",
+    "competent": "Anticipates the obvious first reaction but stops there, missing how the party will adjust and where it will settle.",
+    "expert": "Forecasts reaction, adjustment, settled position and knock-on effects from the party's incentives and alternatives, names what would prove it off, and updates as signals arrive."
+  },
+  "examples": [
+    "A software vendor, Brightwell, plans a price increase at renewal. Counsel expects the customer's procurement team to object loudly at first and then ask for a multi-year price lock, and shapes the offer around that second move.",
+    "A startup, Larkfield, wants to tighten data-sharing terms with its resellers. Counsel forecasts that the largest reseller will accept but tell the others, who will then ask for the same exception, and sequences the conversations accordingly.",
+    "A licensee's first answer to an audit notice is outrage. Counsel reads it as surprise, gives the licensee's general counsel advance notice of the next step, and expects a negotiated settlement of the shortfall within weeks."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "adversarial-perspective-taking",
+      "document-lifecycle-intelligence",
+      "information-revelation-strategy",
+      "multi-dimensional-risk-architecture",
+      "post-task-reflection-process-improvement",
+      "recursive-intention-modeling",
+      "stakeholder-mental-model-construction",
+      "strategic-communication-framing",
+      "strategic-timing-window-recognition-enhanced",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-belief-revision",
+        "adds": "Counsel grounds the forecast in the party's past conduct, approvals and deadlines, names in advance the signal that would prove it off, such as an objection repeated by someone senior, and revises it when that signal appears.",
+        "reviewed": true
+      },
+      {
+        "card": "u-relationship-leverage-analysis",
+        "adds": "Counsel reads where a party will settle from its walk-away options, not its first reaction, and when every path ends badly works to change that party's alternatives or the goal rather than the timing.",
+        "reviewed": true
+      },
+      {
+        "card": "u-systemic-impact-tracing",
+        "adds": "Counsel follows the counterparty's response one step further, to the regulator who hears a complaint or the other partners who will ask for the same concession, and changes the action or adds protection if that chain costs too much.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "behavioral-trajectory-forecasting",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

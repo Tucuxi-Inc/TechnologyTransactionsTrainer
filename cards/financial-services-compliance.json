@@ -1,0 +1,124 @@
+{
+  "id": "financial-services-compliance",
+  "kind": "topic",
+  "name": "Financial services compliance",
+  "what_it_is": "The rules that govern banks, lenders, payment companies and investment firms, and so reach the technology vendors that serve them: financial privacy and data security, anti-money laundering and know-your-customer checks, sanctions screening, consumer protection and fair lending, and the oversight a regulated firm must keep over its vendors.",
+  "why_business_cares": "A regulated institution cannot hand its compliance duties to a vendor; it stays answerable to its regulators for what the vendor does. So a vendor's compliance claims, controls and contract terms decide whether a deal can go ahead, how deep the diligence must go, and who bears the cost when something fails. For a vendor, this is why a bank's paper arrives with terms it treats as fixed: they are what its examiners will look for.",
+  "usual_positions": [
+    "Institutions ask vendors for audit rights for themselves and regulators, fast incident notice, continuity commitments, subcontracting limits, insurance and data return at exit. Federal bank rules require a bank service provider to tell the bank promptly of an incident that disrupts service; check the current rule and its threshold.",
+    "Diligence scales with risk: the banking agencies' third-party risk guidance expects closer oversight for vendors supporting critical activities, across planning, diligence, contract, monitoring and exit; check the current version.",
+    "Vendors offer evidence such as a SOC 2 Type II report or a PCI attestation of compliance; institutions accept it but read the full report, its scope, its period and any exceptions the auditor noted.",
+    "In bank-fintech partnerships the bank stays responsible for compliance and treats the fintech as a service provider; regulators expect the bank to keep real control and oversight, not lend its charter.",
+    "Cloud deals rest on shared responsibility: the provider secures the infrastructure; the customer secures its applications, data and configuration, and still needs audit rights, data location terms and an exit plan.",
+    "Risk sorts deals: bank partnerships, payment processing, credit decisioning, cross-border services and novel technology are high risk; data aggregation, automated advice and white-label tech are medium; tools with no financial data are low.",
+    "Regulatory terms are where a bank has least room to give; a vendor's room is usually in how they are met: relying on audit reports before on-site visits, notice before audits, cost sharing, and scope limited to the services supplied. Bank partnerships, exams and novel products call for specialist help."
+  ],
+  "what_to_ask": [
+    "Who is the regulated party here (the institution, its vendor, or a fintech whose bank partner is), and which regulators can reach us through that chain?",
+    "Does the vendor handle cardholder data, and does its PCI evidence cover the systems in this payment flow?",
+    "Is there a SOC 2 Type II report, and do its audit period and scope cover the services we will use?",
+    "What risk tier is this vendor, and so how deep must the diligence go?",
+    "Does the contract give audit rights to us and to our regulators?",
+    "If this vendor failed or left tomorrow, what would the institution's regulator expect it to have in place, and does the contract provide it?",
+    "How fast must the vendor report a security incident?",
+    "How is data returned or destroyed at termination, and is that certified?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "A single control, such as a firewall, is offered as meeting financial privacy safeguards.",
+      "remedy": "Look for a full program. The FTC Safeguards Rule requires non-bank financial firms to run a security program with set elements, such as a named lead, risk assessment, access controls and vendor oversight; check its current elements, including any breach-reporting duty."
+    },
+    {
+      "sign": "PCI compliance on one system is assumed to cover a new system that now handles cards.",
+      "remedy": "Keep an inventory of what is in scope, validate every system that touches cardholder data, and segment networks."
+    },
+    {
+      "sign": "The cloud provider's compliance is treated as the customer's compliance.",
+      "remedy": "Map the shared responsibility split and confirm the customer's own controls over its applications and data."
+    },
+    {
+      "sign": "A completed vendor questionnaire is treated as due diligence.",
+      "remedy": "Do risk-based diligence: audit reports, financial statements, continuity testing, security assessments and compliance verification."
+    },
+    {
+      "sign": "Diligence happened at signing and nothing since.",
+      "remedy": "Set periodic reviews, continuous monitoring for critical vendors, and triggers such as a breach, regulatory action or financial distress."
+    },
+    {
+      "sign": "Collecting a name and email is treated as knowing the customer.",
+      "remedy": "Run a customer identification program that collects the identifying information the rules require and verifies identity (check the rule for the institution type)."
+    },
+    {
+      "sign": "A company assumes sanctions screening is only for banks.",
+      "remedy": "U.S. sanctions rules bind U.S. persons generally, not only banks; screen customers and counterparties against OFAC's lists and decide who in the deal does the screening."
+    },
+    {
+      "sign": "A credit algorithm is called fair because it treats everyone the same.",
+      "remedy": "Test for disparate impact across protected classes, and make sure the model can give the specific reasons an adverse action notice needs."
+    }
+  ],
+  "check_questions": [
+    "A vendor says its platform is fully compliant with all banking regulations. What would you ask for, and why is the claim itself a warning sign?",
+    "A fintech says the bank just holds the loans. What facts decide who is really the lender?",
+    "What does a PCI attestation of compliance tell you, and what must you check about its scope and date?",
+    "You act for a small vendor, and a bank's form demands unlimited on-site audits by the bank and its regulators. What would you try to change, and what would you leave alone?",
+    "Why is a credit model that treats every applicant the same not enough for fair lending?"
+  ],
+  "glossary": [
+    {
+      "term": "GLBA",
+      "meaning": "The Gramm-Leach-Bliley Act, the federal law on financial privacy notices, opt-outs and safeguarding customer information."
+    },
+    {
+      "term": "Safeguards Rule",
+      "meaning": "The rule under GLBA requiring a financial institution to run an information security program to protect customer information."
+    },
+    {
+      "term": "BSA/AML",
+      "meaning": "The Bank Secrecy Act and anti-money laundering rules: customer due diligence, transaction monitoring and suspicious activity reports."
+    },
+    {
+      "term": "KYC and CIP",
+      "meaning": "Know your customer, carried out through a customer identification program that collects and verifies who a customer is."
+    },
+    {
+      "term": "OFAC and the SDN list",
+      "meaning": "The Treasury office that runs U.S. sanctions, and its list of specially designated nationals and blocked persons."
+    },
+    {
+      "term": "UDAAP",
+      "meaning": "Unfair, deceptive or abusive acts or practices in consumer finance, which the Consumer Financial Protection Bureau polices."
+    },
+    {
+      "term": "Adverse action notice",
+      "meaning": "A notice telling a consumer that credit was denied or offered on worse terms, with the reasons, under the credit reporting and equal credit laws."
+    },
+    {
+      "term": "Disparate impact",
+      "meaning": "A neutral-looking practice that falls more heavily on a protected class, which fair lending law can reach."
+    },
+    {
+      "term": "PCI DSS",
+      "meaning": "The Payment Card Industry Data Security Standard for anyone who stores, processes or transmits cardholder data; check the PCI Security Standards Council for the current version."
+    },
+    {
+      "term": "SOC 2 Type II",
+      "meaning": "An auditor's report on a service provider's controls that tests how they operated over a period, not just how they were designed at one point."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "cross-border-data-transfers",
+      "regulatory-guidance-interpretation",
+      "regulatory-risk-frameworks"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "financial-services-compliance",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

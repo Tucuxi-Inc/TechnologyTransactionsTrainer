@@ -1,0 +1,179 @@
+{
+  "id": "reputation-credibility-maintenance",
+  "kind": "habit",
+  "name": "Guard your long-term credibility",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Before an action others will see or remember, weigh what it does to your credibility, and give up short-term gains that cost more trust than they win.",
+  "tags": [
+    "credibility",
+    "reputation",
+    "repeat-relationships",
+    "precedent",
+    "regulator-relations",
+    "non-standard-terms",
+    "candor"
+  ],
+  "when_to_use": [
+    "A shortcut would win a deal point or a deadline but would be seen by a counterparty, regulator or team you will deal with again.",
+    "You are asked to grant an exception that others will later cite as precedent.",
+    "Your advice, estimate or promise will be judged later against what actually happens.",
+    "An action will be reported beyond the parties in the room, such as to other customers, the press or a regulator."
+  ],
+  "when_not": [
+    "A truly one-off exchange with no repeat dealings, once you have checked that no one who matters will hear of it, which is rarer than it looks.",
+    "The choice involves a false statement or a breach of professional duty; that is a line not to cross, not a cost to weigh.",
+    "Guarding your standing would mean softening advice the client needs to hear plainly; candor is what builds counsel's credibility."
+  ],
+  "key_ideas": [
+    "Credibility compounds: it is an asset built across all future interactions, not spent and refilled deal by deal.",
+    "Know what your credibility rests on, such as expertise, reliability or fairness, and that it differs from one audience to another.",
+    "Assume anything can become known; the direct parties are rarely the only audience.",
+    "Precedents get cited against you; if you must make an exception, call it an exception and say why.",
+    "Actions outweigh explanations; aim never to need the explanation.",
+    "A record of accurate calls is what lets you be believed later: flag uncertainty, say when something is outside what you know, and keep urgent language for what is truly urgent."
+  ],
+  "misconceptions": [
+    "Winning each negotiation outright is how you build a reputation.",
+    "What happens in a private exchange stays private.",
+    "A good explanation afterward will repair a questionable action.",
+    "Protecting your credibility means never giving ground or admitting a mistake."
+  ],
+  "criteria": [
+    {
+      "id": "weighs-gain-against-trust",
+      "statement": "When an action would damage credibility, the answer rejects or modifies it unless the short-term gain is at least three times the estimated long-term cost.",
+      "nudge": "Price the trust cost before counting the gain.",
+      "smaller_steps": [
+        "What would this action cost you in trust, and with whom?",
+        "Is the gain large enough to outweigh that cost several times over?"
+      ],
+      "reasoning": "Credibility compounds, so short-term gains rarely justify long-term damage. Experienced counsel set a high bar: an action that harms trust goes ahead only when the gain clearly dwarfs the cost, and otherwise it is reshaped or dropped. Because both sides of the comparison are estimates, they ask which assumption, such as no one finding out, is doing the most work, and test it."
+    },
+    {
+      "id": "prices-the-precedent",
+      "statement": "When an action will set a precedent, the answer counts the cost of that precedent and, if an exception is needed, labels it as one with its reason.",
+      "nudge": "Picture the next party who cites this.",
+      "smaller_steps": [
+        "Who will point to this decision later, and for what?",
+        "How would you record this as an exception rather than a new rule?"
+      ],
+      "reasoning": "Precedents get invoked against you. A concession granted quietly becomes the floor in the next negotiation. Experienced counsel decide with that future cost in view and, where they bend, write down why this case is different."
+    },
+    {
+      "id": "looks-beyond-the-room",
+      "statement": "When an action will be observed or reported, the answer weighs its effect on people beyond the direct parties.",
+      "nudge": "Ask how this will be described by someone who was not there.",
+      "smaller_steps": [
+        "Who will hear about this besides the parties involved?",
+        "How will they describe it when they retell it?"
+      ],
+      "reasoning": "Reputation spreads through networks. Experienced counsel imagine the action retold by an observer, in that observer's words, and judge it on that version rather than on their own explanation."
+    },
+    {
+      "id": "chooses-a-crisis-cost-deliberately",
+      "statement": "When a genuine crisis requires a credibility cost, the answer makes the choice consciously and pairs it with a plan to rebuild trust.",
+      "nudge": "Test whether this is truly a crisis.",
+      "smaller_steps": [
+        "What happens if you do not take this step?",
+        "What would rebuilding trust afterward require?"
+      ],
+      "reasoning": "Rare situations justify a reputational cost, and the skill is recognizing when you are in one. Urgency makes many situations feel like crises, so experienced counsel ask what would actually be lost by waiting a day. When the trade is real they survive first and rebuild second, planning the repair at the same time, but a false statement is never one of the costs on offer."
+    },
+    {
+      "id": "builds-credibility-in-advance",
+      "statement": "The answer protects the record of reliable judgment it will need later: it flags uncertainty, admits gaps in its knowledge and calibrates urgency.",
+      "nudge": "Think about the next time you will need to be believed.",
+      "smaller_steps": [
+        "How confident are you, and does your message say so?",
+        "Will this call for urgency look justified in hindsight?"
+      ],
+      "reasoning": "Credibility is spent when counsel needs a client or counterparty to act on their word, and it is earned in the many small calls before. Experienced counsel say what they do not know, label estimates as estimates, and reserve urgent language for what is truly urgent. Business teams learn quickly which lawyers raise false alarms and which do not."
+    }
+  ],
+  "question_stems": {
+    "what": [
+      "What does your credibility with this party rest on?",
+      "What precedent does this action set?"
+    ],
+    "when": [
+      "When will you next need this party to take your word without checking it?"
+    ],
+    "why": [
+      "Why would this stay between the parties, and who beyond them could learn of it?"
+    ],
+    "how": [
+      "How will this be described to someone who was not in the room?"
+    ],
+    "whether": [
+      "Would any short-term gain here be worth what it might cost you in trust later?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Treating each interaction as if it stood alone.",
+      "remedy": "Ask what the outcome does to every later dealing with this party and those it talks to."
+    },
+    {
+      "sign": "Assuming a private concession or shortcut will stay private.",
+      "remedy": "Decide as if it will become known."
+    },
+    {
+      "sign": "Planning to explain a questionable action afterward.",
+      "remedy": "Choose an action that needs no explanation."
+    },
+    {
+      "sign": "Granting an exception without saying it is one.",
+      "remedy": "Record the exception and why it does not apply generally."
+    },
+    {
+      "sign": "Overstating urgency or certainty to get a quick yes.",
+      "remedy": "Say how sure you are and how urgent it really is."
+    }
+  ],
+  "levels": {
+    "novice": "Optimizes each interaction on its own and is surprised when an earlier choice damages trust later.",
+    "competent": "Considers the immediate effect on reputation with the parties present, but misses precedent and how the action travels to others.",
+    "expert": "Weighs trust with each audience, the precedent set and how it will travel, tests the assumption that no one will learn of it, and treats integrity as a line rather than a cost."
+  },
+  "examples": [
+    "A sales lead at Quillon asks counsel to tell a customer that a clause is standard and cannot change, though the company has changed it for others. Counsel declines and instead explains which changes the company can consider, keeping her word reliable for later negotiations.",
+    "A large customer asks Marbury Labs for an audit right it gives no one else. Counsel grants a narrower version, records it as an exception tied to that customer's own regulatory duties, and avoids a term every other customer could cite.",
+    "A startup, Elmstead, could close a deal faster by promising a security certification date its engineers think is optimistic. Counsel advises giving the realistic date, since a missed promise would follow the company into every renewal."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "document-lifecycle-intelligence",
+      "emotional-contagion-management",
+      "information-revelation-strategy",
+      "post-task-reflection-process-improvement",
+      "precedent-based-reasoning",
+      "recursive-intention-modeling",
+      "stakeholder-mental-model-construction",
+      "strategic-communication-framing",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-confidence-calibration",
+        "adds": "Counsel treats each calibrated call as a deposit toward the moment a client must act on their word, labeling estimates as estimates and keeping urgent language for what is truly urgent.",
+        "reviewed": true
+      },
+      {
+        "card": "u-systemic-impact-tracing",
+        "adds": "Counsel prices the precedent an action sets, since a quiet concession becomes the floor in the next negotiation, and judges the action as an outside observer would retell it.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "reputation-credibility-maintenance",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,130 @@
+{
+  "id": "open-source-licensing",
+  "kind": "topic",
+  "name": "Open source licensing",
+  "what_it_is": "Open source software (OSS) licenses govern the use, modification and distribution of publicly available source code. The questions that matter are whether licenses can be combined, whether copyleft (a duty to release derivative works under the same license) applies, whether commercial use is restricted, what attribution is owed, and what patent rights are granted or lost.",
+  "why_business_cares": "Almost all software is built with third-party libraries, frameworks and components. A copyleft component linked into a proprietary product can put the company's own source code at risk of forced disclosure, and every OSS license carries obligations even though the code is free. How much risk a component carries depends less on its license name than on how the product reaches users: internal tool, hosted service, shipped software or device.",
+  "usual_positions": [
+    "Permissive licenses allow proprietary use without disclosing source. In their texts: MIT requires keeping the copyright and permission notice, disclaims warranty and does not mention patents; Apache 2.0 grants an express patent license that ends if the licensee starts patent litigation claiming the work infringes, and requires a copy of the license, marking changed files, carrying the NOTICE file's attributions and no trademark use. BSD terms resemble MIT; check each variant's text.",
+    "Strong copyleft (GPL) requires derivative works that are distributed to carry the GPL and come with source. Under the GPL v3 text: obligations attach when a covered work is conveyed, and mere interaction with users over a network with no transfer of a copy is not conveying; each contributor grants an express patent license; devices sold with the software must come with the information needed to install modified versions. Whether linking makes a single derivative work is debated; check GPL v2 separately.",
+    "Weak copyleft: LGPL libraries may be linked into proprietary applications, but changes to the library stay LGPL and users must be able to replace it; MPL 2.0 and EPL apply copyleft at the file or module level, so proprietary code in separate files can sit alongside. Check the current license text for each before relying on these lines.",
+    "Network copyleft (AGPL v3): under its text, if you modify the program and users interact with it remotely over a network, you must offer those users its source. That makes it very restrictive for SaaS and cloud products that change the code.",
+    "Vendor representations: at minimum, no copyleft code that would require the customer's proprietary software to be disclosed; in fuller form, only permissive licenses, a complete component list as an exhibit, no linking to GPL or AGPL code, and a maintained compliance program with license scanning.",
+    "Customer obligations when receiving OSS: comply with each license, include required attribution in distributions, keep copyright notices and license files, and meet source-disclosure duties if redistributing modified copyleft components.",
+    "Indemnity carve-out: the vendor's IP indemnity usually excludes listed OSS components, customer modifications of them and customer non-compliance, on the reasoning that the vendor does not control OSS and the customer takes the license directly from its authors."
+  ],
+  "what_to_ask": [
+    "Is there a complete OSS inventory, or bill of materials, for the product?",
+    "Which components are under GPL, AGPL or another copyleft license, and how costly would each be to replace before signing or closing?",
+    "Is any proprietary code linked with GPL code?",
+    "Is any AGPL code used in a SaaS or cloud application?",
+    "Do any components carry non-commercial or research-only restrictions, such as a Creative Commons NC license?",
+    "What attribution, source disclosure, change documentation and trademark limits apply?",
+    "How does the product reach users: used internally, run as a hosted service, shipped as software or apps, or built into devices?",
+    "Can the different licenses in the product coexist, and do any patent grants conflict?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "\"It's free, so we can use it however we like.\"",
+      "remedy": "Treat every OSS component as licensed, with obligations to identify and meet."
+    },
+    {
+      "sign": "\"The MIT license has no restrictions.\"",
+      "remedy": "Remember it requires keeping the notice and disclaims warranty; build a third-party notices file."
+    },
+    {
+      "sign": "\"Copyleft only matters if we distribute.\"",
+      "remedy": "Check for AGPL, which applies to network use and so reaches SaaS. Then ask whether the product is in fact distributed: on-premises installs, mobile apps, downloadable agents and devices all put copies in users' hands."
+    },
+    {
+      "sign": "\"We modified the code, so it's ours now.\"",
+      "remedy": "Treat modified versions as derivative works still subject to the original license."
+    },
+    {
+      "sign": "\"Our legal team already approved GPL use.\"",
+      "remedy": "Confirm the approval addressed the copyleft consequences for this product."
+    },
+    {
+      "sign": "The vendor has no OSS inventory, or says it will send the list later.",
+      "remedy": "Read it as a sign the vendor does not know what is in its product; require the inventory before signing."
+    },
+    {
+      "sign": "The vendor refuses any OSS representation.",
+      "remedy": "Press for at least a no-copyleft-contamination representation and a component list."
+    },
+    {
+      "sign": "GPL code is linked into a proprietary product, or AGPL code runs in a SaaS application.",
+      "remedy": "Get legal review; replace with LGPL or permissive components, or isolate the GPL code in a separate process that talks over a network or interprocess interface. Before assuming the worst, find out how the code is combined and how the product reaches users, and whether the copyright holder sells a commercial license."
+    }
+  ],
+  "check_questions": [
+    "Why does the Apache 2.0 patent grant matter to a company that holds its own patents?",
+    "How does the LGPL differ from the GPL for a proprietary application that uses the library?",
+    "Why is AGPL code a particular concern for a SaaS product?",
+    "Why do vendors carve OSS out of their IP indemnity?",
+    "In diligence on a target, a scan finds an AGPL library inside its hosted product; what is the first fact you would want to establish?"
+  ],
+  "glossary": [
+    {
+      "term": "Copyleft",
+      "meaning": "A license condition requiring derivative works to be shared under the same license terms."
+    },
+    {
+      "term": "Permissive license",
+      "meaning": "An OSS license, such as MIT, that allows proprietary use with few conditions beyond keeping notices."
+    },
+    {
+      "term": "Weak copyleft",
+      "meaning": "Copyleft limited to the library, file or module itself rather than the whole program."
+    },
+    {
+      "term": "Network copyleft",
+      "meaning": "Copyleft triggered by letting users interact with the software over a network, as under the AGPL."
+    },
+    {
+      "term": "Derivative work",
+      "meaning": "A work based on an existing one, such as modified code, which stays subject to the original license."
+    },
+    {
+      "term": "Bill of materials",
+      "meaning": "A list of every third-party component in a product, with version and license."
+    },
+    {
+      "term": "Third-party notices file",
+      "meaning": "A file listing each OSS component with its license, copyright notice and a link to the license text."
+    },
+    {
+      "term": "Patent retaliation",
+      "meaning": "A clause ending a licensee's patent license if it brings patent litigation over the licensed code."
+    },
+    {
+      "term": "Anti-tivoization",
+      "meaning": "A GPL v3 rule against using hardware restrictions to stop users running modified versions of the software."
+    },
+    {
+      "term": "Dual licensing",
+      "meaning": "Offering the same code under an open source license and, for a fee, under a commercial license without copyleft duties."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "confidentiality",
+      "context-aware-risk-calibration",
+      "hierarchical-due-diligence",
+      "indemnification",
+      "ip-ownership",
+      "multi-domain-expertise-synthesis",
+      "software-licensing",
+      "systematic-risk-assessment-regulatory-overlay",
+      "warranties-and-representations"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "open-source-licensing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

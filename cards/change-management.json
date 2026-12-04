@@ -1,0 +1,128 @@
+{
+  "id": "change-management",
+  "kind": "topic",
+  "name": "Change management clauses",
+  "what_it_is": "Change management (or change control) clauses set the procedure for altering scope, deliverables, timelines or pricing after a services or project contract is signed: how a change is requested, assessed, priced, approved, scheduled and recorded.",
+  "why_business_cares": "Requirements move during almost every project. These clauses balance the flexibility to adapt against protection from scope creep (work growing piece by piece without matching price or time) and from changes nobody with authority approved. On a fixed-fee project, change control is where the real price gets set after signing: the vendor recovers margin through it and the customer's budget leaks through it, and the customer's leverage falls once switching vendors mid-project stops being realistic.",
+  "usual_positions": [
+    "Balanced: either party may submit a written change request; the vendor returns an impact assessment within a set number of business days; nothing changes until both sides' authorized signatories execute a change order stating the scope, fee and schedule adjustment; neither side unreasonably withholds approval.",
+    "Customer-favorable: the customer may direct changes at any time; the vendor must price them quickly; if price is not agreed the vendor proceeds at time-and-materials rates capped at its estimate plus a margin; the customer may cut scope for a proportional fee reduction.",
+    "Vendor-favorable: no work until a change order is signed; the vendor may decline changes that materially affect architecture or timeline; changes are priced at the vendor's then-current rates, with a premium for fast-track work.",
+    "Pricing of changes is one of: time and materials at listed rates, a fixed-price quote that is firm whatever the effort, cost-plus with cost breakdowns on request, or a rate card frozen for a stated period; removed scope earns a credit equal to a share of the fees originally allocated to it.",
+    "Schedule: approved changes that add scope extend affected milestones proportionally; delays caused by customer changes do not count against the vendor, which must give prompt notice of them; keeping the original dates despite added work is acceleration, priced separately, and the vendor need not accept it without that price.",
+    "Authority: approval levels tiered by dollar value, with larger requests escalated to a steering committee; silence after a set period is either deemed rejection or deemed approval, a choice the parties must make expressly.",
+    "Vendor-initiated changes: recommendations need customer approval and carry no fee unless agreed; out-of-scope work stops pending a change order except in emergencies; changes required for regulatory compliance, security or safety may proceed with notice and a change order for any fee impact; aggregate changes above a stated share of the statement of work value let either side reopen the overall terms."
+  ],
+  "what_to_ask": [
+    "Who can approve a change, and at what dollar levels?",
+    "Are changes priced on time and materials, at a fixed price, or cost-plus?",
+    "How long does the vendor have to assess a request, and the customer to respond?",
+    "Does added scope extend the schedule automatically, or case by case?",
+    "How are minor clarifications handled without a formal change order?",
+    "Which side is likely to ask for most of the changes, and who will hold the leverage once the work is underway?",
+    "What is the process for urgent changes that cannot wait for a signed change order?",
+    "If the parties cannot agree on the price of a change, does the work continue meanwhile, at what interim rate, and who decides the dispute?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The contract has no change process at all.",
+      "remedy": "Add a request, assessment, signed change order and change log sequence so scope disputes have a procedure to run through."
+    },
+    {
+      "sign": "Changes are agreed in calls and hallway conversations.",
+      "remedy": "Require every change to be documented in a signed change order, with a narrow written route for urgent and minor items. Then check the governing law: a written-change-only clause may not stop a court from finding a change agreed orally or by the parties' conduct, so the project team's day-to-day habits matter as much as the clause."
+    },
+    {
+      "sign": "Nobody knows who may approve a change.",
+      "remedy": "Name authorized representatives in writing, with approval tiers by value."
+    },
+    {
+      "sign": "There is no agreed way to price a change.",
+      "remedy": "Choose a pricing model for changes, such as a rate card or fixed quotes, before the first request arrives."
+    },
+    {
+      "sign": "Scope grows but the deadlines stay where they were.",
+      "remedy": "Tie added scope to a proportional milestone extension, or to priced acceleration."
+    },
+    {
+      "sign": "Many small changes add up with no one tracking the total.",
+      "remedy": "Keep a change log reviewed at each status meeting, and set an aggregate cap that triggers renegotiation."
+    },
+    {
+      "sign": "Impact assessments arrive after the work is underway.",
+      "remedy": "Set a deadline for the impact assessment and require notice of anticipated delays within a few days."
+    },
+    {
+      "sign": "Scope is removed but the fee stays the same.",
+      "remedy": "Provide a credit for removed scope tied to the fees originally allocated to it."
+    }
+  ],
+  "check_questions": [
+    "When does a requested change become binding under a balanced clause?",
+    "What does a change directive let the customer do, and how is the price then settled?",
+    "Why does a deemed-approval clause need to say whether silence means yes or no?",
+    "What should a vendor do on discovering that requested work falls outside the statement of work?",
+    "A customer on a fixed-fee build expects to add features mid-project and cannot easily switch vendors; which change pricing model would you push for, and why?"
+  ],
+  "glossary": [
+    {
+      "term": "Change request",
+      "meaning": "A written proposal to change the work, giving the change, the reason for it and the requested date."
+    },
+    {
+      "term": "Impact assessment",
+      "meaning": "The vendor's analysis of a change request: feasibility, and effect on scope, schedule, fees and other deliverables."
+    },
+    {
+      "term": "Change order",
+      "meaning": "The signed document that makes a change binding, stating the change, any revised specifications, fee and schedule adjustment and effective date."
+    },
+    {
+      "term": "Change directive",
+      "meaning": "A customer instruction to proceed with a change before its price is agreed, with time and costs tracked meanwhile."
+    },
+    {
+      "term": "Scope creep",
+      "meaning": "Gradual growth in the work through small additions that never get matching price or time."
+    },
+    {
+      "term": "Time and materials",
+      "meaning": "Pricing by hours worked at agreed rates plus materials."
+    },
+    {
+      "term": "Cost-plus",
+      "meaning": "Pricing at the vendor's actual cost plus an agreed percentage markup."
+    },
+    {
+      "term": "Rate card",
+      "meaning": "A schedule of hourly rates by role, often fixed for a stated period."
+    },
+    {
+      "term": "Deemed approval",
+      "meaning": "A rule that silence for a set period counts as a decision on a change, either acceptance or rejection as the clause says."
+    },
+    {
+      "term": "Waiver by conduct",
+      "meaning": "Giving up a contract right by acting as if it did not apply, for example by routinely doing and paying for changes that were never put in a signed change order."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "acceptance-testing",
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "negotiation-capital-allocation-battle-selection",
+      "payment-terms",
+      "professional-services-agreements",
+      "temporal-factor-integration"
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "change-management",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

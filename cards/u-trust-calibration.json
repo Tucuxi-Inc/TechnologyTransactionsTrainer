@@ -1,0 +1,145 @@
+{
+  "id": "u-trust-calibration",
+  "kind": "habit",
+  "name": "Calibrate trust in a party",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Set how far to trust a party from its track record, its incentives and what is at stake, then decide how to verify that the trust is warranted.",
+  "tags": [
+    "relationship-management",
+    "trust",
+    "calibration",
+    "risk-management",
+    "vendor-diligence",
+    "representations-and-warranties",
+    "audit-rights",
+    "market-standard-claims"
+  ],
+  "when_to_use": [
+    "Deciding how far to rely on a party's word or work, where trusting too much or too little both carry risk.",
+    "A vendor's security questionnaire or audit report looks good and the business wants to sign without further review.",
+    "Opposing counsel says a clause is market standard and asks you to accept it on that basis.",
+    "Choosing between relying on a party's representations and asking for audit rights, certifications or escrow in a technology deal."
+  ],
+  "when_not": [
+    "The stakes are trivial and checking would cost more than any harm from misplaced trust.",
+    "The deal is small and the party's promises are already backed by strong remedies; more verification adds friction and little protection."
+  ],
+  "key_ideas": [
+    "Verifying is calibration, not cynicism: trust is set to the evidence, the incentives and the stakes.",
+    "Three inputs set the trust level: the party's track record, its incentives, and what is at risk if the trust is misplaced.",
+    "Setting a trust level is not the end; plan how to verify that it is warranted.",
+    "In a contract, calibrated trust becomes terms: a representation (a statement of fact the other side stands behind), audit rights, staged payments, escrow, or a right to end the deal if a check fails.",
+    "A party's incentives can change mid-relationship, through a sale, a funding squeeze or a new owner, so trust set at signing should be revisited when they do."
+  ],
+  "misconceptions": [
+    "Asking to verify a party's claims signals distrust and damages the relationship."
+  ],
+  "criteria": [
+    {
+      "id": "track-record-assessment",
+      "statement": "Looks at the party's history before deciding how far to trust it.",
+      "nudge": "Start with what the party has done before.",
+      "smaller_steps": [
+        "What is this party's history in situations like this one?",
+        "What could you find out about this party's history that you do not know yet?"
+      ],
+      "reasoning": "Past behavior is evidence, but the expert asks how good the evidence is: first-hand or reported, recent or old, from similar circumstances or not. They look for what they could still find out, such as references, public enforcement actions or litigation history, before leaning on reputation alone."
+    },
+    {
+      "id": "incentive-analysis",
+      "statement": "Identifies the incentives the party has to keep or break its word.",
+      "nudge": "What does keeping the promise do for this party's own interests?",
+      "smaller_steps": [
+        "What does this party stand to gain by keeping its word here?"
+      ],
+      "reasoning": "Incentives predict behavior when no one is watching. The expert asks whether the party gains or loses by keeping its word here, and how leverage shapes that. A vendor that needs your client as a reference has reason to perform, while one that sees the account as small may not."
+    },
+    {
+      "id": "stakes-calibration",
+      "statement": "Weighs what is at risk at different levels of trust.",
+      "nudge": "Compare the cost of trusting too much with the cost of trusting too little.",
+      "smaller_steps": [
+        "What is at risk if this trust turns out to be misplaced?"
+      ],
+      "reasoning": "The expert asks what the worst plausible outcome of misplaced trust is, and whether it can be undone. Handing over customer personal data or source code is hard to reverse; paying a small invoice early is not. The higher and less reversible the stakes, the more verification earns its cost."
+    },
+    {
+      "id": "trust-level-setting",
+      "statement": "Sets a trust level that fits the evidence, incentives and stakes.",
+      "nudge": "Bring the three inputs together into one judgment.",
+      "smaller_steps": [
+        "Given the record, incentives and stakes, how far should you rely on this party?"
+      ],
+      "reasoning": "The expert turns the analysis into a stated level of trust rather than a vague feeling. That level then drives what is asked for."
+    },
+    {
+      "id": "trust-verification",
+      "statement": "Says how the trust will be verified.",
+      "nudge": "Think about how you would find out if the trust were misplaced.",
+      "smaller_steps": [
+        "How will you check that this trust is warranted?"
+      ],
+      "reasoning": "Verification should fit the stakes and the leverage. A party with little leverage may accept audit rights, while a dominant vendor may offer only its standard reports, so the expert asks what is realistically available and what fallback, such as insurance, termination or data return, covers the gap. Verification also continues after signing."
+    },
+    {
+      "id": "revisit-trust-over-time",
+      "statement": "Says what events would prompt a fresh look at the trust level.",
+      "nudge": "Think about what could change on the other side after signing.",
+      "smaller_steps": [
+        "What change at this party would make you revisit your trust in it?"
+      ],
+      "reasoning": "Trust set once tends to go stale. A change of ownership, a missed commitment, a security incident or a new key contact are signals to recalibrate. The expert writes triggers into the contract, such as notice of a change of control or of a breach, so the signal arrives."
+    }
+  ],
+  "question_stems": {
+    "what": [
+      "What incentives does this party have?",
+      "What would change your view of how far to trust this party?",
+      "What is the worst that could happen if this party does not live up to what it says?"
+    ],
+    "how": [
+      "How much should you trust this party?",
+      "How can you verify that this trust is warranted?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Treating a good history as proof the party will behave well now.",
+      "remedy": "Check whether its incentives today match the ones it had then."
+    },
+    {
+      "sign": "Accepting a claim that a term is market standard, or a polished questionnaire, as evidence.",
+      "remedy": "Ask what the claim rests on and what would back it up."
+    },
+    {
+      "sign": "Asking for the same heavy verification from every party.",
+      "remedy": "Scale verification to the stakes and the party's record."
+    }
+  ],
+  "levels": {
+    "novice": "Either takes a party's word at face value or distrusts every party alike.",
+    "competent": "Weighs the party's track record and incentives against the stakes, and sets a trust level to match.",
+    "expert": "Sets trust from evidence, incentives and stakes, names what would change its view, and matches verification to the risk, from a reference check to audit rights."
+  },
+  "examples": [
+    "Northbay Clinics is choosing a scheduling vendor, Tessaly Apps, that will hold patient contact details. Tessaly's questionnaire answers are strong, but it is young, recently sold, and has little history. Counsel weighs the high, hard-to-reverse stakes against the thin record and asks for a recent independent security assessment, an audit right, prompt breach notice and data return on exit, while dropping an on-site inspection the small deal does not justify."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-confidence-calibration",
+      "u-source-monitoring"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-trust-calibration",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

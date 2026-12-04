@@ -1,0 +1,129 @@
+{
+  "id": "regulatory-compliance",
+  "kind": "topic",
+  "name": "Multi-jurisdiction regulatory strategy",
+  "what_it_is": "The work of steering one compliance decision across several jurisdictions when an outcome in one market limits the choices in another, when the situation is the first of its kind, when several experts must be coordinated, or when a regional team has moved ahead without approval. It comes after the problem is framed and the ordinary contract terms are understood; for a single-market contract term or a routine data protection addendum it is more machinery than the problem needs.",
+  "why_business_cares": "A requirement settled in one market can quietly become the standard everywhere, a first-of-its-kind decision becomes the benchmark the company is held to later, and a commitment a regional team made without approval can bind the company before anyone central has weighed it. Handled well, the company keeps its options open until the uncertainty clears.",
+  "usual_positions": [
+    "Map how the jurisdictions depend on each other instead of running each as an independent workstream; the strictest requirement may end up applying to every market.",
+    "Resolve first the jurisdiction whose outcome most limits the options in the others, unless another jurisdiction has a shorter mandatory deadline.",
+    "Treat a first-of-its-kind situation as carrying amplified risk, roughly two to three times a standard reputational and strategic assessment; get additional expert validation and record what precedent the decision sets. Before applying the uplift, test the label: an analogous product, a peer's experience or a regulator's informal view may mean the situation is less new than it looks.",
+    "Use internal experts for knowledge specific to the organization and local outside counsel for jurisdiction-specific law; coordinate them through one lead, and consult first where the largest uncertainty sits, then short deadlines and items others depend on, with the most expensive advice last.",
+    "Under uncertainty, prefer structures that keep options open (parallel workstreams, a staged rollout, a modular design, prepared fallbacks) over a single go or no-go, as long as keeping them is cheap relative to their value; speed up information gathering when delay erodes that value. Count the cost honestly: a split team, a slower launch and a competitor moving first are prices of the option too.",
+    "When a regional team has advanced without approval, contain first (stop further steps, list the commitments made, find out who knows, judge what can be reversed, preserve the decision trail), then restore approval authority while preserving the working relationship rather than escalating at once.",
+    "Keep one consistent account of the facts across every regulator, counsel and partner: a position taken or a fact conceded in one market can be read in another, and regulators increasingly compare notes."
+  ],
+  "what_to_ask": [
+    "Which jurisdiction is strictest on this particular feature or data flow, and is that because of the written rule or the regulator's current enforcement focus?",
+    "How would an approval or outcome in one jurisdiction affect the options in the others?",
+    "Which decisions would create constraints that cannot be undone?",
+    "What happens if the outcomes differ across jurisdictions?",
+    "Has the organization or anyone in the industry done this before, and is the regulators' guidance clear, ambiguous or absent?",
+    "What commitments has any team already made, and to whom?",
+    "Where the experts disagree, is the disagreement about facts or about interpretation?",
+    "Which deadlines are set by law or a regulator, which by the business, and who bears the cost if each one moves?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "Each jurisdiction is handled as an independent parallel workstream.",
+      "remedy": "Map how outcomes in one market constrain the others before committing in any of them."
+    },
+    {
+      "sign": "A first-of-its-kind situation is assessed like a routine one.",
+      "remedy": "Raise the risk assessment explicitly, add expert validation and record the precedent being set."
+    },
+    {
+      "sign": "A binary go or no-go decision is forced while key questions are still open.",
+      "remedy": "Structure the decision to keep valuable options open until the uncertainty resolves."
+    },
+    {
+      "sign": "Experts are consulted ad hoc, each with a different picture of the facts.",
+      "remedy": "Coordinate them through one lead, give them the same information base and reconcile their views."
+    },
+    {
+      "sign": "Discovering that a regional team went ahead without approval triggers an immediate escalation.",
+      "remedy": "Contain the situation first and restore authority in a way that keeps the team working with you."
+    },
+    {
+      "sign": "Regional teams optimize for their own market.",
+      "remedy": "Coordinate globally under a clear line of authority."
+    },
+    {
+      "sign": "A global position is built on a summary of local law that nobody has checked recently.",
+      "remedy": "Have local counsel confirm the current rule and any pending changes before the cascade analysis relies on it."
+    },
+    {
+      "sign": "A regional team's commitment is accepted because unwinding it looks awkward.",
+      "remedy": "Price what reversing it would actually cost, and who outside the company would notice, before treating it as settled."
+    }
+  ],
+  "check_questions": [
+    "A product's data practices are acceptable in two markets but a third requires data to stay in-country. Which market's question would you try to resolve first, and why?",
+    "Why might a company's first product in a new regulated category deserve a heavier risk assessment than its tenth?",
+    "When is it worth paying to keep two compliance designs alive instead of choosing one now?",
+    "Outside counsel in two countries give conflicting advice on the same feature. What would you do before taking it to the decision maker?",
+    "You learn a regional team has signed a letter of intent with a local partner without central approval. What would you want to know about the letter and the partner before deciding how hard to push back?"
+  ],
+  "glossary": [
+    {
+      "term": "regulatory cascade",
+      "meaning": "The way a decision or outcome in one jurisdiction limits the options available in others."
+    },
+    {
+      "term": "real option",
+      "meaning": "The value of being able to choose later, once more is known, rather than committing now."
+    },
+    {
+      "term": "time decay",
+      "meaning": "The loss of an option's value as a deadline approaches."
+    },
+    {
+      "term": "first-of-its-kind risk",
+      "meaning": "The added risk of a decision with no playbook or precedent, which will itself become the precedent."
+    },
+    {
+      "term": "critical path",
+      "meaning": "The sequence of decisions that sets the overall timeline, so delay in any of them delays everything."
+    },
+    {
+      "term": "triangulation",
+      "meaning": "Comparing several experts' views on a shared set of facts to find where and why they diverge."
+    },
+    {
+      "term": "containment",
+      "meaning": "Stopping further unapproved steps and taking stock of what has already been committed."
+    },
+    {
+      "term": "principal-agent problem",
+      "meaning": "The gap that opens when a team acting for the organization pursues its own local goals or holds information the center lacks."
+    },
+    {
+      "term": "value of information",
+      "meaning": "How much a piece of information would improve a decision, weighed against what it costs to get."
+    },
+    {
+      "term": "data localization",
+      "meaning": "A requirement that certain data be stored or processed inside a particular country."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "context-aware-risk-calibration",
+      "data-protection",
+      "governing-law",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "negotiation-capital-allocation-battle-selection",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "regulatory-compliance",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

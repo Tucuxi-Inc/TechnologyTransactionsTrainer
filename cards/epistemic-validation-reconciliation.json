@@ -1,0 +1,170 @@
+{
+  "id": "epistemic-validation-reconciliation",
+  "kind": "habit",
+  "name": "Reconcile conflicting accounts",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "When sources disagree about the facts, work out why each sees it that way, test the point in dispute, and state how sure you are.",
+  "tags": [
+    "epistemic-reasoning",
+    "conflicting information",
+    "fact validation",
+    "hidden assumptions",
+    "engineering vs customer view",
+    "recurring incidents",
+    "product representations",
+    "questionnaire answers"
+  ],
+  "when_to_use": [
+    "Engineering, sales and a customer give conflicting accounts of what a product does or what was promised.",
+    "A claim the advice will rest on spans several fields, such as security, product and finance, and no one expert can confirm all of it.",
+    "Repeated incidents or complaints look isolated but may share a single cause.",
+    "A warranty, security questionnaire answer or public product claim rests on internal statements nobody has checked."
+  ],
+  "when_not": [
+    "The sources agree and little rests on the claim; more checking would cost more than being mistaken.",
+    "The disagreement is over what the business should want, not over what is true; that needs a decision, not validation.",
+    "A legal or contract deadline forces action now; act on the best current estimate, record its limits, and keep checking."
+  ],
+  "key_ideas": [
+    "When experts disagree, the answer is rarely that one is simply right; ask what would have to be true for each to be correct.",
+    "Most disagreements come from different unstated assumptions, not different facts.",
+    "A technically accurate account and a customer's experience can both be true; reconciling them means bridging the two frames.",
+    "The present state has a history: learning how a process or dataset came to be often explains an apparent contradiction.",
+    "Several failures that share a pattern point to a systemic cause, which needs a different check than a one-off.",
+    "Each source has a stake as well as a reliability: ask what its author gains if its version is believed, and how much will rest on the answer."
+  ],
+  "misconceptions": [
+    "When two sources conflict, one of them must be mistaken.",
+    "The most senior or most technical source settles the question.",
+    "A claim is validated once the person who owns the system has confirmed it."
+  ],
+  "criteria": [
+    {
+      "id": "maps-the-sources",
+      "statement": "Identifies every source bearing on the question and how reliable each one is.",
+      "nudge": "List who and what is telling you this before deciding what is true.",
+      "smaller_steps": [
+        "Where does each account come from, and how close is that source to the underlying facts?"
+      ],
+      "reasoning": "An experienced counsel separates first-hand records, such as logs, settings and signed documents, from second-hand summaries. Reliability depends on how the source knows, not on the speaker's seniority. Counsel also asks when each account was last true and what its author gains if it is believed. Mapping first keeps the loudest voice from setting the answer."
+    },
+    {
+      "id": "pinpoints-the-conflict",
+      "statement": "Locates exactly where the sources disagree and where they already agree.",
+      "nudge": "Narrow the disagreement to the specific point in dispute.",
+      "smaller_steps": [
+        "On which precise statement do the accounts part ways?"
+      ],
+      "reasoning": "Conflicts often look broader than they are. Pinning down the exact point of disagreement shrinks the problem and shows which parts can already be relied on."
+    },
+    {
+      "id": "explains-why-they-differ",
+      "statement": "Works out why the sources conflict: different data, different assumptions, different time periods or different frames.",
+      "nudge": "Ask what would have to be true for each account to be correct.",
+      "smaller_steps": [
+        "What would have to be true for the other account to be correct?",
+        "Which word in the claim, such as stored, deleted or encrypted, might each side define differently?"
+      ],
+      "reasoning": "Counsel tests each account against the conditions that would make it right. Often engineering describes how the system is designed while a customer describes what happened in one setup, and both are accurate. Unstated assumptions, such as which version, which customer or which definition, are the usual cause."
+    },
+    {
+      "id": "designs-a-check",
+      "statement": "Designs a test or a cross-check from independent sources that would resolve the conflict.",
+      "nudge": "Look for evidence that neither disputing source produced.",
+      "smaller_steps": [
+        "What independent record or test could settle this point?"
+      ],
+      "reasoning": "Counsel looks for a check outside the disputing sources: a log, a test account, an outside report, or the history of how the process came to be. A claim that spans several fields needs someone from each field to confirm their part. If the conflict could become a dispute or a regulator's inquiry, counsel decides early who directs the fact-finding and checks how privilege would apply before notes are written."
+    },
+    {
+      "id": "calibrates-confidence",
+      "statement": "States a confidence level for the conclusion that matches the evidence behind it.",
+      "nudge": "Say how sure you are, and why.",
+      "smaller_steps": [
+        "How confident are you, and what would raise or lower that?"
+      ],
+      "reasoning": "A conclusion reported without a confidence level invites others to treat it as certain. Counsel says what is established, what is likely and what remains open, so the client can decide how much to rely on it."
+    },
+    {
+      "id": "sets-the-bar-to-the-stakes",
+      "statement": "Matches how much validation is done to what will rest on the claim, such as a contract warranty, a public statement or an internal plan.",
+      "nudge": "Consider what happens if this claim later proves untrue.",
+      "smaller_steps": [
+        "Who will rely on this claim, and what does it cost if it turns out untrue?"
+      ],
+      "reasoning": "Checking has a cost, so the bar rises with the consequence of being mistaken. A claim headed into a warranty, a security questionnaire or a public statement deserves a record behind it; an internal planning assumption may need only a sanity check. When the bar cannot be met in time, counsel narrows the claim, limits it to what named people know, or carves it out rather than stating it flat."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who is closest to the underlying facts, and have you heard from them directly?"
+    ],
+    "what": [
+      "What data, assumptions or time period would each account need to rest on for it to hold up?",
+      "What does each source stand to gain if its account is the one accepted?"
+    ],
+    "why": [
+      "Why might the sources here see the same facts differently?"
+    ],
+    "how": [
+      "How much will rest on the disputed facts here if the view you settle on later turns out untrue?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Siding with the more senior or more technical voice without testing either account.",
+      "remedy": "Ask what would have to be true for each, then check against a record neither produced."
+    },
+    {
+      "sign": "Treating a string of similar incidents as unrelated one-offs.",
+      "remedy": "Look for a shared cause before fixing or answering each one separately."
+    },
+    {
+      "sign": "Passing an unchecked internal statement straight into a contract promise or a customer's questionnaire.",
+      "remedy": "Trace it to a record or a named owner, or narrow and qualify it before it goes out."
+    }
+  ],
+  "levels": {
+    "novice": "Picks the source that seems most authoritative and treats the other account as mistaken.",
+    "competent": "Finds where the sources disagree, asks why, and runs a check before relying on either account.",
+    "expert": "Asks what would have to be true for each account, weighs each source's stake in its story, sets the proof bar by what will rest on the claim, and says what is still unknown."
+  },
+  "examples": [
+    "Engineering says a closed account's data is erased within a day; a customer says its data reappeared after closing. Counsel finds both accurate: the main database is purged, but a backup restores on a longer cycle. The answer is a clearer deletion statement and a change to backup retention.",
+    "Three customers report the same export failure in one month. Counsel resists handling each as a separate support ticket and asks whether a shared release caused all three before answering any of them about service credits."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "adversarial-perspective-taking",
+      "confidence-calibration",
+      "document-lifecycle-intelligence",
+      "post-task-reflection-process-improvement",
+      "precedent-based-reasoning",
+      "stakeholder-mental-model-construction",
+      "systems-architecture-reasoning"
+    ],
+    "general_moves": [
+      {
+        "card": "u-confidence-calibration",
+        "adds": "Set the proof bar by what will rest on the claim: a warranty or questionnaire answer needs a record behind it, and a claim that cannot be checked in time gets narrowed or qualified.",
+        "reviewed": true
+      },
+      {
+        "card": "u-multi-source-data-reconciliation",
+        "adds": "Counsel first asks what would have to be true for each account to be correct, weighs what each source gains if believed, and checks a record neither side produced, such as a log or test account.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "epistemic-validation-reconciliation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

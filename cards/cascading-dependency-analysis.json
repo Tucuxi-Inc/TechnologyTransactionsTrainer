@@ -1,0 +1,171 @@
+{
+  "id": "cascading-dependency-analysis",
+  "kind": "habit",
+  "name": "Map what depends on it",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Before ending a vendor, contract or system, map what depends on it, and what depends on those, to see where a failure spreads and where to stop it.",
+  "tags": [
+    "dependency-mapping",
+    "cascade-analysis",
+    "risk-propagation",
+    "failure-mode-analysis",
+    "critical-path",
+    "knock-on-effects",
+    "vendor-termination",
+    "contract-termination"
+  ],
+  "when_to_use": [
+    "Assessing what breaks across an integrated technology stack if a key vendor is terminated or fails",
+    "A contract is ending and other agreements, services or customer commitments may rest on it",
+    "Planning a system migration with many integration points",
+    "A regulatory change has to be traced through the compliance processes and contracts it touches"
+  ],
+  "when_not": [
+    "A standalone purchase with no integration, data flow or downstream commitment, where any impact stays in one place",
+    "Early screening of a low-value, unintegrated deal, where a full dependency map would cost more than any knock-on harm could"
+  ],
+  "key_ideas": [
+    "Impacts rarely stay where they start: a change in one place spreads across technical, legal, business and organizational lines.",
+    "Map direct dependencies first, then trace what each of those depends on, until the chain ends or loops back.",
+    "A feedback loop can make a cascade grow or fade; know which kind you are looking at.",
+    "Rate each link by how likely an effect is to pass along it, how fast, and how much harm it does where it lands.",
+    "Watch for convergence points, where several chains land on the same component or obligation.",
+    "Find circuit breakers and early warning signs so a cascade can be stopped before it spreads."
+  ],
+  "misconceptions": [
+    "Ending one agreement affects only the parties to that agreement.",
+    "A dependency map is complete once the direct dependencies are listed.",
+    "The contracts and system diagrams on file show every dependency that matters.",
+    "A right to terminate means the business can actually leave."
+  ],
+  "criteria": [
+    {
+      "id": "maps-direct-dependencies-by-type",
+      "statement": "Lists what directly depends on the contract, system or decision in question and sorts each dependency as technical, contractual, organizational, regulatory or financial.",
+      "nudge": "Start from the thing that is changing and ask what leans on it.",
+      "smaller_steps": [
+        "Which systems, services or teams use this directly?",
+        "Which other contracts refer to it or assume it continues?"
+      ],
+      "reasoning": "Sorting dependencies by type keeps the map from collapsing into the technical view alone. A vendor's exit can break an integration, but it can also put a customer commitment at risk, strand a team's workflow or affect a regulatory obligation. Each type calls for a different owner and a different fix. Many dependencies exist only in practice, such as an unwritten data feed or a promise made in a sales call, so ask the system owners and account teams, not only the contract file."
+    },
+    {
+      "id": "traces-chains-to-their-ends",
+      "statement": "Follows each direct dependency to what it in turn depends on, recording how deep each chain goes and where it loops back.",
+      "nudge": "For each item on the list, ask the same question again.",
+      "smaller_steps": [
+        "What depends on the thing that depends on this?"
+      ],
+      "reasoning": "Second- and third-order effects are where surprises live, because nobody owns them. Tracing stops at a stable endpoint or at a loop, and the depth of each chain shows how far an effect can travel. Loops matter most, because they can feed a failure back into itself and make it larger. Go as deep as the stakes warrant: a routine tool may need one more level, while a core platform or a regulated data flow deserves the full chain."
+    },
+    {
+      "id": "rates-propagation-and-impact",
+      "statement": "For each link, judges how likely an effect is to pass along it, how quickly, and how much harm it causes where it lands, then ranks the riskiest paths.",
+      "nudge": "Not every link carries the shock equally; ask which ones would.",
+      "smaller_steps": [
+        "How long would a failure here take to reach the next link?",
+        "Where do several chains land on the same component or obligation?"
+      ],
+      "reasoning": "Combining likelihood and impact across paths separates the few cascades worth planning for from the many that would fade on their own. Timing matters because a delayed effect leaves room to act. Convergence points, where several chains meet, deserve the most attention, because one failure there multiplies."
+    },
+    {
+      "id": "places-circuit-breakers",
+      "statement": "Identifies points where a cascade can be interrupted or contained, whether by contract terms, technical isolation or organizational boundaries.",
+      "nudge": "Look for the place on each risky path where it is still cheap to stop the spread.",
+      "smaller_steps": [
+        "Which contract term or technical boundary could stop this chain early?"
+      ],
+      "reasoning": "A circuit breaker keeps a failure from passing to the next link: a contract provision, a technical separation, or a boundary between teams, placed on the highest-risk paths first. In contracts, common breakers are a transition assistance duty, a wind-down period of continued service, data return in a usable format, and source code escrow. They are easiest to win before signing or at renewal, when the vendor still wants the deal, and hard to get once the relationship is ending."
+    },
+    {
+      "id": "sets-early-warning-triggers",
+      "statement": "Defines early signs that a cascade is starting, with thresholds for escalation and a planned response.",
+      "nudge": "Ask what you would see first if this chain began to fail.",
+      "smaller_steps": [
+        "Who would notice first, and who would they tell?"
+      ],
+      "reasoning": "A cascade caught at its first link is far cheaper to contain than one found at its last. Early warning indicators need escalation thresholds and a response agreed in advance, so that the reaction is not improvised. Useful signs include repeated missed service levels, a vendor's financial distress, key staff leaving, or a notice of change of control, and each needs a named person who watches for it."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who outside legal would know about a dependency that no contract records?"
+    ],
+    "what": [
+      "What depends on this contract or system directly?",
+      "What early warning would show that the effects of this change were starting to spread?"
+    ],
+    "where": [
+      "Where do several chains of dependency land on the same obligation?"
+    ],
+    "how": [
+      "How would a failure here reach a customer?"
+    ],
+    "whether": [
+      "Can this change be made without breaking a commitment the business has made somewhere else?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Listing the systems that connect to a vendor and stopping there.",
+      "remedy": "Trace each item one more level and ask what depends on it, until the chain ends or loops."
+    },
+    {
+      "sign": "Treating every dependency as equally serious.",
+      "remedy": "Rate each path by likelihood, timing and impact, and plan for the few that matter."
+    },
+    {
+      "sign": "Finding a risky path but naming no point where it could be stopped.",
+      "remedy": "For each high-risk path, name a circuit breaker and an early warning sign, each with an owner."
+    },
+    {
+      "sign": "Advising that the company can exit a vendor without checking what the exit would break.",
+      "remedy": "Before advising on termination, confirm the replacement, the data return path and the transition period are in place or obtainable."
+    }
+  ],
+  "levels": {
+    "novice": "Looks only at the direct effect of ending or changing one contract or system and assumes the impact stops there.",
+    "competent": "Maps direct and second-order dependencies across technical, contractual and organizational lines and rates risky paths, but builds the map only from the documents on file.",
+    "expert": "Doubts its own map by asking the people who run and sell on the system, traces chains to their ends, finds loops and convergence points, and places breakers where they can still act."
+  },
+  "examples": [
+    "A company plans to end its contract with a payments processor. The direct effect is the need for a new processor; the second-order effects include customer contracts that promise a stated uptime, a reconciliation tool fed by the old processor's data, and a compliance report that relies on the processor's own audit.",
+    "A planned move of customer data to a new hosting provider touches backup arrangements, the list of service providers disclosed to customers, and support teams that reach the data from other locations; each is a link to trace before the move date.",
+    "At renewal, counsel notices that a small analytics vendor's feed has quietly become an input to customer invoices. Because the vendor still wants the renewal, counsel negotiates a wind-down period and data return in a usable format now, rather than discovering the dependency at exit."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "multi-vector-crisis-recovery-and-portfolio-risk-management",
+      "systemic-legal-impact-analysis"
+    ],
+    "general_moves": [
+      {
+        "card": "u-contingency-planning",
+        "adds": "Counsel wins breakers such as transition assistance, a wind-down period, usable data return and escrow at signing or renewal, while the vendor still wants the deal, and names an owner to watch each warning sign.",
+        "reviewed": true
+      },
+      {
+        "card": "u-dependency-cascade-mapping",
+        "adds": "Counsel sorts each dependency as technical, contractual, organizational, regulatory or financial, and asks system owners and account teams about ones no contract records, such as an unwritten data feed or a sales promise.",
+        "reviewed": true
+      },
+      {
+        "card": "u-systemic-impact-tracing",
+        "adds": "Counsel follows each chain until it ends or loops, goes deeper for a core platform or regulated data flow than for a routine tool, and gives the most attention to points where several chains land on one obligation.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "cascading-dependency-analysis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,186 @@
+{
+  "id": "strategic-acquisition-decision-architecture",
+  "kind": "habit",
+  "name": "Building an acquisition recommendation",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Weave strategic fit, technical risk, key-people retention, IP defense and competitive timing into one recommendation that leaders can approve with confidence.",
+  "tags": [
+    "strategic acquisition",
+    "technical integration risk",
+    "talent retention",
+    "ip defense",
+    "build vs buy",
+    "executive decision package",
+    "acqui-hire",
+    "holdback and earn-out"
+  ],
+  "when_to_use": [
+    "Leadership asks whether to buy a technology company whose integration carries several technical risks nobody has tested yet.",
+    "The deal's value depends on a few engineers or founders whose expertise the buyer cannot replace.",
+    "A competitor's head start or a closing market window is offered as the reason to pay a premium price.",
+    "The target's value rests on patents or code that competitors might design around or reverse-engineer."
+  ],
+  "when_not": [
+    "A small or routine purchase where a full multi-part analysis would cost more than the decision is worth.",
+    "You are asked only to paper a deal leadership has already approved, or to draft one clause, rather than to advise whether or how to buy."
+  ],
+  "key_ideas": [
+    "The strategic case should stand on three legs that reinforce each other: customer demand, competitive differentiation and defense of the market category. A weak or conflicting leg means reassessing fit before going further.",
+    "Test the target's advantage: is it valuable to customers, rare, hard for competitors to copy, and supported by the buyer's organization after closing? The last test often decides whether the deal succeeds.",
+    "Break technical integration risk into separate pieces, test the highest-impact ones within the time and access diligence allows, and plan post-closing checks for the rest.",
+    "When value depends on people, staged payments and holdbacks (part of the price held back and paid later on conditions) sized to each person's importance align their interests with the buyer's. Payments tied to staying employed may be treated as pay rather than price, so bring in tax and accounting advisors early.",
+    "A head start justifies a premium only if it is substantial and measurable, and the IP behind it must hold long enough to keep it.",
+    "The recommendation leads with the decision and states the trade-offs, the confidence it can offer, the risks leaders must accept and how success will be measured."
+  ],
+  "misconceptions": [
+    "Financial measures such as revenue multiples tell leaders most of what they need, and strategy can be discussed loosely.",
+    "Technical integration either works or it does not.",
+    "Retention packages should follow market practice and what the target's people ask for.",
+    "A clean diligence report means the risks that could not be tested are low."
+  ],
+  "criteria": [
+    {
+      "id": "strategic-legs-converge",
+      "statement": "Checks that customer demand, competitive differentiation and category defense each support the deal, and reassesses fit where one is weak or in tension with another.",
+      "nudge": "Look at each strategic reason on its own and then at how they fit together.",
+      "smaller_steps": [
+        "What evidence shows customers want this capability?",
+        "Does any strategic reason pull against another?"
+      ],
+      "reasoning": "An acquisition carries execution risk and integration cost, so it needs a strong strategic foundation. When all three reasons point the same way, detailed analysis is worth the effort. When one is weak, the right next step is to revisit fit, not to push on into diligence."
+    },
+    {
+      "id": "technical-risk-is-testable",
+      "statement": "Breaks technical integration risk into separate components, tests what can be tested within diligence limits, and asks for more validation or protection where risks are linked or untestable.",
+      "nudge": "List the ways integration could fail and sort them by whether you can test them before signing.",
+      "smaller_steps": [
+        "Which integration risk could you test within the diligence period?",
+        "What will you do after closing about the risks you could not test?"
+      ],
+      "reasoning": "Technical integration failure can destroy a deal's value however strong the strategy. Risks that can be tested one by one and mitigated separately are acceptable. Experienced counsel doubt the claim that risks are independent: two risks that both depend on one architect or one third-party license will fail together. Untested or linked risks call for more validation, or for protection in the terms such as specific indemnities, escrow or a holdback."
+    },
+    {
+      "id": "key-people-will-stay",
+      "statement": "Identifies the individuals the deal depends on and tests whether incentives and practical accommodations will keep them, restructuring or reconsidering the deal if not.",
+      "nudge": "Think about who the deal fails without and what each of them wants.",
+      "smaller_steps": [
+        "Who at the target is truly irreplaceable?",
+        "What would make that person leave in the first year?"
+      ],
+      "reasoning": "Deals that depend on people fail when those people leave during integration. Holdbacks and bonuses sized to each person's importance, plus practical accommodations such as location, can secure them. Experienced counsel also ask what the key people actually want, and check whether any restrictive covenant would be enforceable where they live, since that varies by state. If retention risk stays high despite that design, the terms or the deal itself should change."
+    },
+    {
+      "id": "head-start-worth-the-premium",
+      "statement": "Estimates how much time the acquisition saves against building in-house and against competitors, and asks whether that advantage is large and measurable enough to justify the price.",
+      "nudge": "Compare the time to build with the time to integrate.",
+      "smaller_steps": [
+        "How long would it take to build this in-house?",
+        "How long would a competitor need to match it?"
+      ],
+      "reasoning": "A time advantage has to be substantial and measurable to justify an acquisition's complexity over building. As a rule of thumb, a head start of more than about eighteen months with quantifiable benefit can support a premium; one under about a year, or one nobody can quantify, sends the question back to build versus buy."
+    },
+    {
+      "id": "ip-defense-lasts",
+      "statement": "Tests whether the target's IP gives multi-year protection with real enforcement options, and looks for other sources of advantage if it can be circumvented.",
+      "nudge": "Ask how a determined competitor would get around what the target owns.",
+      "smaller_steps": [
+        "How long would reverse-engineering take a well-funded competitor?",
+        "What continued innovation would the advantage need?"
+      ],
+      "reasoning": "An advantage that rests on IP lasts only as long as the IP can be defended. Patents, enforcement planning and continued innovation together can keep a lead. If the IP is easy to design around or hard to enforce, the deal needs another source of advantage or should be reconsidered."
+    },
+    {
+      "id": "leverage-shapes-the-terms",
+      "statement": "Weighs the seller's alternatives and the buyer's urgency before proposing holdbacks, earn-outs and retention terms, and predicts which terms the seller will accept.",
+      "nudge": "Consider what the seller could do if this buyer walked away.",
+      "smaller_steps": [
+        "What other bidders or funding does the seller have?",
+        "What does the buyer lose if the deal slips a quarter?"
+      ],
+      "reasoning": "The protections this analysis calls for are only worth recommending if they can be won. A seller with other bidders will resist large holdbacks and long earn-outs; a seller short of cash may accept them. Experienced counsel set terms to the real balance of leverage and tell leaders which protections are likely to be traded away, so the recommendation does not rest on terms the buyer will not get."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who at the target could the buyer not do without?"
+    ],
+    "what": [
+      "What evidence shows customers would pay for this capability?",
+      "What could the buyer test before signing about the riskiest integration step?",
+      "What finding in diligence would make you recommend walking away?"
+    ],
+    "why": [
+      "Why would the seller accept a holdback or earn-out, given the other paths open to it?"
+    ],
+    "how": [
+      "How could a problem found in one area, such as retention or IP, change the case in another?",
+      "How should payments be staged against integration milestones?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Each part of the analysis is written separately and never compared with the others.",
+      "remedy": "Check where findings in one area support or undercut another before recommending."
+    },
+    {
+      "sign": "Technical risk is summarized as a single pass-or-fail judgment.",
+      "remedy": "List each integration risk, say which was tested, and plan post-closing checks for the rest."
+    },
+    {
+      "sign": "Retention terms copy the target's requests or standard market terms.",
+      "remedy": "Size holdbacks and incentives to each key person's importance and risk of leaving."
+    },
+    {
+      "sign": "The recommendation reads as a long business case.",
+      "remedy": "Lead with the decision, the approvals needed, the risks accepted and how success will be measured."
+    },
+    {
+      "sign": "The timeline assumes the deal can close right after signing.",
+      "remedy": "Check whether a premerger filing under the Hart-Scott-Rodino Act is needed: the FTC revises the size thresholds each year, so check the current ones, and a filing adds a waiting period before closing."
+    }
+  ],
+  "levels": {
+    "novice": "Takes each part of the deal in turn, leans on price multiples, copies the target's own retention requests, and treats technical risk as works or fails.",
+    "competent": "Covers strategy, technology, retention, IP and timing with evidence, but leaves them as separate sections with no view of how they bear on each other.",
+    "expert": "Ties each part to the others, says which conclusions rest on untested assumptions and what would reverse them, and shapes payment terms to what the seller's leverage allows."
+  },
+  "examples": [
+    "Brightwater Software is weighing the purchase of Larkspur Labs for its real-time fraud-detection engine. Counsel helps pull together evidence of customer demand, a list of integration risks with the two most serious tested in a sandbox, holdbacks sized for the three engineers who built the engine, an estimate of the head start over rivals, and a view on how well Larkspur's patents could be enforced, all in a short decision memo for the board.",
+    "Tamsin Analytics considers buying a small startup for its data-labeling tool. The estimated head start over building in-house is about eight months, and the two founders signal they will leave within a year. Counsel's analysis recommends building, with a short consulting agreement with the founders instead."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-cross-domain-integration",
+        "adds": "In an acquisition, counsel checks where a finding in one area, such as a key engineer likely to leave, undercuts another, such as the head start, before any recommendation goes to leaders.",
+        "reviewed": true
+      },
+      {
+        "card": "u-relationship-leverage-analysis",
+        "adds": "Before proposing holdbacks or earn-outs, counsel asks what other bidders or funding the seller has and what a slipped quarter costs the buyer, and tells leaders which protections will likely be traded away.",
+        "reviewed": true
+      },
+      {
+        "card": "u-risk-prioritized-investigation",
+        "adds": "Counsel splits integration risk into pieces, tests the highest-impact ones within diligence access, watches for risks that share one architect or license, and plans post-closing checks or holdbacks for the rest.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "strategic-acquisition-decision-architecture",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

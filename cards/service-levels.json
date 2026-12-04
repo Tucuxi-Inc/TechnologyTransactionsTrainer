@@ -1,0 +1,137 @@
+{
+  "id": "service-levels",
+  "kind": "topic",
+  "name": "Service levels (SLAs)",
+  "what_it_is": "A service level agreement (SLA) is the part of a technology services contract that turns performance into measurable promises: how available the service will be (uptime), how fast it responds, how quickly support reacts to problems, how each of those is measured, what is left out of the count (exclusions), and what the customer gets when the vendor misses (service credits, and sometimes a right to terminate). It matters most in SaaS, cloud infrastructure, API, hosting and managed services deals.",
+  "why_business_cares": "An SLA decides who carries the cost of the service not working. Credits rarely come close to what an outage costs a customer, so much of an SLA's real value lies elsewhere: in the exit right it triggers, the reports and root-cause analyses that show what is going wrong, and the escalation it forces. The customer's question is whether those levers exist and work; the vendor's is whether it can reliably deliver what it promises, and how the credits sit with the liability cap and any performance warranty.",
+  "usual_positions": [
+    "Uptime: 99.9% a month (about 43 minutes of downtime in a 30-day month) is the common standard for commercial SaaS; mission-critical uses push to 99.95% or higher, and cost-sensitive ones may accept 99.5% for a lower price. Before arguing the number, look at the vendor's published uptime history: a vendor that has run well above the figure can concede a higher one cheaply.",
+    "Credits: usually a tiered percentage of the monthly fee that rises as uptime falls (for example 10%, then 25%, then 50%). Vendors cap total credits low (10-25% of the monthly fee); customers ask for up to 100%; a common middle ground is a cap around 50% paired with a termination right.",
+    "Remedy: vendors want credits to be the customer's sole and exclusive remedy. The balanced position keeps credits as the primary remedy but adds a right to terminate for chronic failure, such as uptime below 99% for three consecutive months, with a pro-rata refund of prepaid fees and sometimes a short cure period.",
+    "Exclusions: scheduled maintenance inside a set window with advance notice and a monthly cap, force majeure, customer-caused problems and clearly labeled beta features are commonly accepted. The fights are over emergency maintenance, failures of third parties the vendor chose (such as its cloud host), capacity shortfalls and outages caused by the vendor's own security failures.",
+    "Measurement: vendors want their own monitoring to be the authoritative record. Customers ask for a defined formula, a right to use independent monitoring, access to the vendor's data, monthly reports and a process to reconcile discrepancies.",
+    "Support: response times are set by severity level, with the top severity (service down) commonly answered within an hour around the clock and lower levels during business hours. A response usually means acknowledgment and assignment, not a fix; resolution targets, where given, are often goals rather than commitments.",
+    "Leverage: a customer with a large contract, a mission-critical deployment and real alternatives can get 99.95% or better, credits up to the full monthly fee and termination rights; a vendor with a unique product or an urgent customer holds a lower target, broad exclusions and sole-remedy language. Leverage peaks before signature and at renewal, and a weaker customer usually gains more from an exit right and reporting than from a higher percentage."
+  ],
+  "what_to_ask": [
+    "How critical is this service to the business, and roughly what does an hour of downtime cost in lost revenue, lost productivity and obligations to our own customers?",
+    "How is downtime defined, over what period is uptime measured, and whose monitoring decides whether the commitment was met?",
+    "What is excluded from the count, and is scheduled and emergency maintenance limited in hours per month and in notice?",
+    "Are credits the sole remedy, or does the customer also have a right to terminate and recover prepaid fees after repeated failures?",
+    "How are credits calculated, capped and claimed: automatically or on request, by what deadline, and as invoice credit or cash?",
+    "Who decides the severity of a support ticket, what hours does support cover, and are response times or resolution times committed?",
+    "Can the vendor change the SLA during the subscription term, and if so, may the change make it worse for the customer?",
+    "Does the uptime measure cover what our users actually depend on, such as the specific feature, API or region, or only whether some part of the service answers?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The vendor only targets, or uses best efforts toward, an uptime figure, with no stated formula.",
+      "remedy": "Ask for a committed percentage with a written calculation and a definition of downtime."
+    },
+    {
+      "sign": "The exclusions are so broad, especially for third-party services and maintenance, that almost no outage would count.",
+      "remedy": "Limit exclusions to force majeure, clearly defined customer-caused issues and capped, noticed maintenance."
+    },
+    {
+      "sign": "Credits are the sole remedy and there is no exit for repeated failures, so the customer is stuck with a poorly performing service.",
+      "remedy": "Keep credits as the primary remedy and add termination with a refund of prepaid fees for chronic failure."
+    },
+    {
+      "sign": "The credit claim window closes a week or two after month end, demands heavy documentation, or lets credits expire unused.",
+      "remedy": "Ask for at least 30 days after month end, light documentation, or credits applied automatically."
+    },
+    {
+      "sign": "The vendor's monitoring is the only evidence and the customer has no way to check it.",
+      "remedy": "Add a right to independent monitoring, access to the vendor's data and a meet-and-confer step for discrepancies."
+    },
+    {
+      "sign": "A one-hour response time is read as a one-hour fix.",
+      "remedy": "Check whether the clause commits to resolution or a workaround for the most serious tickets, and whether support hours match when the business runs."
+    },
+    {
+      "sign": "On the vendor side, the commitment exceeds what the infrastructure can deliver, credits are uncapped, or measurement is vague.",
+      "remedy": "Commit to an achievable figure with a buffer, cap credits at a share of fees, and spell out the monitoring approach and formula."
+    },
+    {
+      "sign": "The customer wins a termination right for chronic failure but could not realistically move its data and users to another provider in time to use it.",
+      "remedy": "Ask the business how long a switch would take, and pair the exit right with data export in a usable format and transition help at agreed rates."
+    }
+  ],
+  "check_questions": [
+    "Roughly how much downtime does a 99.9% monthly commitment allow in a 30-day month, and why might that be acceptable for an internal reporting tool but not for an online checkout?",
+    "Why is a credit that can only be applied to future invoices worth less to a customer who expects to leave the vendor?",
+    "The vendor's cloud hosting provider has an outage that takes the service down; what argument does each side make about whether that time counts as downtime?",
+    "Why does a 95th-percentile response time say more about what users experience than an average response time?",
+    "You act for a mid-size customer buying a specialized tool that has no real competitor; which single SLA ask would you spend your limited leverage on, and why that one?"
+  ],
+  "glossary": [
+    {
+      "term": "Service level agreement (SLA)",
+      "meaning": "Contract terms setting measurable performance commitments for a service, how they are measured, what is excluded and what happens when they are missed."
+    },
+    {
+      "term": "Uptime (availability) percentage",
+      "meaning": "The share of minutes in a measurement period, usually a month, during which the service was available, after excluded time is removed."
+    },
+    {
+      "term": "Downtime",
+      "meaning": "The time the contract treats as the service being unavailable; its definition decides what counts against the vendor."
+    },
+    {
+      "term": "Service credit",
+      "meaning": "A reduction in fees, usually a percentage of the monthly fee and usually applied to a future invoice, owed when the vendor misses a service level."
+    },
+    {
+      "term": "Sole and exclusive remedy",
+      "meaning": "Language making the stated remedy, such as credits, the only thing the customer can recover for a given failure."
+    },
+    {
+      "term": "Maintenance window",
+      "meaning": "A pre-agreed period, often overnight or at the weekend, when the vendor may take the service down for planned work without it counting as downtime."
+    },
+    {
+      "term": "Chronic failure termination",
+      "meaning": "A right for the customer to end the contract, usually with a refund of prepaid fees, after the vendor misses its service level repeatedly."
+    },
+    {
+      "term": "Severity level",
+      "meaning": "A ranking of support tickets by business impact that sets how fast the vendor must respond; who assigns it matters."
+    },
+    {
+      "term": "95th percentile",
+      "meaning": "The value that 95% of measurements fall at or below; used for response times because an average can hide a slow tail of requests."
+    },
+    {
+      "term": "Composite SLA",
+      "meaning": "The overall availability of a service that depends on several components in a chain; without redundancy it is lower than any single component's figure."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "dispute-resolution",
+      "dynamic-legal-framework-construction",
+      "economic-incentive-design-practical-enforceability",
+      "force-majeure",
+      "hierarchical-due-diligence",
+      "limitation-of-liability",
+      "maintenance-agreement",
+      "multi-domain-expertise-synthesis",
+      "payment-terms",
+      "saas-agreements",
+      "situation-framing-stakeholder-identification",
+      "termination",
+      "warranties-and-representations"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "service-levels",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

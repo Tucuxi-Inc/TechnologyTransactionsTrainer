@@ -1,0 +1,155 @@
+{
+  "id": "u-depth-calibration",
+  "kind": "habit",
+  "name": "Match depth to the stakes",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Decide how deeply to analyze by what is at stake and whether more work would change the answer, avoiding both too little and too much.",
+  "tags": [
+    "depth-of-processing",
+    "satisficing",
+    "analysis-calibration",
+    "contract-triage",
+    "review-scope",
+    "deadline-pressure",
+    "reversibility"
+  ],
+  "when_to_use": [
+    "A sales or procurement team sends a contract with a deadline, and how far to read and redline it is undecided.",
+    "A deal mixes routine terms with a few that carry real exposure, such as IP ownership, exclusivity or uncapped liability.",
+    "You keep researching or redrafting and are unsure whether more work would change your advice.",
+    "Deciding whether a request needs a quick answer, a full review, or escalation to a specialist or outside counsel."
+  ],
+  "when_not": [
+    "A firm policy already fixes the review a matter needs, such as a required sign-off for a contract type.",
+    "A live incident, such as a data breach, where a response plan and fixed legal deadlines set the first steps, not a depth judgment."
+  ],
+  "key_ideas": [
+    "The goal is appropriate depth, not maximum depth.",
+    "Stakes and reversibility, not how hard a question feels, set how deep to go.",
+    "Stop when more analysis would not change the decision.",
+    "Over-analysis has real costs: time, money and sometimes a worse decision.",
+    "Depth is chosen up front and then monitored, and it can be reset when circumstances change.",
+    "Leverage shapes useful depth: if the other side will not negotiate, a deep redline is wasted and the work shifts to whether to accept and how to manage the risk."
+  ],
+  "misconceptions": [
+    "You can never be too careful, so deeper is always better.",
+    "Analysis is done when it feels complete.",
+    "Easy-looking questions deserve a quick look and hard ones a long one.",
+    "A low-dollar contract is always low stakes."
+  ],
+  "criteria": [
+    {
+      "id": "stakes-threshold",
+      "statement": "Sets the depth of analysis by how severe and how reversible the consequences of an error would be.",
+      "nudge": "Think about what happens if this answer turns out to be off.",
+      "smaller_steps": [
+        "What is the worst result if this goes badly?",
+        "Could that result be undone later?"
+      ],
+      "reasoning": "Severe and irreversible consequences call for deep analysis; minor or easily reversed ones call for a quick look. In a contract, assigning IP, granting exclusivity or a perpetual license is hard to undo, while a short term the client can end for convenience is not. A term likely to become the template for later deals carries more stakes than its dollar value suggests, because it closes future options."
+    },
+    {
+      "id": "marginal-returns",
+      "statement": "Continues analysis only while more work could change the decision, and stops once the decision is stable.",
+      "nudge": "Ask what the next hour of work could change.",
+      "smaller_steps": [
+        "Would any likely finding change your advice?",
+        "What does the next round of analysis cost?"
+      ],
+      "reasoning": "Analysis past the point where the decision could change is waste. Experienced counsel check whether they are in the region of diminishing returns and whether more information is likely to move the answer. Before digging further, they name the one fact that would flip the advice and go get that fact, rather than researching broadly."
+    },
+    {
+      "id": "time-pressure-respected",
+      "statement": "Fits the depth of analysis within any real deadline and keeps low-stakes work from expanding without one.",
+      "nudge": "Look at the time you actually have and what this deserves.",
+      "smaller_steps": [
+        "When does the answer need to be given?",
+        "What depth fits inside that time?"
+      ],
+      "reasoning": "A deadline is a real constraint, so depth is allocated within it. With no deadline and low stakes, counsel keep the work from expanding to fill the time. They also test the deadline itself: a date pressed by the other side may be leverage, and asking whether it is real can buy the depth a high-stakes term needs."
+    },
+    {
+      "id": "uncertainty-tolerance",
+      "statement": "Stops when the remaining uncertainty is acceptable for the stakes, and continues when it is not.",
+      "nudge": "Consider which uncertainty you can live with here.",
+      "smaller_steps": [
+        "What remains uncertain after your analysis?",
+        "Would you be comfortable defending this level of analysis?"
+      ],
+      "reasoning": "Not all uncertainty needs resolving. Counsel stop when what remains is acceptable given the stakes, and they ask whether they could defend the level of analysis if the decision were later questioned. When the uncertainty is still too high but time has run out, they say so in the advice and name the open risk, rather than presenting a quick answer as settled."
+    },
+    {
+      "id": "depth-set-term-by-term",
+      "statement": "Varies depth across the parts of a matter, giving high-exposure terms deep review and routine ones a quick check.",
+      "nudge": "Look for the few terms where an error would cost the most.",
+      "smaller_steps": [
+        "Which terms here carry the most exposure?",
+        "Which terms can you accept after a quick check against your standard form?"
+      ],
+      "reasoning": "Experienced counsel rarely review a whole contract at one depth. They triage: liability, indemnity, IP, data and exclusivity get deep attention when the deal touches them, while boilerplate gets a check against the standard form. They revisit the triage if a routine clause turns out to interact with a risky one, such as a definition that widens an indemnity."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who holds the leverage here, and does that make a close review worth the time it would take?"
+    ],
+    "what": [
+      "What is at stake if what you tell the business here proves off the mark?",
+      "What single fact, if it came to light, would change what you tell the business?"
+    ],
+    "when": [
+      "When have you analyzed enough to stop?"
+    ],
+    "how": [
+      "How much would more analysis improve this decision?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Reviewing every clause of a routine contract at full depth.",
+      "remedy": "Set depth by stakes first, then spend it where an error would cost most."
+    },
+    {
+      "sign": "Giving a quick answer on a decision that cannot be undone.",
+      "remedy": "Check reversibility before settling for a quick answer."
+    },
+    {
+      "sign": "Continuing to research after the advice has stopped changing.",
+      "remedy": "Ask whether the next step could change the decision; if not, stop."
+    },
+    {
+      "sign": "Producing a full redline for a counterparty that has said its terms are not open to change.",
+      "remedy": "Confirm what is negotiable first, then focus on whether to accept, what to manage outside the contract, and who signs off on the risk."
+    }
+  ],
+  "levels": {
+    "novice": "Gives every request the same depth, over-working routine points and under-working the ones that matter.",
+    "competent": "Shows some awareness of stakes and adjusts depth now and then, but still tends to over-analyze.",
+    "expert": "Sets depth by stakes, reversibility and leverage, spends effort only where it could change the advice, and can say why it stopped where it did."
+  },
+  "examples": [
+    "A product team asks for review of a short, free pilot agreement with a vendor. Counsel checks the confidentiality and data terms closely and gives the rest a quick read, because little else could cause lasting harm.",
+    "The sales team at Larkspur Analytics sends a modest order form at quarter end. Counsel reads most of it quickly but stops at a clause giving the customer ownership of all deliverables, which could reach the core product. That clause gets deep review and a call to the business owner; the rest is accepted after a check against the standard form."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-cognitive-load-sensing",
+      "u-confidence-calibration",
+      "u-effort-allocation",
+      "u-goal-decomposition",
+      "u-strategic-priority-setting"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-depth-calibration",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

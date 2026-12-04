@@ -1,0 +1,181 @@
+{
+  "id": "information-stratification",
+  "kind": "habit",
+  "name": "Layer what each audience learns",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Decide what each audience learns, in what detail, framing and timing, rather than treating disclosure as share or withhold.",
+  "tags": [
+    "information stratification",
+    "disclosure management",
+    "need-to-know",
+    "confidentiality tiers",
+    "audience segmentation",
+    "selective transparency",
+    "clean team",
+    "privileged advice"
+  ],
+  "when_to_use": [
+    "The board, the deal team, the counterparty and a regulator each need something about the same matter, but not the same thing.",
+    "Sensitive deal terms, litigation strategy or acquisition plans must reach some people and not others.",
+    "Different audiences should learn of the same matter at different times, such as before and after signing.",
+    "Privileged advice needs controlled distribution, or a negotiation turns on what the other side knows."
+  ],
+  "when_not": [
+    "The information is already public, so there is no choice left about who learns it.",
+    "A subpoena, audit right or regulator's request already defines what must be produced; the scope comes from the request, not from strategy.",
+    "A small team that all share the same need to know, where tiers would only slow the work."
+  ],
+  "key_ideas": [
+    "Disclosure is not binary: different audiences can receive different detail, framing or timing about the same matter.",
+    "Sort information into tiers, from public through internal and confidential to restricted to named people, each with a default level of access.",
+    "Judge sensitivity by the harm a leak would cause, whether reputational, competitive, legal or relational, and by whether that harm could be undone.",
+    "Partial information invites conclusions, so ask what a recipient will infer and what it combines with.",
+    "Each audience gets a package fitted to its role, with an explicit list of what it does not get.",
+    "Information moves between tiers over time, so decide in advance who authorizes a move, what triggers it and how to handle a partial leak."
+  ],
+  "misconceptions": [
+    "Being transparent means telling everyone everything.",
+    "Confidential information can only be kept entirely or disclosed entirely.",
+    "A fact that is harmless alone stays harmless once combined with what the recipient already knows."
+  ],
+  "criteria": [
+    {
+      "id": "classifies-by-sensitivity",
+      "statement": "Sorts the information into sensitivity tiers and judges each item by the kind of harm a leak would cause and whether that harm could be reversed.",
+      "nudge": "Picture this information in the hands of the person you would least want to have it.",
+      "smaller_steps": [
+        "What kind of harm would a leak of this cause?",
+        "Could that harm be undone once it happened?"
+      ],
+      "reasoning": "Sensitivity is set by consequences, not by how the information feels. A reversible relational harm calls for different protection than a permanent competitive or legal one, and the tier then sets default access. Experienced counsel also ask whether they are over-classifying: material marked restricted that the business needs daily gets copied around the controls."
+    },
+    {
+      "id": "anticipates-what-recipients-infer",
+      "statement": "Considers what a recipient needs to understand the information, what they could conclude from a partial picture, and what it combines with.",
+      "nudge": "Think about what the recipient already knows.",
+      "smaller_steps": [
+        "What would someone conclude from only this piece?",
+        "What else does this recipient know that this would complete?"
+      ],
+      "reasoning": "A harmless fragment can complete a picture the recipient has been assembling. Partial disclosure can also mislead, creating a new problem. So the expert reads the package as the recipient would."
+    },
+    {
+      "id": "fits-packages-to-audiences",
+      "statement": "Identifies every audience, internal and external, sets what each needs for its role, and defines what each package includes and excludes.",
+      "nudge": "Start from each audience's role, not from the file.",
+      "smaller_steps": [
+        "What does the board need to decide, as opposed to what would merely interest it?",
+        "What must the counterparty never see?"
+      ],
+      "reasoning": "A board needs the strategy and key risks, the legal team needs full detail, a counterparty needs the position, and a regulator needs the compliance facts. Writing down what each package excludes makes the choice deliberate. A counterparty never sees the fallback or the lowest acceptable price."
+    },
+    {
+      "id": "controls-the-release",
+      "statement": "Sets who may authorize disclosure at each tier, how access is recorded, and what barriers, such as clean teams or privilege handling, protect the most sensitive material.",
+      "nudge": "Ask who could say yes to sharing this, and how you would know they did.",
+      "smaller_steps": [
+        "Who may approve sharing restricted material?",
+        "Where is it recorded who has seen what?"
+      ],
+      "reasoning": "Without a named approver and a record, tiers erode one forward at a time. Sensitive deals use clean teams, a small group allowed to see competitively sensitive data under rules that keep it from the wider business. Privileged material is kept to the people who need it and logged. Because wide circulation can put privilege at risk and sharing data with a competitor can raise antitrust questions, counsel confirm the setup with litigation or antitrust specialists."
+    },
+    {
+      "id": "plans-tier-changes",
+      "statement": "Decides in advance what triggers wider disclosure, who approves the move, and how to respond if information leaks in part.",
+      "nudge": "Look ahead to the day this stops being secret.",
+      "smaller_steps": [
+        "What event will move this information to a wider audience?",
+        "What would you do if half of it leaked tomorrow?"
+      ],
+      "reasoning": "Most information moves between tiers on a known event, such as signing, closing or an announcement. Planning the move keeps each audience's version consistent. A plan for partial leakage lets the team respond with facts rather than improvising."
+    },
+    {
+      "id": "starts-from-duties-and-limits",
+      "statement": "Before choosing what to share, checks what the organization is obliged to disclose and what it is barred from sharing, and layers only within that space.",
+      "nudge": "Look at what is already decided for you before choosing.",
+      "smaller_steps": [
+        "Does an existing confidentiality agreement limit who may see this?",
+        "Is anyone entitled to this information whether or not you want to share it?"
+      ],
+      "reasoning": "Strategy works only in the space that the law and existing contracts leave open. A confidentiality agreement may confine information to a stated purpose or named people, and some audiences, such as a party with an audit right, may be owed information regardless of preference. Experienced counsel map those fixed points first, then layer the rest. Getting the order backward can turn a careful plan into a breach."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who actually needs this information to do their role?"
+    ],
+    "what": [
+      "What harm would follow if this reached someone outside the group meant to see it, and could it be undone?",
+      "Which audience would act differently if it knew this, and how?"
+    ],
+    "when": [
+      "When should this move from confidential to a wider audience?"
+    ],
+    "how": [
+      "How could a recipient combine this with what they already know?"
+    ],
+    "whether": [
+      "Does any contract or rule already decide whether this can be shared?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The full file goes to everyone who asks.",
+      "remedy": "Build a package for each audience, with a list of what it excludes."
+    },
+    {
+      "sign": "An update to the other side reveals the walk-away alternative or the lowest acceptable price.",
+      "remedy": "Share the position, and keep the fallback and the limit inside."
+    },
+    {
+      "sign": "Legal advice is forwarded to a wide business distribution list.",
+      "remedy": "Keep the advice to named people and send the business conclusion separately."
+    },
+    {
+      "sign": "Nobody can say who approved a disclosure or who has seen restricted material.",
+      "remedy": "Name an approver for each tier and keep a record of access."
+    },
+    {
+      "sign": "A partial leak finds the team without a plan.",
+      "remedy": "Decide in advance what triggers wider release and how to respond to a leak."
+    }
+  ],
+  "levels": {
+    "novice": "Treats each request as share or withhold, sending the full file to whoever asks or refusing outright.",
+    "competent": "Sorts information by sensitivity and limits it to need-to-know, but gives every audience the same package and has no plan for when tiers change.",
+    "expert": "Starts from what must or must not be shared, layers the rest by audience and harm if leaked, weighs how each release shifts leverage, and plans who approves moves between tiers."
+  },
+  "examples": [
+    "Before signing an acquisition, counsel for Brightwell Labs gives its board price, key risks and timing; gives a clean team the target's customer pricing; and tells the seller only Brightwell's position, never that a second target is under review.",
+    "A customer's procurement team asks Talmor Software for its full penetration-test report. Counsel checks the customer contract, finds an audit right limited to a summary, and sends a summary of findings and fixes under the contract's confidentiality terms."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "remote-stakeholder-coordination",
+      "systematic-information-gap-identification"
+    ],
+    "general_moves": [
+      {
+        "card": "u-multi-dimensional-risk-assessment",
+        "adds": "Judge each item by the kind of harm a leak would cause and whether it could be undone, ask what a recipient could piece together from it, and watch for over-classifying material the business uses daily.",
+        "reviewed": true
+      },
+      {
+        "card": "u-strategic-communication-architecture",
+        "adds": "Map first what you must disclose and what a contract bars you from sharing, then build a package per audience with a written list of what it excludes, such as the fallback or lowest price.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "information-stratification",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

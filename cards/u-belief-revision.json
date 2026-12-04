@@ -1,0 +1,156 @@
+{
+  "id": "u-belief-revision",
+  "kind": "habit",
+  "name": "Update your view on evidence",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "When new information bears on what you believe, change your view by as much as the evidence warrants, no more and no less, and follow the change through.",
+  "tags": [
+    "meta-cognitive",
+    "epistemic",
+    "belief-update",
+    "evidence-integration",
+    "bayesian-thinking",
+    "risk-reassessment",
+    "counterparty-signals",
+    "changed-facts"
+  ],
+  "when_to_use": [
+    "A new fact arrives after you have advised: a vendor discloses a new subprocessor, a product feature changes, a regulator issues guidance.",
+    "The other side's conduct in a negotiation stops fitting your read of what they want or will accept.",
+    "A business partner or colleague pushes back on your risk assessment with facts you had not seen.",
+    "You find the premise of earlier advice was mistaken, and other advice may rest on it."
+  ],
+  "when_not": [
+    "A single unverified rumor, or the other side's bare assertion with nothing behind it: note it, but do not reopen the advice.",
+    "The question is what position to state at the table, not what you privately believe: a stated position may lag your private view for good reason."
+  ],
+  "key_ideas": [
+    "A belief should track the evidence, not how long you have held it or how much you have invested in it.",
+    "Update in proportion: strong, direct evidence moves you a lot; weak or indirect evidence moves you a little.",
+    "A well-founded view should take stronger evidence to move than a loosely held one.",
+    "Judge evidence by its source and relevance, not by whether it agrees with you.",
+    "A changed belief has consequences; trace them to every conclusion that rested on it.",
+    "Your private view and the position you state at the table can differ: update the view now, and choose deliberately when and how to move the position."
+  ],
+  "misconceptions": [
+    "Changing your mind is a sign of failure; consistency is a virtue in itself.",
+    "Evidence either proves you right or forces a complete reversal.",
+    "Evidence that supports your view is more reliable than evidence against it.",
+    "A firm statement from the other side is strong evidence of what they will accept."
+  ],
+  "criteria": [
+    {
+      "id": "size-the-update-to-evidence",
+      "statement": "Changes the view by an amount that matches the strength and directness of the new evidence: a large shift for strong, direct evidence and little or none for weak or ambiguous evidence.",
+      "nudge": "Weigh how strong and how direct this evidence is before deciding how far to move.",
+      "smaller_steps": [
+        "Does this evidence speak directly to my view, or only indirectly?"
+      ],
+      "reasoning": "The size of an update should match the strength of the evidence. The expert first asks how reliable the source is and what saying it cost them: the other side's bare claim that a term is a deal-breaker is cheap, while a signed policy, an audit report or a paused deal is costly and so more telling. Weak or ambiguous evidence justifies a small move or none; treating every new fact as decisive, or none, both lose accuracy."
+    },
+    {
+      "id": "weigh-the-prior-s-foundation",
+      "statement": "Considers how well-founded the current view is, requiring stronger evidence to move a solid view and moving a loosely held one more readily.",
+      "nudge": "Look at what your current view was built on.",
+      "smaller_steps": [
+        "What was my current view based on, and how solid was that basis?"
+      ],
+      "reasoning": "A view built on careful analysis should resist a single weak signal; a guess should not. Asking what the current view, the prior, rests on tells you how much the new fact must carry before you shift."
+    },
+    {
+      "id": "test-for-motivated-resistance",
+      "statement": "Checks whether resistance to an update would vanish if the evidence pointed the other way, and overrides resistance that fails that test.",
+      "nudge": "Imagine the same evidence pointing the way you hoped.",
+      "smaller_steps": [
+        "Would I accept this evidence if it supported what I already think?"
+      ],
+      "reasoning": "Motivation biases updating, especially when the change threatens a past recommendation or an investment of effort. The symmetry test exposes it: if evidence of the same quality would be welcomed in the other direction, the resistance is motivated, not principled."
+    },
+    {
+      "id": "follow-the-change-through",
+      "statement": "When a view changes, traces the consequences and updates the conclusions that depended on it.",
+      "nudge": "Think about what else you concluded on the strength of the old view.",
+      "smaller_steps": [
+        "Which other conclusions or advice rested on the view that just changed?"
+      ],
+      "reasoning": "Beliefs form networks. A changed view about a vendor's data handling may affect the risk rating, the contract terms requested and the advice already given to the product team. Leaving those untouched produces inconsistent advice."
+    },
+    {
+      "id": "tell-those-who-relied",
+      "statement": "Decides who relied on the earlier view, and how and when to tell them that it has changed.",
+      "nudge": "Consider who acted on what you said before.",
+      "smaller_steps": [
+        "Who made a decision based on my earlier advice?"
+      ],
+      "reasoning": "Advice outlives the moment it was given: a product team may have shipped on it, a sales lead may have promised a customer. The expert weighs how much the change matters to each person who relied on it and tells them in proportion, saying what changed and how sure the new view is. Saying so early usually costs less trust than letting them find out."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who acted on the earlier view and needs to hear that it has changed?"
+    ],
+    "what": [
+      "What new information has arrived, and how reliable is its source?",
+      "What did the earlier view rest on, and how well does that basis stand up now?",
+      "What would you expect to see if the current view here were mistaken?"
+    ],
+    "why": [
+      "Why might whoever supplied this information want you to believe it?"
+    ],
+    "how": [
+      "How much should this evidence shift your view?"
+    ],
+    "whether": [
+      "Would this evidence carry the same weight with you if it pointed the way you hoped?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Searching only for facts that confirm the original advice.",
+      "remedy": "Look deliberately for facts that would show the advice needs to change."
+    },
+    {
+      "sign": "Flipping from one firm conclusion to its opposite on a single new fact.",
+      "remedy": "Move the view in steps sized to the evidence."
+    },
+    {
+      "sign": "Dismissing a fact because it came from someone who disagrees with you.",
+      "remedy": "Judge the fact by its source's reliability and its relevance, not by its direction."
+    },
+    {
+      "sign": "Treating the other side's insistence as proof of their walk-away point.",
+      "remedy": "Ask what they have done, not only said, that would cost them if the claim were untrue."
+    }
+  ],
+  "levels": {
+    "novice": "Holds to the original view despite new evidence, and treats facts that support it as stronger than facts against it.",
+    "competent": "Changes the view once the evidence is overwhelming, but in a single swing and without tracing what else depended on it.",
+    "expert": "Weighs the source and strength of new facts, moves the view in proportion, names what would move it further, and revisits advice built on the old view."
+  },
+  "examples": [
+    "Counsel at Tidewell Systems had rated a vendor low-risk. When the vendor's new security report shows an open finding on access controls, she raises the rating a notch instead of recommending termination, and asks for the fix plan.",
+    "Told by a colleague that customers always accept a certain data clause, counsel at Brackenridge checks recent negotiations, finds two customers pushed back, and softens the claim in her guidance.",
+    "The buyer's counsel insists an uncapped indemnity is non-negotiable. Counsel at Oakhurst notes the claim, but moves her estimate of the buyer's walk-away point only after the buyer pauses the deal over it."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-assumption-surfacing",
+      "u-contradiction-detection",
+      "u-evidence-weighing",
+      "u-source-monitoring",
+      "u-uncertainty-tracking"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-belief-revision",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

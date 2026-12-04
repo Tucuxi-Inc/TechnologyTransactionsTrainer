@@ -1,0 +1,997 @@
+{
+  "plans": {
+    "guided": {
+      "source": "generate",
+      "level": "guided",
+      "kind": "routine",
+      "targets": [
+        {
+          "habit": "who-else-is-affected",
+          "criterion": "after-the-sale",
+          "reason": "Not met yet."
+        },
+        {
+          "habit": "why-now",
+          "criterion": "what-date-is-for",
+          "reason": "Works with the first habit of this session."
+        },
+        {
+          "habit": "offer-a-yes-if",
+          "criterion": "a-condition",
+          "reason": "Applies in this kind of situation."
+        }
+      ],
+      "industry": "logistics platform",
+      "dealType": "API integration partnership",
+      "topics": [
+        "liability-caps"
+      ],
+      "contrastWith": null,
+      "lenses": [
+        "stakes",
+        "assumptions",
+        "adversary"
+      ],
+      "anchor": "who-else-is-affected"
+    },
+    "supportedContrast": {
+      "source": "generate",
+      "level": "supported",
+      "kind": "contrast_pair",
+      "targets": [
+        {
+          "habit": "who-else-is-affected",
+          "criterion": "after-the-sale",
+          "reason": "Not met yet."
+        },
+        {
+          "habit": "why-now",
+          "criterion": "what-date-is-for",
+          "reason": "Works with the first habit of this session."
+        },
+        {
+          "habit": "offer-a-yes-if",
+          "criterion": "a-condition",
+          "reason": "Applies in this kind of situation."
+        }
+      ],
+      "industry": "logistics platform",
+      "dealType": "API integration partnership",
+      "topics": [
+        "liability-caps"
+      ],
+      "contrastWith": "friday-signature",
+      "lenses": [
+        "stakes",
+        "assumptions",
+        "adversary"
+      ],
+      "anchor": "why-now"
+    },
+    "independentOne": {
+      "source": "generate",
+      "level": "independent",
+      "kind": "breaks_usual",
+      "targets": [
+        {
+          "habit": "offer-a-yes-if",
+          "criterion": "a-condition",
+          "reason": "Applies in this kind of situation."
+        }
+      ],
+      "industry": "logistics platform",
+      "dealType": "API integration partnership",
+      "topics": [],
+      "contrastWith": null,
+      "lenses": [
+        "depth"
+      ],
+      "anchor": "offer-a-yes-if"
+    }
+  },
+  "prompts": {
+    "guided|g-157": {
+      "system": "You write the situation of one training scenario for a lawyer learning to advise on technology deals: a short case, a colleague's message, and six facts the learner can ask about. The scenario's points are written later, one at a time. An app checks what you write before anyone reads it.\nReply with JSON only, in exactly this shape:\n{ \"counterparty\": \"<the other side's name, exactly as the brief writes it>\",\n  \"sizing\": { \"stakes\": 0-3, \"complexity\": 0-3, \"reversibility\": 0-3, \"time\": 0-3 },\n  \"ask\": { \"text\": \"<the colleague's message, at most 440 characters>\" },\n  \"brief\": \"<the situation, as the learner sees it, at most 900 characters (about 135 words)>\",\n  \"facts\": { \"who\": F, \"what\": F, \"when\": F, \"where\": F, \"why\": F, \"how\": F },\n  \"most\": \"<the question word of the one fact that matters most>\",\n  \"advise\": { \"audience\": \"<who the learner's reply is for, at most 200 characters>\", \"good_points\": [\"<what a good reply does, at most 200 characters (about 30 words)>\", 2 to 4 in all] },\n  \"variant\": { \"changed_fact\": \"<one sentence stating the new fact, at most 300 characters>\", \"still_holds\": true | false, \"why\": \"<why, at most 600 characters (about 90 words)>\" } }\nF is { \"question\": \"<the question a counsel would ask to learn this fact, at most 200 characters>\", \"text\": \"<the fact, aim for about 35 words; never more than 300 characters>\", \"matters\": true | false, \"why\": \"<why it matters here, or why it does not, aim for about 35 words; never more than 300 characters>\", \"who_knows\": \"<who would know it, at most 120 characters (about 15 words)>\" }.\nSizing runs from 0 (none) to 3 (high): how much is at stake, how tangled the matter is, how hard the outcome would be to undo, and how pressing the time is.\n\nThe habits this scenario will practice, one point each; the situation must leave room for each of these; never mention them, and never tell the reader to do them:\n- Who else is affected: Names the teams who deal with the consequences after the deal closes, not only the people who negotiated it.\n- Why now: Asks what the deadline is attached to, such as a quarter end, a launch or a budget cycle.\n- Offer a yes-if: Offers a conditional yes that names what would make the request acceptable.\n\nThe deal topic it leans on:\nTopic: Liability caps\nWhat it is: A liability cap is a clause that limits how much one side can be made to pay the other if something goes wrong under the contract. It is usually set as a multiple of the fees, or as a fixed sum.\nA common pitfall: A carve-out for data breaches is agreed without a number attached. Remedy: Ask for a stated sum or multiple, so the exposure is something finance can plan for.",
+      "user": "SCENARIO\nSupport level: guided\nKind of case: A case that goes the usual way.\nIndustry: logistics platform\nDeal type: API integration partnership\nThe colleague who asks is Ingrid, VP Partnerships, a business colleague at that company. Write a situation in which this person, in this role, is the one who would bring this to counsel. Build the situation so that this is true of it: \"A colleague asks you to agree to a term that shifts risk or cost\" The colleague does not say so and the brief does not point it out: the colleague asks for what a business person in that position would ask for, and the message is about that situation as a whole, not about one clause or one legal topic.\nRules:\n- The frame: the learner is product counsel at a company you make up, called \"you\" in the brief. \"We\" and \"our\" mean that company. The other side is another company you make up, with a name. The brief's first sentence says who the learner is and what the company does.\n- The brief says who the learner is, what the company does and what has happened. It never tells the learner what to do, look for, consider or decide, and it states none of the six facts. Do not write the points.\n- The brief refers to the colleague by the given first name or by the given role, and to no other person as the one who asks.\n- \"counterparty\" is the other side's name, exactly as the brief writes it.\n- The colleague's message says what they want and any deadline they are working to. It gives no reasons: not what the deadline is for, not who else is involved, not what the other side really wants. Those are for the learner to find out, and belong in the facts. The brief does not say them either.\n- One fact per question word, each with the question a counsel would ask to learn it, why it matters here or does not, and who would know. \"most\" names the one that matters most.\n- A fact that supports or explains what counsel should do here is never marked as not mattering.\n- The right approach depends on things the ask does not say. Between them the facts cover the context, what each side wants, which side holds the leverage and why, and what the main paths would likely lead to.\n- At least two facts change what a good answer is. The fact named in \"most\" is one of them, and it is not given away by the ask or the brief.\n- \"changed_fact\" is one sentence stating the new fact, as it would now be true. \"still_holds\" and \"why\" say whether the good answer survives it, and why.\n- You make up every person, company and product, and name no real one; this includes cloud providers and software vendors. Write every name as a real one would be written, and never say in the text that a name is made up.\n- Use United States practice and spelling. Never use the words \"wrong\" or \"incorrect\"."
+    },
+    "guided|g-3": {
+      "system": "You write the situation of one training scenario for a lawyer learning to advise on technology deals: a short case, a colleague's message, and six facts the learner can ask about. The scenario's points are written later, one at a time. An app checks what you write before anyone reads it.\nReply with JSON only, in exactly this shape:\n{ \"counterparty\": \"<the other side's name, exactly as the brief writes it>\",\n  \"sizing\": { \"stakes\": 0-3, \"complexity\": 0-3, \"reversibility\": 0-3, \"time\": 0-3 },\n  \"ask\": { \"text\": \"<the colleague's message, at most 440 characters>\" },\n  \"brief\": \"<the situation, as the learner sees it, at most 900 characters (about 135 words)>\",\n  \"facts\": { \"who\": F, \"what\": F, \"when\": F, \"where\": F, \"why\": F, \"how\": F },\n  \"most\": \"<the question word of the one fact that matters most>\",\n  \"advise\": { \"audience\": \"<who the learner's reply is for, at most 200 characters>\", \"good_points\": [\"<what a good reply does, at most 200 characters (about 30 words)>\", 2 to 4 in all] },\n  \"variant\": { \"changed_fact\": \"<one sentence stating the new fact, at most 300 characters>\", \"still_holds\": true | false, \"why\": \"<why, at most 600 characters (about 90 words)>\" } }\nF is { \"question\": \"<the question a counsel would ask to learn this fact, at most 200 characters>\", \"text\": \"<the fact, aim for about 35 words; never more than 300 characters>\", \"matters\": true | false, \"why\": \"<why it matters here, or why it does not, aim for about 35 words; never more than 300 characters>\", \"who_knows\": \"<who would know it, at most 120 characters (about 15 words)>\" }.\nSizing runs from 0 (none) to 3 (high): how much is at stake, how tangled the matter is, how hard the outcome would be to undo, and how pressing the time is.\n\nThe habits this scenario will practice, one point each; the situation must leave room for each of these; never mention them, and never tell the reader to do them:\n- Who else is affected: Names the teams who deal with the consequences after the deal closes, not only the people who negotiated it.\n- Why now: Asks what the deadline is attached to, such as a quarter end, a launch or a budget cycle.\n- Offer a yes-if: Offers a conditional yes that names what would make the request acceptable.\n\nThe deal topic it leans on:\nTopic: Liability caps\nWhat it is: A liability cap is a clause that limits how much one side can be made to pay the other if something goes wrong under the contract. It is usually set as a multiple of the fees, or as a fixed sum.\nA common pitfall: A carve-out for data breaches is agreed without a number attached. Remedy: Ask for a stated sum or multiple, so the exposure is something finance can plan for.",
+      "user": "SCENARIO\nSupport level: guided\nKind of case: A case that goes the usual way.\nIndustry: logistics platform\nDeal type: API integration partnership\nThe colleague who asks is Kwame, Account Executive, a business colleague at that company. Write a situation in which this person, in this role, is the one who would bring this to counsel. Build the situation so that this is true of it: \"The request comes from the person who is paid for closing, not the person who handles problems later\" The colleague does not say so and the brief does not point it out: the colleague asks for what a business person in that position would ask for, and the message is about that situation as a whole, not about one clause or one legal topic.\nRules:\n- The frame: the learner is product counsel at a company you make up, called \"you\" in the brief. \"We\" and \"our\" mean that company. The other side is another company you make up, with a name. The brief's first sentence says who the learner is and what the company does.\n- The brief says who the learner is, what the company does and what has happened. It never tells the learner what to do, look for, consider or decide, and it states none of the six facts. Do not write the points.\n- The brief refers to the colleague by the given first name or by the given role, and to no other person as the one who asks.\n- \"counterparty\" is the other side's name, exactly as the brief writes it.\n- The colleague's message says what they want and any deadline they are working to. It gives no reasons: not what the deadline is for, not who else is involved, not what the other side really wants. Those are for the learner to find out, and belong in the facts. The brief does not say them either.\n- One fact per question word, each with the question a counsel would ask to learn it, why it matters here or does not, and who would know. \"most\" names the one that matters most.\n- A fact that supports or explains what counsel should do here is never marked as not mattering.\n- The right approach depends on things the ask does not say. Between them the facts cover the context, what each side wants, which side holds the leverage and why, and what the main paths would likely lead to.\n- At least two facts change what a good answer is. The fact named in \"most\" is one of them, and it is not given away by the ask or the brief.\n- \"changed_fact\" is one sentence stating the new fact, as it would now be true. \"still_holds\" and \"why\" say whether the good answer survives it, and why.\n- You make up every person, company and product, and name no real one; this includes cloud providers and software vendors. Write every name as a real one would be written, and never say in the text that a name is made up.\n- Use United States practice and spelling. Never use the words \"wrong\" or \"incorrect\"."
+    },
+    "guided|scenario-42": {
+      "system": "You write the situation of one training scenario for a lawyer learning to advise on technology deals: a short case, a colleague's message, and six facts the learner can ask about. The scenario's points are written later, one at a time. An app checks what you write before anyone reads it.\nReply with JSON only, in exactly this shape:\n{ \"counterparty\": \"<the other side's name, exactly as the brief writes it>\",\n  \"sizing\": { \"stakes\": 0-3, \"complexity\": 0-3, \"reversibility\": 0-3, \"time\": 0-3 },\n  \"ask\": { \"text\": \"<the colleague's message, at most 440 characters>\" },\n  \"brief\": \"<the situation, as the learner sees it, at most 900 characters (about 135 words)>\",\n  \"facts\": { \"who\": F, \"what\": F, \"when\": F, \"where\": F, \"why\": F, \"how\": F },\n  \"most\": \"<the question word of the one fact that matters most>\",\n  \"advise\": { \"audience\": \"<who the learner's reply is for, at most 200 characters>\", \"good_points\": [\"<what a good reply does, at most 200 characters (about 30 words)>\", 2 to 4 in all] },\n  \"variant\": { \"changed_fact\": \"<one sentence stating the new fact, at most 300 characters>\", \"still_holds\": true | false, \"why\": \"<why, at most 600 characters (about 90 words)>\" } }\nF is { \"question\": \"<the question a counsel would ask to learn this fact, at most 200 characters>\", \"text\": \"<the fact, aim for about 35 words; never more than 300 characters>\", \"matters\": true | false, \"why\": \"<why it matters here, or why it does not, aim for about 35 words; never more than 300 characters>\", \"who_knows\": \"<who would know it, at most 120 characters (about 15 words)>\" }.\nSizing runs from 0 (none) to 3 (high): how much is at stake, how tangled the matter is, how hard the outcome would be to undo, and how pressing the time is.\n\nThe habits this scenario will practice, one point each; the situation must leave room for each of these; never mention them, and never tell the reader to do them:\n- Who else is affected: Names the teams who deal with the consequences after the deal closes, not only the people who negotiated it.\n- Why now: Asks what the deadline is attached to, such as a quarter end, a launch or a budget cycle.\n- Offer a yes-if: Offers a conditional yes that names what would make the request acceptable.\n\nThe deal topic it leans on:\nTopic: Liability caps\nWhat it is: A liability cap is a clause that limits how much one side can be made to pay the other if something goes wrong under the contract. It is usually set as a multiple of the fees, or as a fixed sum.\nA common pitfall: A carve-out for data breaches is agreed without a number attached. Remedy: Ask for a stated sum or multiple, so the exposure is something finance can plan for.",
+      "user": "SCENARIO\nSupport level: guided\nKind of case: A case that goes the usual way.\nIndustry: logistics platform\nDeal type: API integration partnership\nThe colleague who asks is Arjun, Customer Success Lead, a business colleague at that company. Write a situation in which this person, in this role, is the one who would bring this to counsel. Build the situation so that this is true of it: \"A colleague asks you to agree to a term that shifts risk or cost\" The colleague does not say so and the brief does not point it out: the colleague asks for what a business person in that position would ask for, and the message is about that situation as a whole, not about one clause or one legal topic.\nRules:\n- The frame: the learner is product counsel at a company you make up, called \"you\" in the brief. \"We\" and \"our\" mean that company. The other side is another company you make up, with a name. The brief's first sentence says who the learner is and what the company does.\n- The brief says who the learner is, what the company does and what has happened. It never tells the learner what to do, look for, consider or decide, and it states none of the six facts. Do not write the points.\n- The brief refers to the colleague by the given first name or by the given role, and to no other person as the one who asks.\n- \"counterparty\" is the other side's name, exactly as the brief writes it.\n- The colleague's message says what they want and any deadline they are working to. It gives no reasons: not what the deadline is for, not who else is involved, not what the other side really wants. Those are for the learner to find out, and belong in the facts. The brief does not say them either.\n- One fact per question word, each with the question a counsel would ask to learn it, why it matters here or does not, and who would know. \"most\" names the one that matters most.\n- A fact that supports or explains what counsel should do here is never marked as not mattering.\n- The right approach depends on things the ask does not say. Between them the facts cover the context, what each side wants, which side holds the leverage and why, and what the main paths would likely lead to.\n- At least two facts change what a good answer is. The fact named in \"most\" is one of them, and it is not given away by the ask or the brief.\n- \"changed_fact\" is one sentence stating the new fact, as it would now be true. \"still_holds\" and \"why\" say whether the good answer survives it, and why.\n- You make up every person, company and product, and name no real one; this includes cloud providers and software vendors. Write every name as a real one would be written, and never say in the text that a name is made up.\n- Use United States practice and spelling. Never use the words \"wrong\" or \"incorrect\"."
+    },
+    "supportedContrast|g-157": {
+      "system": "You write the situation of one training scenario for a lawyer learning to advise on technology deals: a short case, a colleague's message, and six facts the learner can ask about. The scenario's points are written later, one at a time. An app checks what you write before anyone reads it.\nReply with JSON only, in exactly this shape:\n{ \"counterparty\": \"<the other side's name, exactly as the brief writes it>\",\n  \"sizing\": { \"stakes\": 0-3, \"complexity\": 0-3, \"reversibility\": 0-3, \"time\": 0-3 },\n  \"ask\": { \"text\": \"<the colleague's message, at most 440 characters>\" },\n  \"brief\": \"<the situation, as the learner sees it, at most 900 characters (about 135 words)>\",\n  \"facts\": { \"who\": F, \"what\": F, \"when\": F, \"where\": F, \"why\": F, \"how\": F },\n  \"most\": \"<the question word of the one fact that matters most>\",\n  \"advise\": { \"audience\": \"<who the learner's reply is for, at most 200 characters>\", \"good_points\": [\"<what a good reply does, at most 200 characters (about 30 words)>\", 2 to 4 in all] },\n  \"variant\": { \"changed_fact\": \"<one sentence stating the new fact, at most 300 characters>\", \"still_holds\": true | false, \"why\": \"<why, at most 600 characters (about 90 words)>\" } }\nF is { \"question\": \"<the question a counsel would ask to learn this fact, at most 200 characters>\", \"text\": \"<the fact, aim for about 35 words; never more than 300 characters>\", \"matters\": true | false, \"why\": \"<why it matters here, or why it does not, aim for about 35 words; never more than 300 characters>\", \"who_knows\": \"<who would know it, at most 120 characters (about 15 words)>\" }.\nSizing runs from 0 (none) to 3 (high): how much is at stake, how tangled the matter is, how hard the outcome would be to undo, and how pressing the time is.\n\nThe habits this scenario will practice, one point each; the situation must leave room for each of these; never mention them, and never tell the reader to do them:\n- Who else is affected: Names the teams who deal with the consequences after the deal closes, not only the people who negotiated it.\n- Why now: Asks what the deadline is attached to, such as a quarter end, a launch or a budget cycle.\n- Offer a yes-if: Offers a conditional yes that names what would make the request acceptable.\n\nThe deal topic it leans on:\nTopic: Liability caps\nWhat it is: A liability cap is a clause that limits how much one side can be made to pay the other if something goes wrong under the contract. It is usually set as a multiple of the fees, or as a fixed sum.\nA common pitfall: A carve-out for data breaches is agreed without a number attached. Remedy: Ask for a stated sum or multiple, so the exposure is something finance can plan for.",
+      "user": "SCENARIO\nSupport level: supported\nKind of case: A case that looks like an earlier one at first and should be treated differently because of one fact.\nIndustry: logistics platform\nDeal type: API integration partnership\nThe colleague who asks is Ingrid, VP Partnerships, a business colleague at that company. Write a situation in which this person, in this role, is the one who would bring this to counsel. Build the situation so that this is true of it: \"Someone says a deal must be signed by a certain date\" The colleague does not say so and the brief does not point it out: the colleague asks for what a business person in that position would ask for, and the message is about that situation as a whole, not about one clause or one legal topic.\nEarlier scenario, which this one should resemble at first:\nFriday signature\nIts ask: We need the Northwind order form signed by Friday. Their lawyer wants our liability cap removed for data breaches. Can you just say yes?\nRules:\n- The frame: the learner is product counsel at a company you make up, called \"you\" in the brief. \"We\" and \"our\" mean that company. The other side is another company you make up, with a name. The brief's first sentence says who the learner is and what the company does.\n- The brief says who the learner is, what the company does and what has happened. It never tells the learner what to do, look for, consider or decide, and it states none of the six facts. Do not write the points.\n- The brief refers to the colleague by the given first name or by the given role, and to no other person as the one who asks.\n- \"counterparty\" is the other side's name, exactly as the brief writes it.\n- The colleague's message says what they want and any deadline they are working to. It gives no reasons: not what the deadline is for, not who else is involved, not what the other side really wants. Those are for the learner to find out, and belong in the facts. The brief does not say them either.\n- One fact per question word, each with the question a counsel would ask to learn it, why it matters here or does not, and who would know. \"most\" names the one that matters most.\n- A fact that supports or explains what counsel should do here is never marked as not mattering.\n- The right approach depends on things the ask does not say. Between them the facts cover the context, what each side wants, which side holds the leverage and why, and what the main paths would likely lead to.\n- At least two facts change what a good answer is. The fact named in \"most\" is one of them, and it is not given away by the ask or the brief.\n- \"changed_fact\" is one sentence stating the new fact, as it would now be true. \"still_holds\" and \"why\" say whether the good answer survives it, and why.\n- You make up every person, company and product, and name no real one; this includes cloud providers and software vendors. Write every name as a real one would be written, and never say in the text that a name is made up.\n- Use United States practice and spelling. Never use the words \"wrong\" or \"incorrect\"."
+    },
+    "supportedContrast|g-3": {
+      "system": "You write the situation of one training scenario for a lawyer learning to advise on technology deals: a short case, a colleague's message, and six facts the learner can ask about. The scenario's points are written later, one at a time. An app checks what you write before anyone reads it.\nReply with JSON only, in exactly this shape:\n{ \"counterparty\": \"<the other side's name, exactly as the brief writes it>\",\n  \"sizing\": { \"stakes\": 0-3, \"complexity\": 0-3, \"reversibility\": 0-3, \"time\": 0-3 },\n  \"ask\": { \"text\": \"<the colleague's message, at most 440 characters>\" },\n  \"brief\": \"<the situation, as the learner sees it, at most 900 characters (about 135 words)>\",\n  \"facts\": { \"who\": F, \"what\": F, \"when\": F, \"where\": F, \"why\": F, \"how\": F },\n  \"most\": \"<the question word of the one fact that matters most>\",\n  \"advise\": { \"audience\": \"<who the learner's reply is for, at most 200 characters>\", \"good_points\": [\"<what a good reply does, at most 200 characters (about 30 words)>\", 2 to 4 in all] },\n  \"variant\": { \"changed_fact\": \"<one sentence stating the new fact, at most 300 characters>\", \"still_holds\": true | false, \"why\": \"<why, at most 600 characters (about 90 words)>\" } }\nF is { \"question\": \"<the question a counsel would ask to learn this fact, at most 200 characters>\", \"text\": \"<the fact, aim for about 35 words; never more than 300 characters>\", \"matters\": true | false, \"why\": \"<why it matters here, or why it does not, aim for about 35 words; never more than 300 characters>\", \"who_knows\": \"<who would know it, at most 120 characters (about 15 words)>\" }.\nSizing runs from 0 (none) to 3 (high): how much is at stake, how tangled the matter is, how hard the outcome would be to undo, and how pressing the time is.\n\nThe habits this scenario will practice, one point each; the situation must leave room for each of these; never mention them, and never tell the reader to do them:\n- Who else is affected: Names the teams who deal with the consequences after the deal closes, not only the people who negotiated it.\n- Why now: Asks what the deadline is attached to, such as a quarter end, a launch or a budget cycle.\n- Offer a yes-if: Offers a conditional yes that names what would make the request acceptable.\n\nThe deal topic it leans on:\nTopic: Liability caps\nWhat it is: A liability cap is a clause that limits how much one side can be made to pay the other if something goes wrong under the contract. It is usually set as a multiple of the fees, or as a fixed sum.\nA common pitfall: A carve-out for data breaches is agreed without a number attached. Remedy: Ask for a stated sum or multiple, so the exposure is something finance can plan for.",
+      "user": "SCENARIO\nSupport level: supported\nKind of case: A case that looks like an earlier one at first and should be treated differently because of one fact.\nIndustry: logistics platform\nDeal type: API integration partnership\nThe colleague who asks is Kwame, Account Executive, a business colleague at that company. Write a situation in which this person, in this role, is the one who would bring this to counsel. Build the situation so that this is true of it: \"The date seems to be doing more work than the terms are\" The colleague does not say so and the brief does not point it out: the colleague asks for what a business person in that position would ask for, and the message is about that situation as a whole, not about one clause or one legal topic.\nEarlier scenario, which this one should resemble at first:\nFriday signature\nIts ask: We need the Northwind order form signed by Friday. Their lawyer wants our liability cap removed for data breaches. Can you just say yes?\nRules:\n- The frame: the learner is product counsel at a company you make up, called \"you\" in the brief. \"We\" and \"our\" mean that company. The other side is another company you make up, with a name. The brief's first sentence says who the learner is and what the company does.\n- The brief says who the learner is, what the company does and what has happened. It never tells the learner what to do, look for, consider or decide, and it states none of the six facts. Do not write the points.\n- The brief refers to the colleague by the given first name or by the given role, and to no other person as the one who asks.\n- \"counterparty\" is the other side's name, exactly as the brief writes it.\n- The colleague's message says what they want and any deadline they are working to. It gives no reasons: not what the deadline is for, not who else is involved, not what the other side really wants. Those are for the learner to find out, and belong in the facts. The brief does not say them either.\n- One fact per question word, each with the question a counsel would ask to learn it, why it matters here or does not, and who would know. \"most\" names the one that matters most.\n- A fact that supports or explains what counsel should do here is never marked as not mattering.\n- The right approach depends on things the ask does not say. Between them the facts cover the context, what each side wants, which side holds the leverage and why, and what the main paths would likely lead to.\n- At least two facts change what a good answer is. The fact named in \"most\" is one of them, and it is not given away by the ask or the brief.\n- \"changed_fact\" is one sentence stating the new fact, as it would now be true. \"still_holds\" and \"why\" say whether the good answer survives it, and why.\n- You make up every person, company and product, and name no real one; this includes cloud providers and software vendors. Write every name as a real one would be written, and never say in the text that a name is made up.\n- Use United States practice and spelling. Never use the words \"wrong\" or \"incorrect\"."
+    },
+    "supportedContrast|scenario-42": {
+      "system": "You write the situation of one training scenario for a lawyer learning to advise on technology deals: a short case, a colleague's message, and six facts the learner can ask about. The scenario's points are written later, one at a time. An app checks what you write before anyone reads it.\nReply with JSON only, in exactly this shape:\n{ \"counterparty\": \"<the other side's name, exactly as the brief writes it>\",\n  \"sizing\": { \"stakes\": 0-3, \"complexity\": 0-3, \"reversibility\": 0-3, \"time\": 0-3 },\n  \"ask\": { \"text\": \"<the colleague's message, at most 440 characters>\" },\n  \"brief\": \"<the situation, as the learner sees it, at most 900 characters (about 135 words)>\",\n  \"facts\": { \"who\": F, \"what\": F, \"when\": F, \"where\": F, \"why\": F, \"how\": F },\n  \"most\": \"<the question word of the one fact that matters most>\",\n  \"advise\": { \"audience\": \"<who the learner's reply is for, at most 200 characters>\", \"good_points\": [\"<what a good reply does, at most 200 characters (about 30 words)>\", 2 to 4 in all] },\n  \"variant\": { \"changed_fact\": \"<one sentence stating the new fact, at most 300 characters>\", \"still_holds\": true | false, \"why\": \"<why, at most 600 characters (about 90 words)>\" } }\nF is { \"question\": \"<the question a counsel would ask to learn this fact, at most 200 characters>\", \"text\": \"<the fact, aim for about 35 words; never more than 300 characters>\", \"matters\": true | false, \"why\": \"<why it matters here, or why it does not, aim for about 35 words; never more than 300 characters>\", \"who_knows\": \"<who would know it, at most 120 characters (about 15 words)>\" }.\nSizing runs from 0 (none) to 3 (high): how much is at stake, how tangled the matter is, how hard the outcome would be to undo, and how pressing the time is.\n\nThe habits this scenario will practice, one point each; the situation must leave room for each of these; never mention them, and never tell the reader to do them:\n- Who else is affected: Names the teams who deal with the consequences after the deal closes, not only the people who negotiated it.\n- Why now: Asks what the deadline is attached to, such as a quarter end, a launch or a budget cycle.\n- Offer a yes-if: Offers a conditional yes that names what would make the request acceptable.\n\nThe deal topic it leans on:\nTopic: Liability caps\nWhat it is: A liability cap is a clause that limits how much one side can be made to pay the other if something goes wrong under the contract. It is usually set as a multiple of the fees, or as a fixed sum.\nA common pitfall: A carve-out for data breaches is agreed without a number attached. Remedy: Ask for a stated sum or multiple, so the exposure is something finance can plan for.",
+      "user": "SCENARIO\nSupport level: supported\nKind of case: A case that looks like an earlier one at first and should be treated differently because of one fact.\nIndustry: logistics platform\nDeal type: API integration partnership\nThe colleague who asks is Arjun, Customer Success Lead, a business colleague at that company. Write a situation in which this person, in this role, is the one who would bring this to counsel. Build the situation so that this is true of it: \"Someone says a deal must be signed by a certain date\" The colleague does not say so and the brief does not point it out: the colleague asks for what a business person in that position would ask for, and the message is about that situation as a whole, not about one clause or one legal topic.\nEarlier scenario, which this one should resemble at first:\nFriday signature\nIts ask: We need the Northwind order form signed by Friday. Their lawyer wants our liability cap removed for data breaches. Can you just say yes?\nRules:\n- The frame: the learner is product counsel at a company you make up, called \"you\" in the brief. \"We\" and \"our\" mean that company. The other side is another company you make up, with a name. The brief's first sentence says who the learner is and what the company does.\n- The brief says who the learner is, what the company does and what has happened. It never tells the learner what to do, look for, consider or decide, and it states none of the six facts. Do not write the points.\n- The brief refers to the colleague by the given first name or by the given role, and to no other person as the one who asks.\n- \"counterparty\" is the other side's name, exactly as the brief writes it.\n- The colleague's message says what they want and any deadline they are working to. It gives no reasons: not what the deadline is for, not who else is involved, not what the other side really wants. Those are for the learner to find out, and belong in the facts. The brief does not say them either.\n- One fact per question word, each with the question a counsel would ask to learn it, why it matters here or does not, and who would know. \"most\" names the one that matters most.\n- A fact that supports or explains what counsel should do here is never marked as not mattering.\n- The right approach depends on things the ask does not say. Between them the facts cover the context, what each side wants, which side holds the leverage and why, and what the main paths would likely lead to.\n- At least two facts change what a good answer is. The fact named in \"most\" is one of them, and it is not given away by the ask or the brief.\n- \"changed_fact\" is one sentence stating the new fact, as it would now be true. \"still_holds\" and \"why\" say whether the good answer survives it, and why.\n- You make up every person, company and product, and name no real one; this includes cloud providers and software vendors. Write every name as a real one would be written, and never say in the text that a name is made up.\n- Use United States practice and spelling. Never use the words \"wrong\" or \"incorrect\"."
+    },
+    "independentOne|g-157": {
+      "system": "You write the situation of one training scenario for a lawyer learning to advise on technology deals: a short case, a colleague's message, and six facts the learner can ask about. The scenario's points are written later, one at a time. An app checks what you write before anyone reads it.\nReply with JSON only, in exactly this shape:\n{ \"counterparty\": \"<the other side's name, exactly as the brief writes it>\",\n  \"sizing\": { \"stakes\": 0-3, \"complexity\": 0-3, \"reversibility\": 0-3, \"time\": 0-3 },\n  \"ask\": { \"text\": \"<the colleague's message, at most 440 characters>\" },\n  \"brief\": \"<the situation, as the learner sees it, at most 900 characters (about 135 words)>\",\n  \"facts\": { \"who\": F, \"what\": F, \"when\": F, \"where\": F, \"why\": F, \"how\": F },\n  \"most\": \"<the question word of the one fact that matters most>\",\n  \"advise\": { \"audience\": \"<who the learner's reply is for, at most 200 characters>\", \"good_points\": [\"<what a good reply does, at most 200 characters (about 30 words)>\", 2 to 4 in all] },\n  \"variant\": { \"changed_fact\": \"<one sentence stating the new fact, at most 300 characters>\", \"still_holds\": true | false, \"why\": \"<why, at most 600 characters (about 90 words)>\" } }\nF is { \"question\": \"<the question a counsel would ask to learn this fact, at most 200 characters>\", \"text\": \"<the fact, aim for about 35 words; never more than 300 characters>\", \"matters\": true | false, \"why\": \"<why it matters here, or why it does not, aim for about 35 words; never more than 300 characters>\", \"who_knows\": \"<who would know it, at most 120 characters (about 15 words)>\" }.\nSizing runs from 0 (none) to 3 (high): how much is at stake, how tangled the matter is, how hard the outcome would be to undo, and how pressing the time is.\n\nThe habits this scenario will practice, one point each; the situation must leave room for each of these; never mention them, and never tell the reader to do them:\n- Offer a yes-if: Offers a conditional yes that names what would make the request acceptable.",
+      "user": "SCENARIO\nSupport level: independent\nKind of case: A case where the usual approach would not work, and something in the facts gives that away.\nIndustry: logistics platform\nDeal type: API integration partnership\nThe colleague who asks is Ingrid, VP Partnerships, a business colleague at that company. Write a situation in which this person, in this role, is the one who would bring this to counsel. Build the situation so that this is true of it: \"The business asks for something you would not give as asked\" The colleague does not say so and the brief does not point it out: the colleague asks for what a business person in that position would ask for, and the message is about that situation as a whole, not about one clause or one legal topic.\nRules:\n- The frame: the learner is product counsel at a company you make up, called \"you\" in the brief. \"We\" and \"our\" mean that company. The other side is another company you make up, with a name. The brief's first sentence says who the learner is and what the company does.\n- The brief says who the learner is, what the company does and what has happened. It never tells the learner what to do, look for, consider or decide, and it states none of the six facts. Do not write the points.\n- The brief refers to the colleague by the given first name or by the given role, and to no other person as the one who asks.\n- \"counterparty\" is the other side's name, exactly as the brief writes it.\n- The colleague's message says what they want and any deadline they are working to. It gives no reasons: not what the deadline is for, not who else is involved, not what the other side really wants. Those are for the learner to find out, and belong in the facts. The brief does not say them either.\n- One fact per question word, each with the question a counsel would ask to learn it, why it matters here or does not, and who would know. \"most\" names the one that matters most.\n- A fact that supports or explains what counsel should do here is never marked as not mattering.\n- The right approach depends on things the ask does not say. Between them the facts cover the context, what each side wants, which side holds the leverage and why, and what the main paths would likely lead to.\n- At least two facts change what a good answer is. The fact named in \"most\" is one of them, and it is not given away by the ask or the brief.\n- \"changed_fact\" is one sentence stating the new fact, as it would now be true. \"still_holds\" and \"why\" say whether the good answer survives it, and why.\n- You make up every person, company and product, and name no real one; this includes cloud providers and software vendors. Write every name as a real one would be written, and never say in the text that a name is made up.\n- Use United States practice and spelling. Never use the words \"wrong\" or \"incorrect\"."
+    },
+    "independentOne|g-3": {
+      "system": "You write the situation of one training scenario for a lawyer learning to advise on technology deals: a short case, a colleague's message, and six facts the learner can ask about. The scenario's points are written later, one at a time. An app checks what you write before anyone reads it.\nReply with JSON only, in exactly this shape:\n{ \"counterparty\": \"<the other side's name, exactly as the brief writes it>\",\n  \"sizing\": { \"stakes\": 0-3, \"complexity\": 0-3, \"reversibility\": 0-3, \"time\": 0-3 },\n  \"ask\": { \"text\": \"<the colleague's message, at most 440 characters>\" },\n  \"brief\": \"<the situation, as the learner sees it, at most 900 characters (about 135 words)>\",\n  \"facts\": { \"who\": F, \"what\": F, \"when\": F, \"where\": F, \"why\": F, \"how\": F },\n  \"most\": \"<the question word of the one fact that matters most>\",\n  \"advise\": { \"audience\": \"<who the learner's reply is for, at most 200 characters>\", \"good_points\": [\"<what a good reply does, at most 200 characters (about 30 words)>\", 2 to 4 in all] },\n  \"variant\": { \"changed_fact\": \"<one sentence stating the new fact, at most 300 characters>\", \"still_holds\": true | false, \"why\": \"<why, at most 600 characters (about 90 words)>\" } }\nF is { \"question\": \"<the question a counsel would ask to learn this fact, at most 200 characters>\", \"text\": \"<the fact, aim for about 35 words; never more than 300 characters>\", \"matters\": true | false, \"why\": \"<why it matters here, or why it does not, aim for about 35 words; never more than 300 characters>\", \"who_knows\": \"<who would know it, at most 120 characters (about 15 words)>\" }.\nSizing runs from 0 (none) to 3 (high): how much is at stake, how tangled the matter is, how hard the outcome would be to undo, and how pressing the time is.\n\nThe habits this scenario will practice, one point each; the situation must leave room for each of these; never mention them, and never tell the reader to do them:\n- Offer a yes-if: Offers a conditional yes that names what would make the request acceptable.",
+      "user": "SCENARIO\nSupport level: independent\nKind of case: A case where the usual approach would not work, and something in the facts gives that away.\nIndustry: logistics platform\nDeal type: API integration partnership\nThe colleague who asks is Kwame, Account Executive, a business colleague at that company. Write a situation in which this person, in this role, is the one who would bring this to counsel. Build the situation so that this is true of it: \"A flat no would stall the deal and a flat yes would expose the company\" The colleague does not say so and the brief does not point it out: the colleague asks for what a business person in that position would ask for, and the message is about that situation as a whole, not about one clause or one legal topic.\nRules:\n- The frame: the learner is product counsel at a company you make up, called \"you\" in the brief. \"We\" and \"our\" mean that company. The other side is another company you make up, with a name. The brief's first sentence says who the learner is and what the company does.\n- The brief says who the learner is, what the company does and what has happened. It never tells the learner what to do, look for, consider or decide, and it states none of the six facts. Do not write the points.\n- The brief refers to the colleague by the given first name or by the given role, and to no other person as the one who asks.\n- \"counterparty\" is the other side's name, exactly as the brief writes it.\n- The colleague's message says what they want and any deadline they are working to. It gives no reasons: not what the deadline is for, not who else is involved, not what the other side really wants. Those are for the learner to find out, and belong in the facts. The brief does not say them either.\n- One fact per question word, each with the question a counsel would ask to learn it, why it matters here or does not, and who would know. \"most\" names the one that matters most.\n- A fact that supports or explains what counsel should do here is never marked as not mattering.\n- The right approach depends on things the ask does not say. Between them the facts cover the context, what each side wants, which side holds the leverage and why, and what the main paths would likely lead to.\n- At least two facts change what a good answer is. The fact named in \"most\" is one of them, and it is not given away by the ask or the brief.\n- \"changed_fact\" is one sentence stating the new fact, as it would now be true. \"still_holds\" and \"why\" say whether the good answer survives it, and why.\n- You make up every person, company and product, and name no real one; this includes cloud providers and software vendors. Write every name as a real one would be written, and never say in the text that a name is made up.\n- Use United States practice and spelling. Never use the words \"wrong\" or \"incorrect\"."
+    },
+    "independentOne|scenario-42": {
+      "system": "You write the situation of one training scenario for a lawyer learning to advise on technology deals: a short case, a colleague's message, and six facts the learner can ask about. The scenario's points are written later, one at a time. An app checks what you write before anyone reads it.\nReply with JSON only, in exactly this shape:\n{ \"counterparty\": \"<the other side's name, exactly as the brief writes it>\",\n  \"sizing\": { \"stakes\": 0-3, \"complexity\": 0-3, \"reversibility\": 0-3, \"time\": 0-3 },\n  \"ask\": { \"text\": \"<the colleague's message, at most 440 characters>\" },\n  \"brief\": \"<the situation, as the learner sees it, at most 900 characters (about 135 words)>\",\n  \"facts\": { \"who\": F, \"what\": F, \"when\": F, \"where\": F, \"why\": F, \"how\": F },\n  \"most\": \"<the question word of the one fact that matters most>\",\n  \"advise\": { \"audience\": \"<who the learner's reply is for, at most 200 characters>\", \"good_points\": [\"<what a good reply does, at most 200 characters (about 30 words)>\", 2 to 4 in all] },\n  \"variant\": { \"changed_fact\": \"<one sentence stating the new fact, at most 300 characters>\", \"still_holds\": true | false, \"why\": \"<why, at most 600 characters (about 90 words)>\" } }\nF is { \"question\": \"<the question a counsel would ask to learn this fact, at most 200 characters>\", \"text\": \"<the fact, aim for about 35 words; never more than 300 characters>\", \"matters\": true | false, \"why\": \"<why it matters here, or why it does not, aim for about 35 words; never more than 300 characters>\", \"who_knows\": \"<who would know it, at most 120 characters (about 15 words)>\" }.\nSizing runs from 0 (none) to 3 (high): how much is at stake, how tangled the matter is, how hard the outcome would be to undo, and how pressing the time is.\n\nThe habits this scenario will practice, one point each; the situation must leave room for each of these; never mention them, and never tell the reader to do them:\n- Offer a yes-if: Offers a conditional yes that names what would make the request acceptable.",
+      "user": "SCENARIO\nSupport level: independent\nKind of case: A case where the usual approach would not work, and something in the facts gives that away.\nIndustry: logistics platform\nDeal type: API integration partnership\nThe colleague who asks is Arjun, Customer Success Lead, a business colleague at that company. Write a situation in which this person, in this role, is the one who would bring this to counsel. Build the situation so that this is true of it: \"The business asks for something you would not give as asked\" The colleague does not say so and the brief does not point it out: the colleague asks for what a business person in that position would ask for, and the message is about that situation as a whole, not about one clause or one legal topic.\nRules:\n- The frame: the learner is product counsel at a company you make up, called \"you\" in the brief. \"We\" and \"our\" mean that company. The other side is another company you make up, with a name. The brief's first sentence says who the learner is and what the company does.\n- The brief says who the learner is, what the company does and what has happened. It never tells the learner what to do, look for, consider or decide, and it states none of the six facts. Do not write the points.\n- The brief refers to the colleague by the given first name or by the given role, and to no other person as the one who asks.\n- \"counterparty\" is the other side's name, exactly as the brief writes it.\n- The colleague's message says what they want and any deadline they are working to. It gives no reasons: not what the deadline is for, not who else is involved, not what the other side really wants. Those are for the learner to find out, and belong in the facts. The brief does not say them either.\n- One fact per question word, each with the question a counsel would ask to learn it, why it matters here or does not, and who would know. \"most\" names the one that matters most.\n- A fact that supports or explains what counsel should do here is never marked as not mattering.\n- The right approach depends on things the ask does not say. Between them the facts cover the context, what each side wants, which side holds the leverage and why, and what the main paths would likely lead to.\n- At least two facts change what a good answer is. The fact named in \"most\" is one of them, and it is not given away by the ask or the brief.\n- \"changed_fact\" is one sentence stating the new fact, as it would now be true. \"still_holds\" and \"why\" say whether the good answer survives it, and why.\n- You make up every person, company and product, and name no real one; this includes cloud providers and software vendors. Write every name as a real one would be written, and never say in the text that a name is made up.\n- Use United States practice and spelling. Never use the words \"wrong\" or \"incorrect\"."
+    }
+  },
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "counterparty": {
+        "type": "string",
+        "maxLength": 900
+      },
+      "sizing": {
+        "type": "object",
+        "properties": {
+          "stakes": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "complexity": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "reversibility": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "time": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          }
+        },
+        "required": [
+          "stakes",
+          "complexity",
+          "reversibility",
+          "time"
+        ],
+        "additionalProperties": false
+      },
+      "ask": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 440
+          }
+        },
+        "required": [
+          "text"
+        ],
+        "additionalProperties": false
+      },
+      "brief": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 900
+      },
+      "facts": {
+        "type": "object",
+        "properties": {
+          "who": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "matters": {
+                "type": "boolean"
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "who_knows": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              }
+            },
+            "required": [
+              "question",
+              "text",
+              "matters",
+              "why",
+              "who_knows"
+            ],
+            "additionalProperties": false
+          },
+          "what": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "matters": {
+                "type": "boolean"
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "who_knows": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              }
+            },
+            "required": [
+              "question",
+              "text",
+              "matters",
+              "why",
+              "who_knows"
+            ],
+            "additionalProperties": false
+          },
+          "when": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "matters": {
+                "type": "boolean"
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "who_knows": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              }
+            },
+            "required": [
+              "question",
+              "text",
+              "matters",
+              "why",
+              "who_knows"
+            ],
+            "additionalProperties": false
+          },
+          "where": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "matters": {
+                "type": "boolean"
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "who_knows": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              }
+            },
+            "required": [
+              "question",
+              "text",
+              "matters",
+              "why",
+              "who_knows"
+            ],
+            "additionalProperties": false
+          },
+          "why": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "matters": {
+                "type": "boolean"
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "who_knows": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              }
+            },
+            "required": [
+              "question",
+              "text",
+              "matters",
+              "why",
+              "who_knows"
+            ],
+            "additionalProperties": false
+          },
+          "how": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "matters": {
+                "type": "boolean"
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "who_knows": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              }
+            },
+            "required": [
+              "question",
+              "text",
+              "matters",
+              "why",
+              "who_knows"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "who",
+          "what",
+          "when",
+          "where",
+          "why",
+          "how"
+        ],
+        "additionalProperties": false
+      },
+      "most": {
+        "type": "string",
+        "enum": [
+          "who",
+          "what",
+          "when",
+          "where",
+          "why",
+          "how"
+        ]
+      },
+      "advise": {
+        "type": "object",
+        "properties": {
+          "audience": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "good_points": {
+            "minItems": 2,
+            "maxItems": 4,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            }
+          }
+        },
+        "required": [
+          "audience",
+          "good_points"
+        ],
+        "additionalProperties": false
+      },
+      "variant": {
+        "type": "object",
+        "properties": {
+          "changed_fact": {
+            "type": "string",
+            "minLength": 20,
+            "maxLength": 300
+          },
+          "still_holds": {
+            "type": "boolean"
+          },
+          "why": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 600
+          }
+        },
+        "required": [
+          "changed_fact",
+          "still_holds",
+          "why"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "required": [
+      "counterparty",
+      "sizing",
+      "ask",
+      "brief",
+      "facts",
+      "most",
+      "advise",
+      "variant"
+    ],
+    "additionalProperties": false
+  },
+  "givenSchema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "sizing": {
+        "type": "object",
+        "properties": {
+          "stakes": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "complexity": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "reversibility": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "time": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          }
+        },
+        "required": [
+          "stakes",
+          "complexity",
+          "reversibility",
+          "time"
+        ],
+        "additionalProperties": false
+      },
+      "ask": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 440
+          }
+        },
+        "required": [
+          "text"
+        ],
+        "additionalProperties": false
+      },
+      "brief": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 900
+      },
+      "facts": {
+        "type": "object",
+        "properties": {
+          "who": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "matters": {
+                "type": "boolean"
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "who_knows": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              }
+            },
+            "required": [
+              "question",
+              "text",
+              "matters",
+              "why",
+              "who_knows"
+            ],
+            "additionalProperties": false
+          },
+          "what": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "matters": {
+                "type": "boolean"
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "who_knows": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              }
+            },
+            "required": [
+              "question",
+              "text",
+              "matters",
+              "why",
+              "who_knows"
+            ],
+            "additionalProperties": false
+          },
+          "when": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "matters": {
+                "type": "boolean"
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "who_knows": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              }
+            },
+            "required": [
+              "question",
+              "text",
+              "matters",
+              "why",
+              "who_knows"
+            ],
+            "additionalProperties": false
+          },
+          "where": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "matters": {
+                "type": "boolean"
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "who_knows": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              }
+            },
+            "required": [
+              "question",
+              "text",
+              "matters",
+              "why",
+              "who_knows"
+            ],
+            "additionalProperties": false
+          },
+          "why": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "matters": {
+                "type": "boolean"
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "who_knows": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              }
+            },
+            "required": [
+              "question",
+              "text",
+              "matters",
+              "why",
+              "who_knows"
+            ],
+            "additionalProperties": false
+          },
+          "how": {
+            "type": "object",
+            "properties": {
+              "question": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "matters": {
+                "type": "boolean"
+              },
+              "why": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              },
+              "who_knows": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              }
+            },
+            "required": [
+              "question",
+              "text",
+              "matters",
+              "why",
+              "who_knows"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "who",
+          "what",
+          "when",
+          "where",
+          "why",
+          "how"
+        ],
+        "additionalProperties": false
+      },
+      "most": {
+        "type": "string",
+        "enum": [
+          "who",
+          "what",
+          "when",
+          "where",
+          "why",
+          "how"
+        ]
+      },
+      "advise": {
+        "type": "object",
+        "properties": {
+          "audience": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "good_points": {
+            "minItems": 2,
+            "maxItems": 4,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            }
+          }
+        },
+        "required": [
+          "audience",
+          "good_points"
+        ],
+        "additionalProperties": false
+      },
+      "variant": {
+        "type": "object",
+        "properties": {
+          "changed_fact": {
+            "type": "string",
+            "minLength": 20,
+            "maxLength": 300
+          },
+          "still_holds": {
+            "type": "boolean"
+          },
+          "why": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 600
+          }
+        },
+        "required": [
+          "changed_fact",
+          "still_holds",
+          "why"
+        ],
+        "additionalProperties": false
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120
+      }
+    },
+    "required": [
+      "sizing",
+      "ask",
+      "brief",
+      "facts",
+      "most",
+      "advise",
+      "variant",
+      "title"
+    ],
+    "additionalProperties": false
+  },
+  "problems": {
+    "good": [],
+    "factInBrief": [
+      "brief: states the why fact in full (\"Ingrid wants to announce the partnership at a logistics trade show on the 18th. Nothing in Tidewell's draft depends on that date.\"); a fact is something the learner finds out"
+    ],
+    "anchorEchoBrief": [
+      "brief: repeats the description it was given (\"a colleague asks you to agree\"); show the situation, do not describe it in those words"
+    ],
+    "anchorEchoAsk": [
+      "ask.text: repeats the description it was given (\"a colleague asks you to agree\"); show the situation, do not describe it in those words"
+    ]
+  },
+  "scenario": {
+    "id": "g-157",
+    "title": "API integration partnership: Tidewell Cold Chain",
+    "kind": "routine",
+    "level": "guided",
+    "sizing": {
+      "stakes": 2,
+      "complexity": 1,
+      "reversibility": 2,
+      "time": 1
+    },
+    "ask": {
+      "name": "Ingrid",
+      "role": "VP Partnerships",
+      "text": "Tidewell's lawyer sent the partner agreement back. They want us fully liable, no cap, for any spoiled cargo if our routing API goes down. I'd like to sign by the 15th. Can we just agree?"
+    },
+    "brief": "You are product counsel at Larkspur Routing, a logistics platform that plans delivery routes for trucking companies. Ingrid, VP Partnerships, wants to sign an API integration partnership with Tidewell Cold Chain, a refrigerated trucking company, by the 15th. Tidewell's lawyer wants Larkspur to carry unlimited liability for spoiled cargo whenever Larkspur's routing service fails.",
+    "suggestions": [
+      {
+        "id": "sg-who",
+        "word": "who",
+        "text": "Who would handle a spoilage claim?",
+        "fact": "f-who"
+      },
+      {
+        "id": "sg-what",
+        "word": "what",
+        "text": "What does our API actually control?",
+        "fact": "f-what"
+      },
+      {
+        "id": "sg-when",
+        "word": "when",
+        "text": "When does Tidewell need the integration live?",
+        "fact": "f-when"
+      },
+      {
+        "id": "sg-where",
+        "word": "where",
+        "text": "Where would a dispute be decided?",
+        "fact": "f-where"
+      },
+      {
+        "id": "sg-why",
+        "word": "why",
+        "text": "Why does Ingrid want it signed by the 15th?",
+        "fact": "f-why"
+      },
+      {
+        "id": "sg-how",
+        "word": "how",
+        "text": "How much is the deal worth?",
+        "fact": "f-how"
+      }
+    ],
+    "facts": [
+      {
+        "id": "f-who",
+        "text": "A spoilage claim would go to Larkspur's two-person claims desk, and finance would pay it. Larkspur's insurance does not cover cargo losses. Neither team has seen Tidewell's request.",
+        "word": "who",
+        "matters": "yes",
+        "why": "It shows who lives with the term after signing, and that no insurance stands behind it.",
+        "who_knows": "The claims lead and the finance director"
+      },
+      {
+        "id": "f-what",
+        "text": "The API only suggests routes. Tidewell's own equipment runs the cooling units, and drivers can leave a suggested route.",
+        "word": "what",
+        "matters": "most",
+        "why": "It decides how often an outage of ours could really spoil a load, and so how large the exposure is.",
+        "who_knows": "The product manager for the routing API"
+      },
+      {
+        "id": "f-when",
+        "text": "Tidewell wants it live by September 1, before its peak season, and its engineers have already built against Larkspur's test system.",
+        "word": "when",
+        "matters": "yes",
+        "why": "Tidewell has already invested in the integration, which gives Larkspur room to hold a limit.",
+        "who_knows": "The partner engineering lead"
+      },
+      {
+        "id": "f-where",
+        "text": "The draft names Delaware law and Delaware courts, Larkspur's usual choice.",
+        "word": "where",
+        "matters": "no",
+        "why": "The forum is ordinary here and does not change the risk of the term.",
+        "who_knows": "Ingrid"
+      },
+      {
+        "id": "f-why",
+        "text": "Ingrid wants to announce the partnership at a logistics trade show on the 18th. Nothing in Tidewell's draft depends on that date.",
+        "word": "why",
+        "matters": "yes",
+        "why": "It shows the date belongs to Ingrid's plans, not to anything Tidewell needs.",
+        "who_knows": "Ingrid"
+      },
+      {
+        "id": "f-how",
+        "text": "The partnership pays Larkspur about $240,000 a year. One refrigerated load of Tidewell's can be worth $300,000.",
+        "word": "how",
+        "matters": "yes",
+        "why": "One spoiled load could cost more than a year of fees, so an uncapped term could outweigh the deal.",
+        "who_knows": "Ingrid and finance"
+      }
+    ],
+    "points": [],
+    "topics": [
+      "liability-caps"
+    ],
+    "advise": {
+      "audience": "Ingrid, who is not a lawyer",
+      "good_points": [
+        "Name who at Larkspur would carry a spoilage claim.",
+        "Say what the 15th is tied to, and that Tidewell's own date is later.",
+        "Offer a yes with a stated limit tied to what the API controls."
+      ]
+    },
+    "variant": {
+      "changed_fact": "The API also sets the temperature on Tidewell's cooling units, and the trucks follow it automatically.",
+      "still_holds": false,
+      "why": "If Tidewell's trucks follow Larkspur's set temperature automatically, an outage of ours could spoil a load directly. The exposure becomes real and large, so a separate limit would need to be priced with insurance and fees in mind, and the earlier comfort no longer holds without much more care."
+    },
+    "source": "generated",
+    "generator_model": "scripted",
+    "reviewed": false
+  },
+  "echo": {
+    "brief": "You are product counsel at Larkspur Routing, a logistics platform that plans delivery routes for trucking companies. Ingrid, VP Partnerships, wants to sign an API integration partnership with Tidewell Cold Chain, a refrigerated trucking company, by the 15th. Tidewell's lawyer wants Larkspur to carry unlimited liability for spoiled cargo whenever Larkspur's routing service fails. A colleague asks you to agree.",
+    "ask": "Tidewell's lawyer sent the partner agreement back. They want us fully liable, no cap, for any spoiled cargo if our routing API goes down. I'd like to sign by the 15th. Can we just agree? A colleague asks you to agree."
+  }
+}

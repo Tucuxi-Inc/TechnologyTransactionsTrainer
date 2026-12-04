@@ -1,0 +1,181 @@
+{
+  "id": "multi-source-crisis-intelligence-synthesis",
+  "kind": "habit",
+  "name": "Synthesize crisis signals",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "In a post-launch crisis, weigh each information source by reliability and timing, then route issues and tier updates by role.",
+  "tags": [
+    "crisis-management",
+    "post-launch",
+    "multi-source-synthesis",
+    "escalation-thresholds",
+    "stakeholder-communication",
+    "cross-functional-coordination",
+    "incident-response",
+    "notice-obligations"
+  ],
+  "when_to_use": [
+    "Several failures surface at once after a product launch, each in a different team's technical domain",
+    "Reviews, support tickets, usage data and social posts disagree about how serious a launch problem is",
+    "A large group across functions and time zones must coordinate a fast response to a product problem",
+    "Counsel is pulled into a launch incident and must judge whether scattered reports point to a data, safety or customer-contract notice problem"
+  ],
+  "when_not": [
+    "One well-understood defect with a single owning team and consistent reports: fix it and report, no weighting needed",
+    "A single customer's complaint in a negotiated dispute: analyze that contract and relationship, not cross-source crisis signals"
+  ],
+  "key_ideas": [
+    "Information sources are not equal: weigh each by how well it is verified, how current it is, and how easily it can be skewed or manipulated.",
+    "Some signals lead and some lag, and agreement across independent sources raises confidence. Revise the severity estimate as evidence arrives instead of anchoring on the first read.",
+    "Classify each issue on its own and route it to the team with the deepest matching expertise, not to whichever team is free.",
+    "Set escalation thresholds by customer impact, technical complexity and resource needs, so escalation is not a judgment made on volume alone.",
+    "Operational severity and legal significance are different scales. A small incident can start a notice duty under a law or a customer contract, so counsel reads the same signals for possible legal triggers.",
+    "Tier communication: separate who must act from who needs awareness, and match the level of detail to each role and its authority."
+  ],
+  "misconceptions": [
+    "Averaging all feedback, or reacting to the most recent complaints, gives an accurate read of how serious the problem is.",
+    "Sending the same update to every stakeholder is the safest way to keep everyone aligned.",
+    "Once the numbers cross an escalation threshold the legal questions follow on their own; until then there is nothing for counsel to do."
+  ],
+  "criteria": [
+    {
+      "id": "weighs-source-credibility",
+      "statement": "Weighs each information source by verification, timing and manipulation risk, and gives more confidence where independent sources agree.",
+      "nudge": "Before trusting a figure, look at where it came from.",
+      "smaller_steps": [
+        "Which of these sources could be skewed or gamed?",
+        "Do two independent sources show the same change at the same time?"
+      ],
+      "reasoning": "An expert treats a sharp swing in sentiment from a poorly verified source as a reason to check for manipulation before acting on it, and raises confidence when independent sources move together in time. As a rule of thumb, a low share of verified reviews with sentiment far outside its normal range calls for a manipulation check. The expert also doubts the internal data: is the telemetry built to see this failure at all? A quiet dashboard may mean blind instruments, not happy users."
+    },
+    {
+      "id": "sets-escalation-thresholds",
+      "statement": "Escalates on stated criteria such as share of users affected, number of specialist teams needed, and how long resolution is taking.",
+      "nudge": "Decide what would make this an executive matter before the numbers arrive.",
+      "smaller_steps": [
+        "What share of users does this issue reach?",
+        "Which affected customers have contracts that promise notice or service levels?"
+      ],
+      "reasoning": "An expert escalates when an issue reaches a meaningful share of users, on the order of five percent, or needs more than a few specialist teams, and moves to a crisis communication plan if resolution runs past about two days while satisfaction falls. The expert then asks what the percentage hides: a handful of large enterprise customers, a safety risk, or exposed personal data can justify escalation well below it. Set the lines in advance, but treat them as a floor, not a ceiling."
+    },
+    {
+      "id": "matches-teams-to-problems",
+      "statement": "Assigns each issue to the team whose expertise fits it and has capacity, and names an integration lead when several teams must work together.",
+      "nudge": "Ask who is best placed, not who is free.",
+      "smaller_steps": [
+        "Which team knows this failure mode best?",
+        "Who will coordinate if more than one team is involved?"
+      ],
+      "reasoning": "An expert assigns an issue to its primary domain team when the expertise fit is strong and the team has room to take it on. When an issue needs several teams and the coordination is complex, the expert names one integration lead so handoffs do not fall through. Assignment by availability alone tends to slow resolution and pull teams off other priorities."
+    },
+    {
+      "id": "tiers-communication-by-role",
+      "statement": "Sends full detail to those with decision authority and high relevance, a summary to those who need awareness, and plans handoffs across time zones.",
+      "nudge": "Look at who must decide something, and who only needs to know.",
+      "smaller_steps": [
+        "Who on this list has authority to commit resources?"
+      ],
+      "reasoning": "An expert puts executives with decision authority and a direct stake on the primary recipient list with full detail. Others receive the level of detail their function needs, with the action expected of them made clear. When the response spans regions and time matters, the expert arranges a follow-the-sun handoff, so each region picks up where the last left off."
+    },
+    {
+      "id": "reads-trends-over-time",
+      "statement": "Treats a fast, unusual change sustained across several measures as an early crisis indicator and adjusts confidence in the forecast accordingly.",
+      "nudge": "Compare today's movement with what normal variation looks like.",
+      "smaller_steps": [
+        "How fast is this measure changing compared with its usual range?"
+      ],
+      "reasoning": "An expert classifies a trend as an emerging crisis indicator when it changes quickly, on the order of a fifth per day, and sits well outside its usual range. When several behavioral measures move together closely, the expert grows more confident in the forecast. This lets the response start before the problem reaches crisis scale."
+    },
+    {
+      "id": "spots-legal-notice-triggers",
+      "statement": "Identifies which signals could start a legal, regulatory or contractual duty, separates them from the operational severity score, and puts them before the person who decides.",
+      "nudge": "Read the same signals as someone outside the company would.",
+      "smaller_steps": [
+        "Does any report suggest personal data was exposed or someone could be physically harmed?",
+        "Who decides whether a notice is owed, and do they know yet?"
+      ],
+      "reasoning": "Operational thresholds measure business impact; legal duties turn on different facts, such as whether personal data was accessed, whether a product could injure someone, or whether a customer contract promises incident notice. Those duties can start before the operational picture settles, and some run on short clocks, so the expert flags candidates early and checks the current deadline in the governing law or contract. Uncertainty is a reason to investigate quickly, not to wait."
+    }
+  ],
+  "question_stems": {
+    "what": [
+      "What would tell you whether the reports coming in reflect a real problem or a skewed sample?",
+      "What signal would you expect to move first if this problem were spreading?",
+      "What would have to be true for this to be a minor issue rather than a crisis?"
+    ],
+    "when": [
+      "When should this issue go to executive leadership?"
+    ],
+    "how": [
+      "How would you sort the people following this incident into those with a call to make and those who need only a summary?"
+    ],
+    "whether": [
+      "Could anything reported so far start a notice duty under a customer contract or a data-protection law?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Decisions rest on a simple average of feedback or on the latest complaints.",
+      "remedy": "Weigh each source by verification, timing and manipulation risk before combining them."
+    },
+    {
+      "sign": "Issues go to whichever team has the lightest workload.",
+      "remedy": "Match each issue to the team with the deepest expertise in that failure mode."
+    },
+    {
+      "sign": "The same update goes to every stakeholder regardless of role.",
+      "remedy": "Tier updates by decision authority and functional relevance, with the expected action stated."
+    },
+    {
+      "sign": "Each new complaint triggers a fresh reaction with no view of the trend.",
+      "remedy": "Monitor patterns over time and update the severity estimate as evidence arrives."
+    },
+    {
+      "sign": "The crisis summary states working guesses as conclusions and is forwarded widely.",
+      "remedy": "Separate known facts from hypotheses, route legal analysis through counsel to help protect privilege, and limit distribution to those who need it."
+    }
+  ],
+  "levels": {
+    "novice": "Reacts to the loudest or latest complaint, averages all feedback, and sends the same update to everyone.",
+    "competent": "Weighs sources by reliability, routes each issue to the team with matching expertise, and tiers updates by who must act.",
+    "expert": "Builds one weighted picture, states what it assumes and what would change it, flags possible legal or contract notice triggers early, and escalates on thresholds set in advance."
+  },
+  "examples": [
+    "After a firmware update to a home security camera made by the invented Larkspur Devices, star ratings drop, support tickets about pairing failures rise, and a forum thread claims stored clips were lost. The team checks whether the forum posters are verified owners, notices that help-page searches for resetting the camera rose a day before tickets did, routes pairing to the firmware team and the clip-loss claim to the storage team, and sends full detail to the product lead while regional support gets a summary."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-crisis-communication-sequencing",
+        "adds": "Counsel sends full detail to those with authority to commit resources, a summary with the expected action to the rest, keeps guesses apart from facts, and limits distribution of legal analysis.",
+        "reviewed": true
+      },
+      {
+        "card": "u-crisis-intelligence-synthesis",
+        "adds": "Counsel reads the same signals on a separate legal scale, flagging possible personal data exposure, injury risk or contract notice promises early, since a notice clock can start before operations call it serious.",
+        "reviewed": true
+      },
+      {
+        "card": "u-multi-source-data-reconciliation",
+        "adds": "In a launch incident, counsel checks a sharp swing from poorly verified reviews for manipulation, trusts independent sources that move together, and asks whether internal telemetry can see the failure at all.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "multi-source-crisis-intelligence-synthesis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

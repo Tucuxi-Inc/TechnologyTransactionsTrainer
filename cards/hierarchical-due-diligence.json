@@ -1,0 +1,196 @@
+{
+  "id": "hierarchical-due-diligence",
+  "kind": "habit",
+  "name": "Prioritize diligence by risk",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "Rank what to investigate by impact and uncertainty, go deep where it could change the deal, and say plainly what you did not check.",
+  "tags": [
+    "due-diligence",
+    "investigation",
+    "verification",
+    "risk-prioritization",
+    "coverage-gaps",
+    "m-and-a",
+    "open-source-audit"
+  ],
+  "when_to_use": [
+    "An acquisition, investment or partnership review has a fixed deadline and more areas to check than the time allows.",
+    "A buyer asks for an IP or open source audit of a target's software before signing.",
+    "Midway through diligence, a finding undercuts an assumption the deal rests on and the review plan needs reshuffling.",
+    "You are drafting the diligence report and must decide how to describe what was not reviewed."
+  ],
+  "when_not": [
+    "Post-closing integration planning or general advice, where no deal decision depends on what the review finds.",
+    "A routine purchase of standard software with no unusual risk factors, where a short checklist and the seller's representations are enough.",
+    "The issue is already found and understood, and the task is to negotiate protection for it, not to decide what else to investigate."
+  ],
+  "key_ideas": [
+    "Diligence runs on limited time, access, expertise and budget, and leverage sets how much access you get: an exclusive buyer can demand interviews and testing, a bidder in an auction may get a data room and little else. The job is to scrutinize what matters most.",
+    "Rank each area by its possible impact on deal value or viability and by how uncertain you are about it. High impact and high uncertainty get comprehensive review from several sources; lower tiers get targeted review, a checklist, or a representation alone.",
+    "Sequence by the critical path (the chain of questions each later step depends on): answer what could stop the deal, and what other work depends on, first. For example, confirm who owns the code before weighing the licenses on it.",
+    "Reprioritize as you go. A red flag in a lower tier moves it up; a top-tier area that proves clean can move down; several small issues in one area suggest a systemic problem.",
+    "Escalate material findings when they are found, not in the final report, in a set form: finding, evidence, implication, recommended response.",
+    "State what was not investigated, how deep each review went, and how confident you are. A stated gap is a resource decision; a hidden one gives false comfort."
+  ],
+  "misconceptions": [
+    "Thorough diligence means reviewing every item on the standard checklist with equal care.",
+    "It is safer to wait for the complete picture before raising a concern with the deal team.",
+    "Admitting that an area was not reviewed undermines confidence in the whole report.",
+    "Once the priority plan is set, sticking to it is the disciplined course."
+  ],
+  "criteria": [
+    {
+      "id": "ranks-by-impact-and-uncertainty",
+      "statement": "Ranks the areas to investigate by how much each could change the deal's value or viability and how uncertain it is, and sets a depth of review for each tier.",
+      "nudge": "Before opening the checklist, think about what this particular deal's value rests on.",
+      "smaller_steps": [
+        "What is the main asset or revenue source the price is paying for?",
+        "Which areas could move the deal's value most, and how much do you already know about each?"
+      ],
+      "reasoning": "An experienced counsel starts from the deal's value drivers rather than a template, so a software company's customer contracts outrank its office lease. Pairing impact with uncertainty separates areas that matter and are unknown from those already well understood. The expert then doubts the labels: is an area low-uncertainty because of evidence, or only because the seller said so?"
+    },
+    {
+      "id": "sequences-the-critical-path",
+      "statement": "Orders the work so that questions that could stop the deal, and questions other work depends on, are answered first.",
+      "nudge": "Think about which answer, if it came back badly, would make the rest of the work unnecessary.",
+      "smaller_steps": [
+        "Which finding would end the deal or the pilot outright?",
+        "Which review cannot start until another one is finished?"
+      ],
+      "reasoning": "Fast-fail questions go first because a bad answer saves all the effort that would have followed. Some reviews depend on others: ownership of the code must be settled before the licenses on it can be weighed. Time-sensitive items, such as contracts that expire near closing, also move up the schedule."
+    },
+    {
+      "id": "calibrates-depth-to-value-at-risk",
+      "statement": "Defines what comprehensive review of a high-priority area means in concrete activities and cost, and weighs that cost against the value at risk.",
+      "nudge": "Ask what thorough review would actually involve here, and what it might turn up.",
+      "smaller_steps": [
+        "What specific risk factors make this area more or less likely to hide a problem?",
+        "What could the deeper review find, and would that finding justify its cost?"
+      ],
+      "reasoning": "Comprehensive can mean a few days or many weeks, so the expert spells out the options and what each would and would not cover. Specific risk factors, such as founders who came from a competitor or training data drawn from outside sources, push toward deeper review. The cost of the deeper review is compared with the value it protects."
+    },
+    {
+      "id": "reprioritizes-when-facts-change",
+      "statement": "Moves an area up or down in priority when a finding changes the risk picture, records why, and takes the time from lower-priority work.",
+      "nudge": "Consider what a surprise in one area says about the reliability of the rest.",
+      "smaller_steps": [
+        "Does this finding change an assumption the price or structure depends on?",
+        "Which lower-priority work could give up time to cover this?"
+      ],
+      "reasoning": "A red flag found in a lower tier is raised to full depth rather than noted and passed over. One undisclosed commitment raises the question of what else was not disclosed, so the review looks for a pattern and treats other representations with more skepticism. The time comes from somewhere specific, and the change and its reason are written down."
+    },
+    {
+      "id": "escalates-material-findings-early",
+      "statement": "Brings a material finding to the decision-makers as soon as it is found, in a set form, with options for the deal.",
+      "nudge": "Think about what the deal team can still do with this news now that it could not do in the last week.",
+      "smaller_steps": [
+        "How quickly does this finding need to reach the deal team?",
+        "What options does the deal team have if this finding holds up?"
+      ],
+      "reasoning": "A deal-threatening issue goes out the same day; issues affecting terms go within a day or two; other notable findings go in the regular update. Each escalation states the finding, the evidence, the implication and a recommendation. Raising something that later proves minor costs less than a late surprise that leaves no time to extend the timeline, adjust the price, take an indemnity, restructure or walk away."
+    },
+    {
+      "id": "states-coverage-gaps-and-confidence",
+      "statement": "Reports what was not reviewed or was reviewed only in part, why, how confident the team is in each area, and what risk remains.",
+      "nudge": "Picture the reader who assumes every area got full review.",
+      "smaller_steps": [
+        "What did you request that was never provided?",
+        "For each gap, why is the remaining risk acceptable or not?"
+      ],
+      "reasoning": "A scope and limitations section separates what was not investigated at all from what was investigated within limits, with a residual risk rating and confidence level for each. A gap that matters does not stop at the report: it becomes a request for a specific representation, a specific indemnity (a promise to cover a named loss), an escrow or a closing condition. Which of these is achievable depends on leverage."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who on the deal team would need to hear at once if a finding here undercut what the price rests on?"
+    ],
+    "what": [
+      "What could most change your view of this deal, and how much do you know about it today?",
+      "What would you leave out entirely if you had half the time?",
+      "What protection in the agreement could stand in for review that the other side might refuse or the time might not allow?"
+    ],
+    "when": [
+      "When would a finding in a routine area justify moving it to full review?"
+    ],
+    "how": [
+      "How would you explain to the deal team any area you decide not to review?"
+    ],
+    "whether": [
+      "Would the case for doing this deal change if the area you know least about turned out badly?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The office lease and the top customer contracts get the same hours.",
+      "remedy": "Start from a blank page listing this deal's risks, define what counts as material for this deal, then tailor the checklist."
+    },
+    {
+      "sign": "Each review spawns another, and the timeline and budget drift.",
+      "remedy": "Set scope bounds and time boxes at the start; ask whether more information would change the recommendation, and stop if it would not."
+    },
+    {
+      "sign": "A serious issue first appears in the final report.",
+      "remedy": "Set escalation triggers in advance and hold regular check-ins where emerging findings are shared."
+    },
+    {
+      "sign": "The report says an area was reviewed without saying how far.",
+      "remedy": "Add a scope and limitations section and a confidence level for each major finding."
+    },
+    {
+      "sign": "An area is rated low-uncertainty only because management said it is fine.",
+      "remedy": "Ask what evidence supports the rating; a representation decides who bears the loss if it is untrue, not whether the fact is true."
+    }
+  ],
+  "levels": {
+    "novice": "Works the standard checklist from top to bottom, spends equal time on every area or on the familiar ones, and saves findings for the final report.",
+    "competent": "Ranks areas by impact and uncertainty and sets a depth for each, but keeps to the first plan after findings change the picture or leaves gaps unstated.",
+    "expert": "Ranks by what could change the deal, tests its own low-risk labels, answers blockers first, escalates the same day, and ties each unclosed gap to a protection in the deal terms."
+  },
+  "examples": [
+    "A buyer has six weeks to review a subscription software company, Larkfield Systems, whose twenty largest customers bring most of its revenue. Counsel puts those contracts, code ownership and the security claims in the top tier, and the office lease and long-ended contracts at the bottom.",
+    "Midway through, the team finds that three of Larkfield's largest customer contracts end soon after closing with no automatic renewal. Counsel sends a same-day note, moves renewal risk to the top, and raises a price change or an earnout (part of the price paid later if targets are met) tied to retention.",
+    "A company weighing a partnership with Quillon AI tests the partner's model on its own data and finds accuracy well below the advertised figure. Counsel escalates, checks whether the gap comes from different data or a basic limit, and proposes staged pilot success thresholds."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "adaptive-strategy-formulation",
+      "cross-jurisdictional-complexity-analysis",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay",
+      "systemic-legal-impact-analysis",
+      "temporal-factor-integration"
+    ],
+    "general_moves": [
+      {
+        "card": "u-belief-revision",
+        "adds": "When one undisclosed item turns up, treat the seller's other statements with more doubt, raise that area to full review, and name the lower-priority work that gives up the time.",
+        "reviewed": true
+      },
+      {
+        "card": "u-risk-prioritized-investigation",
+        "adds": "Start from what the price is paying for, rank areas by impact and uncertainty, test whether a low-risk label rests on evidence or only on the seller's word, and answer deal-stopping questions first.",
+        "reviewed": true
+      },
+      {
+        "card": "u-uncertainty-tracking",
+        "adds": "Write a scope and limitations section with a confidence level per area, and turn each gap that matters into a request for a specific representation, indemnity, escrow or closing condition.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "hierarchical-due-diligence",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

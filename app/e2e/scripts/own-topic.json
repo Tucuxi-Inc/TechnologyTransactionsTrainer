@@ -1,0 +1,56 @@
+[
+  {
+    "purpose": "read_own",
+    "reply": {
+      "thin": false,
+      "title": "A reseller asks for its money back",
+      "restated": "A reseller wants money back because it says the product did not do what was promised, and the sales team does not agree. The lawyer has to decide what to ask first.",
+      "stated": ["The reseller wants money back.", "The sales team does not agree that the product fell short."],
+      "counsel": [
+        { "word": "what", "question": "What exactly was promised about the product?", "why": "The promise sets what the reseller can fairly ask for." },
+        { "word": "who", "question": "Who else would carry the cost of a refund?", "why": "They live with whatever is agreed." }
+      ],
+      "audience": "business colleague",
+      "sizing": { "stakes": 2, "complexity": 1, "reversibility": 1, "time": 1 },
+      "hypothetical": "The reseller has already stopped paying its open invoices.",
+      "topic": "liability-caps",
+      "cards": [
+        { "id": "who-else-is-affected", "why": "Others live with a refund once it is paid." },
+        { "id": "why-now", "why": "The timing of the request shapes what can be offered." },
+        { "id": "offer-a-yes-if", "why": "A partial refund on a condition sits between yes and no." }
+      ]
+    }
+  },
+  {
+    "purpose": "plan_own",
+    "reply": {
+      "p1": { "question": "Who will deal with the fallout if the reseller gets its money back?", "label": "Named those who live with the refund" },
+      "p2": { "question": "What is the timing of this request tied to for the reseller?", "label": "Asked what the timing depends on" },
+      "p3": { "question": "What would have to be true before we give any money back?", "label": "Offered a refund on a condition" }
+    }
+  },
+  {
+    "purpose": "read_answer",
+    "reply": {
+      "specifics": [{ "shown": true, "quote": "support and finance would carry the refund" }],
+      "gap": "none",
+      "touched": []
+    }
+  },
+  {
+    "purpose": "acknowledge",
+    "reply": "Scripted own acknowledgement: you named support and finance as the ones who would carry the refund."
+  },
+  {
+    "purpose": "draft_note",
+    "reply": { "note": "Scripted own margin note: the draft leads with what you need to know and stays short." }
+  },
+  {
+    "purpose": "reflect_narrative",
+    "reply": "Scripted own narrative: your answers were strongest on who would carry the refund."
+  },
+  {
+    "purpose": "variant",
+    "reply": { "note": "Scripted own hypothetical note: unpaid invoices bear on your question about what was promised." }
+  }
+]

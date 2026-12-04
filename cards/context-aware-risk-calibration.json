@@ -1,0 +1,190 @@
+{
+  "id": "context-aware-risk-calibration",
+  "kind": "habit",
+  "name": "Calibrate risk to company context",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Decide whether a contract risk is acceptable for this company now, given its stage, cash runway, the deal's importance and its alternatives.",
+  "tags": [
+    "risk-calibration",
+    "company-stage",
+    "acceptable-risk",
+    "risk-reward-tradeoff",
+    "runway",
+    "contextual-judgment",
+    "deal-breaker",
+    "liability-cap"
+  ],
+  "when_to_use": [
+    "Deciding whether to accept or push back on a liability cap, indemnity, exclusivity or long commitment the other side has proposed.",
+    "The client's stage, months of cash or market position is far from the typical company the standard playbook was written for.",
+    "The business calls a deal strategic or existential and asks legal to accept terms it would normally refuse.",
+    "Time or people are short, so not every risk in the draft can be negotiated before the deal has to close."
+  ],
+  "when_not": [
+    "A term would break the law, expose executives to criminal charges or turn a loss the company could survive into one it could not: context does not excuse it.",
+    "A small routine deal on a deadline where a few minutes on stage and runway is enough and a full calibration would cost more time than it saves.",
+    "A board-approved policy or a regulator already fixes the position on this term; the job is to apply the limit or seek a formal exception."
+  ],
+  "key_ideas": [
+    "A risk that one company can live with may be unacceptable to another. The question is not only what the risks are but how much risk this company should accept now.",
+    "Five facts set the tolerance: the company's stage, its months of cash (runway), how important this deal is, its market position and competitive pressure, and its alternatives.",
+    "Judge a risk beside the deal's upside and beside the alternative, including no deal at all, and ask how much the other side needs this deal. Delay has a cost too, and for a company short of cash it can exceed the benefit of better terms.",
+    "Some risks stay unacceptable in any context: likely enforcement action, liabilities beyond what the company could pay, criminal exposure, and anything that stops the core business. An aggressive context narrows this list; it never empties it.",
+    "Sort risks into must address, should address, nice to address and accept, and spend negotiating effort on the first two.",
+    "Context moves: a funding round, runway falling under a year, or a stage change should reset tolerance and prompt a look at older agreements."
+  ],
+  "misconceptions": [
+    "A risk rated high must always be reduced or avoided, whatever the client's situation.",
+    "A startup in a hurry should simply accept whatever terms the other side offers.",
+    "Any deal the sales team calls strategic earns the higher risk tolerance.",
+    "Once set, a company's risk tolerance holds until someone asks to change it."
+  ],
+  "criteria": [
+    {
+      "id": "reads-context-from-facts",
+      "statement": "Establishes the company's stage, runway, the deal's importance, market position and alternatives from specific facts before judging any risk.",
+      "nudge": "Before rating the clause, look at the company that would live with it.",
+      "smaller_steps": [
+        "How many months of cash does the company have?",
+        "What would the company do if this deal fell through?"
+      ],
+      "reasoning": "Experienced counsel ask for numbers rather than impressions: months of runway, the latest funding round, the real other options. A quick read is usually enough to set direction. They then confirm it with the business and with finance, since the deal team's sense of urgency is itself an assumption. They also ask which single fact, if mistaken, would flip the advice."
+    },
+    {
+      "id": "weighs-risk-against-no-deal",
+      "statement": "Compares the worst case of accepting a risk with the deal's upside and with the outcome of not doing the deal.",
+      "nudge": "Consider what the company's position looks like if it walks away.",
+      "smaller_steps": [
+        "What is the worst case if this risk comes true?",
+        "Could the company survive that worst case?"
+      ],
+      "reasoning": "A risk looks different beside its alternative. When the alternative is no deal and no other partner, a hard term can be the better outcome. When alternatives are plentiful, the same term is not worth taking."
+    },
+    {
+      "id": "holds-the-true-deal-breakers",
+      "statement": "Names the risks that stay unacceptable in any context and treats them as walk-away points even under time pressure.",
+      "nudge": "Look for the exposures no amount of upside could pay for.",
+      "smaller_steps": [
+        "Could this exposure exceed anything the company could ever pay?"
+      ],
+      "reasoning": "Context raises tolerance but does not remove judgment. Counsel test each risk by asking whether the company would survive it, not whether it is uncomfortable. They also ask whether the exposure outlives today's balance sheet, since a later funding round or buyer will inherit and price it. The few that fail are held even in a rush."
+    },
+    {
+      "id": "tiers-risks-focuses-effort",
+      "statement": "Sorts the risks into must fix, should try, nice to have and accept, and concentrates negotiation on the first two tiers.",
+      "nudge": "Not every point on the issues list deserves the same fight.",
+      "smaller_steps": [
+        "Which of these terms would you accept as written?",
+        "Which one would you walk away over?"
+      ],
+      "reasoning": "Negotiating goodwill and time are limited, especially for a small company. Spending them on terms the context already makes acceptable leaves less for the ones that matter. Saying plainly which terms to accept is part of the advice."
+    },
+    {
+      "id": "tests-the-strategic-label",
+      "statement": "Checks a claim that a deal is strategic or existential against objective criteria before raising risk tolerance for it.",
+      "nudge": "Ask what separates this deal from a good ordinary customer.",
+      "smaller_steps": [
+        "What would the company lose that it could not replace if this deal did not happen?"
+      ],
+      "reasoning": "If every deal is strategic, none is. Counsel reserve the higher tolerance for deals that open a market, answer a competitor or keep the company alive. If the last several deals all carried the label, the criteria need tightening. Accepting a soft label has a likely outcome: those terms become the precedent the next customer asks for."
+    },
+    {
+      "id": "explains-the-calibration",
+      "statement": "Tells the business what the context is, which risks to accept and which to fight, and what insisting on better terms would cost.",
+      "nudge": "Think about what the business needs to hear to make the call itself.",
+      "smaller_steps": [
+        "How would you explain to the deal lead why one high risk is acceptable and another is not?"
+      ],
+      "reasoning": "Advice that names the context lets the business see why the answer differs from last time. Laying out the tradeoff of holding out for better terms makes the choice theirs and informed. It also records why a risk was accepted if it later comes true."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who needs this deal more, your client or the other side?"
+    ],
+    "what": [
+      "What would the company lose if this deal did not close?",
+      "What fact about the company, if you learned it tomorrow, would reverse the view you are forming?"
+    ],
+    "when": [
+      "When should this company next revisit how much risk it accepts?"
+    ],
+    "why": [
+      "Why would this deal matter more to the company than a routine one, if it does at all?"
+    ],
+    "how": [
+      "How would the right call on this risk change if the company's cash or market position were much stronger, or much weaker, than it is?"
+    ],
+    "whether": [
+      "Would a large public company weigh this risk the same way this company should?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The same risk advice goes to every client, whatever its stage, runway or alternatives.",
+      "remedy": "Assess context first and explain to the business how it changes the advice on the same risk."
+    },
+    {
+      "sign": "A company with months of cash is advised to run weeks of diligence and hold out for preferred terms.",
+      "remedy": "Put a cost on the delay and weigh it against the benefit of better terms; a perfect deal after the money runs out is worth nothing."
+    },
+    {
+      "sign": "Every risk is waved through because the company is a startup in a hurry.",
+      "remedy": "Still assess each risk, name the deal-breakers, and tier the rest."
+    },
+    {
+      "sign": "The risk approach set at seed stage is still applied after later funding rounds.",
+      "remedy": "Set review triggers such as a closed round, runway under a year or a stage change, and re-check older agreements."
+    },
+    {
+      "sign": "The context analysis itself takes weeks while the deal waits.",
+      "remedy": "Give a quick read within the hour for most deals, go deeper only where the stakes or novelty call for it, and refine later."
+    }
+  ],
+  "levels": {
+    "novice": "Labels each risk high, medium or low and recommends fixing every high one, the same way for any client.",
+    "competent": "Asks about stage, runway, the deal's importance and alternatives and adjusts which risks to accept, but lets a 'strategic' label carry too much.",
+    "expert": "Tests its own read of the context against facts and the other side's leverage, weighs each risk against no deal, holds deal-breakers in any context, and says what would change the call."
+  },
+  "examples": [
+    "Larkspur Analytics, a young software vendor with seven months of cash, is asked by its first large customer for much higher liability exposure than its standard form allows. Its reachable assets are small and the reference customer matters for its next raise, so counsel recommends accepting and spending effort on narrowing the IP indemnity instead.",
+    "Ridgeline Systems, profitable and preparing to go public, gets the same request from one of hundreds of customers. Counsel recommends holding its standard position or walking away, because the company has far more to lose and many other customers.",
+    "Tidewater Robotics has three months of cash and one buyer. Counsel advises accepting a low upfront price, an earnout and a large escrow, since the alternative is winding down, while still pushing to shorten how long the seller's promises survive after closing."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "economic-incentive-design-practical-enforceability",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-contextual-risk-calibration",
+        "adds": "Ask for months of cash, the last funding round and the real alternative to this deal, weigh each risk against walking away, test any strategic label, and still hold the few exposures the company could never survive.",
+        "reviewed": true
+      },
+      {
+        "card": "u-negotiation-resource-management",
+        "adds": "Let the company's context decide the tiers: a small company short of cash spends its limited goodwill on the must-fix terms and tells the business plainly which risks to accept as written.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "context-aware-risk-calibration",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

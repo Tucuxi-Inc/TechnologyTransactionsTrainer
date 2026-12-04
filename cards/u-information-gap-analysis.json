@@ -1,0 +1,156 @@
+{
+  "id": "u-information-gap-analysis",
+  "kind": "habit",
+  "name": "Map what you don't know",
+  "layer": "universal",
+  "tier": 1,
+  "one_line": "List the facts missing behind a decision, judge which ones would change it, resolve those, and knowingly accept the rest.",
+  "tags": [
+    "information-gaps",
+    "uncertainty-management",
+    "decision-quality",
+    "situation-analysis",
+    "diligence-scoping",
+    "vendor-review",
+    "assumption-flagging"
+  ],
+  "when_to_use": [
+    "A business team wants sign-off on a vendor, deal or launch while facts such as data flows, ownership of code, or the other side's terms are still missing.",
+    "Diligence or a contract review has to be scoped against a signing or launch date, and not every open question can be chased down.",
+    "There is a pull either toward endless analysis or toward acting before the facts are in.",
+    "The stakes are high enough that a missing fact could change the outcome."
+  ],
+  "when_not": [
+    "The decision would be the same whatever the missing facts turn out to be, so more gap analysis only delays acting.",
+    "The missing fact is one quick question to the business owner away; ask it rather than cataloging gaps.",
+    "A statute, regulation or signed contract term already settles the answer whatever the missing facts turn out to be."
+  ],
+  "key_ideas": [
+    "The useful question is not whether you have enough information but whether more information would change what you do. If it would not, stop investigating and act.",
+    "Name the assumptions you are making only because a fact is missing; an unstated assumption is a gap you have stopped seeing.",
+    "Sort each gap: is it knowable or truly uncertain, resolvable with the resources at hand, and is it a gap of fact, of interpretation, or of prediction?",
+    "Rank gaps by how much resolving them would change the decision, what being mistaken would cost, and what resolving them would cost in money and time.",
+    "Every gap gets a plan: fill the priority gaps, cover the accepted ones in the contract (a representation, an audit right, a right to terminate) or tell the business the assumption, decide robustly around the unknowable, and set triggers to revisit.",
+    "Ask who holds the missing fact. Some gaps close with one internal question; others only through the other side, and asking them can signal your worry and cost leverage."
+  ],
+  "misconceptions": [
+    "Gather all available information before deciding.",
+    "The information already in hand is enough to decide.",
+    "All unknowns are equally important.",
+    "The only choices are to investigate everything or to accept every gap."
+  ],
+  "criteria": [
+    {
+      "id": "gaps-that-change-the-decision",
+      "statement": "The answer gives top priority to the gaps whose resolution would change the decision and low priority to those that would not.",
+      "nudge": "Imagine each missing fact coming back each way, and watch what happens to the recommendation.",
+      "smaller_steps": [
+        "If this fact came back the other way, would you recommend something different?",
+        "What are you assuming in place of the missing fact?"
+      ],
+      "reasoning": "An experienced counsel tests each gap against the decision itself: if the fact came back either way, would the advice change? A gap that leaves the action unchanged, however interesting, is low priority. The counsel also asks what is being assumed in place of the fact, since an assumption the business has not been told about is the gap most likely to surprise later."
+    },
+    {
+      "id": "cost-against-value",
+      "statement": "The answer investigates a gap only where the cost of resolving it is less than the value of the better decision it would allow, and otherwise accepts the gap.",
+      "nudge": "Put a rough price on finding the fact out, and a rough price on being mistaken about it.",
+      "smaller_steps": [
+        "What would it cost, in time and money, to find this out?",
+        "Who would you have to ask, and what would asking tell them?"
+      ],
+      "reasoning": "Information has value only through the better decision it allows. An experienced counsel prices the cost of finding out to include delay and what the question signals to the other side, not just fees. When that cost exceeds the value, the counsel accepts the gap, and often prices it into the deal instead through a warranty, an indemnity or a cap carve-out."
+    },
+    {
+      "id": "knowable-or-not",
+      "statement": "The answer separates gaps that can practically be resolved from those that cannot, and for the unresolvable ones looks for a course that holds up whatever the answer turns out to be.",
+      "nudge": "Ask whether anyone could actually find this out, or whether it depends on a future no one controls.",
+      "smaller_steps": [
+        "Is this a fact someone already knows, or a prediction about the future?"
+      ],
+      "reasoning": "Spending effort on a gap that cannot be closed wastes it. An experienced counsel moves those gaps from investigation to a choice that holds up across the possible answers: a shorter initial term, a right to exit, a staged rollout, a price that adjusts. The doubt to keep is whether a gap labeled unknowable is really just unasked."
+    },
+    {
+      "id": "deadline-sets-tolerance",
+      "statement": "The answer adjusts how many gaps it accepts to the time available, accepting more as the deadline nears and resolving the high-value gaps when time permits.",
+      "nudge": "Compare how long resolving the gap would take with when the decision is due.",
+      "smaller_steps": [
+        "When does this decision actually have to be made?",
+        "Who set this deadline, and what happens if it slips?"
+      ],
+      "reasoning": "Time pressure changes how much uncertainty is worth tolerating. An experienced counsel spends the available time on the high-value gaps and accepts more of the rest as the deadline nears. First, though, the counsel tests whether the deadline is real or set by the other side, since a deadline the other side imposes is itself leverage."
+    },
+    {
+      "id": "accepted-gaps-are-covered",
+      "statement": "The answer says how each accepted gap is covered, whether by a contract term, a fallback plan or a stated assumption the business has agreed to, and what new fact would reopen it.",
+      "nudge": "For each gap you are letting go, think about what happens if it turns out badly.",
+      "smaller_steps": [
+        "If this accepted gap turns out badly, what in the deal protects the client?",
+        "What new fact would make you reopen this gap?"
+      ],
+      "reasoning": "Accepting a gap is a decision, not an omission. An experienced counsel either moves its risk to the other side in the paper or tells the business plainly what is being assumed and gets agreement. Setting a trigger to revisit keeps the accepted gap from being forgotten after signing."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who holds the missing fact you most need?"
+    ],
+    "what": [
+      "What would you need to know to make this decision with confidence?",
+      "What are you assuming here only because a fact is missing?",
+      "What contract term, fallback plan or agreed assumption could cover a gap you cannot close before the decision is due?"
+    ],
+    "how": [
+      "How will you hedge against the gaps you decide to accept?"
+    ],
+    "whether": [
+      "Would filling the biggest gap in this matter change what you would advise?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Treats every open question as equally urgent and chases all of them.",
+      "remedy": "Rank the gaps by decision impact and resolution cost, and work down the list."
+    },
+    {
+      "sign": "Proceeds on the information at hand without saying what is missing.",
+      "remedy": "Write down the gaps and the assumptions standing in for them before deciding."
+    },
+    {
+      "sign": "Labels a gap unknowable or too costly without first asking the colleague who probably knows.",
+      "remedy": "Before accepting a gap, ask the cheapest likely holder of the fact one direct question."
+    },
+    {
+      "sign": "Sends the other side a long list of questions that reveals every concern.",
+      "remedy": "Ask the other side only what changes the decision, and close the rest internally or in the contract."
+    }
+  ],
+  "levels": {
+    "novice": "Proceeds on the facts at hand without naming what is missing, or asks for everything at once without asking which answer would change the advice.",
+    "competent": "Names the obvious gaps and ranks some, but does not ask who holds each fact, what asking would cost, or how an accepted gap is covered in the contract.",
+    "expert": "Ranks gaps by whether they would change the advice, closes the few that matter from the cheapest holder, covers the rest in the contract, and says what would reopen the call."
+  },
+  "examples": [
+    "Asked to approve a new analytics vendor by Friday, a counsel lists what is unknown, sees that only one gap, whether the vendor reuses customer data, would change the answer, and spends the time available on that one question.",
+    "A counsel reviewing a software license cannot learn before signing whether the licensor owns all of its code; instead of delaying, the counsel asks for an ownership representation and an infringement indemnity."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-information-sufficiency-calibration",
+      "u-multi-source-data-reconciliation",
+      "u-risk-prioritized-investigation",
+      "u-satisficing-vs-optimizing",
+      "u-uncertainty-tracking"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-information-gap-analysis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

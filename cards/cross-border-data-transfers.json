@@ -1,0 +1,124 @@
+{
+  "id": "cross-border-data-transfers",
+  "kind": "topic",
+  "name": "Cross-border data transfers",
+  "what_it_is": "The rules that govern moving personal data from one country to another. Some regimes restrict exports: the European Union's General Data Protection Regulation (GDPR) allows a transfer out of Europe only on one of three tiers of footing, namely a finding that the destination protects data adequately, an appropriate safeguard such as standard contractual clauses or binding corporate rules, or a narrow exception (a derogation) for occasional transfers. Since the 2020 Schrems II decision, a company relying on contractual clauses must also assess the destination country's laws on government access and add protective measures where needed. Other regimes require data to stay in the country (data localization), either generally for certain operators or for particular sectors such as finance, health and government data.",
+  "why_business_cares": "Governments regulate transfers to keep their residents' data protected abroad, to control law enforcement and foreign intelligence access, and sometimes to keep processing at home. A business whose servers, support staff or vendors sit in another country cannot lawfully move customer data there without a valid footing; a footing that is struck down, as the earlier EU-US Privacy Shield was, leaves every transfer that relied on it exposed, and localization rules can force a business to run separate data stores in several countries. Getting this wrong can mean regulatory investigations and an order to stop the transfers the service depends on. For a United States company this usually surfaces in a deal, not a regulator's letter: a European customer's data processing addendum asks which mechanism covers each flow, who does the impact assessment, and what happens if the mechanism falls. How much of that the vendor can shape depends on leverage, since a large customer will often insist on its own terms while a vendor with a standard addendum and documented assessments can usually hold to it.",
+  "usual_positions": [
+    "Destination with an adequacy decision: transfer without extra safeguards, but watch for the decision being withdrawn or struck down.",
+    "Most commercial transfers to other countries: the current standard contractual clauses, choosing the module matching each party's role (controller to processor for a vendor working on your behalf), backed by a transfer impact assessment and documented supplementary measures.",
+    "Large multinationals with heavy intra-group flows: binding corporate rules approved by a lead data protection authority, accepting a long approval process, and still adding an impact assessment for high-risk destinations.",
+    "Derogations such as explicit consent or contract necessity: only for occasional, limited transfers, with a record of why no other mechanism was available; never for repetitive or bulk flows.",
+    "Transfers to the United States: rely on the EU-US Data Privacy Framework only where the recipient holds an active self-certification, checked on the framework's public list, and check whether its adequacy decision still stands and whether any court challenge is pending. Keep standard contractual clauses ready as a fallback.",
+    "China: in-country storage depends mainly on whether the business is a critical information infrastructure operator. A business that is not may transfer personal information abroad only through a route the regulator recognizes, and which route applies turns on the volume and kind of data exported; check the regulator's current cross-border data rules, routes and thresholds before advising.",
+    "Conflicting regimes: where one country restricts exports and another requires storage at home, keep data in more than one location, and meet foreign law enforcement access risk with encryption, access controls and commitments to challenge government requests."
+  ],
+  "what_to_ask": [
+    "Where will the data actually be accessed from, including support staff and subprocessors who reach it remotely, and does each of those countries have an adequacy decision?",
+    "What transfer mechanism is being relied on: adequacy, standard contractual clauses, binding corporate rules or a derogation?",
+    "Has a transfer impact assessment been done for each destination that lacks adequacy?",
+    "Did that assessment call for supplementary measures, and are they in place?",
+    "Do the standard contractual clauses match each party's real role, and is the importer already subject to the GDPR directly, in which case the clauses may not be the right tool?",
+    "Is the transfer systematic or occasional?",
+    "Do localization rules apply in the source country or the destination, including sector rules?",
+    "What kind of data is moving, and is any of it sensitive, such as health, biometric or financial data?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "A team says it signed standard contractual clauses and so its transfers are compliant.",
+      "remedy": "Ask for the transfer impact assessment for each destination and the supplementary measures it led to."
+    },
+    {
+      "sign": "A transfer is treated as covered because the destination country has an adequacy decision.",
+      "remedy": "Check the decision's scope; some cover only certain kinds of recipients, such as private-sector organizations under a particular law."
+    },
+    {
+      "sign": "Contracts or privacy notices still rely on a mechanism that has been struck down or replaced.",
+      "remedy": "Move the transfers to a current mechanism and update the documents that describe them."
+    },
+    {
+      "sign": "Consent is collected for every transfer so that the company can skip safeguards.",
+      "remedy": "Keep derogations for occasional transfers; put systematic and bulk flows on an Article 46 safeguard such as contractual clauses."
+    },
+    {
+      "sign": "Every piece of data touching users in a localization country is assumed to have to stay there.",
+      "remedy": "Work out whether the business falls into the category the rule actually covers, and what the rule requires for the rest."
+    },
+    {
+      "sign": "Choosing a cloud provider's in-country region is treated as full compliance with a localization regime.",
+      "remedy": "Treat the region as one element, alongside any required security assessment, contracts and operational controls."
+    },
+    {
+      "sign": "A general data protection law is read as permitting a transfer without checking sector rules.",
+      "remedy": "Check finance, health and telecommunications rules, which often impose stricter storage or export limits."
+    },
+    {
+      "sign": "Controller-to-controller clauses are used with a service provider that processes data on the company's behalf.",
+      "remedy": "Use the controller-to-processor module wherever the vendor acts on the company's instructions."
+    }
+  ],
+  "check_questions": [
+    "A vendor tells you its standard contractual clauses make its transfers compliant; what would you ask to see next?",
+    "Why can a company not rely on user consent for its everyday flow of customer records to an overseas data center?",
+    "A product team says every record touching users in a localization country must stay there; which facts decide whether that is so?",
+    "A large European customer asks your US software company to sign its own transfer addendum with audit rights and data-location commitments; which facts decide how far you can push back?",
+    "What should a company that relies on the EU-US Data Privacy Framework have ready in case the framework falls?"
+  ],
+  "glossary": [
+    {
+      "term": "Adequacy decision",
+      "meaning": "A European Commission finding that a country, or a defined group of recipients in it, protects personal data to a standard essentially equivalent to the EU's, so data can flow there without extra safeguards."
+    },
+    {
+      "term": "Standard contractual clauses (SCCs)",
+      "meaning": "EU-approved contract terms, in modules for different party roles, that a data exporter and importer sign to support a transfer."
+    },
+    {
+      "term": "Binding corporate rules (BCRs)",
+      "meaning": "Internal data protection rules a corporate group adopts and a data protection authority approves, allowing transfers within the group worldwide."
+    },
+    {
+      "term": "Derogation",
+      "meaning": "A narrow exception, such as explicit consent or necessity for a contract, that permits an occasional transfer without adequacy or a safeguard."
+    },
+    {
+      "term": "Transfer impact assessment (TIA)",
+      "meaning": "A documented review of the destination country's laws and practices on government access, and of the risks to the data being sent."
+    },
+    {
+      "term": "Supplementary measures",
+      "meaning": "Technical, organizational or contractual protections added to a transfer mechanism, such as encryption, pseudonymization or a commitment to challenge government requests."
+    },
+    {
+      "term": "Data localization",
+      "meaning": "A legal requirement that certain data be stored, and sometimes processed, inside a particular country."
+    },
+    {
+      "term": "Critical information infrastructure operator (CIIO)",
+      "meaning": "Under Chinese law, an operator in a critical sector whose systems matter to national security, subject to the strictest storage and export rules."
+    },
+    {
+      "term": "EU-US Data Privacy Framework (DPF)",
+      "meaning": "An adequacy arrangement covering only US organizations that self-certify to it and appear on its public list; it replaced the invalidated Privacy Shield; check its status."
+    },
+    {
+      "term": "Schrems II",
+      "meaning": "The 2020 EU court decision that invalidated Privacy Shield and required exporters using contractual clauses to assess the destination's laws."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "cross-jurisdictional-coordination",
+      "dynamic-legal-framework-construction",
+      "regulatory-guidance-interpretation"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "cross-border-data-transfers",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

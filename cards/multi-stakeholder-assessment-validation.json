@@ -1,0 +1,180 @@
+{
+  "id": "multi-stakeholder-assessment-validation",
+  "kind": "habit",
+  "name": "Question a conflicting result",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When one formal assessment contradicts strong other evidence, check whether the measurement was sound before letting it decide.",
+  "tags": [
+    "assessment validity",
+    "contradictory evidence",
+    "evidence integration",
+    "stakeholder coordination",
+    "expertise boundaries",
+    "process irregularities",
+    "vendor due diligence",
+    "candidate evaluation"
+  ],
+  "when_to_use": [
+    "A formal test, audit or interview result contradicts several other positive signals about the same candidate or vendor.",
+    "Something went off during the assessment (cut short, run by a stand-in, a usual step skipped) and the result looks out of line.",
+    "Stakeholders weigh the same criteria differently for real operational reasons, and someone is pushing for a single consensus.",
+    "Another round of testing would add information but strain the relationship with the person or company being evaluated."
+  ],
+  "when_not": [
+    "The adverse result agrees with the rest of the evidence and the assessment ran as designed; there is nothing to reconcile.",
+    "The check is a gate that a law, regulator or signed contract requires to be passed; whether to discount it is not the evaluators' call.",
+    "The only reason to doubt the result is that the deciders already favor the option it counts against."
+  ],
+  "key_ideas": [
+    "A contradiction between a formal result and other strong evidence is a signal to investigate, not to settle by picking a side; the favorable evidence gets the same scrutiny as the bad result.",
+    "Before accepting an anomalous result, check how it was produced: whether the usual steps were followed, whether time or resources ran short, and whether it fits the assessor's normal pattern.",
+    "Weigh each piece of evidence by its source's relevant expertise and track record rather than counting votes.",
+    "Stakeholders can legitimately weigh the same criteria differently; keep the underlying standards common and let the weights differ rather than forcing consensus.",
+    "Every extra round of evaluation costs the evaluated party time and goodwill; seek more data only where its value exceeds that cost.",
+    "When a key decider is unavailable and time is short, a qualified alternate decider is better than an open-ended delay."
+  ],
+  "misconceptions": [
+    "A formal assessment result is authoritative however it was run.",
+    "Stakeholders must agree on one weighting before a decision can be made.",
+    "More evaluation always produces a better decision.",
+    "Discounting a flawed test for the favored option is sound even if the same flaw in another option's test went unremarked."
+  ],
+  "criteria": [
+    {
+      "id": "tests-the-anomalous-result",
+      "statement": "Where assessment conditions were significantly compromised and the result contradicts several credible sources, gives the result less weight and leans more on the other evidence.",
+      "nudge": "Look at how the result was produced before deciding what it means.",
+      "smaller_steps": [
+        "What was different about how this assessment was run?",
+        "If this result had been favorable, would you be questioning the process at all?"
+      ],
+      "reasoning": "An experienced counsel asks first whether the measurement was sound, not whether the result is right, and puts the same question to the favorable evidence. A test cut short, run by an unfamiliar assessor or missing a step can say more about the process than about the subject. When several credible sources point the other way, the flawed result gets less weight, or a short targeted re-check settles it."
+    },
+    {
+      "id": "allows-different-weightings",
+      "statement": "Where stakeholders have real operational reasons to weigh criteria differently and the underlying standards stay the same, lets each weigh to its needs instead of forcing one consensus.",
+      "nudge": "Ask why each stakeholder stresses the criteria it does.",
+      "smaller_steps": [
+        "What does each stakeholder's operation require that the others' does not?"
+      ],
+      "reasoning": "A team that will rely on a vendor every day and a team that uses it occasionally can sensibly weigh reliability differently. Forcing one weighting hides that difference and yields a decision that fits no one. Keeping the standards common keeps the comparison honest."
+    },
+    {
+      "id": "weighs-cost-of-more-testing",
+      "statement": "Where another evaluation step would add little information but noticeably burden the evaluated party, proceeds on the evidence already in hand.",
+      "nudge": "Ask what another round would tell you that you do not already know.",
+      "smaller_steps": [
+        "What answer could another round give that would change the decision?",
+        "Is there a narrower check, such as one targeted question, that would settle the doubt at lower cost?"
+      ],
+      "reasoning": "Each added step costs the candidate or vendor time and patience, and can cost the relationship and the organization's reputation. Whether the gain is small depends on the stakes: a doubt about a skill that can be coached is small, while a doubt about how a vendor protects customer data rarely is. When the likely gain is small, the expert decides on what is known."
+    },
+    {
+      "id": "respects-expertise-boundaries",
+      "statement": "Where an assessment needs specialized knowledge the available evaluators lack, defers to someone who has it or says plainly what the assessment cannot show.",
+      "nudge": "Consider who is qualified to judge this particular point.",
+      "smaller_steps": [
+        "Who here has actually done this kind of evaluation before?"
+      ],
+      "reasoning": "A judgment made outside the evaluator's expertise is a weak foundation, however confidently it is stated. The expert routes each specialized point to someone qualified, or records the limit openly so the deciders know what the evidence does not cover."
+    },
+    {
+      "id": "keeps-the-decision-moving",
+      "statement": "Where a key decider is unavailable, time is pressing and a qualified alternate exists, activates the alternate path instead of letting the decision stall.",
+      "nudge": "Look at what the delay itself is costing.",
+      "smaller_steps": [
+        "Who else is qualified to make this call?",
+        "Does the alternate's authority actually cover this decision?"
+      ],
+      "reasoning": "An open-ended delay is itself a decision, often against the best option. A qualified alternate removes the bottleneck without lowering the quality of the call."
+    },
+    {
+      "id": "applies-the-review-evenly",
+      "statement": "Applies the same validity review to every option under consideration and records why a result was discounted or kept, in terms of how the assessment was run.",
+      "nudge": "Imagine explaining the decision to the option that was not chosen.",
+      "smaller_steps": [
+        "Was any other option's assessment affected by the same irregularity?"
+      ],
+      "reasoning": "Discounting a flawed result holds up when the reason lies in how the test was run and the same rule would have applied to anyone. Applied only to the favored option, it looks like motivated reasoning and can support a claim of unequal treatment by a rejected candidate or bidder. A short written note of what went awry and why the weight changed protects the decision later."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has the specialist knowledge to say whether this assessment measured what it was meant to?"
+    ],
+    "what": [
+      "What other explanation could account for this result besides the subject's actual ability?",
+      "What would you need to see to accept the adverse result as accurate?"
+    ],
+    "when": [
+      "When does a doubtful result call for a targeted re-check rather than a discount?"
+    ],
+    "why": [
+      "Why might you be readier to doubt this result than the favorable evidence beside it?"
+    ],
+    "how": [
+      "How much would another round of evaluation cost the relationship?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The formal result is treated as final despite a known problem in how it was run.",
+      "remedy": "Investigate the process before deciding what weight the result deserves."
+    },
+    {
+      "sign": "Stakeholders are pressed into one weighting despite different operational needs.",
+      "remedy": "Keep common standards and let each stakeholder weigh the criteria to its needs."
+    },
+    {
+      "sign": "Another round of tests is added because more data feels safer.",
+      "remedy": "Ask whether the added information outweighs its cost to the evaluated party and the relationship."
+    },
+    {
+      "sign": "Someone without the relevant expertise rules on a specialized point, or every such point is handed off with no coordination.",
+      "remedy": "Map who knows what, route each point to the right expert, and coordinate across them."
+    },
+    {
+      "sign": "The decision waits on one unavailable person while the best option drifts away.",
+      "remedy": "Activate a qualified alternate decider."
+    }
+  ],
+  "levels": {
+    "novice": "Accepts the formal result as final despite irregularities, presses stakeholders into one consensus, and adds testing without weighing its cost.",
+    "competent": "Checks whether the assessment ran properly and weighs sources by credibility, but scrutinizes only the result that disappoints, not the favorable evidence beside it.",
+    "expert": "Probes the bad result and the good evidence alike, applies the same review to every option, keeps decision paths open, and adds testing only where it could change the answer."
+  },
+  "examples": [
+    "A finalist for a security engineering role scores poorly on a timed exercise that started late and was shortened; strong references and two excellent interviews point the other way, so the team gives the exercise less weight.",
+    "A hosting vendor's security questionnaire gives a weak answer on encryption that conflicts with its recent audit report; counsel asks one targeted follow-up rather than reopening the review, and checks that rival bidders' answers got the same reading."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-evidence-weighing",
+        "adds": "Check how a contradicting test or audit was run first (cut short, stand-in assessor, skipped step), and put the favorable evidence and every rival option through the same review.",
+        "reviewed": true
+      },
+      {
+        "card": "u-information-sufficiency-calibration",
+        "adds": "Before another round of testing, ask what answer could change the choice and what it costs the candidate or vendor; prefer one targeted question, unless the doubt touches something like customer data.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "multi-stakeholder-assessment-validation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

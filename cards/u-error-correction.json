@@ -1,0 +1,164 @@
+{
+  "id": "u-error-correction",
+  "kind": "habit",
+  "name": "Fix errors without breaking more",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Once you find an error, diagnose its type and reach, choose a fix that matches, check nothing else broke, and stop it recurring.",
+  "tags": [
+    "error-repair",
+    "correction-strategies",
+    "quality-recovery",
+    "drafting-errors",
+    "defined-terms",
+    "template-fix",
+    "contract-amendment"
+  ],
+  "when_to_use": [
+    "You find an error in a draft already sent to the other side, such as a mistyped cap, a broken cross-reference or a misused defined term.",
+    "A mistake surfaces in a signed agreement, or in advice the business has already acted on.",
+    "The same error shows up in several deals, pointing to a flaw in a template or playbook.",
+    "A reviewer, colleague or counterparty points out an inconsistency in your draft or analysis."
+  ],
+  "when_not": [
+    "No error has been confirmed yet; first establish whether there is one before choosing a fix.",
+    "The point is a negotiated business term you now dislike, not an error; reopen it as a negotiation, not a correction.",
+    "The error is in the other side's drafting and favors your client; that raises duty and strategy questions beyond repairing your own work."
+  ],
+  "key_ideas": [
+    "Classify the error before fixing it: a slip in carrying out the work needs a different repair from a mistake in the plan.",
+    "Trace what depends on the error; a fix in one place can break something elsewhere.",
+    "The choices are to fix locally, go back to before the error, start again, work around it, or accept a low-impact error.",
+    "A correction is not done until you have checked that it worked and introduced no new error.",
+    "Sometimes the right fix is to the process, not just the content.",
+    "Signature changes the fix: before it, you correct in the next turn of the draft; after it, the fix usually needs the other party's agreement, so leverage enters."
+  ],
+  "misconceptions": [
+    "Once the error is gone, the correction is complete.",
+    "Every error deserves the same correction effort.",
+    "Fixing the symptom fixes the problem.",
+    "An error in a draft already sent can be fixed quietly in the next version without flagging it."
+  ],
+  "criteria": [
+    {
+      "id": "fix-scope-matches-error",
+      "statement": "Matches the scope of the correction to how far the error has spread: a local fix for a contained error, going back or starting again for one that has spread.",
+      "nudge": "Look at how far this error reaches before choosing a fix.",
+      "smaller_steps": [
+        "Is the error contained in one place or spread through the work?",
+        "Would a local fix leave other affected parts untouched?"
+      ],
+      "reasoning": "A minor, local error calls for a local fix. When an error has spread widely, counsel consider going back to before it occurred or starting again. The scope of the fix follows the scope of the error."
+    },
+    {
+      "id": "correction-cost-weighed",
+      "statement": "Weighs the cost of correcting against the impact of the error, and accepts or works around it only when correction costs more.",
+      "nudge": "Compare what the fix costs with what the error costs.",
+      "smaller_steps": [
+        "What harm does this error cause if left alone?",
+        "What would a full correction cost?"
+      ],
+      "reasoning": "Correction has costs too. When fixing is more expensive than the error's impact, counsel consider accepting it or working around it; when the fix is straightforward, they fix even minor errors. After signature the cost includes asking the other side for an amendment, which spends goodwill and may invite it to reopen other terms, so counsel weigh how likely the error is to matter in practice before making the ask."
+    },
+    {
+      "id": "slip-or-mistake",
+      "statement": "Distinguishes a slip in carrying out the work from a mistake in the plan, and corrects the output or the plan accordingly.",
+      "nudge": "Ask whether the plan was sound and the execution slipped, or the plan itself was off.",
+      "smaller_steps": [
+        "Was the approach sound but carried out badly?",
+        "If you fixed only this output, would the cause remain?"
+      ],
+      "reasoning": "A slip is fixed by correcting the output directly. A mistake in planning is fixed by correcting the plan and redoing the work, because fixing only the symptom leaves the root cause in place."
+    },
+    {
+      "id": "dependencies-updated",
+      "statement": "Traces what depends on the flawed element and updates it, then checks the correction introduced no new error.",
+      "nudge": "Think about what else relies on the part you are changing.",
+      "smaller_steps": [
+        "What else in the work relies on this element?",
+        "How will you check the fix did not create a new error?"
+      ],
+      "reasoning": "Corrections can break dependencies. Where many elements depend on the error, counsel correct with care and follow the cascade; where it is isolated, a direct fix is enough. In a contract, a change to a defined term, a cap or a section number ripples through every clause that uses it, so counsel search the whole agreement and its related documents, such as order forms, and then verify nothing new was introduced."
+    },
+    {
+      "id": "recurrence-prevented",
+      "statement": "Asks what let the error through and changes the process, template or check so the same error is caught earlier next time.",
+      "nudge": "Look past this error to how it got in.",
+      "smaller_steps": [
+        "What check would have caught this earlier?",
+        "Does the same error sit in other deals built from the same form?"
+      ],
+      "reasoning": "When an error is systematic, fixing one document leaves it in every other document built the same way. Experienced counsel fix the template or playbook, then decide whether open and signed deals built from it need review, scaled to the stakes. A process fix often prevents more harm than the content fix."
+    },
+    {
+      "id": "those-relying-are-told",
+      "statement": "Identifies who has relied on the flawed work and tells them what changed and what it means for them.",
+      "nudge": "Think about who acted on the work before the error was found.",
+      "smaller_steps": [
+        "Who has already relied on the work that contained the error?",
+        "What do they need to know to act differently now?"
+      ],
+      "reasoning": "An error matters most where someone has acted on it: a sales team quoting a term, a counterparty reviewing a redline, an executive approving a risk. Experienced counsel tell them promptly and plainly, with the corrected position and its effect. Flagging a correction openly also protects credibility, since a silent change found later invites doubt about every other edit."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who acted on this work before the error came to light, and what do they now need to hear?"
+    ],
+    "what": [
+      "What caused this error: a slip in carrying out the work, or a flaw in the plan?",
+      "What else depends on the part of the work that holds this error?"
+    ],
+    "how": [
+      "How will you check that the fix did not introduce a new error?",
+      "How does the fix change if people have already acted on the work that holds this error?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Correcting the visible error without asking why it happened.",
+      "remedy": "Find the root cause and decide whether the plan or the process needs fixing too."
+    },
+    {
+      "sign": "Changing one clause or figure without checking what relies on it.",
+      "remedy": "Trace every element that depends on it and update them together."
+    },
+    {
+      "sign": "Treating the fix as done once the error is gone.",
+      "remedy": "Recheck the corrected work for new errors and for broader consistency."
+    },
+    {
+      "sign": "Fixing an error in a sent draft without showing the change to the other side.",
+      "remedy": "Show the correction in the redline and say briefly why, so it is not mistaken for a new negotiating position."
+    }
+  ],
+  "levels": {
+    "novice": "Fixes the visible symptom, sometimes breaks something else, and the same error comes back.",
+    "competent": "Fixes common errors and checks obvious dependencies, but sometimes misreads the cause.",
+    "expert": "Diagnoses the error's type and cause, matches the fix, updates what depends on it, tells those relying on the work, and changes the process that let it through."
+  },
+  "examples": [
+    "Counsel notices that a draft uses one defined term for the customer's data in one clause and a broader term elsewhere. Rather than editing the one sentence, counsel checks every clause that uses either term, picks one definition, updates them together and rereads the clauses for new conflicts.",
+    "Two weeks after Wrenfield Labs signs a reseller agreement, its counsel sees that the liability cap refers to fees paid in a period the agreement never defines. Counsel weighs how likely a claim is against the goodwill an amendment would cost, raises it with the reseller as a shared clean-up, and adds a defined-term cross-check to the template review."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-confidence-calibration",
+      "u-error-detection",
+      "u-outcome-assessment",
+      "u-progress-monitoring",
+      "u-strategy-adjustment"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-error-correction",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

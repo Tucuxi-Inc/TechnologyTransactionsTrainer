@@ -1,0 +1,137 @@
+{
+  "id": "u-constraint-reconciliation",
+  "kind": "habit",
+  "name": "Reconciling conflicting requirements",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "List every constraint, sort hard from soft, and look for a solution that meets them all before accepting a tradeoff.",
+  "tags": [
+    "constraint-reconciliation",
+    "solution-design",
+    "constraint-satisfaction",
+    "multi-requirement",
+    "stakeholder-conflict",
+    "hard-vs-soft-requirements"
+  ],
+  "when_to_use": [
+    "Requirements from different stakeholders, domains or rules conflict and a solution must satisfy them",
+    "The problem looks over-constrained: no obvious option meets every requirement",
+    "Security, privacy, sales and finance each send counsel a requirement for the same contract term or product feature, and they cannot all be met as stated",
+    "A customer's contract demand collides with a company policy or a law, and the deal team asks counsel to find a way through"
+  ],
+  "when_not": [
+    "Only one requirement applies, or the requirements do not actually conflict",
+    "A clear legal prohibition controls and no design changes it: say so plainly rather than search for a way around it",
+    "The conflict is really about who decides or whose budget pays, not about the requirements; take it to the decision-maker"
+  ],
+  "key_ideas": [
+    "Conflicting constraints are not always incompatible. They may only look that way from a narrow view of the problem.",
+    "Inventory first: collect the constraints from every relevant source before deciding which conflict.",
+    "Sort each constraint as hard, meaning it must be met, or soft, meaning it is preferred. Only soft ones can be traded.",
+    "Search for a solution that satisfies all constraints before accepting a tradeoff; trade only where reconciliation is impossible.",
+    "Ask where each hard constraint comes from: a statute, a signed contract, a board policy, or a team's preference. Many 'musts' are soft once traced to their source, and a few 'preferences' turn out to be legal requirements.",
+    "When something must give, make the tradeoff a decision by the person with authority, with the risk of each option written down, rather than a quiet choice by counsel."
+  ],
+  "misconceptions": [
+    "When two requirements clash, one of them has to lose.",
+    "Every stated requirement is equally binding.",
+    "If a stakeholder calls a requirement non-negotiable, it is hard."
+  ],
+  "criteria": [
+    {
+      "id": "inventories-all-constraints",
+      "statement": "Lists the constraints from each relevant source before analyzing conflicts.",
+      "nudge": "Make sure every group with a stake has a voice in the list.",
+      "smaller_steps": [
+        "Which stakeholder's requirements have you not yet heard?"
+      ],
+      "reasoning": "A conflict cannot be resolved if one of its sides is missing from the picture, and a full list shows which constraints the others depend on. Experienced counsel ask which sources they have not checked: the signed customer contracts, the company's own policies, applicable law, and the engineering limits. They also ask what each team is really trying to protect, since that is often looser than the requirement as stated."
+    },
+    {
+      "id": "separates-hard-from-soft",
+      "statement": "Classifies each constraint as one that must be met or one that is preferred.",
+      "nudge": "Ask which requirements could bend.",
+      "smaller_steps": [
+        "What happens if this requirement is only partly met?",
+        "Where does this requirement come from: a law, a contract, a policy, or a preference?"
+      ],
+      "reasoning": "Only soft constraints can be traded, so the sort narrows the search. The expert doubts the labels: who said this is a must, and what does it rest on? A requirement traced to a statute or a signed contract stays hard; one traced to habit or a single team's preference may bend."
+    },
+    {
+      "id": "searches-for-full-reconciliation",
+      "statement": "Looks for a solution that meets all the conflicting constraints at once before settling for a tradeoff.",
+      "nudge": "Before choosing a side, look for a design that serves both.",
+      "smaller_steps": [
+        "What would a solution that met both requirements look like?"
+      ],
+      "reasoning": "Many apparent conflicts disappear when the problem is framed more widely, so the search is worth doing before anything is given up. Useful moves include narrowing a requirement's scope, phasing it in over time, meeting it by a different mechanism, or adding a safeguard that satisfies the concern behind it. The expert also sizes the search to the stakes: a small conflict may not justify a long one."
+    },
+    {
+      "id": "optimizes-the-tradeoff",
+      "statement": "Where full reconciliation is impossible, chooses the tradeoff that best serves the overall goal.",
+      "nudge": "If something must give, decide what gives least.",
+      "smaller_steps": [
+        "Which soft constraint costs least to relax?",
+        "Who has the authority to accept this tradeoff?"
+      ],
+      "reasoning": "Once the search has failed, the job is to give up as little as possible and to do it on purpose. The expert lays out each option's likely result and its risk, and puts the choice to the person with authority to make it. The record of that choice protects the client if the tradeoff is questioned later."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who decides whether the firmest-sounding requirement here can bend, and on what is that based?"
+    ],
+    "what": [
+      "What makes this requirement hard rather than soft?",
+      "What is each group pressing a requirement here actually trying to protect?"
+    ],
+    "how": [
+      "How could one solution meet every constraint in play here at the same time?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Picking a side as soon as two requirements clash.",
+      "remedy": "Search for a design that meets both before accepting a tradeoff."
+    },
+    {
+      "sign": "Treating every requirement as fixed.",
+      "remedy": "Sort hard from soft constraints first."
+    },
+    {
+      "sign": "Reconciling the conflict by quietly reading a legal requirement narrowly.",
+      "remedy": "Keep legal requirements hard and say plainly when no design satisfies them."
+    },
+    {
+      "sign": "Counsel chooses the tradeoff alone and nobody else knows it was made.",
+      "remedy": "Write down the options and risks and get the decision from the business owner."
+    }
+  ],
+  "levels": {
+    "novice": "Sees two requirements clash and picks one to sacrifice, without listing the others or asking which are truly fixed.",
+    "competent": "Lists the constraints, marks which conflict, and separates must-haves from preferences before choosing a tradeoff.",
+    "expert": "Tests whether each hard constraint is truly fixed and by whom, reframes the problem to meet them all, and where it cannot, names the tradeoff, who decides, and what each choice risks."
+  },
+  "examples": [
+    "A product counsel faces a security team that requires customer data to stay in one region and a sales team that promised a global customer real-time support from staff abroad. She proposes support staff who see only masked data unless a customer authorizes access, which meets both.",
+    "A customer demands unlimited liability for data breaches, while the vendor's policy caps all liability at fees paid. Counsel proposes a separate, higher cap for data-breach claims backed by the vendor's cyber insurance, which meets the customer's concern and keeps the vendor's exposure insurable."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-adaptive-framework-construction",
+      "u-cross-domain-integration",
+      "u-multi-system-complexity-navigation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-constraint-reconciliation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

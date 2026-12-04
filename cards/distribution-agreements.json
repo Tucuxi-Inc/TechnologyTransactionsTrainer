@@ -1,0 +1,131 @@
+{
+  "id": "distribution-agreements",
+  "kind": "topic",
+  "name": "Distribution and reseller agreements",
+  "what_it_is": "A contract in which a supplier appoints an intermediary to sell its products to end customers. A distributor or reseller buys the product, takes title (ownership), and resells at its own price, earning the spread between its buy price and its resale price. It differs from an agent, who never owns the goods, cannot set the price, and earns a commission on sales the supplier makes directly. Variants include value-added resellers (VARs), who must add services such as implementation, and OEM partners, who embed the product in their own branded offering.",
+  "why_business_cares": "Selling through a channel lets a supplier reach markets it could not cover with its own sales team and shifts inventory and collection risk to the distributor, at the cost of margin and control over the customer. The distributor is investing its own money in stock, staff and marketing, so it cares most about protection from competition, price changes and stranded inventory. Many suppliers sell both directly and through a channel, which makes conflict over who owns which customer a constant risk. The terms that matter most track leverage: a new supplier with no channel concedes exclusivity and protection to win a strong distributor, while a dominant supplier can impose minimums, unilateral price changes and short exits.",
+  "usual_positions": [
+    "A non-exclusive appointment is the default: the supplier keeps the right to appoint other distributors in the territory and to sell directly, and the distributor usually has no minimum volume.",
+    "Exclusivity is traded for minimum purchase commitments, measured over set periods; on a shortfall the supplier may require a shortfall payment, convert the appointment to non-exclusive, shrink the territory or terminate. The distributor asks for lower first-year numbers, a cure period and a force majeure excuse.",
+    "An exclusive or sole grant carves out reserved customers for the supplier, such as named strategic accounts, government buyers, OEM customers and customers under direct contracts signed before the deal. The distributor pushes to list names rather than categories and to earn a fee when the supplier sells to a reserved account in its territory.",
+    "The distributor buys at a discount from the supplier's then-current list price, often with volume tiers. Price protection credits the distributor for a price cut on stock it already holds, limited to a reasonable amount of inventory so it does not reward stockpiling.",
+    "The distributor sets its own resale price and the supplier may suggest a retail price. Controlling resale or advertised prices draws antitrust scrutiny, and federal and state rules differ, so a supplier usually announces any minimum advertised price policy on its own rather than negotiating it, and checks the current position with antitrust counsel first.",
+    "The supplier's warranty passes through to end customers unchanged and the distributor makes no further promises on the supplier's behalf; the supplier indemnifies the distributor against claims that the products infringe third-party IP, except where the infringement comes from the distributor's modifications, combinations or use outside the specifications.",
+    "Either side may terminate for convenience on a notice period, for uncured material breach, or on insolvency; after termination the distributor gets a sell-off period, may return unsold stock for credit, stops using the trademarks, and helps move customers to the supplier or a new distributor. Suppliers often add that termination on these terms owes the distributor nothing for lost goodwill or investment; check whether a state dealer, distributor or franchise law would override that, or require good cause or longer notice."
+  ],
+  "what_to_ask": [
+    "Which structure is this: a distributor that takes title, a reseller, a VAR, an OEM partner, an agent on commission, or a referral partner?",
+    "Is the appointment exclusive, sole or non-exclusive, for which products (today's list only, or future ones too), and what exactly does the supplier reserve for itself?",
+    "How is the territory defined, and what happens when a customer outside it, or a customer's foreign subsidiary, places an order?",
+    "Does the distributor pay the supplier anything beyond the price of goods at a bona fide wholesale price, or sell under the supplier's marketing plan and brand? If so, check whether a franchise or state dealer law could apply before anyone signs.",
+    "Are there minimum purchase commitments, is the number built from the distributor's own forecast or from the supplier's hopes, and what happens if it is missed?",
+    "Who supports end customers at each level, and is the distributor paid for the support it provides?",
+    "When may the distributor return stock: defects, shipping errors, stock rotation, discontinued products, and at what restocking fee?",
+    "What happens on termination: how long a sell-off period, whether stock is bought back, how customers are transitioned, and when trademark use ends?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The grant says exclusive but never lists what the supplier keeps for itself.",
+      "remedy": "Name the reserved customers and channels in an exhibit, so neither side discovers the carve-outs in a dispute."
+    },
+    {
+      "sign": "The territory is loosely defined, or the agreement is silent on orders from outside it.",
+      "remedy": "Define the territory by country, region or state, and say whether out-of-territory orders may be filled or must be referred."
+    },
+    {
+      "sign": "Minimum commitments are set with no ramp-up, or with no stated consequence for missing them.",
+      "remedy": "Tie realistic minimums to a measurement period and spell out the consequence: payment, conversion to non-exclusive, or termination."
+    },
+    {
+      "sign": "Nothing protects the distributor's stock when prices drop or a product is discontinued.",
+      "remedy": "Add price protection on held inventory and a return right for discontinued products within a set window."
+    },
+    {
+      "sign": "Neither party is named as responsible for customer support.",
+      "remedy": "Allocate first-level and higher-level support expressly, with training and any compensation for the distributor."
+    },
+    {
+      "sign": "The distributor uses the supplier's marks with no license or brand guidelines.",
+      "remedy": "Grant a limited, non-transferable trademark license with brand guidelines, approval of materials and inspection rights; check how much quality control the supplier must actually exercise to keep its rights in the mark."
+    },
+    {
+      "sign": "Termination ends the relationship with no wind-down.",
+      "remedy": "Provide a sell-off period, an inventory return or buyback, and a customer transition plan."
+    },
+    {
+      "sign": "The deal is treated as a plain resale arrangement because the parties call it one, though the distributor pays fees, buys required starter kits or runs under the supplier's system.",
+      "remedy": "Ask what the distributor pays and how much the supplier controls its business, and have franchise counsel confirm whether disclosure or relationship laws apply."
+    }
+  ],
+  "check_questions": [
+    "What is the practical difference between an exclusive and a sole appointment for a supplier that wants to keep selling to its largest accounts?",
+    "Why does a supplier usually insist on minimum commitments before granting exclusivity?",
+    "How does price protection shift risk between supplier and distributor, and why is it capped?",
+    "You act for a new distributor asked to commit to minimums in exchange for exclusivity: what would you want to know about the supplier's direct sales plans before agreeing to the number?",
+    "If the supplier converts the distributor to non-exclusive after one weak quarter, what has the distributor lost, and what would you have negotiated at the start to protect it?"
+  ],
+  "glossary": [
+    {
+      "term": "Exclusive distributor",
+      "meaning": "The only seller in the territory: the supplier may not appoint others or sell directly there, except to customers it has reserved."
+    },
+    {
+      "term": "Sole distributor",
+      "meaning": "The only distributor in the territory, but the supplier keeps the right to sell directly there."
+    },
+    {
+      "term": "Non-exclusive distributor",
+      "meaning": "One of possibly several sellers in the territory, competing with other distributors and the supplier itself."
+    },
+    {
+      "term": "Value-added reseller (VAR)",
+      "meaning": "A reseller that must add services such as implementation, customization or training, usually after certification."
+    },
+    {
+      "term": "OEM partner",
+      "meaning": "A partner that embeds the supplier's product in its own branded product, so the supplier is invisible to the end customer."
+    },
+    {
+      "term": "Reserved customers",
+      "meaning": "Accounts or channels the supplier keeps for direct sale even inside an exclusive territory."
+    },
+    {
+      "term": "Price protection",
+      "meaning": "A credit to the distributor for a price cut on stock it already bought, usually capped at a set amount of inventory."
+    },
+    {
+      "term": "Minimum advertised price (MAP) policy",
+      "meaning": "A supplier policy limiting the price at which resellers may advertise a product, without fixing the price at which they sell it; how far such policies are allowed depends on federal and state antitrust rules, so check before adopting one."
+    },
+    {
+      "term": "Sell-off period",
+      "meaning": "A window after termination in which the distributor may keep selling the stock it holds."
+    },
+    {
+      "term": "Dealer or franchise relationship law",
+      "meaning": "A state statute that can treat some distribution deals as franchises or protected dealerships, requiring disclosure before signing or good cause and notice before termination. Check how it differs in your jurisdiction."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "business-strategy-implementation-planning",
+      "confidentiality",
+      "economic-incentive-design-practical-enforceability",
+      "ip-ownership",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning",
+      "strategic-partnerships",
+      "systemic-legal-impact-analysis",
+      "temporal-factor-integration",
+      "termination"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "distribution-agreements",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

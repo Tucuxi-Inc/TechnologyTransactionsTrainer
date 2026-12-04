@@ -1,0 +1,192 @@
+{
+  "id": "cross-jurisdictional-complexity-analysis",
+  "kind": "habit",
+  "name": "Map every jurisdiction in play",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "Find every place with a legal hook on a deal, sort mandatory law from chosen law, and test whether remedies can be collected.",
+  "tags": [
+    "cross-border-deals",
+    "jurisdictional-mapping",
+    "choice-of-law",
+    "forum-selection",
+    "data-transfers",
+    "extraterritorial-reach",
+    "enforcement-of-awards",
+    "export-screening"
+  ],
+  "when_to_use": [
+    "A SaaS or platform deal with customers, users or data in more than one country or state, where the draft just says 'applicable law'",
+    "A cross-border acquisition with staff, contractors or customer contracts spread across several countries",
+    "A technology license to a foreign licensee, especially one that may need export-control or sanctions screening",
+    "Picking governing law and a dispute forum with a foreign or state-owned counterparty whose assets sit outside your home courts' reach"
+  ],
+  "when_not": [
+    "A purely domestic deal where both parties, all users, data and staff sit in one state and no regulated sector is involved",
+    "A routine renewal of a cross-border deal whose map is recent and nothing has changed: check the change triggers instead of redoing the map",
+    "Working out what a specific foreign law requires: this habit finds the question and the place; local counsel answers it"
+  ],
+  "key_ideas": [
+    "Jurisdiction decides almost everything: which rules apply, which terms can be bargained over, and which remedies can actually be collected.",
+    "A place's law can reach a party through incorporation, offices, staff, customers, where data sits, where payments run, or a law that claims reach beyond its borders.",
+    "Contract terms can usually pick their governing law; employment, consumer protection, real property and regulatory duties usually cannot be contracted around.",
+    "Conflicts come in three kinds: allowed here but banned there, different timelines or procedures, and different standards that one design cannot meet at once.",
+    "A forum clause is only as good as the ability to collect where the other side's assets are.",
+    "How far to take the map depends on stakes and leverage: a small reseller deal needs a quick check of hooks; an acquisition or sensitive license needs the full map and local counsel."
+  ],
+  "misconceptions": [
+    "Our standard agreement works the same in every country.",
+    "We are a US company, so only US law applies to us.",
+    "Naming our home courts in the contract protects us.",
+    "Once the global compliance program is built, the work is done."
+  ],
+  "criteria": [
+    {
+      "id": "maps-the-full-footprint",
+      "statement": "Identifies every place with a legal hook on the deal: where entities are formed and run, where staff, assets and customers are, where data is collected, stored and accessed, and which laws reach in from outside.",
+      "nudge": "Look past where the company is headquartered.",
+      "smaller_steps": [
+        "Where are the users and the data, not just the offices?",
+        "Which law could reach this deal from a place where neither party has an office?"
+      ],
+      "reasoning": "An experienced counsel builds the map before reading any clause, because the map decides which clauses matter. They trace entities, physical and virtual presence, customers, and data flows including backups, support access and subcontractors. They treat the client's account of where it operates as a guess to test against user analytics, payroll and vendor lists. The surprise places, such as a team that creates a tax presence or a law that follows the data, cause the trouble."
+    },
+    {
+      "id": "separates-mandatory-from-chosen-law",
+      "statement": "Distinguishes the terms the parties can place under a chosen law from the rules that apply whatever the contract says, and plans for the second group.",
+      "nudge": "Ask which rules the governing-law clause cannot reach.",
+      "smaller_steps": [
+        "Which of these obligations follow the worker, the consumer or the property rather than the contract?",
+        "What might a local court refuse to apply on public-policy grounds?"
+      ],
+      "reasoning": "Counsel treats the governing-law clause as covering the commercial bargain only. Employment terms usually follow where the work is done, consumer protections follow the consumer, property follows its location, and regulators apply their own rules. Limits of liability, disclaimers and non-competes are where a chosen law most often gives way to local law, so those clauses get checked place by place."
+    },
+    {
+      "id": "classifies-each-conflict",
+      "statement": "Names each conflict between places' requirements, sorts it by type, and matches a resolution to the type.",
+      "nudge": "Ask whether both rules can be met at once.",
+      "smaller_steps": [
+        "Is this activity allowed in one place and banned in the other, or only done differently?",
+        "Could one process with different deadlines satisfy both places?"
+      ],
+      "reasoning": "A procedural conflict, such as different notice deadlines, usually yields to one process built around the strictest timeline. A substantive conflict, where one design cannot meet both standards, needs separate flows or infrastructure for each place. A true allowed-versus-banned conflict may leave only separate products, separate entities or leaving a market. Naming the type first keeps counsel from paying for a fix that misses the problem."
+    },
+    {
+      "id": "chooses-a-compliance-approach",
+      "statement": "Chooses deliberately among applying the strictest standard everywhere, tailoring by place, or a documented risk-based approach, using the business model, cost and enforcement risk.",
+      "nudge": "Weigh simplicity against cost and the chance of enforcement.",
+      "smaller_steps": [
+        "Is the product the same in every market, or already built differently by region?",
+        "What does each option cost, and what is the expected cost if a lower-priority place enforces?"
+      ],
+      "reasoning": "The strictest-standard approach is simplest and most defensible when operations are uniform and the brand depends on trust. Tailoring by place fits when requirements truly conflict or the strictest standard costs too much. A risk-based approach, accepting exposure in low-priority places, fits limited resources and slight presence. It must be a documented decision the client owns, made after counsel has checked, not assumed, how actively that place enforces against foreign companies."
+    },
+    {
+      "id": "tests-forum-against-assets",
+      "statement": "Chooses governing law and dispute forum by asking where the other side's assets are and whether a judgment or award will be recognized there, and adds security where it will not.",
+      "nudge": "Follow the money to where you would have to collect.",
+      "smaller_steps": [
+        "Where does the counterparty hold assets you could reach?",
+        "Would a court there recognize a judgment from your named forum, or would an arbitral award fare better?"
+      ],
+      "reasoning": "Counsel works backward from collection. Arbitral awards benefit from the New York Convention, which is widely joined (check that each relevant country is a party), so arbitration in a neutral seat often travels better than a court judgment. Where recognition is doubtful, a parent guarantee, escrow, letter of credit or staged delivery does more than a forum clause. Which is achievable turns on leverage, so counsel ranks them first."
+    },
+    {
+      "id": "keeps-the-map-current",
+      "statement": "Treats the jurisdictional map as live, naming the events that should trigger a fresh look and how to rank regulatory changes.",
+      "nudge": "Ask what would change the map next quarter.",
+      "smaller_steps": [
+        "Which planned hires, launches, features or acquisitions would add a new place or regime?",
+        "How would you rank a new rule by market size, enforcement, penalty, timing and operational effect?"
+      ],
+      "reasoning": "Counsel expects both the rules and the footprint to move. New markets, new products, a shift from business to consumer customers, hiring in a new country and acquisitions each add places, and transfer mechanisms and privacy laws change underneath existing programs. A periodic review of operational changes, thresholds crossed, data flows and product features catches these before they become violations."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has the leverage to insist on their home forum, and how does that change what you ask for?"
+    ],
+    "what": [
+      "What places have a legal hook on this deal, and what is each hook?",
+      "What fact, if you learned it tomorrow, would bring another place's law into this deal or take one out?"
+    ],
+    "where": [
+      "Where would you have to go to enforce a judgment or award if the other side stopped performing?"
+    ],
+    "why": [
+      "Why might the places this deal touches go beyond where the client has its offices?"
+    ],
+    "how": [
+      "How would you choose between one strict standard everywhere and rules tailored to each place for this deal, and why?"
+    ],
+    "whether": [
+      "Would any obligation in this deal be governed by local law whatever the contract says about governing law?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "One template goes to customers in every country.",
+      "remedy": "Keep a base agreement and add addenda for each major place's mandatory rules on data, consumer rights, language and governing law."
+    },
+    {
+      "sign": "The analysis stops at the client's place of incorporation.",
+      "remedy": "List the activities that trigger laws reaching across borders, then decide whether to comply, restructure, or limit availability in that place."
+    },
+    {
+      "sign": "The forum clause is chosen before anyone asks where the counterparty's assets are.",
+      "remedy": "Pick a mechanism that can be enforced where the assets are, and add security or self-help rights where recognition is doubtful."
+    },
+    {
+      "sign": "The compliance program has not been revisited since it was built.",
+      "remedy": "Run periodic reviews of rule changes and operational changes, rank the gaps, assign owners and test the controls."
+    },
+    {
+      "sign": "The map is built from the client's summary alone.",
+      "remedy": "Check it against records showing where users, payroll, vendors and data actually are, and ask what has changed recently."
+    }
+  ],
+  "levels": {
+    "novice": "Treats the deal as governed by one law and says data will be handled under applicable law, without asking which places' rules apply.",
+    "competent": "Lists where the parties, staff, customers and data are, names the regimes that likely apply, and flags conflicts between them.",
+    "expert": "Maps every hook, asks which facts would change the map, sorts mandatory from chosen law, prices each conflict's options, and picks a forum the other side's assets will answer to."
+  },
+  "examples": [
+    "A New Jersey analytics startup with no foreign office learns that a fifth of its sign-ups come from Europe and that its support desk works from Manila; counsel maps the hooks before revising its terms.",
+    "A Texas chip-design firm licensing design files to a manufacturer abroad screens the licensee and its owners before quoting a timeline, and ties delivery stages to payment because the licensee's assets are all overseas.",
+    "A buyer planning to move a foreign target's customer data onto its home cloud finds data-residency clauses in key contracts and strong local employee protections, and phases the integration around them."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "adaptive-strategy-formulation",
+      "dynamic-legal-framework-construction",
+      "hierarchical-due-diligence",
+      "situation-framing-stakeholder-identification",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay",
+      "systemic-legal-impact-analysis",
+      "temporal-factor-integration"
+    ],
+    "general_moves": [
+      {
+        "card": "u-compliance-strategy-integration",
+        "adds": "Build the map from where users, staff, data and payments actually are, checked against records rather than the client's summary, and name the hires, launches or deals that should trigger a fresh look.",
+        "reviewed": true
+      },
+      {
+        "card": "u-multi-system-complexity-navigation",
+        "adds": "Before choosing a fix, sort each conflict as allowed-here-banned-there, different timelines, or different standards, and separate mandatory local law from what the governing-law clause can actually reach.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "cross-jurisdictional-complexity-analysis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

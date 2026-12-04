@@ -1,0 +1,148 @@
+{
+  "id": "u-inference-marking",
+  "kind": "habit",
+  "name": "Marking what you inferred",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Keep what you saw, read or were told apart from what you concluded from it, and say which is which when you pass it on.",
+  "tags": [
+    "inference-tracking",
+    "observation-vs-inference",
+    "epistemic-hygiene",
+    "confidence-scaling",
+    "advice-memo",
+    "diligence-findings",
+    "client-reporting"
+  ],
+  "when_to_use": [
+    "Reporting findings to a client or colleague after reviewing a contract, a data map or a set of facts",
+    "Building a recommendation on an earlier conclusion, your own or a colleague's, that nobody has rechecked",
+    "Combining facts from several sources (documents, calls, the other side's statements) before advising on a decision",
+    "A business owner asks \"are we covered?\" and the answer turns on terms, facts or statements you have not fully seen"
+  ],
+  "when_not": [
+    "A quick answer where the point is stated in so many words in the document in front of you and nothing is concluded beyond it",
+    "Arguing a position to the other side, where the job is advocacy; keep the marking in your own notes and in advice to your client"
+  ],
+  "key_ideas": [
+    "An observation is what you saw, read or were told; an inference is what you concluded from it. Errors hide in the gap between the two.",
+    "Confidence should fall as a conclusion moves further from the facts: a conclusion built on another conclusion carries the uncertainty of both.",
+    "A conclusion's status should travel with it. Once it is repeated without its label, it starts to be treated as fact.",
+    "People climb quickly from data to conclusion without noticing the steps; the discipline is to make the steps visible.",
+    "The cost of a mislabeled conclusion depends on who relies on it: a guess that ends up in a disclosure schedule, a contract promise or a board update is relied on by people who cannot check it."
+  ],
+  "misconceptions": [
+    "If I am confident in a conclusion, I can state it as a fact.",
+    "A conclusion that someone wrote down earlier is now data I can build on.",
+    "Hedging every sentence is the same as marking inferences."
+  ],
+  "criteria": [
+    {
+      "id": "confidence-scaled-to-distance",
+      "statement": "The answer states each point with confidence matched to whether it was observed directly, concluded in one step from what was observed, or concluded from other conclusions.",
+      "nudge": "Look at how far each point sits from something you actually saw or were told.",
+      "smaller_steps": [
+        "Which of your points did you read in a document or hear from someone directly?",
+        "Which point, if it turned out false, would change your advice the most?"
+      ],
+      "reasoning": "Experienced counsel ask, for each point, how many steps it is from a fact. A point read in the signed contract can be stated plainly; a point concluded from that contract earns moderate confidence; a point built on several conclusions earns less, because each step can fail."
+    },
+    {
+      "id": "fact-and-conclusion-labeled",
+      "statement": "The answer, when it passes findings on, reports observations as observations, marks conclusions as conclusions, and hedges where it is unclear which a point is.",
+      "nudge": "Read your summary as the person receiving it would.",
+      "smaller_steps": [
+        "Which sentence in your summary would a reader take as fact when it is your conclusion?"
+      ],
+      "reasoning": "Words like \"suggests\" or \"I infer\" cost little and keep a reader from acting on a guess as if it were confirmed. Experienced counsel write so a reader can tell, line by line, what was confirmed and what was concluded."
+    },
+    {
+      "id": "compounding-risk-noted",
+      "statement": "The answer, where it builds on an earlier conclusion, checks how solid that conclusion is and flags the added risk when it is weak.",
+      "nudge": "Trace back what your recommendation stands on.",
+      "smaller_steps": [
+        "Which earlier conclusion does your recommendation depend on?"
+      ],
+      "reasoning": "Uncertainty compounds along a chain of conclusions. Experienced counsel find the weakest link the advice rests on and either firm it up or say plainly that the advice depends on it. They also ask who will act on the advice: a link that is fine for an internal discussion may be too weak for a promise the client will make in a contract."
+    },
+    {
+      "id": "traceable-to-evidence",
+      "statement": "The answer can trace each conclusion back to the evidence it rests on and, where it cannot, says the point is uncertain.",
+      "nudge": "Imagine a colleague asking how you know.",
+      "smaller_steps": [
+        "What would you point to if someone asked where a given conclusion came from?"
+      ],
+      "reasoning": "A conclusion that cannot be traced should be held loosely. Experienced counsel keep the receipts: which clause, which message, which person said what, and when."
+    },
+    {
+      "id": "check-before-you-hedge",
+      "statement": "The answer, for a weak conclusion that matters to the decision, weighs whether it can be confirmed quickly before settling for a hedge.",
+      "nudge": "Consider whether a label is the best you can do here.",
+      "smaller_steps": [
+        "Who could confirm the point you are least sure of, and how quickly?"
+      ],
+      "reasoning": "Marking a guess as a guess is the minimum, not the goal. Experienced counsel ask whether the missing fact is one question to the client or one document request away; if it is, they ask. If the decision cannot wait, they send the advice with the gap named and say how and when it will be closed."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who will act on what you report about this matter, and which inferences are they most likely to treat as settled fact?"
+    ],
+    "what": [
+      "What did you actually read or hear, and what did you conclude from it?",
+      "What would make you revise the view you are forming about this matter?"
+    ],
+    "how": [
+      "How would what you tell the client change if the conclusion it rests on turned out false?"
+    ],
+    "whether": [
+      "When you report on this matter, will a reader be able to tell which points are confirmed and which you concluded?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The summary says the vendor does not use customer data to train its models, when the only basis is a page on the vendor's website.",
+      "remedy": "Say what the page says, and that the contract terms on data use have not been checked."
+    },
+    {
+      "sign": "A recommendation rests on a colleague's earlier reading of a clause that nobody has reopened.",
+      "remedy": "Reopen the clause, or state that the recommendation depends on that earlier reading."
+    },
+    {
+      "sign": "Every point in the memo is stated with the same certainty.",
+      "remedy": "Sort the points into confirmed, concluded and assumed, and let the wording show which is which."
+    },
+    {
+      "sign": "Every sentence carries \"may\" or \"appears to\", so the reader cannot find what is confirmed.",
+      "remedy": "State confirmed facts plainly and keep the hedges for the conclusions that need them."
+    }
+  ],
+  "levels": {
+    "novice": "States what the reviewer concluded in the same voice as what the document says, so a reader cannot tell a fact from a guess.",
+    "competent": "Separates fact from conclusion when asked, but the summary still mixes them unless someone challenges a point.",
+    "expert": "Marks each conclusion and what it rests on, scales confidence to its distance from the facts, and asks which unchecked point would most change the advice and whether to check it first."
+  },
+  "examples": [
+    "Asked whether a supplier, Brightwell Analytics, may share customer data with its affiliates, a junior lawyer reads the order form, finds no data clause, and writes that the supplier has no such right. A marked version reads: the order form has no data-use clause (read); the online terms it refers to were not provided (not seen); so, subject to those terms, I infer that no sharing right is granted."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-assumption-surfacing",
+      "u-confidence-calibration",
+      "u-evidence-weighing",
+      "u-source-monitoring",
+      "u-uncertainty-tracking"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-inference-marking",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

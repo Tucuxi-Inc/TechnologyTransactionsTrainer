@@ -1,0 +1,18 @@
+[
+  {
+    "purpose": "teachback_question",
+    "reply": {
+      "case": "Lindqvist Freight wants its renewal signed by the last day of March, because its own board meets that week and its bylaws fix the meeting date.",
+      "question": "Would you still ask what the March date hangs on before you tell sales it cannot move?"
+    }
+  },
+  {
+    "purpose": "teachback_read",
+    "reply": {
+      "when": { "shown": true, "quote": "when a client pushes a signing date at me" },
+      "when_not": { "shown": true, "quote": "when a court or a statute fixes the date" },
+      "answered": { "shown": true, "quote": "I would still ask, but only to confirm the bylaws" },
+      "note": "Scripted teach-back note: the explanation names a pushed date and a fixed one, and the answer weighs the bylaws before the reply to sales."
+    }
+  }
+]

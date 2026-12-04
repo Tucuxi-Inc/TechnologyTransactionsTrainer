@@ -1,0 +1,132 @@
+{
+  "id": "termination",
+  "kind": "topic",
+  "name": "Termination provisions",
+  "what_it_is": "Termination provisions say how a contract can end before its term runs out and what happens when it does. Ending early (termination) is different from a contract simply reaching the end of its term (expiration). The usual early-exit rights are termination for convenience (for any reason, on notice), termination for cause (an uncured material breach), and termination on insolvency, a change of control, or failure to meet performance targets. The same clauses then set the consequences: what fees are owed or refunded, how data comes back and is deleted, what happens to licenses and confidential information, how customers or services are transitioned, and which obligations survive.",
+  "why_business_cares": "A termination clause is the business's exit plan, and it is the clause everyone reads when the relationship goes badly. Without a clear one, the only way out may be to prove a material breach in court, and nobody knows what happens to data, licenses or ongoing obligations afterward. The aim is to balance flexibility to leave against a term long enough to justify each side's investment. A customer that cannot leave can be held up: once it has spent heavily to integrate a product, a vendor can raise the price close to what switching would cost, and a credible exit right is what keeps a renewal conversation a negotiation. A short or missing wind-down period can turn an ordinary exit into an expensive emergency for a system the business depends on.",
+  "usual_positions": [
+    "Convenience exit: the customer asks to end at any time on short notice with no fee and a refund of prepaid fees; the vendor offers no convenience right during the initial term; a common middle ground is a mutual right on 60 to 90 days' notice with a fee during the initial term only.",
+    "Asymmetry: the customer often gets a convenience right while the vendor does not, or the vendor must give longer notice, because the customer depends on the vendor far more than the vendor depends on any one customer.",
+    "Termination for cause: either party may end for a material breach that is not cured within a set period after written notice describing the breach; about 30 days is typical, shorter for non-payment, and no cure period for breaches that cannot be undone, such as disclosing confidential information.",
+    "Early termination fee: the vendor wants a fee for early convenience exit to recover its sales and setup costs; the customer pushes for a cap, a fee that declines each year and falls to zero after the initial term, and no fee at all when it leaves because of the vendor's breach. The stronger argument on either side ties the fee to costs the vendor has not yet recovered, not to a fixed share of remaining fees.",
+    "Auto-renewal: the vendor prefers automatic renewal with a long window for the customer's non-renewal notice and renewal at its then-current prices; the customer wants a window it can realistically meet, a reminder, and a cap on renewal price increases.",
+    "Transition assistance: the customer wants continued service and help moving to a successor, with a period matched to how critical the system is and no charge if the vendor caused the exit; the vendor offers help at its standard rates, conditioned on the customer being paid up.",
+    "Data on exit: the customer's data is returned in a standard, usable format within a set window, then deleted with written certification, with exceptions only for what law requires to be kept and backups that are hard to reach, which stay confidential."
+  ],
+  "what_to_ask": [
+    "How dependent will the client be on this deal (how critical the system, how much data, how long a replacement would take), and does the term structure, fixed with renewal or open-ended, fit that?",
+    "Who may terminate for convenience, on how much notice, and is an early termination fee owed; if so, how is it calculated and does it decline over time?",
+    "Is material breach defined, how long is the cure period, and which breaches allow immediate termination with no cure?",
+    "What is owed on termination: fees accrued so far, the rest of the committed fees, or a refund of prepaid fees, and does the answer change with who terminated and why?",
+    "How, in what format and by when does the customer get its data back, and does any privacy law or data-processing term the client has agreed to require a different deletion or return schedule?",
+    "Is transition assistance provided, for how long and at what cost?",
+    "Which provisions survive termination, and for how long?",
+    "Which exits are most likely here (the client's needs change, a steep renewal price, the vendor is acquired or drops the product, the vendor fails), and what does the contract let the client do in each?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The contract says nothing about termination for convenience.",
+      "remedy": "Recognize the client is locked in for the whole term; negotiate a convenience right, even one with a fee during the initial term."
+    },
+    {
+      "sign": "Any breach allows immediate termination with no cure period.",
+      "remedy": "Add written notice describing the breach and a cure period, keeping immediate termination only for breaches that cannot be cured."
+    },
+    {
+      "sign": "The agreement auto-renews and the non-renewal deadline is easy to miss.",
+      "remedy": "Calendar the deadline, ask for a renewal reminder, and set a notice window the client can actually meet."
+    },
+    {
+      "sign": "No right to get customer data back after termination.",
+      "remedy": "Add an export right in a standard format with a set window, followed by deletion and certification."
+    },
+    {
+      "sign": "No survival clause, or one that leaves out confidentiality, indemnity or limitation of liability.",
+      "remedy": "List the surviving provisions and how long each lasts, rather than relying on what survives by implication."
+    },
+    {
+      "sign": "No transition assistance for a system the business cannot run without.",
+      "remedy": "Add a wind-down period with continued service and migration help sized to how long a replacement would really take."
+    },
+    {
+      "sign": "The client wants to send a termination notice for breach quickly, but whether the breach is material, or was cured in time, is open to argument.",
+      "remedy": "Check the notice clause's method and address, the cure deadline and the record of the breach first: a termination that a court later finds unjustified can make the terminating party the one in breach."
+    },
+    {
+      "sign": "The early termination fee equals all remaining fees for the term.",
+      "remedy": "Treat it as no real exit right; negotiate a cap or a fee that declines over time."
+    }
+  ],
+  "check_questions": [
+    "What is the difference between a contract expiring and being terminated, and why does it matter for what each party owes?",
+    "A vendor has missed its service levels for two months, and the contract allows termination only for a material breach that is not cured within 30 days of notice. What would you need to know before the customer sends a termination notice?",
+    "Why might a clause allowing termination when the other party becomes insolvent not work if that party files for bankruptcy?",
+    "How does a customer's cost of switching vendors affect what the vendor can charge at renewal, and how does a convenience right with a capped fee change that?",
+    "When would a customer reasonably accept a long initial term with no convenience right?"
+  ],
+  "glossary": [
+    {
+      "term": "Termination for convenience",
+      "meaning": "A right to end the contract for any reason or none, usually on advance written notice and sometimes for a fee."
+    },
+    {
+      "term": "Termination for cause",
+      "meaning": "A right to end the contract because the other party breached it, became insolvent, or triggered another stated event."
+    },
+    {
+      "term": "Material breach",
+      "meaning": "A breach that goes to the heart of the contract, such as non-payment or a product that does not work, as opposed to a minor slip."
+    },
+    {
+      "term": "Cure period",
+      "meaning": "The time a party has after written notice of a breach to fix it before the other party may terminate."
+    },
+    {
+      "term": "Early termination fee",
+      "meaning": "A payment owed by a party that ends the contract early for convenience, meant to compensate the other side for lost revenue or unrecovered costs."
+    },
+    {
+      "term": "Auto-renewal",
+      "meaning": "A term that renews by itself unless a party gives notice of non-renewal by a set deadline."
+    },
+    {
+      "term": "Evergreen agreement",
+      "meaning": "An agreement with no end date that continues until a party terminates it on notice."
+    },
+    {
+      "term": "Survival clause",
+      "meaning": "A clause listing the obligations that continue after the contract ends, such as confidentiality, payment of accrued fees and limitation of liability."
+    },
+    {
+      "term": "Ipso facto clause",
+      "meaning": "A clause that lets a party end the contract because the other becomes insolvent or files for bankruptcy. Federal bankruptcy law may limit ending a debtor's contract on that ground alone and may protect a licensee's rights to intellectual property if the bankrupt licensor rejects the license; check the current law."
+    },
+    {
+      "term": "Hold-up",
+      "meaning": "When one party, knowing the other has sunk costs and cannot easily leave, demands better terms, such as a steep price increase at renewal."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "confidentiality",
+      "dynamic-legal-framework-construction",
+      "economic-incentive-design-practical-enforceability",
+      "limitation-of-liability",
+      "payment-terms",
+      "scenario-based-contingency-planning",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-risk-assessment-regulatory-overlay",
+      "temporal-factor-integration"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "termination",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

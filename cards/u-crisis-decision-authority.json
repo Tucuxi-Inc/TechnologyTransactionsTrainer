@@ -1,0 +1,148 @@
+{
+  "id": "u-crisis-decision-authority",
+  "kind": "habit",
+  "name": "Settle who decides in crisis",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Before the first hard call in a crisis, establish who decides what, fill gaps in normal authority, tell everyone, and record each decision's basis.",
+  "tags": [
+    "crisis-operations",
+    "decision-authority",
+    "crisis-governance",
+    "command-structure",
+    "security-incident",
+    "board-escalation",
+    "privilege"
+  ],
+  "when_to_use": [
+    "A crisis needs decisions faster than the usual approval chain can give them, and no one has said who decides what.",
+    "A security incident, outage or recall breaks overnight and the team asks legal whether to notify customers or regulators now.",
+    "A contract call (suspend a vendor, terminate, issue a public statement) is needed before the executive who normally signs can be reached."
+  ],
+  "when_not": [
+    "Routine matters where normal governance can decide in time; a crisis authority structure there only adds a layer.",
+    "The incident response plan already names the decision-makers and they are reachable; follow the plan rather than redesign it mid-crisis.",
+    "Authority is settled and the open question is what the right answer is; the work there is the substance, not who decides."
+  ],
+  "key_ideas": [
+    "A crisis demands faster decisions than normal governance allows, so settle who decides what before any decision is needed.",
+    "Look for the points where normal authority is not enough, and name the emergency decision rights that fill each gap.",
+    "Authority works only if every party knows who decides what, and if each decision is recorded with the basis for it.",
+    "Authority is not only internal: customer contracts, insurance policies and lenders can give outside parties a say in crisis decisions, so mapping authority includes them."
+  ],
+  "misconceptions": [
+    "In a crisis, deciding fast matters more than first settling who has authority to decide.",
+    "Whoever holds the most senior title on the call has authority to decide everything in the crisis."
+  ],
+  "criteria": [
+    {
+      "id": "authority-assessment",
+      "statement": "Identifies the authority structure that applies to the crisis before any decision is made.",
+      "nudge": "Before the decision itself, look at who is entitled to make it.",
+      "smaller_steps": [
+        "Who would normally approve a decision like this one?",
+        "What does the incident response plan or delegation of authority say about this kind of decision?"
+      ],
+      "reasoning": "An expert treats who decides as the first decision. They read the incident response plan and any delegation of authority (the written list of who may approve what) before assuming. They ask what they are taking for granted about who is in charge, because a fast choice by someone without authority can be undone or disowned later."
+    },
+    {
+      "id": "gap-identification",
+      "statement": "Finds where normal authority is too slow, or does not reach the decisions the crisis needs.",
+      "nudge": "Compare what the crisis needs decided with what the usual chain can decide in time.",
+      "smaller_steps": [
+        "Which decision here cannot wait for the usual approval?"
+      ],
+      "reasoning": "Normal governance was built for a normal pace. The expert looks for the specific points where it breaks rather than abandoning it wholesale. They ask which decisions truly cannot wait and which only feel urgent, since treating everything as an emergency takes authority away from people who should keep it."
+    },
+    {
+      "id": "emergency-authority",
+      "statement": "Says which emergency decision rights are activated and who holds them.",
+      "nudge": "Look for decision rights that exist only for emergencies.",
+      "smaller_steps": [
+        "Who has been given power to decide when the normal process is too slow?"
+      ],
+      "reasoning": "Emergency rights fill the gaps the last step found, and naming who holds them lets decisions actually be made. The expert also asks what limits the right carries: how long it lasts, what it covers, and who it reports back to. An emergency power with no end point tends to outlast the crisis."
+    },
+    {
+      "id": "communicate-who-decides",
+      "statement": "Makes sure every party involved knows who decides what.",
+      "nudge": "Think about who might act on a decision without knowing who made it.",
+      "smaller_steps": [
+        "Who needs to hear who is deciding?"
+      ],
+      "reasoning": "Authority that is not communicated produces duplicate or conflicting decisions. The expert tells everyone involved, not only the decision-makers."
+    },
+    {
+      "id": "record-decisions",
+      "statement": "Records each decision and the authority it was made under.",
+      "nudge": "Picture someone reviewing this decision after the crisis is over.",
+      "smaller_steps": [
+        "What would show later who decided, and on what basis?"
+      ],
+      "reasoning": "A record of each decision and its authority basis lets it stand up to later review by a board, regulator or court. The expert also asks who may read the record, since notes written in the heat of the moment can become evidence. So counsel checks early whether, and how, crisis notes can be kept privileged (protected as confidential legal advice), and keeps facts and decisions apart from speculation."
+    },
+    {
+      "id": "outside-parties-say",
+      "statement": "Adjusts who decides, and when, to the stakes and to the outside parties whose consent or reaction the decision depends on.",
+      "nudge": "Look outside the company for anyone with a say in how this decision is made.",
+      "smaller_steps": [
+        "Which outside party, such as a customer, insurer or lender, has a contractual say in this decision?"
+      ],
+      "reasoning": "A crisis decision rarely belongs to the company alone. Customer contracts may require prompt notice, and insurance policies may require consent before outside firms are hired. The expert weighs where each path leads: deciding without a required consent can cost coverage or breach a contract, while waiting for it can miss a deadline."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who decides what during this crisis?"
+    ],
+    "what": [
+      "What emergency decision rights, if any, apply here, and who holds them?",
+      "What would change if the person you think has authority could not be reached in time?"
+    ],
+    "where": [
+      "Where is normal authority not enough here?"
+    ],
+    "how": [
+      "How would this decision look to someone reviewing it once the crisis is over?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Decisions are being made before anyone has said who may make them.",
+      "remedy": "Pause long enough to settle who decides what, then decide."
+    },
+    {
+      "sign": "Several people on the incident call give instructions and the team follows whichever came last.",
+      "remedy": "Name one decision-maker for each kind of call and announce it on the call."
+    },
+    {
+      "sign": "Emergency authority is invoked but never handed back once the crisis eases.",
+      "remedy": "Set an end point or a review date for emergency rights when they are activated."
+    }
+  ],
+  "levels": {
+    "novice": "Advises on what to do in a crisis without asking who has authority to decide it, or assumes whoever is loudest on the call does.",
+    "competent": "Names who decides each kind of call, spots where normal authority falls short, and tells everyone involved.",
+    "expert": "Settles decision rights before the first hard call, checks what the plan, contracts and insurer require, and tests whether each decision would survive later review."
+  },
+  "examples": [
+    "Late on a Friday, Lumenvale's payments team learns a vendor's misconfigured server exposed customer records, and the general counsel is on a flight. Counsel checks the incident plan: the security chief decides containment, the deputy general counsel decides customer notice. Counsel tells the team who decides which, flags that a large customer's contract requires prompt notice, and starts a dated log of each decision and who made it."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-decision-authority-mapping",
+      "u-temporal-strategic-analysis"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-crisis-decision-authority",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

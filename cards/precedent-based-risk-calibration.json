@@ -1,0 +1,178 @@
+{
+  "id": "precedent-based-risk-calibration",
+  "kind": "habit",
+  "name": "Calibrate risk with precedent",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Anchor a risk estimate to what actually happened in similar past matters, then adjust it for how this one differs.",
+  "tags": [
+    "precedent analysis",
+    "risk calibration",
+    "base rate",
+    "outcome tracking",
+    "lessons learned",
+    "control design",
+    "risk acceptance memo",
+    "limitation of liability"
+  ],
+  "when_to_use": [
+    "Assessing a risk that has materialized before, in your own past deals or matters or across the industry",
+    "Checking a theoretical risk rating against what actually happened in comparable past situations",
+    "Judging whether a proposed control will work, based on how similar controls performed before",
+    "Arguing that a risk can be accepted because the company tolerated the same risk before without harm"
+  ],
+  "when_not": [
+    "A genuinely novel situation with no comparable precedent, where borrowing a base rate from unlike matters would mislead",
+    "A routine clause with a settled standard position, where digging up past outcomes would cost more than the decision is worth"
+  ],
+  "key_ideas": [
+    "Start from the base rate: how often similar past situations went badly and how badly, then adjust for what is specific to this one.",
+    "Treat the precedent estimate as a starting belief and update it as new facts about this matter come in.",
+    "Not all precedent is equal: weigh how similar the context was, how clearly the outcome is documented, how many cases there are, and how recent they are.",
+    "Precedent is an asset with limits; when the context differs materially, its lessons may not transfer.",
+    "Past matters show which controls held, which failed, and which early warning signs came before trouble; design controls and monitoring from them.",
+    "A precedent also records who had leverage: a term won when your side was the larger party may be out of reach now, so calibrate what is achievable as well as what is likely."
+  ],
+  "misconceptions": [
+    "If a risk caused no harm last time, it is safe to accept it again.",
+    "Every new matter has to be assessed from scratch, as if nothing like it had happened before.",
+    "A record with no reported claims shows the risk was low."
+  ],
+  "criteria": [
+    {
+      "id": "find-and-grade-precedents",
+      "statement": "Identifies comparable internal and external precedents and judges how much weight each deserves.",
+      "nudge": "Before rating the risk, look back at what has happened when something like this came up before.",
+      "smaller_steps": [
+        "Which past deals or matters had a structure like this one?",
+        "How clearly was the outcome of each one recorded?"
+      ],
+      "reasoning": "Experienced counsel search both their own files and public outcomes such as enforcement actions and litigation. They grade each precedent on similarity, documentation, number of cases and recency, so a single, loosely similar case gets little weight. They also ask who in the business would remember outcomes that were never written down."
+    },
+    {
+      "id": "start-from-a-base-rate",
+      "statement": "Uses the precedents to state how often the risk materialized, how large the impact was, and what factors went with better or worse outcomes.",
+      "nudge": "Turn the precedents into a starting estimate before looking at what makes this matter special.",
+      "smaller_steps": [
+        "In how many of the similar matters did the risk actually occur?",
+        "When it occurred, how large was the impact?"
+      ],
+      "reasoning": "Anchoring to a base rate guards against judging each matter by its most vivid features. Counsel ask both how often and how badly, because a rare but severe outcome calls for different terms than a common but minor one."
+    },
+    {
+      "id": "adjust-for-context",
+      "statement": "Names how the current matter differs from the precedents, says whether each difference raises or lowers the risk, flags novel factors, and records the reasoning.",
+      "nudge": "Ask what is different this time and which way each difference pushes.",
+      "smaller_steps": [
+        "What is present here that none of the precedents had?",
+        "Does that difference make the risk more likely, less likely, or harder to tell?"
+      ],
+      "reasoning": "Counsel move up or down from the base rate one stated difference at a time, including differences in the counterparty, the data involved, the governing rules and each side's leverage. Writing down the reason for each adjustment lets someone check it later. Where a difference has no precedent at all, they say the estimate is less certain rather than pretending to precision."
+    },
+    {
+      "id": "reconcile-with-the-theory",
+      "statement": "Compares the precedent-based estimate with the first-principles risk analysis and explains which one to trust more where they differ.",
+      "nudge": "Set the two estimates side by side and see whether they agree.",
+      "smaller_steps": [
+        "Does the precedent point the same way as your analysis of the clause or facts?"
+      ],
+      "reasoning": "When the two disagree, one of them is missing something. Counsel ask which rests on firmer ground and write down why, rather than averaging the two."
+    },
+    {
+      "id": "controls-and-warning-signs",
+      "statement": "Designs controls and monitoring triggers from what worked, what failed, and what early signs came before trouble in the precedents.",
+      "nudge": "Look at what preceded the bad outcomes in past matters.",
+      "smaller_steps": [
+        "Which control in a past matter failed, and why?",
+        "What early sign showed up before the risk materialized?"
+      ],
+      "reasoning": "Past matters show which protections held under pressure. Counsel reuse those, drop the ones that failed, and set escalation thresholds around the leading indicators the precedents reveal."
+    },
+    {
+      "id": "question-the-quiet-record",
+      "statement": "Tests whether a precedent with no recorded harm reflects low risk, or only low exposure, luck, or outcomes nobody tracked.",
+      "nudge": "Before relying on a clean history, ask what would have had to happen for a problem to show up in it.",
+      "smaller_steps": [
+        "How much exposure did the past matters actually have?",
+        "Would a loss in those matters have been recorded anywhere you can see?"
+      ],
+      "reasoning": "A clean record is persuasive in a risk acceptance memo, so it deserves the hardest look. Counsel ask how many users, how much data or how many years the past matters covered, and whether a claim could have been settled or absorbed quietly. If exposure was small, the record says little about a larger rollout."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who held the leverage in the closest past matters, and does your side hold as much now?"
+    ],
+    "what": [
+      "What happened in the most similar past matter, and how do you know?",
+      "What would you need to learn about this matter to conclude the past matters no longer guide it?"
+    ],
+    "how": [
+      "How does this matter differ from the closest past matters, and does each difference raise or lower the risk?"
+    ],
+    "whether": [
+      "Does the history of similar matters agree with what the clause and facts alone suggest about this risk?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Treating one memorable past case as settling the question.",
+      "remedy": "Look for several documented precedents, and say plainly how thin the record is when only one exists."
+    },
+    {
+      "sign": "Leaning on a precedent from before the market or the rules changed.",
+      "remedy": "Check whether the context that produced the old outcome still holds before giving it weight."
+    },
+    {
+      "sign": "Moving the estimate up or down without recording why.",
+      "remedy": "Write down each adjustment and the difference that justifies it."
+    },
+    {
+      "sign": "Treating the absence of claims in past matters as proof the risk is low.",
+      "remedy": "Ask how much exposure those matters had and whether a loss would have been recorded before reading silence as safety."
+    }
+  ],
+  "levels": {
+    "novice": "Rates the risk from first principles or gut feel alone, or cites one past case as proof without asking whether it fits.",
+    "competent": "Finds similar past matters, notes what happened, and adjusts the estimate for the obvious differences in context.",
+    "expert": "Grades precedent quality, anchors to a base rate, adjusts for stated differences, asks what a quiet record or a different balance of leverage hides, and designs controls from past warning signs."
+  },
+  "examples": [
+    "A software vendor asks to cap its liability for data breaches at twelve months of fees. Counsel at Larchmont Health pulls three earlier vendor deals with the same cap: in one a breach occurred and the cap left the company bearing most of the cost. That outcome points toward a separate, higher cap for data claims, adjusted down somewhat because this vendor will hold no patient data.",
+    "A product team wants to launch without the usual privacy review, noting the last two launches skipped it without complaint. Counsel asks how many users those launches reached and whether regulators in the sector have become more active since, before reading the quiet record as low risk."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "hierarchical-due-diligence",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-contingency-planning",
+        "adds": "Build controls and escalation triggers from precedent: reuse the protections that held, drop the ones that failed, and watch for the early signs that came before trouble last time.",
+        "reviewed": true
+      },
+      {
+        "card": "u-evidence-weighing",
+        "adds": "Give a clean record the hardest look: ask how much exposure the past matters had and whether a loss would have been recorded at all before reading silence as low risk.",
+        "reviewed": true
+      },
+      {
+        "card": "u-precedent-based-assessment",
+        "adds": "Grade each precedent on similarity, documentation, number of cases and recency, start from how often and how badly the risk occurred, then adjust one stated difference at a time and write down why.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "precedent-based-risk-calibration",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

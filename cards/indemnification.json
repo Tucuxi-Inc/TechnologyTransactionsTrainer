@@ -1,0 +1,131 @@
+{
+  "id": "indemnification",
+  "kind": "topic",
+  "name": "Indemnification",
+  "what_it_is": "A promise by one party (the indemnitor) to protect the other (the indemnitee) against claims brought by outsiders and the losses that follow, usually by defending the claim and paying what is awarded or agreed in settlement. It differs from damages for breach: an indemnity answers an outsider's suit against the indemnitee, while breach damages answer one party's own claim against the other. In technology deals the most common form is the vendor's promise to defend the customer against claims that the product infringes someone's intellectual property, often joined by data-breach and conduct indemnities.",
+  "why_business_cares": "It decides who pays, and who runs the lawsuit, when an outsider sues over something one side controls: the vendor's code, its security, its people on site. A customer cannot tell whether a vendor's product infringes, so it wants that risk on the party that can; a vendor fears open-ended exposure on a small contract. Because indemnities are often carved out of the general cap on liability, this clause can be the largest money term in the deal. Yet when a claim does come, defense costs and settlement are usually where the money goes, so the procedure and the indemnitor's ability to pay matter as much as the headline promise.",
+  "usual_positions": [
+    "Default in a software or SaaS deal: a one-way IP indemnity in which the vendor defends and pays for claims that its product infringes; the customer gives a reciprocal indemnity only where it supplies IP, content or data that could itself draw claims.",
+    "Coverage: the vendor offers patents and copyrights, sometimes limited to a list of countries; the customer asks for every kind of IP worldwide, trade secrets included. Adding trademarks or naming the countries where the customer operates is the usual middle.",
+    "Exclusions: the vendor excludes claims caused by customer modifications, combination with products it did not supply, use outside the license, the customer's own specifications, and running an old version after a fix was offered. The customer narrows them to infringement caused solely by those acts.",
+    "Defense and settlement: the indemnitor controls the defense and settlement; the indemnitee may take part with its own counsel at its own cost; no settlement may admit fault for the indemnitee, bind it to obligations or restrict its use without its consent.",
+    "If the product is found infringing, the vendor chooses to get a license, modify or replace it, and only as a last resort ends the license and refunds. Vendors want a depreciated or unused-term refund and sole-remedy wording; customers want a full refund and other remedies kept.",
+    "Money limits: the customer wants the IP indemnity uncapped; the vendor wants it inside the general cap. The common compromise is a separate, higher cap (a multiple of the general cap, or tied to insurance), and how far the vendor goes scales with deal size.",
+    "Data and conduct: the vendor indemnifies for breaches of its security duties and for injury or property damage by its personnel; the customer indemnifies for the lawfulness of its data and instructions. Regulatory fines are often left with the party fined."
+  ],
+  "what_to_ask": [
+    "Who indemnifies whom, for which kinds of claim (IP, data breach, conduct, tax, employment), and is it mutual or one-way?",
+    "Is there a duty to defend or only to reimburse; who controls the defense; can the indemnitor settle without consent; does late notice forfeit protection or only reduce it for actual prejudice; and can the indemnitee step in if the indemnitor does not defend?",
+    "Which IP types and which countries are covered, which exclusions apply, and are they limited to infringement caused solely by the customer's own acts?",
+    "If the product infringes, what are the remedies, can the customer keep using it while a license is sought, and how much is refunded if the vendor pulls it?",
+    "Does the indemnity sit inside the general cap, under a separate cap or uncapped; is there a basket, deductible or tipping; and what actually funds it: the indemnitor's balance sheet, or insurance that covers this kind of claim?",
+    "Which side are we on, and where is the leverage: deal size, competing bids, switching costs, time pressure, how unique the product is?",
+    "Does the indemnity reach only outsiders' claims, or claims between the parties too? Courts read this differently, so check how the governing law treats the words used.",
+    "What would a real claim here look like (who sues, against whom, how it usually ends) and does the protection on the page match that, or only an unlikely worst case?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The clause says the indemnitor will indemnify but says nothing about defending.",
+      "remedy": "Ask for a duty to defend, or at least payment of defense costs as they are incurred, so the indemnitee is not funding the lawsuit and waiting for reimbursement."
+    },
+    {
+      "sign": "The combination exclusion covers any use with any third-party product.",
+      "remedy": "Limit it to claims that would not exist but for the combination, and carve back combinations the vendor documents, recommends or requires."
+    },
+    {
+      "sign": "Prompt notice is written as a condition, so any delay ends the protection.",
+      "remedy": "Ask that late notice reduce the obligation only to the extent the delay actually prejudiced the defense."
+    },
+    {
+      "sign": "Nothing limits how the indemnitor may settle.",
+      "remedy": "Require the indemnitee's consent to any settlement that admits its fault, imposes obligations on it, or restricts its use of the product."
+    },
+    {
+      "sign": "The only remedy for an infringing product is to end the license and refund a pro-rata share, while the customer is deeply integrated.",
+      "remedy": "Ask for continued use while a license is sought, transition time, and a refund that reflects the customer's real investment in the integration."
+    },
+    {
+      "sign": "On a large deployment the IP indemnity is held to the general cap, or a high deductible basket swallows most realistic claims.",
+      "remedy": "Seek an uncapped or separately and higher-capped IP indemnity, and a low basket or a tipping basket sized to the contract."
+    },
+    {
+      "sign": "The indemnity is carved out of the cap, but the mutual waiver of indirect or consequential damages is not, so an award paid to an outsider could be argued to be excluded.",
+      "remedy": "Read the cap, the damages waiver and the indemnity together, and state that amounts payable under the indemnity are not barred by the waiver."
+    },
+    {
+      "sign": "On the vendor side, the draft promises the customer more than the vendor's own hosting, model or component suppliers promise the vendor.",
+      "remedy": "Before agreeing, map the upstream indemnities; either exclude what is not backed, price the gap, or accept it knowingly with approval."
+    }
+  ],
+  "check_questions": [
+    "How does an indemnity claim differ from a claim for breach of contract between the same two parties?",
+    "Why is a duty to defend worth more to the indemnitee than a promise to reimburse what was paid?",
+    "With a $40,000 basket and a $90,000 loss, what does the indemnitor pay under a deductible basket, and what under a tipping basket?",
+    "What does limiting an exclusion to infringement caused solely by the customer's combination change for a vendor whose product would infringe on its own?",
+    "You act for a small vendor whose customer demands an uncapped IP indemnity on a modest deal; what would you want to find out before deciding how far to move?"
+  ],
+  "glossary": [
+    {
+      "term": "Indemnitor",
+      "meaning": "The party that gives the indemnity: it defends and pays for the covered claims."
+    },
+    {
+      "term": "Indemnitee",
+      "meaning": "The party protected by the indemnity."
+    },
+    {
+      "term": "Third-party claim",
+      "meaning": "A claim brought by someone outside the contract against the indemnitee, such as a patent holder suing the customer."
+    },
+    {
+      "term": "Duty to defend",
+      "meaning": "The obligation to run and pay for the defense of a claim, which arises when the claim is made, even if it later fails."
+    },
+    {
+      "term": "Hold harmless",
+      "meaning": "Words usually paired with indemnify. Many readers treat the pair as one promise; parties sometimes argue over whether it adds anything, so say plainly what is covered."
+    },
+    {
+      "term": "Deductible basket",
+      "meaning": "A threshold the indemnitee absorbs; the indemnitor pays only the losses above it."
+    },
+    {
+      "term": "Tipping basket",
+      "meaning": "A threshold that, once crossed, makes the indemnitor pay all the losses from the first dollar."
+    },
+    {
+      "term": "Super cap",
+      "meaning": "A separate limit for indemnity claims set higher than the general cap on liability."
+    },
+    {
+      "term": "Sole and exclusive remedy",
+      "meaning": "Wording that makes the indemnity the only remedy for the covered claims, shutting out other routes to recovery."
+    },
+    {
+      "term": "Back-to-back indemnity",
+      "meaning": "An indemnity a party receives from its own supplier that matches the one it gives its customer, so the risk passes up the chain."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "dispute-resolution",
+      "economic-incentive-design-practical-enforceability",
+      "ip-ownership",
+      "limitation-of-liability",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "situation-framing-stakeholder-identification",
+      "warranties-and-representations"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "indemnification",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "u-multi-system-complexity-navigation",
+  "kind": "habit",
+  "name": "Work across overlapping rule sets",
+  "layer": "universal",
+  "tier": 1,
+  "one_line": "When several rule sets apply at once, map where they conflict and find an approach that satisfies all of them, or manage the tradeoff openly.",
+  "tags": [
+    "multi-system",
+    "complexity management",
+    "conflict resolution",
+    "situation analysis",
+    "order of precedence",
+    "multi-state compliance",
+    "flow-down terms"
+  ],
+  "when_to_use": [
+    "A product or deal must meet several states' laws, sector rules, or a customer's home-country law at once.",
+    "Contract documents conflict: master agreement, order form, data addendum, policies, or upstream vendor and open-source terms.",
+    "A customer's required terms clash with the client's own policies, standards or commitments to other customers.",
+    "A launch must work across business units, regulators or platforms that each impose their own requirements."
+  ],
+  "when_not": [
+    "Only one rule set applies and nothing points to another.",
+    "The conflict is a negotiation over what the parties want, not a clash between rules that both bind; work the deal, not the rules."
+  ],
+  "key_ideas": [
+    "When several systems apply, the goal is not to pick one but to find the approach that satisfies all of them, or to manage the tradeoffs openly where that cannot be done.",
+    "Many conflicts are only apparent: test whether two requirements truly cannot both be met before treating them as a choice.",
+    "Where a real conflict remains, a clear hierarchy decides it; without one, compare the consequences of favoring each system.",
+    "Formal rules and actual consequences can differ, so weigh each system by how it is enforced and what is at stake, not only by what it says.",
+    "Systems include unwritten norms, such as professional or market expectations, not only formal rules.",
+    "In contracts, the parties can build the hierarchy themselves: an order-of-precedence clause says which document controls when documents conflict, so check what it says before arguing."
+  ],
+  "misconceptions": [
+    "Rule sets that apply to the same matter are compatible unless shown otherwise.",
+    "A conflict between two requirements is a binary choice between them.",
+    "Every applicable system deserves the same weight.",
+    "Designing to the strictest rule everywhere is always the safe answer."
+  ],
+  "criteria": [
+    {
+      "id": "real-or-apparent-conflict",
+      "statement": "Tests whether each conflict is real before choosing between systems, and reconciles the ones that are only apparent.",
+      "nudge": "Look for a way both requirements could be met at once.",
+      "smaller_steps": [
+        "What exactly does each rule require here?",
+        "Is there a single course of action that meets both?"
+      ],
+      "reasoning": "Not every conflict is genuine, so experienced counsel test before assuming. They reread each requirement for its actual scope, since many clashes vanish once the defined terms, timing or covered data are read closely. An apparent conflict is resolved by an approach that satisfies both; a real one is decided by hierarchy or by consequences."
+    },
+    {
+      "id": "hierarchy-or-consequences",
+      "statement": "Follows a governing hierarchy where one exists and otherwise compares the consequences of favoring each system.",
+      "nudge": "Ask whether anything already ranks these rule sets.",
+      "smaller_steps": [
+        "Does any rule say which of these controls?",
+        "If nothing does, what follows from favoring each one?"
+      ],
+      "reasoning": "Some systems override others by design, and where a clear hierarchy exists counsel follow it: law over contract, and within a contract its order-of-precedence clause. Where none exists, they compare what happens if each system is favored. They also ask whether the client can create a hierarchy, by negotiating a precedence clause or a carve-out, before the conflict arises."
+    },
+    {
+      "id": "satisfy-all-or-least-harm",
+      "statement": "Satisfies every system where the cost is acceptable, and otherwise minimizes total non-compliance.",
+      "nudge": "Consider what full compliance with every system would cost.",
+      "smaller_steps": [
+        "Can every requirement be met at a cost the client can bear?",
+        "Would a single design to the strictest rule cost more than handling each system separately?"
+      ],
+      "reasoning": "If all systems can be satisfied at acceptable cost, that is the answer. Experienced counsel compare two ways to get there: one design meeting the strictest rule everywhere, or separate handling per system, each with its own cost and upkeep. If full satisfaction is impossible, the best available course is often the least bad across all of them, set out for the client to decide."
+    },
+    {
+      "id": "weighted-by-enforcement",
+      "statement": "Weighs each system by how actively it is enforced and what its consequences are.",
+      "nudge": "Look at what actually happens when each rule is not followed.",
+      "smaller_steps": [
+        "Who enforces this rule, and how often?",
+        "Who can enforce it besides a regulator, such as a counterparty or a customer's auditor?"
+      ],
+      "reasoning": "A system with strong enforcement takes priority in compliance. One with weak enforcement has its consequences weighed accordingly, because formal rules and actual consequences may differ. Experienced counsel count every enforcer, including counterparties with audit rights or termination rights, and expect enforcement to change. The weighing is set out for the client's informed decision."
+    },
+    {
+      "id": "coordinated-and-monitored",
+      "statement": "Sequences action across the systems, names who must coordinate, and sets what would trigger a fresh look.",
+      "nudge": "Think about what happens after the answer is chosen.",
+      "smaller_steps": [
+        "Which change in one system would force a change in how you meet the others?"
+      ],
+      "reasoning": "A multi-system answer decays: a new state law, an amended vendor term or a renewal with changed terms can reopen a settled conflict. Experienced counsel decide the order of steps, who owns each system, and which changes should bring the question back to them. That keeps the solution working after the deal closes."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who, besides a regulator, could enforce each of these requirements against the client?"
+    ],
+    "what": [
+      "What distinct rule sets apply to this matter, and where do they overlap?",
+      "What would happen if you favored one system over the other?",
+      "What, if anything, decides which of these rule sets controls when they clash?"
+    ],
+    "when": [
+      "When would a change in one of these rule sets force a fresh look at how the client meets the others?"
+    ],
+    "how": [
+      "How could one approach satisfy both requirements at once?"
+    ],
+    "whether": [
+      "Is this conflict real, or can both requirements be met?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Analyzing a matter under one rule set and ignoring others that also apply.",
+      "remedy": "List every system that touches the matter before analyzing any one of them."
+    },
+    {
+      "sign": "Treating a conflict as a choice between satisfying A or B.",
+      "remedy": "Look for a structure that satisfies both, or name the tradeoff explicitly."
+    },
+    {
+      "sign": "Giving every system equal weight regardless of consequences.",
+      "remedy": "Weight each by its consequences, enforcement and strategic importance."
+    },
+    {
+      "sign": "Promising a customer terms the client's upstream vendor or open-source licenses do not allow.",
+      "remedy": "Check that each commitment made downstream is supported by the terms the client receives upstream."
+    }
+  ],
+  "levels": {
+    "novice": "Analyzes one rule set, does not ask what else applies, and is surprised when another rule or document conflicts.",
+    "competent": "Spots that several rule sets apply and where they clash, but treats each clash as a choice and does not test whether it is real.",
+    "expert": "Maps the rule sets, tests each conflict, designs one approach that meets all where possible, and states the tradeoff and its likely cost where not."
+  },
+  "examples": [
+    "Counsel for Tessaline, a software company, finds that a customer's procurement terms require deleting customer data at contract end while the company's own records policy requires keeping invoices for years. Reading both closely, she sees the conflict is only apparent: invoices hold no customer content, so the company deletes the content and keeps the billing records.",
+    "Halvern, a payments startup, is asked by a bank customer for a ninety-day notice before any change of hosting provider, but its hosting provider's terms let it move data centers on thirty days' notice. Counsel cannot make both fit, so he offers notice of material changes within five days of hearing of them, plus a right for the bank to terminate, and tells the business the bank may still insist."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-adaptive-strategy-design",
+      "u-compliance-strategy-integration",
+      "u-constraint-reconciliation",
+      "u-multi-perspective-analysis",
+      "u-systemic-impact-tracing"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-multi-system-complexity-navigation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,184 @@
+{
+  "id": "strategic-talent-pipeline-exception-framework",
+  "kind": "habit",
+  "name": "Prove the standard route is failing",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When a standard process keeps failing a specialized need, build an evidence-based, precedent-backed case for a structured exception.",
+  "tags": [
+    "process exception",
+    "specialized hiring",
+    "vendor selection",
+    "precedent",
+    "escalation",
+    "outside counsel selection",
+    "build versus buy"
+  ],
+  "when_to_use": [
+    "A standard hiring or procurement process keeps producing candidates or vendors who lack the specialized expertise the role or matter needs.",
+    "Repeated rejections for lack of specialization, or shortcuts taken in the process under pressure, show the standard route is failing.",
+    "Legal needs a niche hire or outside firm, such as privacy or export-control counsel, that falls outside the pay band or approved firm panel."
+  ],
+  "when_not": [
+    "The standard process serves this need adequately and the push for an exception rests only on urgency or convenience.",
+    "The exception would skip a control that exists for legal reasons, such as background checks, conflicts checks or vendor anti-bribery diligence.",
+    "The standard process has not yet been tried for this need, so there is no evidence yet that it fails."
+  ],
+  "key_ideas": [
+    "A standard process that works well for general cases can fail systematically for a specialized need; the task is to show that failure with evidence, not to assert urgency.",
+    "Specialized talent and vendor markets behave differently from general ones: the best candidates weigh how specific the role is and what it signals about the organization's sophistication.",
+    "Compare growing the capability internally with acquiring it, counting search, training and opportunity costs and the time internal development would take.",
+    "Precedent lends legitimacy: an exception that mirrors ones the organization has already granted reads as consistency rather than special pleading.",
+    "Changes made to a process under pressure are early signs of later quality decline, and can serve as objective evidence that the process no longer fits.",
+    "Frame the exception as a capability the organization can repeat, and prepare the escalation path before making the first request."
+  ],
+  "misconceptions": [
+    "Urgency or convenience is enough to justify an exception.",
+    "Asking for an exception is the same as criticizing the existing process.",
+    "A specialized market is the general market with a few adjustments.",
+    "A purely logical argument will carry the request without regard to how the organization has granted exceptions before."
+  ],
+  "criteria": [
+    {
+      "id": "scarcity-shown-with-evidence",
+      "statement": "Shows that the need is rare in the market and that the standard process fails it systematically, with evidence rather than assertion.",
+      "nudge": "Look at what makes this need rare, and at what the current process has actually produced.",
+      "smaller_steps": [
+        "Which combination of skills does the need require that the general market seldom holds?",
+        "How often has the standard process produced candidates or vendors turned down for lacking that specialty?"
+      ],
+      "reasoning": "Where the need combines three or more specialized skills, an experienced counsel grounds the exception in market scarcity. Where the standard process turns away more than half of what it produces for specialization reasons, they record that as systematic inadequacy rather than bad luck. Before relying on that rate, they ask whether an inflated job description or their own bar is the real cause, because a skeptical approver will ask the same thing."
+    },
+    {
+      "id": "build-versus-acquire",
+      "statement": "Weighs developing the capability internally against acquiring it, given the organization's capacity, time and integration needs.",
+      "nudge": "Ask what it would really take to grow this capability from within.",
+      "smaller_steps": [
+        "How long would it take to train someone already inside to the level needed, and how sure is that outcome?",
+        "Which other teams would this role have to work across, beyond what a standard role does?"
+      ],
+      "reasoning": "If internal development would take more than six months with an uncertain result, an experienced counsel makes the case for acquiring the capability from outside. If the role must integrate across more functions than a standard role, they document the support it will need. Capacity limits make some capabilities cheaper to acquire than to grow."
+    },
+    {
+      "id": "precedent-or-strategic-value",
+      "statement": "Uses comparable past exceptions as a source of legitimacy where they exist, and argues from capability and strategic value where they do not.",
+      "nudge": "Find out how this organization has said yes to something like this before.",
+      "smaller_steps": [
+        "Which other team has obtained a similar exception, and on what justification?",
+        "How closely do that team's circumstances match this need?"
+      ],
+      "reasoning": "When a similar exception already exists, an experienced counsel leans on it, because consistency with past decisions makes the request look ordinary. When none exists, they shift to what the organization gains in capability and strategic value. Either way the aim is to avoid the appearance of special pleading."
+    },
+    {
+      "id": "quality-decline-documented",
+      "statement": "Connects changes made to the process under pressure with declining outcomes, to show the failure is systematic.",
+      "nudge": "Compare what the process promises with what it has recently delivered.",
+      "smaller_steps": [
+        "What changes have been made to the process lately to get results faster?",
+        "Which measure of outcome quality has moved since those changes?"
+      ],
+      "reasoning": "If process changes made under pressure line up with a fall in outcome quality, an experienced counsel documents that as systematic failure. If several quality indicators are trending down together, they use that to justify a different approach. Objective quality evidence persuades where opinion does not."
+    },
+    {
+      "id": "escalation-matched-to-resistance",
+      "statement": "Reads the kind of resistance met and responds in kind: more documentation for procedural objections, escalation for objections to exceptions in principle.",
+      "nudge": "Work out what the objection is really about before deciding how to answer it.",
+      "smaller_steps": [
+        "Is the objection about missing paperwork, or about granting exceptions at all?",
+        "Who above the objector has the authority and the wider view to decide this?"
+      ],
+      "reasoning": "If the resistance is procedural, an experienced counsel supplies the missing documentation before going higher. If the resistance is a principled objection to exceptions, they take the request to decision-makers with the authority and strategic perspective to grant it. They also weigh what escalating over a peer costs, since the same colleague will process their next request, and choose the timing so the escalation reads as problem-solving."
+    },
+    {
+      "id": "approver-s-risk-addressed",
+      "statement": "Tests the case from the approver's side: what the exception exposes them to, what precedent it sets, and how its scope can be limited.",
+      "nudge": "Picture the person who must sign off, and what they would have to answer for if it went badly.",
+      "smaller_steps": [
+        "What would the approver have to defend if the specialized hire or firm does not work out?",
+        "What limit, such as one role, one matter or a review date, would make the exception easier to grant?"
+      ],
+      "reasoning": "An experienced counsel knows the approver weighs precedent and blame as much as merit. They narrow the ask, offer a review point and say in advance what result would show the exception worked, which lowers the approver's risk. When the approver holds all the leverage and the need is not pressing, a small first exception often gets further than a full case, and its record supports the next request."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has authority to approve this kind of exception?",
+      "Who would have to live with the precedent if this exception is granted?"
+    ],
+    "what": [
+      "What combination of skills defines this need, and how many qualified people or vendors actually exist?",
+      "What quality indicators show the current process slipping?",
+      "What would the approver lose if the exception is granted and the hire or firm falls short?"
+    ],
+    "when": [
+      "When is the right moment to escalate if the first request meets resistance?"
+    ],
+    "why": [
+      "Why might the standard process be failing for a reason other than the specialty itself?"
+    ],
+    "how": [
+      "How closely does any exception this organization has granted before match this need, and what would you argue from if none does?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The request rests on urgency or convenience.",
+      "remedy": "Build the case on efficiency, effectiveness and legitimacy together, using evidence and precedent."
+    },
+    {
+      "sign": "The request reads as an attack on the existing process or as one team's preference.",
+      "remedy": "Present the exception as a capability the whole organization gains, while showing respect for the standard process."
+    },
+    {
+      "sign": "There is no plan for what happens if the first answer is no.",
+      "remedy": "Prepare further evidence, identify the decision-makers above, and choose the timing for escalation in advance."
+    },
+    {
+      "sign": "The argument is purely logical and ignores how the organization has granted exceptions before.",
+      "remedy": "Tie the request to precedent and to the organization's established ways of deciding."
+    },
+    {
+      "sign": "The exception is granted, but no one checks whether it delivered what was promised.",
+      "remedy": "Agree at the outset what result would show the exception worked, and report back, so the next request has a record behind it."
+    }
+  ],
+  "levels": {
+    "novice": "Asks for an exception because the need is urgent, with no evidence the standard process fails and no plan for a refusal.",
+    "competent": "Documents the specialized need and how the process has failed it, cites a similar past exception, and puts a clear request to the right approver.",
+    "expert": "First tests whether the process truly fails and what the approver risks, then builds a bounded case on scarcity, cost, precedent and evidence, with escalation matched to the resistance."
+  },
+  "examples": [
+    "A legal team at a mid-size software company needs a lawyer who combines privacy, AI product and licensing experience. The standard recruiting process and pay band have produced only generalists, each turned down for lacking the specialty. Counsel gathers the rejection history, notes that engineering won a similar band exception last year, and asks for a targeted search with a specialist recruiter.",
+    "Procurement's standard bidding process for outside counsel keeps returning firms with no export-control experience for an upcoming product launch. Counsel documents the gap, estimates the cost of a firm learning on the job, and asks to retain a specialist firm outside the approved panel for this matter.",
+    "A general counsel wants to hire a specialist contracts manager above the pay band. On checking, she finds the posting went out only once, with a description that asked for far more than the role needs. She rewrites the posting and runs one standard cycle first, so that if she does ask for an exception, she has evidence the process fails."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-adversarial-perspective-taking",
+        "adds": "Picture what the approver would have to defend if the hire or firm falls short, then narrow the ask to one role or matter with a review date so the exception is easier to grant.",
+        "reviewed": true
+      },
+      {
+        "card": "u-analogy-selection",
+        "adds": "Ask how this organization has said yes to something similar, check that the earlier team's circumstances match yours in the facts that matter, and argue from strategic value only when no such exception exists.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "strategic-talent-pipeline-exception-framework",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

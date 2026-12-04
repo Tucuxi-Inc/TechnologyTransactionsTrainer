@@ -1,0 +1,147 @@
+{
+  "id": "u-contradiction-detection",
+  "kind": "habit",
+  "name": "Catch claims that conflict",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Notice when facts, statements or documents cannot all be true, pin down exactly what conflicts, and resolve it by weighing the evidence before acting.",
+  "tags": [
+    "consistency-checking",
+    "logical-conflict",
+    "coherence-monitoring",
+    "document-conflicts",
+    "order-of-precedence",
+    "diligence-cross-check",
+    "product-vs-contract"
+  ],
+  "when_to_use": [
+    "Comparing what the business team says the product does with the contract, the privacy notice or a security questionnaire answer.",
+    "A deal with several documents (order form, master agreement, statement of work, policies) that may say different things.",
+    "Diligence where a seller's disclosures, data room and interview answers must be checked against each other.",
+    "A sense that something in a client's account or a draft does not add up, before advice goes out."
+  ],
+  "when_not": [
+    "A purely theoretical tension that bears on no decision now and can be resolved later.",
+    "The other side's ask differs from yours by design; that is a bargaining gap to negotiate, not a contradiction to resolve."
+  ],
+  "key_ideas": [
+    "A contradiction is information: it means at least one claim or belief is mistaken.",
+    "A tidy set of false beliefs is more dangerous than an acknowledged contradiction.",
+    "State both claims precisely before resolving anything: what exactly conflicts with what, and can they truly not both be true?",
+    "Not every conflict is real; some are only apparent and dissolve under a reading that reconciles them.",
+    "Resolve toward the better-supported claim, and match the urgency and breadth of the fix to the stakes.",
+    "In deal work, conflicts often sit between documents, or between what the contract promises and what the product or the team actually does."
+  ],
+  "misconceptions": [
+    "Conflicting information is best ignored or kept apart to avoid discomfort.",
+    "A contradiction is resolved by discounting the inconvenient claim.",
+    "All contradictions are equally serious.",
+    "An order-of-precedence clause, which says which document controls when they differ, takes care of every conflict between deal documents."
+  ],
+  "criteria": [
+    {
+      "id": "real-conflict-confirmed",
+      "statement": "Tests whether the two claims truly cannot both be true, and treats a conflict that can be reconciled as apparent rather than real.",
+      "nudge": "Check whether both could hold at once.",
+      "smaller_steps": [
+        "Is there a reading under which both claims are true?",
+        "Are both statements using their key terms in the same way?"
+      ],
+      "reasoning": "Only a genuine contradiction calls for revising a belief. Experienced counsel first state both claims precisely and ask whether they truly exclude each other. They check whether the claims use a key word differently, such as two documents defining customer data in different ways, since many apparent conflicts are about definitions. If a reconciling reading exists, they write it down so others read it the same way."
+    },
+    {
+      "id": "better-supported-claim-prevails",
+      "statement": "Resolves a real conflict by weighing the evidence for each claim, revising the weaker one and seeking more evidence when they are evenly balanced.",
+      "nudge": "Compare how each claim is supported.",
+      "smaller_steps": [
+        "What supports each claim, and which support is stronger?",
+        "Who could you ask that would know which claim is accurate?"
+      ],
+      "reasoning": "Resolution should favor the claim with stronger support, not the more convenient one. Counsel ask who made each claim and how they would know: the engineer who built a feature usually knows more about where data goes than a sales presentation does. When the evidence is even, they gather more rather than pick, and when the stakes are high they resolve before acting."
+    },
+    {
+      "id": "urgency-matched-to-stakes",
+      "statement": "Resolves conflicts that affect an imminent decision first and lets theoretical ones wait.",
+      "nudge": "Ask what decision this conflict touches.",
+      "smaller_steps": [
+        "Does this conflict affect something about to be decided or signed?"
+      ],
+      "reasoning": "Practical stakes set the urgency. A contradiction that bears on a decision now must be resolved before acting; one that is theoretical can wait. Before signing, a conflict between two deal documents is cheap to fix; after signing, it can become a dispute over which one governs, and the party with more leverage then has the stronger hand."
+    },
+    {
+      "id": "scope-of-revision-matched",
+      "statement": "Matches the breadth of revision to the conflict, fixing a local conflict locally and revisiting every affected conclusion when it runs wide.",
+      "nudge": "Trace what else depended on the claim you are revising.",
+      "smaller_steps": [
+        "What other conclusions rested on the claim that proved weak?"
+      ],
+      "reasoning": "The scope of the fix should match the scope of the conflict. A local conflict needs a local revision; one that touches many beliefs needs a systematic review. If a client's description of its data use proves inaccurate, every piece of advice that assumed it, from the privacy terms to the security commitments, needs a second look."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who is best placed to tell you what actually happens, if the accounts here disagree?"
+    ],
+    "what": [
+      "What exactly conflicts with what here?",
+      "What conclusions here would fall if one of the statements you are relying on proved untrue?"
+    ],
+    "when": [
+      "When would any conflict among the statements here become costly if left unresolved?"
+    ],
+    "why": [
+      "Why might two statements in this matter fail to hold true together?"
+    ],
+    "how": [
+      "If two statements here conflict, how would you tell which one is better supported?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Noticing a mismatch and moving on because it is awkward to raise.",
+      "remedy": "Write down both claims and raise the conflict with whoever can resolve it."
+    },
+    {
+      "sign": "Resolving a conflict by choosing the more convenient claim.",
+      "remedy": "Weigh the evidence for each claim before choosing."
+    },
+    {
+      "sign": "Revising one conclusion but leaving others that rested on the same claim.",
+      "remedy": "Trace and update every conclusion that relied on the revised claim."
+    },
+    {
+      "sign": "Relying on the order-of-precedence clause to clean up conflicts nobody has read.",
+      "remedy": "Find the conflicts and fix the text before signing; treat the precedence clause as a backstop."
+    }
+  ],
+  "levels": {
+    "novice": "Accepts the business team's description and the contract's text side by side without noticing they cannot both be true.",
+    "competent": "Catches obvious conflicts and resolves them in a basic way.",
+    "expert": "Checks each new fact against the documents and earlier statements, states exactly what conflicts, and resolves it by weighing evidence and stakes before advice goes out."
+  },
+  "examples": [
+    "Reviewing a software deal, a lawyer notices the sales team says customer data never leaves the country, while the vendor's security summary lists overseas support staff with access, and asks which is accurate before approving the data terms.",
+    "In diligence on an invented target, Brightwater Analytics, counsel sees the disclosure schedule lists no pending disputes while the board minutes mention a demand letter from a former partner, and asks the seller to explain before the representations are final."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-assumption-surfacing",
+      "u-belief-revision",
+      "u-error-detection",
+      "u-evidence-weighing",
+      "u-source-monitoring",
+      "u-uncertainty-tracking"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-contradiction-detection",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

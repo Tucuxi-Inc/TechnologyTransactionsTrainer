@@ -1,0 +1,185 @@
+{
+  "id": "coalition-possibility-mapping",
+  "kind": "habit",
+  "name": "Map the smallest winning coalition",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "When a decision needs several people's support, find the smallest group that can carry it and the least each member needs to join.",
+  "tags": [
+    "coalition-building",
+    "stakeholder-alignment",
+    "political-strategy",
+    "board-approval",
+    "deal-desk-approvals",
+    "veto-players",
+    "concession-planning",
+    "decision-rules"
+  ],
+  "when_to_use": [
+    "A deal or policy goes to a board or committee for majority or supermajority approval, and whose votes will carry it is not yet clear.",
+    "A cross-functional approval in which several teams can block, and nobody has settled whom to win over first or with what.",
+    "A nonstandard contract term needs sign-off from finance, security and product, and each has a different objection.",
+    "The customer's procurement, security and business sponsor disagree about your redlines, and it is open which of them to work through."
+  ],
+  "when_not": [
+    "A two-party negotiation with no group to assemble, however hard fought it is.",
+    "A decision one named person may take alone, or a review by colleagues who hold no decision right.",
+    "The answer is fixed by a legal duty, such as a required disclosure or a regulatory approval; gathering support does not change it."
+  ],
+  "key_ideas": [
+    "You rarely need everyone. Find the smallest group whose support carries the decision, and spend your effort there.",
+    "For each member, find the least concession that wins their support, and separate what they truly need from what would be nice to have.",
+    "Building a bigger group than needed costs effort and can leave you with promises to different people that contradict each other.",
+    "Map who could combine to block you. Blocking is often easier than building, so the opposing group deserves as much attention as your own.",
+    "A group of supporters is not fixed once formed. Watch for shifts and keep the relationships up until the decision is final.",
+    "Start from the decision rule: who holds a vote or veto, by what threshold, and who only advises. The bylaws, committee charter or approval policy answers this, not memory."
+  ],
+  "misconceptions": [
+    "Unanimous support is the goal, so every stakeholder must be persuaded.",
+    "The same pitch and the same concessions will work for every stakeholder.",
+    "Once people have agreed, their support will hold until the decision is made.",
+    "A concession given quietly to one member stays private and costs nothing elsewhere."
+  ],
+  "criteria": [
+    {
+      "id": "smallest-winning-group",
+      "statement": "Identifies the smallest group of stakeholders whose support achieves the outcome, and weighs whether marginal members are worth what they would cost.",
+      "nudge": "Think about how much support the decision actually needs.",
+      "smaller_steps": [
+        "Whose support is actually required for this decision to go through?",
+        "What would it cost to add one more supporter beyond that group?"
+      ],
+      "reasoning": "An experienced counsel counts what the decision needs before counting supporters. If a smaller group can carry it, adding members who need significant concessions wastes effort and multiplies promises. Each extra member is weighed by what they add against what they cost. They also doubt their own count: is the threshold what they assume, and does someone outside the vote hold a practical veto?"
+    },
+    {
+      "id": "concessions-that-do-double-duty",
+      "statement": "Prefers concessions that win several members at once, and looks for another path when a concession clashes with what another member requires.",
+      "nudge": "Look for overlap in what different people need.",
+      "smaller_steps": [
+        "Which single change would satisfy more than one of these people?",
+        "Does any concession here undercut what another supporter has asked for?"
+      ],
+      "reasoning": "Experienced counsel look for the concession that does double duty, such as one reporting commitment that satisfies both finance and security. A concession that solves one member's problem while creating another's is a sign to find a different path. They also price a concession over time, since a term granted to win one approval often becomes the precedent the next deal asks for."
+    },
+    {
+      "id": "will-the-group-hold",
+      "statement": "Assesses whether the group will hold, given conflicts among its members and the effort needed to keep it together.",
+      "nudge": "Consider what could pull this group apart before the decision lands.",
+      "smaller_steps": [
+        "Do any two supporters want things that conflict with each other?",
+        "What would you put in writing so that a supporter's agreement survives a change in who holds their role?"
+      ],
+      "reasoning": "A group whose members want opposed things may come apart at the moment it is needed. Experienced counsel count the cost of keeping support alive, such as follow-up meetings and updates, as part of the price, and a cheaper group that will not hold is not cheaper. They confirm each supporter's position and any concession in a short written note, which fixes what was promised and keeps the promises consistent."
+    },
+    {
+      "id": "head-off-blocking-groups",
+      "statement": "Anticipates which stakeholders could combine to block the outcome, and secures the undecided stakeholders whose choice tips the result.",
+      "nudge": "Look at the decision from the side of those who oppose it.",
+      "smaller_steps": [
+        "Who could join together to stop this, and what would bring them together?",
+        "Which undecided person would tip the balance either way?"
+      ],
+      "reasoning": "Blocking is often easier than building, so an experienced counsel maps the opposition as carefully as the support. Where opponents could form a blocking group, an early move, such as meeting an undecided stakeholder's concern first, can be cheaper than a fight later. Undecided stakeholders whose choice decides the result get attention first."
+    },
+    {
+      "id": "confirm-the-decision-rule",
+      "statement": "Confirms who actually holds a vote, a veto or a practical block, and under what rule, before mapping support.",
+      "nudge": "Ask what makes this decision final.",
+      "smaller_steps": [
+        "Which document or policy says who must approve this?",
+        "Who has no formal vote but could stall the decision anyway?"
+      ],
+      "reasoning": "Experienced counsel do not trust their first picture of who decides. They read the bylaws, committee charter, delegation of authority or approval policy, and ask who can delay things in practice, such as a security reviewer whose sign-off procurement waits for. A map built on a mistaken decision rule aims effort at people who do not decide, so when the rule is unclear, finding it out is the first move."
+    },
+    {
+      "id": "weigh-other-paths",
+      "statement": "Compares building support with other paths, such as asking one decision maker or reshaping the proposal so fewer approvals are needed, and says which is likely to work.",
+      "nudge": "Consider whether a group is the only way to get this decided.",
+      "smaller_steps": [
+        "Could one person with authority decide this instead?",
+        "What smaller change to the proposal would remove the need for a vote or a sign-off?"
+      ],
+      "reasoning": "Building a coalition is one way to get a decision, not the only one. If one executive can decide, or a narrower proposal skips a committee entirely, gathering supporters may cost more than it wins. Experienced counsel ask what each path is likely to produce and how long it will take, given who holds leverage, and choose the path with the best likely result."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who must support this for it to pass, and who could block it?",
+      "Who holds leverage over the timing here, and how does that change what you can ask for?"
+    ],
+    "what": [
+      "What is the least each person whose support is needed would accept in order to back this?",
+      "What would change about whose support you need if the approval rule turned out to be different from what you assume?"
+    ],
+    "how": [
+      "How might those who could block this decision combine to stop it?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Sending the same request to every stakeholder and waiting for all of them to agree.",
+      "remedy": "Identify the smallest group that carries the decision and tailor the ask to each member."
+    },
+    {
+      "sign": "Promising different things to different supporters to win each one over.",
+      "remedy": "Check each concession against the others before offering it, and find another path where they clash."
+    },
+    {
+      "sign": "Planning only around supporters and ignoring those who oppose.",
+      "remedy": "Map who could block, and act early with the undecided stakeholders."
+    },
+    {
+      "sign": "Treating someone with no vote as irrelevant when they can quietly stall the decision.",
+      "remedy": "Map practical blockers as well as formal voters, and learn what each one's sign-off depends on."
+    },
+    {
+      "sign": "Relying on agreement given in a hallway conversation that nobody recorded.",
+      "remedy": "Confirm each supporter's position and any concession in a short written note."
+    }
+  ],
+  "levels": {
+    "novice": "Seeks approval from everyone at once and treats each person the same, without asking which group of supporters would be enough.",
+    "competent": "Sorts people into supporters and opponents but assumes who decides, and does not map which group would carry the decision or what each member needs.",
+    "expert": "Checks the real decision rule, names the smallest group that carries it and each member's least price, heads off blockers, and says when another path beats building support."
+  },
+  "examples": [
+    "A software vendor is asked by a customer to accept uncapped liability for data breaches. Finance, security and the sales lead must all approve. Counsel sees that a separate, higher cap for breach claims, tied to the vendor's security certifications, satisfies finance and security together, and the sales lead already supports the deal, so no one else needs to be won over.",
+    "A startup's board must approve a strategic partnership by majority. Two directors support it, one opposes it and two are undecided. The general counsel focuses on one undecided director, whose worry about exclusivity is met by shortening the exclusive period, a change that also softens the opposing director's concern.",
+    "A hospital system's procurement team, privacy office and clinical sponsor must each approve a new analytics vendor. The vendor's counsel learns that the privacy office's review gates the other two approvals, so meeting its data-use concerns first, before negotiating price, moves the whole deal."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "behavioral-trajectory-forecasting",
+      "cross-functional-constraint-synthesis",
+      "document-lifecycle-intelligence",
+      "information-revelation-strategy",
+      "organizational-political-intelligence",
+      "post-task-reflection-process-improvement",
+      "stakeholder-mental-model-construction",
+      "strategic-communication-framing",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-coalition-formation-analysis",
+        "adds": "Aim for the smallest group that carries the decision, price each member at the least concession that wins them, prefer concessions that win two at once, and give the possible blocking group as much attention as your own.",
+        "reviewed": true
+      },
+      {
+        "card": "u-decision-authority-mapping",
+        "adds": "Read the bylaws, charter, delegation of authority or approval policy for the real threshold, and add the reviewer with no vote whose sign-off others wait for, since a map built on an assumed rule aims effort at people who do not decide.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "coalition-possibility-mapping",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

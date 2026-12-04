@@ -1,0 +1,130 @@
+{
+  "id": "assignment",
+  "kind": "topic",
+  "name": "Assignment and change of control",
+  "what_it_is": "Assignment clauses decide whether a party may transfer its contract rights (assignment) or hand off its duties (delegation) to someone else, and on what terms. Change-of-control clauses decide what happens when a party's ownership changes, through a merger, a sale of most of its assets or a sale of voting control, even though the contract itself never moves.",
+  "why_business_cares": "These clauses protect each side from ending up in a relationship with a counterparty it never chose, such as a competitor or a weaker company, and they decide how freely each side can be bought, reorganized or financed. In an acquisition, every contract that needs consent or gives a termination right becomes a closing item, and the counterparty whose sign-off is needed may use it to reopen price or terms.",
+  "usual_positions": [
+    "Balanced deals: neither party may assign without consent, not to be unreasonably withheld, with carve-outs for affiliates and for a successor in a merger or sale of substantially all assets who agrees in writing to be bound.",
+    "Vendor-favorable, common in software-as-a-service (SaaS): the customer needs the vendor's consent, often in the vendor's sole discretion, while the vendor may assign freely or to affiliates, successors and financing sources.",
+    "Customer-favorable: the vendor needs the customer's consent, sometimes in the customer's sole discretion, while the customer may assign to affiliates and in a merger, acquisition or asset sale without consent.",
+    "Change of control: notice only in a standard deal; a termination right in a strategic one; and a common middle ground that limits termination to an acquisition by a named competitor.",
+    "Commodity deals are often pre-consented with no change-of-control rights, while regulated deals add consent, notice and sometimes approval requirements.",
+    "A right to be paid may usually be assigned to a financing source without consent, so long as the other party's rights and obligations are unchanged and the assignor stays liable for performance.",
+    "A company that expects to raise money, be acquired or reorganize pushes for a merger and affiliate carve-out at signing, when it costs little, because a consent right found in diligence later is a holdout right the counterparty can price."
+  ],
+  "what_to_ask": [
+    "Who needs consent to assign: both parties, only one, or neither?",
+    "What is the consent standard: reasonableness or sole discretion, and does silence after a request count as consent?",
+    "Can a party assign without consent to an affiliate or to a successor in a merger or sale of the business?",
+    "Is assignment to, or acquisition by, a competitor of the other party blocked, and how is a competitor defined?",
+    "Is change of control defined and handled separately, and what does it trigger: notice, consent or a right to terminate?",
+    "What must an assignee commit to, and is the assigning party released or does it stay liable?",
+    "Which deal structure would actually trip the clause: an asset sale, a stock sale or a merger, and does the clause reach transfers by operation of law?",
+    "Which party is more likely to be acquired or to reorganize during the term, and how much leverage does each side have to hold out?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The contract says nothing about assignment.",
+      "remedy": "Do not read silence as a bar. Many contract rights can be transferred by default, but personal-services contracts and many intellectual property licenses are treated differently; check the governing law and address assignment expressly."
+    },
+    {
+      "sign": "Consent is required for every transfer, with no exception for mergers or asset sales.",
+      "remedy": "Add a corporate transaction carve-out so routine deals do not need the counterparty's sign-off."
+    },
+    {
+      "sign": "Change of control is undefined or loosely defined.",
+      "remedy": "Define the triggering events, such as a sale of voting control, a merger, a sale of substantially all assets or a board turnover, and say what does not count, such as an internal restructuring. Say too whether a merger in which the party survives, or a transfer by operation of law, is covered."
+    },
+    {
+      "sign": "Nothing happens if the other side is bought by your competitor.",
+      "remedy": "Add a competitor restriction, with competitors defined by a named list or by criteria, and a right to terminate and to recover confidential information."
+    },
+    {
+      "sign": "Consent may not be unreasonably withheld, with nothing more.",
+      "remedy": "List the grounds on which refusal is reasonable, such as competitor status, weaker credit, sanctions or failure to meet security requirements."
+    },
+    {
+      "sign": "There is no deadline for answering a consent request.",
+      "remedy": "Add deemed consent after a set period, and spell out what the written request must contain."
+    },
+    {
+      "sign": "There is no successors and assigns clause.",
+      "remedy": "Include one, and require the assignee to assume the obligations in writing before the assignment takes effect."
+    },
+    {
+      "sign": "The assigning party walks away after the assignment.",
+      "remedy": "State that assignment does not release the assigning party unless the other party agrees in writing to a novation."
+    }
+  ],
+  "check_questions": [
+    "Your client is buying a business through an asset purchase. How would you find out which of the seller's contracts can move to your client without anyone's consent?",
+    "A clause says consent may not be unreasonably withheld. What grounds for refusing would likely count as reasonable?",
+    "What is the difference between assigning a right to be paid and delegating a duty to perform, and why might a contract treat them differently?",
+    "Your client's key vendor is being acquired by your client's main competitor. Which provisions would you look for first?",
+    "You represent a small customer signing a large vendor's standard form, with little leverage. Which single assignment change would you spend that leverage on?"
+  ],
+  "glossary": [
+    {
+      "term": "Assignment",
+      "meaning": "Transferring contract rights, such as the right to be paid, to another party."
+    },
+    {
+      "term": "Delegation",
+      "meaning": "Handing contract duties, such as the duty to perform services, to another party."
+    },
+    {
+      "term": "Change of control",
+      "meaning": "A change in who owns or controls a party, such as a merger, a sale of substantially all assets or a sale of voting control."
+    },
+    {
+      "term": "Novation",
+      "meaning": "An agreement, with the other party's consent, that substitutes the assignee for the original party and releases the original party."
+    },
+    {
+      "term": "Successors and assigns clause",
+      "meaning": "A clause making the contract bind, and benefit, the parties' successors and permitted assignees."
+    },
+    {
+      "term": "Deemed consent",
+      "meaning": "A term treating silence after a proper written request, for a set period, as consent."
+    },
+    {
+      "term": "Affiliate",
+      "meaning": "An entity that controls, is controlled by, or is under common control with a party."
+    },
+    {
+      "term": "Subcontracting",
+      "meaning": "Having a third party perform some of the work while the original party stays fully responsible; contracts often say it is not an assignment."
+    },
+    {
+      "term": "Operation of law",
+      "meaning": "A transfer that happens because of a legal event, such as a merger, rather than by a party's act of assigning; clauses often name it to close that gap."
+    },
+    {
+      "term": "Reverse triangular merger",
+      "meaning": "A deal where the buyer's subsidiary merges into the target and the target survives; whether it counts as a transfer depends on the clause and the governing law, so check both."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "business-strategy-implementation-planning",
+      "confidentiality",
+      "dynamic-legal-framework-construction",
+      "economic-incentive-design-practical-enforceability",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-risk-assessment-regulatory-overlay",
+      "termination"
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "assignment",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

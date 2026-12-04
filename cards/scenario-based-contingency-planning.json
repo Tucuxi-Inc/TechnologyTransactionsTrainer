@@ -1,0 +1,193 @@
+{
+  "id": "scenario-based-contingency-planning",
+  "kind": "habit",
+  "name": "Write measurable triggers into the contract",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "Pick the few unknowns that would change the deal, sketch realistic futures, and build measurable triggers and responses into the contract.",
+  "tags": [
+    "contingency",
+    "risk-mitigation",
+    "scenario-planning",
+    "trigger-design",
+    "performance-based-pricing",
+    "phased-pilot",
+    "ai-model-licensing",
+    "expansion-option"
+  ],
+  "when_to_use": [
+    "A license or partnership whose value turns on something no one can know at signing: production accuracy, user adoption, or pending regulation.",
+    "Drafting pricing tiers, earn-outs, expansion options or exclusivity that should shift with how performance or adoption actually turns out.",
+    "A client wants a way out if a vendor's product underperforms, and the exit needs a trigger both sides can measure.",
+    "Mid-term review of a deal with built-in triggers: deciding which future is unfolding and whether a contingency has fired."
+  ],
+  "when_not": [
+    "A low-value commodity purchase, such as an off-the-shelf license, where standard termination and service-level terms are enough.",
+    "The unknown can be settled before signing by testing or diligence, or a small paid pilot could answer it: resolve it rather than plan around it.",
+    "Signing is days away and the other side will not reopen its paper: spend scarce leverage on one clean exit right, not a trigger framework."
+  ],
+  "key_ideas": [
+    "Do not try to predict which future will happen. Prepare for several plausible ones and build ways to recognize which is unfolding and respond.",
+    "Only unknowns that are both high-impact and genuinely unpredictable deserve scenarios. Resolve what testing can settle; handle a bounded range with a simple adjustment.",
+    "Good scenarios differ in kind, not just size. Best case versus worst case misses the middle, where most outcomes land and where contingencies still matter.",
+    "A contingency is only as good as its trigger: an objective metric, a named data source, a measurement period, more than one data point, and clarity on who controls the data.",
+    "The strongest contingencies are balanced across both parties and work automatically, such as a fee that steps with measured results, rather than a right someone must fight to invoke.",
+    "Planning effort should match the deal's value. Expansion and exit rights are options, and an option can be worth paying for even if it is never used."
+  ],
+  "misconceptions": [
+    "Contingency planning is downside protection: backup plans you pull out only when things go badly.",
+    "More scenarios mean better preparation.",
+    "Leaving a trigger loose, such as 'if market conditions deteriorate,' keeps useful flexibility.",
+    "Each scenario should be treated as equally likely."
+  ],
+  "criteria": [
+    {
+      "id": "sorts-the-unknowns",
+      "statement": "Separates unknowns that can be resolved before signing, unknowns that vary within a bounded range, and genuinely unpredictable ones, and builds scenarios only around the last kind.",
+      "nudge": "Before building futures, ask which of these unknowns could simply be found out.",
+      "smaller_steps": [
+        "Which of these unknowns could a test, a demo or diligence settle before signing?",
+        "If you knew how this unknown turned out, would the deal's strategy change?"
+      ],
+      "reasoning": "An experienced counsel first strips out the risks that standard steps can handle, because a scenario built around a knowable fact wastes negotiating effort. What is left is usually two or three unknowns that would make the deal look fundamentally different. Counsel also asks who on the business side believes the projection and what it rests on, since an untested forecast is itself an unknown."
+    },
+    {
+      "id": "builds-distinct-realistic-futures",
+      "statement": "Builds a small set of internally consistent futures that differ in kind, not just in degree, and that span the plausible range rather than only the extremes.",
+      "nudge": "Look for a future that is neither the best nor the worst but still calls for a different response.",
+      "smaller_steps": [
+        "What is a middle outcome that would still require you to change course?"
+      ],
+      "reasoning": "Counsel combines the critical unknowns into a handful of stories and checks that each hangs together and calls for its own response. Two scenarios that would trigger the same contract response are really one. Most deals land somewhere in the middle, so that is where contingencies earn their keep."
+    },
+    {
+      "id": "ties-a-mechanism-to-each-future",
+      "statement": "For each future, names the contract mechanism that responds to it, such as a pricing tier, scope change, expansion or exit right, or phased commitment, and drafts it to be clear and enforceable.",
+      "nudge": "Walk each future forward and ask what the contract should do when you get there.",
+      "smaller_steps": [
+        "In the middle future, what would each party want the contract to let them do?",
+        "Which term already in the draft, such as a change-in-law clause or termination for convenience, covers this future?"
+      ],
+      "reasoning": "Counsel turns each future into a pre-agreed response so the parties adjust without a full renegotiation, starting from what the existing terms already do. Options such as phased deployment or a right to expand keep flexibility without forcing a decision now. A bare promise to renegotiate in good faith may give little real protection, so counsel checks how the governing law treats one before relying on it."
+    },
+    {
+      "id": "defines-measurable-triggers",
+      "statement": "Defines triggers by objective metrics, a named data source, a measurement period and timing, uses more than one data point, and sets out who decides and what happens when a trigger fires.",
+      "nudge": "Picture the day someone claims the trigger has fired, and ask what the two sides would argue about.",
+      "smaller_steps": [
+        "What single number could look good while the deal is actually failing?"
+      ],
+      "reasoning": "Counsel prefers leading signals that predict a future over lagging ones that only confirm it. A single metric can be gamed or can look healthy while value erodes, so triggers combine measures that track real value. Counsel also asks who produces the number, and adds an audit or verification right when the other side controls it. Notice, decision authority, deadlines and a dispute path keep the trigger from becoming the next fight."
+    },
+    {
+      "id": "checks-balance-for-both-sides",
+      "statement": "Tests each contingency from both parties' positions across every future and adjusts mechanisms so neither side wins or loses in all of them.",
+      "nudge": "Lay the futures against the two parties and see who comes out ahead in each.",
+      "smaller_steps": [
+        "In the future that favors your client, what does the other side get?"
+      ],
+      "reasoning": "A contingency that always favors one party invites strategic behavior from the other. Counsel looks for mutual upside, such as a discount paired with an expansion opportunity, and shared downside. Leverage decides how much balance is achievable: the party that needs the deal more may get only a renegotiation trigger or an exit right. Balanced terms are easier to propose as improving the joint result than as concessions."
+    },
+    {
+      "id": "sizes-effort-to-the-deal",
+      "statement": "Matches the depth of scenario work to the deal's value and the client's stage, chooses a pilot when value itself is unproven, and considers restructuring or walking away when a survivable worst case cannot be built.",
+      "nudge": "Weigh what this planning will cost against what the deal is worth to the client.",
+      "smaller_steps": [
+        "Could the client survive the worst plausible future if it happened?"
+      ],
+      "reasoning": "Counsel weighs scenarios by realistic likelihood, not equally, and subtracts the cost of negotiating and monitoring contingencies. For a small or early-stage client, a downside that threatens its runway can outweigh a positive average. A phased pilot often settles the key question faster and more cheaply. Triggers no one will track after signing rarely fire, so counsel names who on the client's side will watch them."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who would produce the data that shows whether the future this deal fears has actually arrived?"
+    ],
+    "what": [
+      "What does this deal's value depend on that no one can know at signing?",
+      "What signal would tell both sides early which future is unfolding?",
+      "What would change your view of which future is most likely?"
+    ],
+    "why": [
+      "Why might a loose trigger end up hurting the party that asked for it?"
+    ],
+    "how": [
+      "How would each party fare in the few futures this deal could realistically face?",
+      "How much of this can your client realistically get, given which side needs the deal more?"
+    ],
+    "whether": [
+      "Would a short pilot settle the key unknown in this deal better than drafting contingencies?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "A dozen scenarios covering every combination of variables, none with a real response attached.",
+      "remedy": "Keep two or three critical unknowns and merge scenarios that would trigger the same response."
+    },
+    {
+      "sign": "Only a best case and a worst case, so nothing activates in the likely middle.",
+      "remedy": "Ask for each extreme how a milder version could happen, and build a future around that."
+    },
+    {
+      "sign": "Trigger wording such as 'if the product does not perform as expected.'",
+      "remedy": "Name the metric, data source, measurement period and threshold, in a schedule if needed."
+    },
+    {
+      "sign": "Every contingency favors the same party.",
+      "remedy": "Build a grid of futures against parties and rebalance so both share upside and downside."
+    },
+    {
+      "sign": "Contingency terms longer and more complex than the deal itself, or metrics no one will look at.",
+      "remedy": "Trim to a few scenarios, use metrics the business already tracks, build responses into pricing, and name who will watch each trigger."
+    }
+  ],
+  "levels": {
+    "novice": "Sketches a best case and a worst case, focuses on downside protection, and leaves contingencies as backup plans with loose triggers such as 'if performance is poor.'",
+    "competent": "Picks two or three high-impact unknowns, builds three to five realistic futures, and ties each to a contract mechanism with a measurable trigger and a response process.",
+    "expert": "Treats contingencies as options that hold value in every future, balanced and self-enforcing, sized to the deal, and asks what each side can actually get and who will watch the triggers."
+  },
+  "examples": [
+    "A clinic network licenses a transcription model from Larkspur AI. Rather than a fixed fee, counsel proposes a 90-day pilot on part of the workload, a fee that steps down if measured accuracy on an agreed test set falls below a stated level, and a right to expand if it stays high.",
+    "A payroll startup with a short runway is asked to fund an expensive integration with a large platform whose promotion of the product is uncertain. Counsel proposes a small paid pilot with exit rights before any larger investment.",
+    "Two years into a co-marketing deal, adoption is strong with small businesses but weak with large ones, a future no one planned for. Counsel reviews each trigger, proposes amending a missed exclusivity target, and updates the scenarios."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "adaptive-strategy-formulation",
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "cross-jurisdictional-complexity-analysis",
+      "economic-incentive-design-practical-enforceability",
+      "hierarchical-due-diligence",
+      "multi-perspective-legal-analysis",
+      "negotiation-capital-allocation-battle-selection",
+      "situation-framing-stakeholder-identification",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay",
+      "temporal-factor-integration"
+    ],
+    "general_moves": [
+      {
+        "card": "u-information-gap-analysis",
+        "adds": "Before building any scenario, counsel asks which unknowns a test, demo, diligence or small paid pilot could settle before signing, and saves scenarios for what truly cannot be known.",
+        "reviewed": true
+      },
+      {
+        "card": "u-scenario-construction-contingency-planning",
+        "adds": "Counsel turns each future into a contract mechanism whose trigger names the metric, data source, measurement period and who controls the data, and checks that neither party comes out ahead in every future.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "scenario-based-contingency-planning",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

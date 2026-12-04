@@ -1,0 +1,160 @@
+{
+  "id": "u-crisis-communication-sequencing",
+  "kind": "habit",
+  "name": "Sequence crisis communications",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "In a crisis, decide who hears what and in what order, fit each message to its audience, keep timing in step, and adjust as people respond.",
+  "tags": [
+    "crisis-communication",
+    "stakeholder-sequencing",
+    "message-coordination",
+    "crisis-operations",
+    "security-incident",
+    "data-breach",
+    "product-outage",
+    "notice-obligations"
+  ],
+  "when_to_use": [
+    "A crisis means several groups must be told what happened, and the order in which they hear will shape how they react.",
+    "A security incident or data exposure has just been found and customers, insurers, regulators and the press may all need to hear.",
+    "A product outage or defect is hurting customers and sales, support and executives each want to send their own message.",
+    "An internal problem is about to become public, through a leak, a lawsuit or a regulator's inquiry, and the client must decide whom to tell first."
+  ],
+  "when_not": [
+    "Only one audience needs to be told, so there is no order to decide.",
+    "The facts are still too unclear to say anything accurate; first fix what is known, who is investigating, and which notice clocks are running.",
+    "A routine service notice with no harm, no notice duty and no press interest, where ordinary channels are enough."
+  ],
+  "key_ideas": [
+    "In a crisis, who hears first and what they hear shapes everything that follows.",
+    "Sequence the communications on purpose rather than broadcasting one message to everyone.",
+    "Each audience needs a message fitted to what it needs to know and do, while the facts stay the same across all of them.",
+    "Timing must be coordinated so that no group learns the news second-hand before it hears it from the client.",
+    "Part of the order may be fixed already: contracts, insurance policies and breach-notification laws can require notice to certain parties within set times, so check them first.",
+    "Early facts in a crisis are often incomplete. Say what is known and what is still being checked, because a first statement that must later be corrected costs more trust than a careful one."
+  ],
+  "misconceptions": [
+    "The fairest and safest approach in a crisis is to tell everyone the same thing at the same moment.",
+    "The client can choose the order freely; nobody else has a say in when they are told.",
+    "Saying more, sooner, always builds trust."
+  ],
+  "criteria": [
+    {
+      "id": "ranks-the-audiences",
+      "statement": "The answer decides who needs to know what, and in what order.",
+      "nudge": "List everyone who must hear about this, then ask who must hear first.",
+      "smaller_steps": [
+        "Who would be hurt most by hearing this from someone else?",
+        "Which contracts, policies or laws require someone to be told by a set time?"
+      ],
+      "reasoning": "An experienced counsel lists every group with a stake and ranks them by who must act first and who would be most harmed by hearing second-hand. Before ranking, they pull the contracts, insurance policies and any applicable notice laws, because some groups may have to be told within set times whatever the plan prefers."
+    },
+    {
+      "id": "designs-the-sequence",
+      "statement": "The answer sets out the order of communications and why each step comes where it does.",
+      "nudge": "Think about what each group will do with the news once it has it.",
+      "smaller_steps": [
+        "Once this group knows, who will they tell?"
+      ],
+      "reasoning": "Each communication sets off others, so the order is chosen with an eye to what each group does next. Telling a group early can let it help; telling it late can turn it against the client."
+    },
+    {
+      "id": "fits-each-message",
+      "statement": "The answer varies the message by audience while keeping the facts consistent.",
+      "nudge": "Ask what each audience needs to know and do.",
+      "smaller_steps": [
+        "What does this audience need to do once it hears the news?"
+      ],
+      "reasoning": "A regulator, a customer and an employee need different detail and different next steps. The facts must not change between them, or the inconsistency becomes its own crisis. An expert drafts from one shared statement of facts, marks what is still unconfirmed, and assumes any message may be forwarded or quoted."
+    },
+    {
+      "id": "coordinates-the-timing",
+      "statement": "The answer plans the timing so communications to different groups stay in step.",
+      "nudge": "Ask how long news will stay inside each group.",
+      "smaller_steps": [
+        "How soon after this message will the next group hear about it anyway?"
+      ],
+      "reasoning": "News leaks between groups quickly. Timing is planned so each group hears from the client before it hears from anyone else."
+    },
+    {
+      "id": "adapts-to-responses",
+      "statement": "The answer plans to watch how each group responds and to adjust the rest of the sequence.",
+      "nudge": "Decide what response would make you change the plan.",
+      "smaller_steps": [
+        "What reaction from the first group would change what you tell the next?",
+        "What new fact from the investigation would change what you have already said?"
+      ],
+      "reasoning": "A sequence is a plan, not a script. Responses from early groups tell counsel what later messages must address."
+    },
+    {
+      "id": "protects-the-record",
+      "statement": "The answer considers how the communications will read later, in a dispute or an inquiry, and how to keep legal advice about the crisis protected.",
+      "nudge": "Read each message as a future opponent would.",
+      "smaller_steps": [
+        "How would this sentence read if quoted in a lawsuit a year from now?",
+        "Who is directing the investigation, and does that affect whether its findings stay confidential?"
+      ],
+      "reasoning": "Every crisis message may become evidence. An expert avoids guesses about cause or blame, keeps legal advice separate from business updates, and checks with litigation counsel how to structure the investigation so its advice stays protected."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who needs to hear about this first?"
+    ],
+    "what": [
+      "What do you know for certain right now, and what are you still assuming?",
+      "What notice, if any, must go out by a set time, whatever else is decided?"
+    ],
+    "when": [
+      "When is news of this likely to reach each group on its own, whether or not the client tells them?"
+    ],
+    "how": [
+      "How should what each group hears differ, while the facts stay the same?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "One statement goes out to every audience at once.",
+      "remedy": "Plan who hears what and when, and fit the message to each group."
+    },
+    {
+      "sign": "A first statement names a cause or rules out harm before the investigation has confirmed it.",
+      "remedy": "Say what is known, what is being checked and when the next update will come."
+    },
+    {
+      "sign": "A contractual or legal notice deadline is noticed only after the plan is set.",
+      "remedy": "Check contracts, insurance policies and notice laws at the start, and build the sequence around any fixed deadlines."
+    },
+    {
+      "sign": "Sales, support and executives each send their own version.",
+      "remedy": "Name one owner for outgoing messages and draft from one shared statement of facts."
+    }
+  ],
+  "levels": {
+    "novice": "Sends one message to everyone at once, or tells whoever asks first.",
+    "competent": "Ranks the audiences but sends each the same message, or loses track of timing once responses start coming in.",
+    "expert": "Sets the order from notice duties and harm, fits each message to its audience on one set of facts, says only what is known, and adjusts the plan as responses and new facts arrive."
+  },
+  "examples": [
+    "A payments startup finds that a bug exposed some customers' account details. Counsel arranges that the leadership team and the board hear first, then the largest affected customers by phone, then all affected customers in writing, and only then a public statement, with each message drawing on the same set of facts.",
+    "A device maker learns that a firmware update is causing some home sensors to fail. Counsel first checks which distributor contracts require prompt notice of defects, tells those distributors, then sends customers clear steps to roll back the update, and holds the press statement until the cause is confirmed."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-crisis-intelligence-synthesis",
+      "u-strategic-communication-architecture"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-crisis-communication-sequencing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

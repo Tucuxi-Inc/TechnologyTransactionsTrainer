@@ -1,0 +1,177 @@
+{
+  "id": "competitive-intelligence-mobilization",
+  "kind": "habit",
+  "name": "Scale response to competitor moves",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When a rival's move may reshape the market, judge its significance fast and widen who assesses it to match, before committing to a response.",
+  "tags": [
+    "competitive-intelligence",
+    "early-warning",
+    "rapid-threat-assessment",
+    "cross-functional-assessment",
+    "strategic-options",
+    "network-mobilization",
+    "competitor-acquisition",
+    "information-sharing-limits"
+  ],
+  "when_to_use": [
+    "A major competitor announces an acquisition, large investment or product that could change the supply or value chain your deals depend on.",
+    "Outside counsel, an advisor or an industry contact flags a competitor development before it is widely known.",
+    "A competitive development touches several business functions or markets and no single person can judge its effect.",
+    "Sales asks counsel whether to change contract terms or pricing commitments in response to a rival's new offer or announced deal."
+  ],
+  "when_not": [
+    "A routine competitor price change or feature release that existing teams already track and answer in the normal course.",
+    "Someone offers a rival's internal pricing, roadmap or files; that is a confidentiality and trade-secret question to settle first.",
+    "The development is public and settled, with no deadline, and the decision is ordinary planning rather than a rapid assessment."
+  ],
+  "key_ideas": [
+    "The speed and quality of the assessment often matter more than which response is chosen; delay narrows the options left.",
+    "Match the size of the assessment to the size of the move: the normal process, a cross-functional team, or an organization-wide effort.",
+    "The cue to widen is when one person or a small team plainly cannot judge the implications alone.",
+    "Outside contacts in different networks often hear of developments first; cultivate them, but take only what they may properly share and never seek a rival's confidential information.",
+    "Judge significance on several dimensions: market scope, resources the competitor has committed, timing, and spillover into other industries.",
+    "Finish the assessment before committing to responses that close off future choices."
+  ],
+  "misconceptions": [
+    "Every competitor development deserves the same standard analysis.",
+    "One senior executive's read is enough for a move with cross-functional effects.",
+    "Responding quickly means committing quickly.",
+    "Mobilizing more people means sharing all the intelligence, and all the speculation, with all of them."
+  ],
+  "criteria": [
+    {
+      "id": "activate-early-warning-sources",
+      "statement": "When a development touches core positioning or involves major players, draws on several outside and inside sources to confirm what is happening.",
+      "nudge": "Think about who outside the company would hear of this first.",
+      "smaller_steps": [
+        "Which contacts would know whether this move is real and how far along it is?",
+        "What do you know now that is confirmed rather than rumored?"
+      ],
+      "reasoning": "Early warning buys response time, and contacts in different networks see what insiders would not. Counsel still asks how each source knows what it knows: a report built on a rival's confidential information is a liability, not intelligence. Several independent sources guard against acting on one rumor, and counsel keeps track of what remains unconfirmed."
+    },
+    {
+      "id": "scale-the-assessment",
+      "statement": "Matches who assesses the development to its reach: cross-functional for several segments, organization-wide for several industries, and capacity in proportion to the competitor's commitment.",
+      "nudge": "Compare the move's reach with the reach of whoever is assessing it.",
+      "smaller_steps": [
+        "How many of the company's markets or functions does this move touch?",
+        "How much has the competitor committed, in money or position?"
+      ],
+      "reasoning": "An organization has to match its capacity to process information to what the task demands. A move that crosses segments outstrips a single team's view. Counsel sizes the effort to the move, not to habit."
+    },
+    {
+      "id": "mobilize-diverse-expertise",
+      "statement": "Brings in technical, market, financial and legal perspectives when one view is insufficient, the expertise needed is varied, or the implications are unclear.",
+      "nudge": "Ask whose expertise the current read is missing.",
+      "smaller_steps": [
+        "Which function would see a consequence that yours would miss?",
+        "Which part of the implications is still unclear?"
+      ],
+      "reasoning": "Complex moves are understood better by several perspectives combined than by one, and where implications are unclear the widest effort is warranted. Widening also widens who can leak or write discoverable speculation. So counsel shapes the channel: a named group, facts kept apart from guesses, and legal questions routed to counsel."
+    },
+    {
+      "id": "preserve-options",
+      "statement": "Completes the assessment before commitments that would narrow future choices, and moves fastest where timing affects flexibility or position could be lost for good.",
+      "nudge": "Sort the possible responses by which ones can be undone.",
+      "smaller_steps": [
+        "Which response would be hard to reverse once started?",
+        "What does waiting another week to decide cost?"
+      ],
+      "reasoning": "The value of strategic options falls as the assessment drags or stays incomplete. Counsel separates moves that keep choices open from commitments that close them. Reversible steps can start now; irreversible ones wait for the assessment."
+    },
+    {
+      "id": "read-the-leverage-shift",
+      "statement": "Asks how the competitor's move changes the company's bargaining position with customers, partners and suppliers, and projects what each likely response would lead to.",
+      "nudge": "Think about who across the table now has a new alternative.",
+      "smaller_steps": [
+        "Which customers or partners gain a new option because of this move?",
+        "Which contract terms, such as exclusivity, termination or change-of-control rights, now matter more?"
+      ],
+      "reasoning": "A rival's move changes leverage in live and upcoming deals before it changes the market. Counsel checks the contracts that bind or free key customers and suppliers: renewal dates, exclusivity, termination and change-of-control clauses (rights triggered when a party is acquired). Counsel then projects each response's likely outcome, including the rival's likely counter. A response that ignores where leverage now sits tends to cost too much or come too late."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who needs to weigh in for this assessment to be complete?",
+      "Who across the table in the company's deals gains leverage from this move?"
+    ],
+    "what": [
+      "What does this move commit the competitor to, and how far does it reach?",
+      "What would you need to learn to change your first read of this move?"
+    ],
+    "how": [
+      "How quickly must a response take shape before options start to close?",
+      "How would you confirm that what is being said about this move is fact rather than rumor?"
+    ],
+    "whether": [
+      "Is one person's read enough here, or does this need a wider group?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The company learns of a rival's move along with everyone else and answers through the usual chain.",
+      "remedy": "Cultivate outside contacts for early warning and route significant developments to a fast assessment."
+    },
+    {
+      "sign": "Every competitor move gets the same standard review.",
+      "remedy": "Sort moves by significance and scale the assessment to match."
+    },
+    {
+      "sign": "The assessment climbs the hierarchy step by step while the window closes.",
+      "remedy": "Run outside sourcing, mobilization and assessment in parallel."
+    },
+    {
+      "sign": "A contact or new hire offers a rival's internal pricing deck or roadmap.",
+      "remedy": "Do not take or circulate it; bring it to counsel to assess confidentiality and trade-secret exposure before anyone reads it."
+    },
+    {
+      "sign": "The assessment group's chat fills with guesses about the rival's motives.",
+      "remedy": "Keep a named group and channel, separate facts from conjecture, and send legal questions to counsel."
+    }
+  ],
+  "levels": {
+    "novice": "Reacts after the development is widely known, uses the usual chain of review, and relies on one executive's read of it.",
+    "competent": "Judges the move's significance across markets, resources and timing, and widens the assessment group when one view is not enough.",
+    "expert": "Scales the group to the move, tests the first read for what it assumes, keeps sources and channels lawful and controlled, and holds commitments that close options."
+  },
+  "examples": [
+    "Late on a Friday, outside counsel tells the general counsel of Larkfield Analytics that its main rival has agreed to buy a data supplier Larkfield licenses from. Counsel judges that the move touches product, sales and supply, gathers leads from each by Monday, and holds off renegotiating the supply contract until the team has mapped the options.",
+    "A newly hired account manager at Ostrava Labs offers to share her former employer's renewal pricing. Counsel declines, reminds her of her duties to the former employer, and has the team build its view from public announcements and customer conversations instead."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-depth-calibration",
+        "adds": "Size the assessment by the move's reach and the rival's commitment, widening from the usual team to a cross-functional or company-wide group once one team plainly cannot judge the effects alone.",
+        "reviewed": true
+      },
+      {
+        "card": "u-environmental-intelligence-synthesis",
+        "adds": "Lean on outside contacts who hear first, ask how each source knows what it says, refuse anything built on a rival's confidential information, and keep confirmed facts apart from rumor.",
+        "reviewed": true
+      },
+      {
+        "card": "u-relationship-leverage-analysis",
+        "adds": "After a rival's move, check which customers, partners and suppliers just gained a new option, and pull their renewal, exclusivity, termination and change-of-control terms before choosing a response.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "competitive-intelligence-mobilization",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

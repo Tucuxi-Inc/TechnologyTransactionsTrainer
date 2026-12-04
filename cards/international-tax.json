@@ -1,0 +1,126 @@
+{
+  "id": "international-tax",
+  "kind": "topic",
+  "name": "International tax in tech deals",
+  "what_it_is": "Technology companies sell across borders, but every country taxes under its own law. International tax decides which country may tax a payment, how much of a group's profit belongs in each country, and how to keep the same income from being taxed twice. The rules come from each country's domestic tax law, bilateral tax treaties (agreements between two countries that divide taxing rights), guidance from the OECD (an intergovernmental body whose model treaty and transfer pricing guidelines are not binding but are widely followed), and the OECD/G20 anti-avoidance project known as BEPS (base erosion and profit shifting). Every rate, threshold and rule named here changes often: check the current statute, treaty text and OECD guidance before relying on any of it.",
+  "why_business_cares": "How a deal is built decides the tax: a license or a sale, a subscription or a copy of software, local sales staff or an independent reseller, and the prices one group company charges another. Those choices settle whether a foreign country can tax the company, whether customers hold back part of each payment as withholding tax, and whether a tax authority can reprice transactions years later and add penalties. Product counsel rarely answers these questions alone; the job is to spot them early, get tax advisers to confirm the treatment, and then write a contract that says who bears the cost if the assumption proves mistaken: the tax clause, the gross-up, the forms each side must supply.",
+  "usual_positions": [
+    "Whether a foreign country can tax a company's business profits usually turns on whether the company has a permanent establishment there: a fixed place of business, or a dependent agent who habitually concludes contracts for it.",
+    "Independent distributors and resellers acting in their ordinary course, preparatory or auxiliary activity, and sales staff without authority to conclude contracts usually do not create a permanent establishment; check the treaty, as anti-avoidance rules may reach staff who win contracts others sign.",
+    "A payment for the right to copy, modify or distribute software is usually a royalty, open to withholding; a payment for a copy for the customer's own use, or for access to a hosted service, is usually business income, though some countries treat hosted-service fees as royalties anyway.",
+    "Related companies must price their dealings with one another at arm's length, as unrelated parties would, using the method that best fits the transaction and the comparables available, and documented when the transaction happens.",
+    "Transfer pricing rules decide which company is taxed on profit from intellectual property, and look past legal title and risk borne on paper to who does the work on it; check the current rules.",
+    "Treaties usually cut the domestic withholding rate on royalties, dividends and interest, but only for a recipient that qualifies; anti-treaty-shopping rules deny benefits to entities with no real business in their country of residence.",
+    "In cross-border licenses and subscriptions, vendors usually ask for a gross-up so they net the full price after any withholding; a customer with leverage pushes back to a net price, offering only withholding receipts the vendor can use to claim a foreign tax credit at home."
+  ],
+  "what_to_ask": [
+    "Which countries does each payment cross, and is there a tax treaty between each pair?",
+    "Does the company have employees, agents or servers in the customer's country, and can any of them conclude contracts?",
+    "How is each payment characterized (royalty, service fee or business income), and does any country involved see it differently?",
+    "Is withholding due on each payment at today's domestic and treaty rate, and does the recipient hold the residence certificate or forms needed to claim the treaty rate before the first payment?",
+    "Are there related-party transactions, which transfer pricing method fits them, and is there documentation prepared at the time?",
+    "Do the entities that own the intellectual property have real people doing the development and making the decisions?",
+    "Does the group cross the revenue thresholds for country-by-country reporting, digital services taxes or the global minimum tax?",
+    "Under the contract, who bears any withholding (a gross-up, a net price or a split), and how much leverage does each side have to move that allocation?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "An intellectual property holding company with no employees collects royalties from the operating companies.",
+      "remedy": "Put real development work and decision-makers where the IP sits, or expect a tax authority to reallocate the profit to where the work is done."
+    },
+    {
+      "sign": "Sales staff abroad negotiate deals and the home office signs them as a formality.",
+      "remedy": "Treat this as a likely permanent establishment: limit and document the staff's authority, or plan and price for a taxable presence."
+    },
+    {
+      "sign": "A license fee is labeled a service fee so that no withholding is applied.",
+      "remedy": "Characterize the payment by what rights actually pass; if a tax authority recharacterizes it, withholding is due with interest and penalties."
+    },
+    {
+      "sign": "Subscriptions are sold into a country that treats hosted-service fees as royalties, priced as if nothing will be withheld.",
+      "remedy": "Check the local treatment before pricing and consider a tax ruling in major markets."
+    },
+    {
+      "sign": "Related-party pricing has no documentation prepared at the time of the transactions.",
+      "remedy": "Prepare the group master file, the local file and a benchmarking study as the transactions occur, not when an audit begins."
+    },
+    {
+      "sign": "Intellectual property is moved to a low-tax affiliate after it has already gained value.",
+      "remedy": "Expect a large taxable gain and a valuation challenge; a move made before the IP gains value is easier to defend."
+    },
+    {
+      "sign": "A tax gross-up or a net-of-withholding price is agreed before anyone has asked whether withholding applies in that country or whether the vendor can credit it at home.",
+      "remedy": "Ask tax for the likely rate and credit position first, then decide which side should bear the cost and spend leverage on the clause only if the amount is real."
+    },
+    {
+      "sign": "The main reason for a structure is the tax saving.",
+      "remedy": "Build and record a business reason beyond tax, since general anti-avoidance rules and treaty principal purpose tests deny benefits to structures without one."
+    }
+  ],
+  "check_questions": [
+    "A customer abroad will pay a subscription for hosted software and receives no copy and no right to reproduce it. How would most treaty guidance characterize the payment, and what would you check before assuming nothing is withheld?",
+    "A regional sales lead abroad negotiates every term and the home office signs without changes. Why might that create a permanent establishment?",
+    "A group places its software IP in an affiliate with two directors and no engineers. What will a tax authority look at first?",
+    "When would you suggest an advance pricing agreement rather than relying on documentation alone?",
+    "A large customer in a country that may treat subscription fees as royalties insists every price is net of any tax it withholds. What would you find out before deciding whether to accept, push for a gross-up or adjust the price?"
+  ],
+  "glossary": [
+    {
+      "term": "Permanent establishment",
+      "meaning": "A fixed place of business, or a dependent agent, through which a foreign company does business in a country, giving that country the right to tax the profit attributable to it. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Withholding tax",
+      "meaning": "Tax the payer deducts from a cross-border payment and sends to its own government before paying the rest to the recipient."
+    },
+    {
+      "term": "Tax treaty",
+      "meaning": "A bilateral agreement that divides taxing rights between two countries, often lowering withholding and setting when business profits can be taxed."
+    },
+    {
+      "term": "Arm's length principle",
+      "meaning": "The rule that related companies must price dealings with one another as unrelated parties would."
+    },
+    {
+      "term": "Transfer pricing",
+      "meaning": "The prices companies in the same group charge one another for goods, services, intellectual property and loans."
+    },
+    {
+      "term": "DEMPE",
+      "meaning": "Development, enhancement, maintenance, protection and exploitation: the functions that decide which group company earns the return on intellectual property."
+    },
+    {
+      "term": "BEPS",
+      "meaning": "Base erosion and profit shifting: an OECD/G20 project of anti-avoidance measures on substance, treaty abuse, permanent establishment and transfer pricing documentation."
+    },
+    {
+      "term": "Treaty-shopping rules",
+      "meaning": "Limitation on benefits clauses and principal purpose tests that deny treaty benefits to entities without real business or set up mainly for the tax saving."
+    },
+    {
+      "term": "Advance pricing agreement",
+      "meaning": "An agreement with one or more tax authorities, made in advance, on the transfer pricing method for set transactions over a set term."
+    },
+    {
+      "term": "Gross-up",
+      "meaning": "A contract term making the payer add enough to each payment that the recipient still receives the agreed amount after any tax withheld."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "contract-law",
+      "distribution-agreements",
+      "ip-ownership",
+      "strategic-partnerships",
+      "technology-licensing"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "international-tax",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

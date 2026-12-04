@@ -1,0 +1,188 @@
+{
+  "id": "resource-allocation-under-uncertainty",
+  "kind": "habit",
+  "name": "Allocate scarce resources under uncertainty",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "When time, money, people or attention are short and priorities unclear, commit in stages that show which demands matter, and plan to reallocate.",
+  "tags": [
+    "resource-reasoning",
+    "project-management",
+    "crisis-response",
+    "portfolio-management",
+    "staged-commitment",
+    "pilot-agreements",
+    "outside-counsel-budget",
+    "license-portfolio"
+  ],
+  "when_to_use": [
+    "Limited legal time, budget, people or attention must be split across competing matters whose importance is not yet clear.",
+    "A crisis outside business hours needs experts mobilized faster than the usual approval process allows.",
+    "A commitment could be made in stages tied to milestones or conditions instead of all at once up front.",
+    "A client weighs a multi-year license, minimum purchase or volume commitment while its own demand is still unknown."
+  ],
+  "when_not": [
+    "Priorities and outcomes are already clear and resources are enough; do the work in order rather than designing options.",
+    "The uncertainty can be cleared cheaply now by asking the business owner or the other side; find out first, then allocate.",
+    "A legal deadline or duty fixes the work, such as a filing date or a court order; it takes resources first, not an option analysis."
+  ],
+  "key_ideas": [
+    "Do not optimize for the expected case; allocate in ways that reveal which demands actually matter.",
+    "Staged commitment keeps options open; committing everything up front forecloses them.",
+    "Scarce, high-value resources lose their value when spread thinly; deploy them where they decide outcomes.",
+    "Sunk costs are sunk, but earlier work product may still hold option value worth preserving.",
+    "Flexibility has a price: the other side grants pilots, exit rights or ramp schedules in exchange for something, so leverage sets how much optionality is affordable.",
+    "In a crisis the rules change: speed matters more than an optimized process."
+  ],
+  "misconceptions": [
+    "The best plan is the one that does best in the most likely scenario.",
+    "Work already done must be used, or it was wasted.",
+    "Spreading a scarce expert across every matter is the fair and safe choice.",
+    "Building options into a deal is always worth it, whatever they cost to win."
+  ],
+  "criteria": [
+    {
+      "id": "resources-inventoried",
+      "statement": "Maps the resources available now and those that could become available.",
+      "nudge": "Count beyond what is already assigned to the matter.",
+      "smaller_steps": [
+        "What help could you draw on that is not on the matter today?"
+      ],
+      "reasoning": "An experienced counsel lists time, budget, people and attention, including what could be borrowed: outside counsel, a colleague in another group, a business partner who knows the facts. The inventory often shows that the scarce thing is not money but one person's attention."
+    },
+    {
+      "id": "demands-assessed",
+      "statement": "Lists the competing demands and how uncertain each one's importance and outcome is.",
+      "nudge": "Separate what you know matters from what only might.",
+      "smaller_steps": [
+        "Which of these demands could turn out not to matter at all?",
+        "What would you need to learn to know which demand matters most?"
+      ],
+      "reasoning": "The expert rates each demand on two things: how much it matters if it does matter, and how sure they are that it will. A demand of uncertain importance gets a small, information-gathering allocation rather than a full one. Before allocating at all, they ask who could settle the question quickly, such as the business owner, the deal lead or the other side's next draft."
+    },
+    {
+      "id": "option-value-kept",
+      "statement": "Prefers allocations that preserve future flexibility over ones that lock in early.",
+      "nudge": "Look for the choice that keeps the most doors open at an acceptable cost.",
+      "smaller_steps": [
+        "Which choice could you still reverse in a month?",
+        "What will the other side want in return for this flexibility?"
+      ],
+      "reasoning": "Counsel favors moves that are cheap to reverse while the picture is unclear, such as a short pilot, a scoped first phase or a review point. They weigh the price of keeping the option against what it would be worth if the uncertain demand turns out to matter. That price depends on leverage: a vendor that needs the logo may give a pilot cheaply, while one in demand will charge for it in price or term."
+    },
+    {
+      "id": "substitutes-identified",
+      "statement": "Determines which resources can stand in for others and which cannot.",
+      "nudge": "Ask which piece of work truly needs this particular resource.",
+      "smaller_steps": [
+        "Which tasks could someone else, or a template, handle as well?"
+      ],
+      "reasoning": "The expert reserves the scarcest resource, often a senior specialist, for work only it can do and routes the rest to substitutes. That is how a scarce resource is kept from being spread thin."
+    },
+    {
+      "id": "commitments-staged",
+      "statement": "Commits incrementally, tying further commitments to milestones or conditions as uncertainty resolves.",
+      "nudge": "Tie each next commitment to something you will know by then.",
+      "smaller_steps": [
+        "What event or milestone should trigger the next commitment?",
+        "Who will confirm the milestone was met, and by what measure?"
+      ],
+      "reasoning": "Staging turns one large bet into a series of smaller ones, each made with more information. In a deal this can mean a pilot before an enterprise license, or payments tied to delivery milestones. Counsel drafts each trigger so it is objective and checkable, since a vague milestone invites a dispute over whether the next stage is owed."
+    },
+    {
+      "id": "recovery-planned",
+      "statement": "Plans in advance how to reallocate when early choices do not pay off.",
+      "nudge": "Decide now what would make you change course.",
+      "smaller_steps": [
+        "What signal would tell you this allocation is not working?",
+        "What would it cost to exit or scale down this commitment?"
+      ],
+      "reasoning": "The expert names the signal for changing course, and the resources to shift, before committing, so reallocation is a planned move rather than an admission. In a contract, recovery depends on the paper: termination for convenience (a right to end without proving breach), step-down rights or a short initial term, so counsel checks what the draft allows before relying on it."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who would have to agree before the client could keep the option to change course later?"
+    ],
+    "what": [
+      "What would a small first commitment teach you that you cannot learn now?",
+      "What are you assuming about which demand matters most?"
+    ],
+    "when": [
+      "When will you know enough to commit more than a first step?"
+    ],
+    "how": [
+      "How would you move resources elsewhere if the way you split them at the start does not pay off?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The whole budget or team is committed on day one to the most likely scenario.",
+      "remedy": "Commit a first stage and tie the rest to what you learn."
+    },
+    {
+      "sign": "The one expert everyone needs is on every call and finishing none of the work.",
+      "remedy": "Reserve that expert for the decisions only they can make and route the rest elsewhere."
+    },
+    {
+      "sign": "A half-finished draft from a dropped deal is either forced onto the new deal or thrown away.",
+      "remedy": "Ask which parts hold value for the new situation and keep only those."
+    },
+    {
+      "sign": "A license portfolio buys broad coverage nobody uses, or deep coverage in one place and none elsewhere.",
+      "remedy": "Match the breadth and depth of licenses to expected use, with room to adjust at renewal."
+    },
+    {
+      "sign": "A staged deal has milestones nobody can objectively measure.",
+      "remedy": "Define each trigger by an observable event, a named person who confirms it and a date."
+    }
+  ],
+  "levels": {
+    "novice": "Bets everything on the expected case, spreads scarce help thinly, and treats earlier work as either sunk or sacred.",
+    "competent": "Sees which demands compete and stages some commitments, but has no plan for moving resources when an early bet does not pay off.",
+    "expert": "Allocates to learn which demands matter, stages commitments with checkable triggers, keeps scarce help where it counts, and weighs what flexibility costs given who has leverage."
+  },
+  "examples": [
+    "A two-lawyer team at Tallis Robotics faces three deals that may close the same month, with no way yet to tell which will. Counsel gives each a short first review to find its real issues, then puts the senior lawyer on the one with the hardest terms and moves routine paper to templates.",
+    "A client unsure how many staff will adopt a new analytics tool is offered a three-year enterprise license. Counsel proposes a six-month pilot with the expansion price fixed now, so the client commits more only once adoption is known.",
+    "On a Saturday, a key hosting supplier to Norwick Health stops service. Counsel calls the one outside lawyer who already knows the contract instead of waiting for the usual engagement process, notes why, confirms there is no conflict, and returns to the normal process on Monday."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "confidence-calibration",
+      "document-lifecycle-intelligence",
+      "multi-dimensional-risk-architecture",
+      "post-task-reflection-process-improvement",
+      "strategic-multi-objective-optimization",
+      "strategic-timing-window-recognition-enhanced",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-adaptive-strategy-design",
+        "adds": "Counsel stages commitments behind objective, checkable triggers, such as a pilot before an enterprise license, and weighs what the other side will charge for that flexibility given who holds leverage.",
+        "reviewed": true
+      },
+      {
+        "card": "u-contingency-planning",
+        "adds": "Before relying on a way out, counsel checks what the draft actually allows, such as termination for convenience, step-down rights or a short first term, and names the signal that will trigger the shift.",
+        "reviewed": true
+      },
+      {
+        "card": "u-portfolio-resource-optimization",
+        "adds": "Counsel first gives each uncertain matter a small fact-finding allocation, then reserves the scarcest person for the work only they can do and routes routine paper to templates or others.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "resource-allocation-under-uncertainty",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

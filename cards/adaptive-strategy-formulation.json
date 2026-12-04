@@ -1,0 +1,201 @@
+{
+  "id": "adaptive-strategy-formulation",
+  "kind": "habit",
+  "name": "Build flexibility into long deals",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "Shape a long deal under real uncertainty with a few priced options, dated decision points and triggers that force action, not a fixed path.",
+  "tags": [
+    "optionality",
+    "decision-points",
+    "trigger-design",
+    "multi-year-licensing",
+    "strategic-partnership",
+    "regulatory-uncertainty",
+    "exclusivity",
+    "startup-runway"
+  ],
+  "when_to_use": [
+    "A client wants a multi-year license or exclusive deal while the rules, market or technology it depends on are still moving.",
+    "The other side wants long exclusivity or fixed pricing now, before anyone knows whether the pilot, segment or pending rule will pan out.",
+    "A co-development alliance could end in acquisition, a joint venture or separation, and which one depends on results not yet in.",
+    "A live partnership's metrics have slipped for months and the contract gives no agreed point or criteria for changing course."
+  ],
+  "when_not": [
+    "A reversible choice such as a pricing test or pilot scope: decide quickly and adjust, rather than negotiating options around it.",
+    "A small or standard-form deal, or a cash-short startup, where a short term with an easy exit gives all the flexibility worth paying for.",
+    "The uncertainty can be settled before signing by asking the client, reading the rule or doing diligence: find out rather than draft options around it."
+  ],
+  "key_ideas": [
+    "Adaptive does not mean undecided: state a clear direction now, with measurable conditions under which it will change later.",
+    "Separate commitments that are hard to undo (exclusivity, architecture, data migration) from reversible ones; slow down and keep options only for the first kind.",
+    "Every option has a cost: negotiation time, monitoring, a price premium, complexity and goodwill. Carry only the few whose value exceeds that cost.",
+    "A decision point needs measurable criteria and a pre-agreed response for each outcome, settled before anyone has a stake in the result.",
+    "Flexibility should run both ways or carry a matching obligation. Leverage may let one side take one-sided rights, but the locked-in party then underinvests or leaves early, so ask what the deal needs from them.",
+    "Much real flexibility is operational, not contractual: cash reserves, modular design, a second supplier, a cooperative partner. A right the client cannot afford to use is worth little."
+  ],
+  "misconceptions": [
+    "More options always mean more protection for the client.",
+    "Staying adaptive means not committing to a direction yet.",
+    "A dashboard with thresholds makes a deal adaptive by itself.",
+    "Contract rights alone create flexibility, whatever the client's cash or systems allow."
+  ],
+  "criteria": [
+    {
+      "id": "map-the-uncertainties-that-matter",
+      "statement": "Separates what is genuinely uncertain over the deal's life from what is predictable, and tests the key terms against a few plausible futures for each major uncertainty.",
+      "nudge": "Before choosing terms, look at which parts of this deal depend on things nobody can know yet.",
+      "smaller_steps": [
+        "Which key term would look worst if the main open question resolved the other way?"
+      ],
+      "reasoning": "Experienced counsel do not try to predict which future arrives; they sketch two or three plausible outcomes for each major uncertainty and ask how each key term fares in each. Terms that hold up across outcomes can be fixed now; terms that break in one are where flexibility belongs. They also doubt their own list: is this unknown truly unknowable, or just not yet asked of the client, the business team or the rule itself?"
+    },
+    {
+      "id": "wait-or-decide-now",
+      "statement": "Weighs what waiting would teach against what delay would cost, treating commitments that are hard to undo differently from those that are easy to reverse.",
+      "nudge": "Think about what the client would actually learn by waiting, and what the delay itself would cost.",
+      "smaller_steps": [
+        "Could this commitment be undone at a reasonable cost if it turns out badly?",
+        "What specific information would arrive during the wait, and when?"
+      ],
+      "reasoning": "Waiting pays when the commitment is hard to undo, real information is coming soon, and delay is cheap. Deciding now pays when the choice is reversible, the uncertainty will not shrink with time, or a window will close. When the case is close, counsel often recommends committing now in a smaller, reversible form: a shorter term, exclusivity that must be earned, an exit at the first review."
+    },
+    {
+      "id": "price-each-option",
+      "statement": "Counts what each option costs to win and to keep, in negotiation time, monitoring, price, complexity and goodwill, against what it is worth, and keeps only those that earn their place.",
+      "nudge": "Consider what the other side will ask in return for each right the client wants kept open.",
+      "smaller_steps": [
+        "Under what facts would the client actually exercise this option?"
+      ],
+      "reasoning": "An option looks free on a term sheet but is not: the other side may charge more for it, it lengthens the negotiation, someone must track it, and a contested one can sour the relationship. Experienced counsel rank options by value against all-in cost and fight only for the few that matter. Leverage sets the price: a client the other side badly wants gets options cheaply, while a weaker client should spend its goodwill on the one right it cannot live without."
+    },
+    {
+      "id": "dated-decision-points",
+      "statement": "Sets decision points where real information arrives, with measurable criteria for each outcome and a pre-agreed response to each, so a review ends in a choice.",
+      "nudge": "Picture the first review meeting and what the parties would need in front of them to decide quickly.",
+      "smaller_steps": [
+        "What measured result at the first review would justify expanding the deal?",
+        "Who on each side has the authority to make the call at that review?"
+      ],
+      "reasoning": "Decision points work when they fall where information arrives, such as the end of a pilot or a regulator's guidance, not on arbitrary dates. Experienced counsel get the criteria agreed before the pilot starts, when no one yet has a stake in the result, and pre-agree what each outcome leads to: expand, extend once for a fixed period, or exit without penalty. That takes the politics out of the later choice and stops open-ended tinkering."
+    },
+    {
+      "id": "triggers-that-force-action",
+      "statement": "Links each monitored threshold to a set response, an owner and a deadline, using graduated warning and action zones, so a breach produces action rather than more discussion.",
+      "nudge": "Ask what actually happens, and by when, on the day a threshold is crossed.",
+      "smaller_steps": [
+        "Which early signal would show trouble before the revenue numbers do?",
+        "From whose data would each side measure the threshold?"
+      ],
+      "reasoning": "Monitoring is only useful if it drives a decision. Experienced counsel pair early-warning measures with later confirming ones, use warning and action zones so one bad month does not trip a cliff, and write what a breach sets in motion: who reviews it, within how many days, and which pre-agreed options are on the table. In a contract, the trigger should be objective enough that the parties will not argue over whether it fired."
+    },
+    {
+      "id": "mutual-flexibility-with-obligations",
+      "statement": "Makes flexibility run both ways, or pairs each option with a matching obligation, so neither party carries all the commitment risk.",
+      "nudge": "Look at the deal from the side that would be locked in.",
+      "smaller_steps": [
+        "What would the other side commit to in exchange for this right?"
+      ],
+      "reasoning": "One-sided flexibility, such as a free termination right for one party while the other is held to a long term, invites the locked-in party to underinvest, reprice at renewal or leave at the first chance. Experienced counsel pair options with obligations: exit rights on both sides with a wind-down fee or transition support, or an expansion option that carries a minimum commitment. Even with leverage to take more, they ask whether the deal's success depends on the other side staying motivated."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who needs this deal more right now?"
+    ],
+    "what": [
+      "What could the client not easily undo if this deal goes badly?",
+      "What would have to be true at a set point in this deal for the client to expand rather than exit?",
+      "What could the client find out before signing that would make an option unnecessary?"
+    ],
+    "when": [
+      "When does waiting start to cost the client more than a mistake would?"
+    ],
+    "why": [
+      "Why would the other side agree to leave the client a way to change course later?"
+    ],
+    "how": [
+      "How would this deal fare if the thing it most depends on, whether a rule, a market or a technology, moved in each of a few plausible directions?"
+    ],
+    "whether": [
+      "Would keeping a way to change course in this deal be worth what it would cost to win and to keep?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The deal carries options on every term and a review every quarter, yet months in nothing has been committed.",
+      "remedy": "Keep options for commitments that are hard to undo, decide reversible choices quickly, and give each decision point a fixed date with at most one pre-agreed extension."
+    },
+    {
+      "sign": "One party can walk away on short notice while the other is bound for the full term.",
+      "remedy": "Make exit and adjustment rights mutual, or attach a wind-down fee, transition support or a minimum commitment to the one-sided right."
+    },
+    {
+      "sign": "A metric has sat in the red for several reviews and the response each time is to keep watching.",
+      "remedy": "Tie each threshold to automatic first steps, an owner, a deadline and a short menu of pre-agreed responses."
+    },
+    {
+      "sign": "The plan is to stay flexible and follow whatever shows traction, with no current target.",
+      "remedy": "State the present direction and why, then the measurable conditions under which it will change."
+    },
+    {
+      "sign": "A key adjustment clause says only that the parties will negotiate in good faith if conditions change.",
+      "remedy": "Add a deadline and a default outcome if talks fail, such as a termination right or a price formula, and check how the governing state's law treats a bare promise to negotiate."
+    }
+  ],
+  "levels": {
+    "novice": "Treats the deal as one fixed path, such as a long term, fixed price and full exclusivity, or answers uncertainty with a vague promise to cooperate later.",
+    "competent": "Adds phases, options and exit rights with measurable criteria, but carries too many, makes them one-sided, or leaves triggers that lead only to more discussion.",
+    "expert": "Asks which unknowns could be learned before a hard-to-undo commitment, keeps a clear current direction, and buys a few mutual options and criteria-based decision points sized to leverage and runway."
+  },
+  "examples": [
+    "Westmere Health, a radiology software company, wants a five-year exclusive license to an imaging model from Calder Analytics while federal guidance for such tools is still pending. Counsel proposes a two-year US-only term, exclusivity that continues only if Westmere reaches a stated number of deployment sites, a ladder that splits the cost of required model changes, and a decision date tied to when the guidance issues.",
+    "Pinecrest Data, a startup with ten months of cash, is offered an 18-month pilot by a large platform partner with one decision at the end. Counsel suggests a 90-day pilot with monthly checkpoints and a 30-day mutual exit on a short form, because the client cannot afford to wait 18 months to learn whether the partnership works.",
+    "Before drafting a European expansion option into Tollgate Software's license, counsel asks the sales lead how many European prospects exist. The answer, two small ones, shows the option is not worth the higher price the licensor wants for it, so the team drops it and asks only for a first right to negotiate if the licensor plans a European deal."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "cross-jurisdictional-complexity-analysis",
+      "dynamic-legal-framework-construction",
+      "economic-incentive-design-practical-enforceability",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay",
+      "systemic-legal-impact-analysis",
+      "temporal-factor-integration"
+    ],
+    "general_moves": [
+      {
+        "card": "u-adaptive-strategy-design",
+        "adds": "In a long deal, counsel builds the planned adaptation points into the contract itself, with criteria agreed before the pilot starts and a set response for each outcome, and buys only the few options worth their price.",
+        "reviewed": true
+      },
+      {
+        "card": "u-information-sufficiency-calibration",
+        "adds": "Before drafting an option, counsel asks whether the unknown could be settled now by asking the client or reading the rule, and when the case is close commits in a smaller, reversible form such as a shorter term.",
+        "reviewed": true
+      },
+      {
+        "card": "u-scenario-construction-contingency-planning",
+        "adds": "Counsel tests each key term against two or three outcomes of the main open question, fixes the terms that hold in all of them, and writes triggers objective enough that neither side can argue over whether they fired.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "adaptive-strategy-formulation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

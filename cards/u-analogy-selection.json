@@ -1,0 +1,150 @@
+{
+  "id": "u-analogy-selection",
+  "kind": "habit",
+  "name": "Choosing a sound analogy",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Pick a comparison or reference case for an unfamiliar problem by matching its structure, not its surface, and use it only as far as it maps.",
+  "tags": [
+    "analogical reasoning",
+    "reference case",
+    "structural match",
+    "model selection",
+    "prior deal as template",
+    "novel product contracts",
+    "precedent comparison"
+  ],
+  "when_to_use": [
+    "A new kind of product or deal (an AI feature, a hybrid hardware and service offering) has no template, and you are deciding what it is like",
+    "Someone proposes reusing a prior deal or form as the model for a new one ('do it like the last one')",
+    "Explaining a technical or legal risk to a business team or executive by comparing it with something they know",
+    "The other side argues that 'everyone in the market accepts this' or points to another deal as the standard"
+  ],
+  "when_not": [
+    "The only likeness is on the surface, so the analogy would mislead more than it helps",
+    "A tested form or playbook already covers this exact kind of deal, so a borrowed comparison adds risk without insight"
+  ],
+  "key_ideas": [
+    "A good analogy lights up the problem; a poor one misleads. The skill is knowing what carries over and what does not.",
+    "Judge an analogy by whether the relationships match, not whether the two things look alike.",
+    "Every analogy breaks down somewhere; what matters is whether it breaks before or after it has given you what you need.",
+    "Generate more than one candidate comparison and test each for fit, rather than taking the first that comes to mind.",
+    "A prior deal is an analogy too. Before reusing one, check that the parties' roles, the data flows, the leverage and the risks match, not just the product category.",
+    "An analogy offered by the other side is an argument. Ask what it carries over to their benefit and where their case differs from yours."
+  ],
+  "misconceptions": [
+    "Once an analogy has been chosen, it can be trusted all the way.",
+    "Finding any point of difference means the analogy should be dropped.",
+    "The most familiar comparison is the best one.",
+    "A deal for the same kind of product is a sound template, whatever the parties and data flows."
+  ],
+  "criteria": [
+    {
+      "id": "match-structure-not-surface",
+      "statement": "Uses an analogy whose relationships match the problem's, and treats one that matches only on surface features as a danger.",
+      "nudge": "Look at how the parts relate, not how they look.",
+      "smaller_steps": [
+        "Do the relationships between the parties work the same way in both cases?",
+        "Which fact, if you learned it, would show the two cases are built differently?"
+      ],
+      "reasoning": "A valid inference travels only along matching structure. An experienced counsel checks that the roles, flows and incentives line up before relying on the comparison. They ask which fact, if they learned it, would show the structures differ, and go find it before advising."
+    },
+    {
+      "id": "prefer-fit-over-familiarity",
+      "statement": "Prefers a less familiar comparison that matches the structure over a familiar one that does not.",
+      "nudge": "Ask whether the comparison came to mind because it fits or because it is familiar.",
+      "smaller_steps": [
+        "Is there a less familiar case whose structure matches more closely?"
+      ],
+      "reasoning": "Familiarity makes a comparison feel right without making it fit. The better reference is the one whose structure matches, even if it takes more work to find. In practice the familiar choice is often the last deal on the desk, so counsel asks what made that deal different before reusing it."
+    },
+    {
+      "id": "seek-new-insight",
+      "statement": "Values an analogy that suggests new questions or predictions, and gives little weight to one that only restates what is known.",
+      "nudge": "Consider what the comparison tells you that you did not already know.",
+      "smaller_steps": [
+        "What does this comparison predict that you could check?"
+      ],
+      "reasoning": "Good analogies are productive: they point to issues or outcomes you had not yet considered. One that only relabels the known adds little."
+    },
+    {
+      "id": "know-where-it-breaks",
+      "statement": "Identifies where the analogy stops holding and uses it confidently within those limits and cautiously where the limits are unknown.",
+      "nudge": "Find the point where the two cases part ways.",
+      "smaller_steps": [
+        "Where does this case differ from the one you are comparing it to?",
+        "What would go off if someone applied this comparison past that point?"
+      ],
+      "reasoning": "All analogies break down. Knowing where lets you use the comparison safely; not knowing calls for caution. An experienced counsel writes the limits down beside the analogy, so a reader does not carry it further than it was meant to go."
+    },
+    {
+      "id": "test-the-other-side-s-analogy",
+      "statement": "When the other side relies on a comparison, tests its structural fit and names where the cases differ before accepting the conclusion it carries.",
+      "nudge": "Ask what the comparison carries over to the other side's benefit.",
+      "smaller_steps": [
+        "How does your client's situation differ from the deal they point to?"
+      ],
+      "reasoning": "A comparison offered in negotiation carries a conclusion with it. An experienced counsel accepts the parts that fit and names the differences that change the risk, which keeps the discussion on facts rather than on what is said to be standard."
+    }
+  ],
+  "question_stems": {
+    "what": [
+      "What does this situation share in structure with one you know?",
+      "What might a comparison to a familiar deal hide or distort about this one?",
+      "What in your client's situation would not carry over from another deal held up as the model here?"
+    ],
+    "how": [
+      "How far could a comparison to a familiar deal be taken here before it stops holding?"
+    ],
+    "whether": [
+      "Could a less familiar comparison fit the structure of this situation better than the first one that comes to mind?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The first comparison that came to mind is used without testing it.",
+      "remedy": "Generate two or three candidates and test each for structural fit."
+    },
+    {
+      "sign": "A conclusion is carried over from the comparison past the point where the cases differ.",
+      "remedy": "Mark where the mapping ends and stop drawing inferences there."
+    },
+    {
+      "sign": "A prior deal's form is reused because the product sounds alike, though the data flows differ.",
+      "remedy": "Map roles, data and risks between the two deals before reusing the form."
+    },
+    {
+      "sign": "Accepting 'this is market standard' because another deal is named.",
+      "remedy": "Ask how that deal compares in size, leverage and risk before conceding."
+    }
+  ],
+  "levels": {
+    "novice": "Picks a comparison because it looks similar on the surface and follows it without noticing where it stops fitting.",
+    "competent": "Checks some structural fit, but draws on a narrow set of comparisons and does not mark their limits.",
+    "expert": "Tests more than one comparison for structural fit, says what carries over and where it breaks, and checks the facts that would show the fit is weaker than it looks."
+  },
+  "examples": [
+    "Counsel at Tamsin Robotics is asked to review a first deal for a product that combines hardware, software and a monthly data service. Rather than treating it as a plain equipment sale because it ships in a box, counsel compares it with a subscription service, maps what carries over (ongoing service levels, renewals) and notes what does not (title to the hardware, warranty on physical parts).",
+    "The other side's counsel tells Larkspur's counsel that a broad data license is standard because a well-known vendor's deal included one. Larkspur's counsel asks how that deal differed, learns it involved only public data and a far larger price, and keeps the narrower license."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-knowledge-boundary-awareness",
+      "u-learning-extraction",
+      "u-representation-choice",
+      "u-strategy-selection",
+      "u-transfer-evaluation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-analogy-selection",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,170 @@
+{
+  "id": "stakeholder-mental-state-inference",
+  "kind": "habit",
+  "name": "Read what stakeholders really want",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Infer what a counterparty, supplier or regulator actually values and how they will react from what they do, not only what they say.",
+  "tags": [
+    "theory-of-mind",
+    "negotiation signals",
+    "revealed preferences",
+    "supplier pushback",
+    "regulator stance",
+    "hiring",
+    "counterparty leverage",
+    "reaction prediction"
+  ],
+  "when_to_use": [
+    "How a counterparty, supplier, regulator or executive will react to a proposal is uncertain, and asking them directly is not an option.",
+    "A counterparty's markup or pushback hints at constraints or priorities they have not stated.",
+    "A regulator's tone or method of contact shifts, and how likely action has become is unclear.",
+    "A counterparty suddenly goes quiet, swaps negotiators, or concedes a point it had fought for, and the next move is undecided."
+  ],
+  "when_not": [
+    "You can ask the stakeholder directly at little cost; ask instead of inferring.",
+    "A misread would cost little and is easy to correct; act on the plain reading and adjust as replies come in.",
+    "The read would rest on a person's family plans, health or other protected traits, as in hiring; stick to job-related facts."
+  ],
+  "key_ideas": [
+    "What people say they want and what they actually want often differ; the choices they make when facing a trade-off reveal their true preferences.",
+    "Negotiators send signals they do not intend, such as which points they fight over and which they drop; reading them reveals real constraints.",
+    "Preferences are not fixed: they shift over time and under pressure, so a read must be updated as conditions change.",
+    "A counterparty's proposals and pushback are evidence of its constraints and priorities, not only opening bids.",
+    "An inference about someone's state of mind is a hypothesis: design a low-cost way to test it before acting on it.",
+    "What a party wants and what it can afford to concede are different questions; its leverage and its internal approvers decide the second."
+  ],
+  "misconceptions": [
+    "A counterparty's stated position is its real bottom line.",
+    "Once you know what a stakeholder wants, that preference stays fixed for the rest of the deal.",
+    "Reading the other side is pure intuition, so there is no way to check it before acting."
+  ],
+  "criteria": [
+    {
+      "id": "gathers-the-signals",
+      "statement": "Collects the available signals about the stakeholder, including behavior, proposals, pushback, timing and past dealings, before forming a view.",
+      "nudge": "Look beyond what they have said to what they have done.",
+      "smaller_steps": [
+        "What has this party actually done in the deal so far, as opposed to said?"
+      ],
+      "reasoning": "An experienced counsel lists observable behavior before forming a view. What was conceded quickly, what was fought over, how fast replies came and who was brought in all carry information. Past dealings with the same party give a baseline to compare against."
+    },
+    {
+      "id": "sees-it-from-their-seat",
+      "statement": "Frames the situation from the stakeholder's own perspective, including the pressures and goals that shape their position.",
+      "nudge": "Picture the problem as it looks from the other side of the table.",
+      "smaller_steps": [
+        "What problem is this party trying to solve by taking this position?",
+        "Who on their side has to approve a change, and what does that person answer for?"
+      ],
+      "reasoning": "A position that looks unreasonable from your side often makes sense from theirs: a sales lead chasing quarter-end, a procurement rule, a boss who must sign off. Counsel asks what the other party is protecting and who must say yes before judging the position. Leverage matters too: a party with good alternatives can hold a position it does not much care about."
+    },
+    {
+      "id": "separates-claims-from-preferences",
+      "statement": "Distinguishes what the stakeholder says it values from what its trade-offs and history show it values.",
+      "nudge": "Compare what they said mattered with what they actually gave up.",
+      "smaller_steps": [
+        "Which point did they say was critical but then trade away?"
+      ],
+      "reasoning": "Stated priorities are partly a negotiating tool. Counsel weighs what a party defends at a cost to itself more heavily than what it merely asserts, and folds in how it behaved in earlier, similar situations."
+    },
+    {
+      "id": "predicts-the-reaction",
+      "statement": "Predicts how the stakeholder is likely to respond to a proposed action, based on the model of what it values.",
+      "nudge": "Before sending the proposal, play out their likely response.",
+      "smaller_steps": [
+        "If you sent this proposal today, what would their first response be?"
+      ],
+      "reasoning": "Counsel uses the read to choose among moves, not just to describe the other side. A predicted reaction lets the client prepare a response or reshape the proposal before it lands."
+    },
+    {
+      "id": "tests-the-inference-cheaply",
+      "statement": "Designs a low-cost way to check the inference before relying on it.",
+      "nudge": "Look for a small move that would show whether your read holds.",
+      "smaller_steps": [
+        "What small offer or question would confirm or undercut your read?",
+        "What would you expect to see if your read were mistaken?"
+      ],
+      "reasoning": "A read of someone else's mind can be mistaken in ways that are costly to discover late. Counsel probes with a trial balloon, a conditional offer or an informal question that costs little if the read turns out to be off."
+    },
+    {
+      "id": "names-its-own-assumptions",
+      "statement": "States what the inference assumes, how confident it is, and what evidence would change it, and matches the effort spent checking it to the cost of a misread.",
+      "nudge": "Ask how sure you are, and what would change your mind.",
+      "smaller_steps": [
+        "Which single signal is your read resting on most heavily?"
+      ],
+      "reasoning": "Reads of other people invite projection: we assume they want what we would want in their place. An experienced counsel ranks each read by confidence and does not present a weak one to the client as fact. A read that the whole strategy rests on earns a direct question or a test; a minor one can ride until the next reply."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who on the other side must approve this, and what does that person care about most?"
+    ],
+    "what": [
+      "What do the other side's actions so far show it values, as against what it says it values?",
+      "What sign would tell you that your reading of the other side is off before you act on it?"
+    ],
+    "how": [
+      "How would the move you are weighing look from the other side's chair?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Planning around a party's opening position as if it were firm.",
+      "remedy": "Compare the position with what the party has already traded away and which points it actually defends."
+    },
+    {
+      "sign": "Relying on an old read of a stakeholder after its circumstances have changed.",
+      "remedy": "Recheck the read whenever pressures, people or deadlines on their side shift."
+    },
+    {
+      "sign": "Assuming the other side wants what you or your client would want in its position.",
+      "remedy": "List its incentives and constraints separately from yours, and tie each to something it has actually done."
+    }
+  ],
+  "levels": {
+    "novice": "Takes the stakeholder's stated position at face value and plans the response around it.",
+    "competent": "Reads behavior and history alongside the stated position and predicts a likely reaction to the proposal.",
+    "expert": "Treats each read as a hypothesis: names what would disprove it, weighs who holds leverage, and runs a cheap test before staking the client's position on it."
+  },
+  "examples": [
+    "A supplier insists on a short initial term but accepts a price cut without a fight. Counsel infers that its real worry is being locked into capacity it cannot staff, not margin, and tests the read by offering a volume-flex clause in exchange for a longer term.",
+    "An agency's staff move from friendly calls to formal written information requests about a client's product. Counsel reads the shift as rising enforcement interest and advises the client to treat the next response as a formal record."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "adversarial-perspective-taking",
+      "document-lifecycle-intelligence",
+      "emotional-contagion-management",
+      "organizational-political-intelligence",
+      "post-task-reflection-process-improvement",
+      "recursive-intention-modeling",
+      "stakeholder-mental-model-construction",
+      "strategic-communication-framing",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-evidence-weighing",
+        "adds": "Counsel gives more weight to what a party defends at a cost to itself, and to what it traded away, than to what it merely asserts, and compares that with how it behaved in past dealings.",
+        "reviewed": true
+      },
+      {
+        "card": "u-stakeholder-assessment-validation",
+        "adds": "Counsel probes a read with a trial balloon, a conditional offer or an informal question that costs little if the read is off, and spends more checking a read the whole strategy rests on.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "stakeholder-mental-state-inference",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

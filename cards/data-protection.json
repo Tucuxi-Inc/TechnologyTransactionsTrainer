@@ -1,0 +1,133 @@
+{
+  "id": "data-protection",
+  "kind": "topic",
+  "name": "Data protection terms and DPAs",
+  "what_it_is": "Data protection terms govern how a vendor collects, uses, stores, shares, transfers and finally deletes personal data it handles for a customer. They usually sit in a data processing addendum (DPA), a separate document attached to the main agreement, alongside customer-data clauses in the main agreement on ownership, limited use and aggregated data. The building blocks are the parties' roles, processing instructions, security, sub-processors, help with individuals' requests, breach notice, international transfers, audit, return or deletion, and liability. In United States deals the same split appears under state privacy laws, which call the parties a business and a service provider (or controller and processor) and require their own contract terms.",
+  "why_business_cares": "Cloud, SaaS and other data-heavy deals often cannot close without these terms, because privacy regulators expect the customer to have them in place. When something goes wrong, they decide who pays for the investigation, notices to individuals, credit monitoring, regulatory defense and fines. They also add compliance cost, and strong privacy terms can be a selling point. For the vendor, every custom term is a promise it must operate across its whole customer base, which is why large vendors resist changes to their standard form; for the customer, weak terms surface only after an incident, when nothing can be renegotiated.",
+  "usual_positions": [
+    "Roles: a SaaS vendor is usually a processor acting on the customer's instructions, and the customer is the controller deciding what data is used and why; joint control is rare and complex.",
+    "Sub-processors: the common middle ground is general authorization with a published list, advance notice of new ones, an objection right on reasonable data protection grounds, and a right to end the affected service if the objection is not resolved; obligations flow down and the vendor stays liable.",
+    "Breach notice: the GDPR gives the controller a short fixed period to tell the regulator but sets no fixed hours for the processor, only without undue delay (check the current rule); so the vendor's period is a contract choice, usually 24 to 72 hours, set backward from the customer's own deadline.",
+    "Security: customers want a prescriptive list (encryption at rest and in transit, multi-factor access, penetration testing, named certifications); vendors offer a risk-based standard and treat their independent audit report as meeting it.",
+    "Audit: customers want direct audits yearly and after any incident; vendors offer independent reports, certificates and questionnaires in place of audits, with direct audit only after a breach affecting the customer's data.",
+    "Liability: customers seek a data indemnity covering fines that sits outside the general cap; vendors want everything under the general cap; a common landing is a separate, higher cap for data claims, with each party bearing fines caused by its own fault. Where the deal lands depends mostly on leverage and data sensitivity: a small customer buying a standard service from a large vendor rarely moves the cap, while regulated or highly sensitive data justifies spending leverage here.",
+    "Customer data: the customer owns its data and the vendor uses it only to provide the service, but the vendor may usually keep de-identified, aggregated data for product improvement and benchmarking."
+  ],
+  "what_to_ask": [
+    "For each kind of data, is the vendor a controller, a processor, or both, and does it use any of the data for its own purposes such as analytics or training its models?",
+    "What personal data is involved, about whom, and does it include sensitive categories such as health, payment card or financial data?",
+    "Which privacy laws reach this data: EU or UK law, the comprehensive privacy laws of the US states where the individuals live, or sector rules such as HIPAA, PCI-DSS or the Gramm-Leach-Bliley Act?",
+    "Which sub-processor consent model fits: prior written consent, notice with a right to object, or a pre-approved list?",
+    "What breach notice period and notice content does the customer need to meet its own deadlines to regulators and individuals?",
+    "Will personal data leave the EEA or UK, and what transfer mechanism covers it?",
+    "Given the vendor's size and its standard form, which two or three terms are worth spending leverage on, and is direct audit one of them?",
+    "Does data liability sit under the general cap or a separate one, and who bears regulatory fines?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The vendor processes personal data for the customer but there is no DPA.",
+      "remedy": "Attach a DPA. The GDPR requires a written processor contract with set contents, such as subject, duration, purpose and the processor's duties; US state laws impose their own lists, so check the current law that applies."
+    },
+    {
+      "sign": "The contract never says who is controller and who is processor, or says it inconsistently.",
+      "remedy": "State each party's role for each data set and line the obligations up with those roles."
+    },
+    {
+      "sign": "The vendor may use any sub-processor it likes with no list and no notice.",
+      "remedy": "Require a current list, advance notice of changes, an objection right and flow-down of the DPA's obligations."
+    },
+    {
+      "sign": "Breach notice is promised only 'promptly' or after a long period.",
+      "remedy": "Set a fixed period running from when the vendor becomes aware, list what the notice must contain, and require cooperation."
+    },
+    {
+      "sign": "A limited-use clause lets the vendor use customer data to improve its services, with aggregated or de-identified data free for any purpose.",
+      "remedy": "Ask what improvement covers (model training included?), define de-identified to a real standard, and bar re-identification."
+    },
+    {
+      "sign": "Personal data moves across borders with no transfer mechanism in place.",
+      "remedy": "Annex the standard contractual clauses or name another lawful mechanism, check the current status of adequacy decisions and any EU-US framework before relying on one, and say what happens if the mechanism is struck down."
+    },
+    {
+      "sign": "Nobody can tell who owns customer data, usage data and aggregated data.",
+      "remedy": "Define each category and state ownership and permitted use for each."
+    },
+    {
+      "sign": "Data breach claims sit under a general cap sized for ordinary service failures.",
+      "remedy": "Negotiate a separate, higher cap or a carve-out for data protection claims."
+    }
+  ],
+  "check_questions": [
+    "A SaaS vendor hosts a customer's employee records. Which party is the controller, and what obligations follow from that choice?",
+    "Before marking up a vendor's standard DPA, which one fact about the data or the deal would most change your markup?",
+    "If the customer has a short legal deadline to notify a regulator, what contract notice period from the vendor makes sense?",
+    "What should happen if the customer objects to a new sub-processor that the vendor needs to run its service?",
+    "Should regulatory fines sit inside or outside the general liability cap, and what turns on fault?"
+  ],
+  "glossary": [
+    {
+      "term": "Personal data",
+      "meaning": "Any information relating to an identified or identifiable living person, such as a name, ID number, location data or online identifier. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Controller",
+      "meaning": "The party that decides the purposes and means of processing personal data."
+    },
+    {
+      "term": "Processor",
+      "meaning": "The party that processes personal data on the controller's behalf."
+    },
+    {
+      "term": "Processing",
+      "meaning": "Any operation on personal data, from collection and storage through use and disclosure to erasure."
+    },
+    {
+      "term": "Data processing addendum (DPA)",
+      "meaning": "The contract, usually attached to the main agreement, that sets the processor's obligations to the controller."
+    },
+    {
+      "term": "Sub-processor",
+      "meaning": "A third party the processor engages to handle personal data for it, such as a cloud hosting provider."
+    },
+    {
+      "term": "Data subject",
+      "meaning": "The individual the personal data is about."
+    },
+    {
+      "term": "Standard contractual clauses (SCCs)",
+      "meaning": "Contract terms approved by the European Commission that parties sign to support transfers of personal data out of the EEA."
+    },
+    {
+      "term": "SOC 2 Type II report",
+      "meaning": "An independent auditor's report on whether a service provider's security controls were designed and working over a period of time."
+    },
+    {
+      "term": "Service provider",
+      "meaning": "Under California privacy law, a vendor that processes personal information for a business under a contract with required terms; check the current state regulations for that list."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "confidentiality",
+      "context-aware-risk-calibration",
+      "cross-jurisdictional-complexity-analysis",
+      "indemnification",
+      "limitation-of-liability",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "negotiation-capital-allocation-battle-selection",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "data-protection",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

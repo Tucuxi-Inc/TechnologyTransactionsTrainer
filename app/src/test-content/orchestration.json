@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "pairs": [],
+  "patterns": [],
+  "depth": [
+    {
+      "card": "why-now",
+      "in_full_when": [],
+      "lightly_when": [
+        {
+          "id": "why-now.lightly_when.zq41ferry",
+          "text": "The ferry operator wants a short note on timing before the morning crossing",
+          "tags": [],
+          "does": "Asks one question about the morning crossing and leaves the rest of the timing alone",
+          "from": "model"
+        }
+      ],
+      "not_at_all_when": [
+        {
+          "id": "why-now.not_at_all_when.zq42orchard",
+          "text": "The orchard cooperative is the only buyer for the season and its form is fixed",
+          "tags": [{ "dimension": "leverage", "pole": "ours_weak" }],
+          "instead": "sign",
+          "instead_says": "Signs the cooperative form as it stands",
+          "gives_up": "Any say over when the cooperative may change its delivery dates",
+          "note_for_later": "Mark the delivery dates in the calendar and raise them at next season's renewal",
+          "from": "expert"
+        },
+        {
+          "id": "why-now.not_at_all_when.zq43kiln",
+          "text": "The pottery kiln must be fired tonight and the supplier answers no calls after dark",
+          "tags": [{ "dimension": "time", "pole": "short" }],
+          "instead": "proceed",
+          "instead_says": "Goes ahead with the firing on the supplier's usual terms",
+          "gives_up": "The chance to learn why the supplier pressed for tonight",
+          "note_for_later": "Ask the supplier about the timing once the firing is done",
+          "from": "expert"
+        }
+      ]
+    },
+    {
+      "card": "offer-a-yes-if",
+      "in_full_when": [],
+      "lightly_when": [
+        {
+          "id": "offer-a-yes-if.lightly_when.zq44lantern",
+          "text": "The lantern workshop has one afternoon and two people to answer the whole request",
+          "tags": [
+            { "dimension": "resources", "pole": "scarce" },
+            { "dimension": "time", "pole": "short" }
+          ],
+          "does": "Offers one condition on the lantern order and lets the smaller asks pass",
+          "from": "expert"
+        },
+        {
+          "id": "offer-a-yes-if.lightly_when.zq46kite",
+          "text": "The kite maker needs a quick yes on a small batch and the buyer has asked for little",
+          "tags": [{ "dimension": "stakes", "pole": "low" }],
+          "does": "Names one condition on the kite batch and lets the rest go by",
+          "from": "model",
+          "confirmed": true,
+          "reworded_at_review": true
+        }
+      ],
+      "not_at_all_when": []
+    },
+    {
+      "card": "who-else-is-affected",
+      "in_full_when": [
+        {
+          "id": "who-else-is-affected.in_full_when.zq45bridge",
+          "text": "The footbridge repair touches every tenant on the river walk and the harbor board",
+          "tags": [{ "dimension": "stakes", "pole": "high" }],
+          "from": "expert"
+        }
+      ],
+      "lightly_when": [],
+      "not_at_all_when": [
+        {
+          "id": "who-else-is-affected.not_at_all_when.zq47weir",
+          "text": "The weir keeper has already told the whole village and only the mill owner is left",
+          "tags": [{ "dimension": "time", "pole": "short" }],
+          "instead": "defer",
+          "instead_says": "Leaves the mill owner's question for the next meeting",
+          "gives_up": "A say in how the mill owner hears of it",
+          "note_for_later": "Ask the mill owner at the next meeting whether the news reached them",
+          "from": "expert",
+          "detail_from": "model",
+          "detail_confirmed": true,
+          "detail_reworded_at_review": true
+        }
+      ]
+    }
+  ],
+  "provenance": { "reviewed": false }
+}

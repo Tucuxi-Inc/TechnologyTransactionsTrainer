@@ -1,0 +1,178 @@
+{
+  "id": "expertise-authority-boundary-recognition-enhanced",
+  "kind": "habit",
+  "name": "Know when it isn't yours",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Before deciding, ask whether the question is inside your expertise and your authority, and if not, route it to the right person with the right brief.",
+  "tags": [
+    "expertise-calibration",
+    "authority-navigation",
+    "self-monitoring",
+    "resource-allocation",
+    "escalation",
+    "signature-authority",
+    "specialist-review"
+  ],
+  "when_to_use": [
+    "A contract review turns up insurance, tax, export or security questions outside your own practice area.",
+    "A deal term, such as uncapped liability or a new pricing model, may go beyond what you are authorized to approve.",
+    "It is unclear who actually has the power to make this decision.",
+    "You are handing a matter to a colleague or specialist and must decide how much context and follow-up to give."
+  ],
+  "when_not": [
+    "Ordinary analysis inside your own practice area, however high the stakes.",
+    "A matter that is only important, complex or unfamiliar in its facts, with no gap in your expertise or authority.",
+    "Wanting a second opinion where no approval or sign-off is actually required."
+  ],
+  "key_ideas": [
+    "Two tests: could you defend this answer to a specialist in the field, and could you explain to your manager why you decided it alone? A no to either means route it or escalate it.",
+    "Expertise and authority are separate: you may know the answer and still not be the one entitled to decide. A common line for counsel is that legal advises on the risk and the business owner, within its approval limits, accepts it.",
+    "Formal authority and informal influence both matter: map who signs, who can stall, and whether the approval chain is being followed.",
+    "The question is not only whether you can handle it but whether you should, given your other commitments and who else could.",
+    "Size the handoff to the recipient: a specialist needs little context and a clear test of success; someone learning needs structured guidance and check-ins.",
+    "When outside your depth, say so plainly and ask for specific guidance rather than guessing at the process."
+  ],
+  "misconceptions": [
+    "Handling everything yourself shows competence.",
+    "Delegating everything avoids the risk of deciding.",
+    "Every delegation needs an exhaustive briefing.",
+    "If you can handle something, you should."
+  ],
+  "criteria": [
+    {
+      "id": "weigh-who-should-do-it",
+      "statement": "Weighs expertise, bandwidth and the value of their own time against others' before deciding whether to handle or delegate.",
+      "nudge": "Consider who else could do this as well as you, or better.",
+      "smaller_steps": [
+        "Who has both the knowledge and the time for this right now?"
+      ],
+      "reasoning": "If you have the expertise but not the time and someone else has both, delegate with light oversight. If someone else knows the area far better, delegate and treat it as a chance to learn. If the task is a poor use of your time even though you could do it, pass it on and spend the time where you add something others cannot."
+    },
+    {
+      "id": "check-your-expertise",
+      "statement": "Judges honestly how well they know this specific area and routes the question or seeks review accordingly.",
+      "nudge": "Think about what you might not know that you don't know here.",
+      "smaller_steps": [
+        "Would you be comfortable having a specialist in this area review your answer?"
+      ],
+      "reasoning": "Unfamiliar with the specifics, counsel route to a specialist who has time for it. Familiar but not expert, they decide with a specialist's review, or delegate if that uses everyone's time better. The depth of expertise brought matches the importance of the task."
+    },
+    {
+      "id": "check-your-authority",
+      "statement": "Identifies who has formal authority to decide and escalates when the decision exceeds their own, through the most direct channel.",
+      "nudge": "Look at who would have to answer for this decision if it went badly.",
+      "smaller_steps": [
+        "Who signs off on decisions like this one?",
+        "Who could block this even without formal sign-off power?"
+      ],
+      "reasoning": "Counsel check the written approval limits, such as a company's delegation-of-authority policy, rather than assume them from habit. If a decision exceeds their authority, they escalate through the most direct channel; if it reaches across the organization, they get executive buy-in with a brief that is easy to give. They also ask who holds informal influence, since a person who can stall a deal is part of the approval path in practice."
+    },
+    {
+      "id": "match-effort-to-value",
+      "statement": "Invests heavily where the stakes and the needed expertise are high, and delegates routine work or teaching opportunities with suitable oversight.",
+      "nudge": "Ask what is at stake if this is handled at less than full depth.",
+      "smaller_steps": [
+        "Is this something only you can contribute, or something others can do well?"
+      ],
+      "reasoning": "High-stakes decisions that need deep expertise get the investment whatever it costs. Routine matters others can handle well get delegated, freeing time for work only you can do. A teaching opportunity gets delegated with structured oversight."
+    },
+    {
+      "id": "design-the-handoff",
+      "statement": "Sizes the context and follow-up to the recipient's expertise and the timeline, with clear criteria for success.",
+      "nudge": "Think about what this person needs to start, not everything you know.",
+      "smaller_steps": [
+        "What does the recipient need to know to decide, and what can wait until they ask?"
+      ],
+      "reasoning": "A specialist gets minimal context and a clear statement of what success looks like. Someone learning gets structured guidance and short check-ins. Under a tight deadline, the brief focuses on what the decision turns on, with an offer to say more."
+    },
+    {
+      "id": "close-the-loop",
+      "statement": "After routing, frames the question precisely, keeps track of it, and brings the answer back into the deal or advice it was needed for.",
+      "nudge": "Think about what happens to the deal while the question sits with someone else.",
+      "smaller_steps": [
+        "How will you know the specialist's answer has made it into the draft?"
+      ],
+      "reasoning": "Routing a question does not hand off responsibility for the deal it came from. Experienced counsel ask the specialist a precise question tied to the clause and the business facts, because a general question gets a general answer. They then check the answer fits the rest of the deal and confirm with the decision owner that the point is settled."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has formal authority to approve this decision?",
+      "Who has handled a question like this before?",
+      "Who carries the consequence if this decision turns out badly?"
+    ],
+    "what": [
+      "What might you not know about this area that a specialist would spot at once?",
+      "What would a specialist in this area ask first if this were brought to them?"
+    ],
+    "how": [
+      "How much context would a specialist or colleague need if you handed this to them?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Handles everything personally, or hands everything off to avoid deciding.",
+      "remedy": "Match each task to the person with the right expertise, authority and time."
+    },
+    {
+      "sign": "Writes an exhaustive briefing for every delegation.",
+      "remedy": "Fit the context to the recipient's expertise and the deadline, and offer more on request."
+    },
+    {
+      "sign": "Asks only whether they can do the task.",
+      "remedy": "Ask whether they should, given what else only they can do."
+    },
+    {
+      "sign": "Routes by expertise alone and sends work to a specialist with no time for it.",
+      "remedy": "Check the recipient's bandwidth before routing."
+    },
+    {
+      "sign": "Routes a question to a specialist and never brings the answer back into the deal.",
+      "remedy": "Track the routed question and fold the answer into the draft or the advice."
+    }
+  ],
+  "levels": {
+    "novice": "Does not notice the limits of their expertise or authority, and matches tasks to people poorly.",
+    "competent": "Spots obvious expertise gaps and is beginning to weigh people's bandwidth when routing work.",
+    "expert": "Names what they do not know and who decides, routes each question to someone with the expertise, authority and time, and briefs that person to fit."
+  },
+  "examples": [
+    "Reviewing a customer's markup of a services agreement, counsel at Larkfield Systems sees its only comments are on the insurance section and routes them to the company's risk manager rather than answering alone.",
+    "A commercial lawyer asked to handle an unfamiliar regulatory filing tells the finance lead she is new to it and asks for step-by-step instructions.",
+    "Busy with two negotiations, counsel asks a colleague with more time and the right background to take point on a data processing addendum, offering to review the final recommendation."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "coalition-possibility-mapping",
+      "cross-functional-constraint-synthesis",
+      "organizational-political-intelligence",
+      "reputation-credibility-maintenance",
+      "stakeholder-mental-model-construction",
+      "strategic-communication-framing",
+      "strategic-timing-window-recognition-enhanced"
+    ],
+    "general_moves": [
+      {
+        "card": "u-decision-authority-mapping",
+        "adds": "Check the written approval limits instead of assuming them, remember that legal advises on risk while the business owner accepts it, and note who could stall the deal without signing.",
+        "reviewed": true
+      },
+      {
+        "card": "u-knowledge-boundary-awareness",
+        "adds": "Ask whether you could defend the answer to a specialist in that field, and when not, route a precise question tied to the clause and bring the answer back into the draft.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "expertise-authority-boundary-recognition-enhanced",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

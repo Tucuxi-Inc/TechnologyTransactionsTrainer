@@ -1,0 +1,158 @@
+{
+  "id": "u-adaptive-framework-construction",
+  "kind": "habit",
+  "name": "Build frameworks that can evolve",
+  "layer": "universal",
+  "tier": 1,
+  "one_line": "When a contract structure, playbook or policy must last, fix a justified core, put change at defined points, and settle who may amend it.",
+  "tags": [
+    "strategic design",
+    "framework design",
+    "adaptability",
+    "master agreements",
+    "order of precedence",
+    "contract playbooks",
+    "amendment process"
+  ],
+  "when_to_use": [
+    "Setting up a master agreement whose order forms or statements of work will carry years of future products and deals.",
+    "Building a contract playbook, template or fallback ladder that many people will use as products and law shift.",
+    "Writing a privacy, AI-use or product policy before the product, the regulation or the business model has settled.",
+    "A framework keeps getting patched by side letters or bypassed, and the question is whether to amend it or start over."
+  ],
+  "when_not": [
+    "A one-off transaction or single memo that will not be reused or amended; building for change only adds cost and delay.",
+    "An urgent fix is needed today; contain the immediate risk first and redesign the structure once it is handled.",
+    "The other side holds the leverage and its paper governs; spend the effort on a few targeted asks, not on a framework."
+  ],
+  "key_ideas": [
+    "Stability is a choice: decide what must stay fixed and what should flex, and justify each fixed point.",
+    "Separate the essential core from the periphery that can vary, and connect them through clean interfaces so a change at the edge does not ripple into the core.",
+    "Design explicitly for the changes you can foresee, and leave general room for the ones you cannot.",
+    "A framework evolves only if someone governs how it changes. In a contract, who holds the pen matters most: a one-sided right to update incorporated terms is flexibility for one party and risk for the other.",
+    "Test the framework against violated assumptions and edge cases to find where it breaks and how gracefully it degrades.",
+    "In a contract the core usually sits in the master terms and the periphery in order forms, exhibits and referenced policies; the order-of-precedence clause (which document wins in a conflict) is the interface."
+  ],
+  "misconceptions": [
+    "Designing for today's requirements is enough, because the structure can be replaced when it falls short.",
+    "Every part of a structure is equally open to change, or equally fixed.",
+    "Allowing change everywhere makes a framework adaptable."
+  ],
+  "criteria": [
+    {
+      "id": "stability-is-justified",
+      "statement": "Names which elements must stay stable and gives a reason for each, rather than assuming stability.",
+      "nudge": "Look again at each part you are treating as fixed.",
+      "smaller_steps": [
+        "Which parts of this structure are you treating as fixed?",
+        "What would it cost your client if that part could not change later?"
+      ],
+      "reasoning": "Stability is a choice that needs a reason. Counsel asks of each fixed term what it protects, such as liability caps, IP ownership or data rights, and whether it is fixed by need or by habit. A term fixed by habit is where the framework later cracks, usually at the first new product or the first acquisition."
+    },
+    {
+      "id": "extension-is-anticipated",
+      "statement": "Designs explicitly for foreseeable changes and leaves a general way to extend for changes nobody can foresee yet.",
+      "nudge": "Think about what is likely to be added next, and what might arrive unannounced.",
+      "smaller_steps": [
+        "What is the next thing this structure will most likely have to absorb?",
+        "Who in the business could tell you what is on the product roadmap?"
+      ],
+      "reasoning": "Both specific and general adaptability matter. Counsel asks the business what is coming, such as new modules, new regions or an AI feature, and gives each a slot, like a new order form or a module exhibit. For the unforeseeable, a general mechanism such as a mutually signed addendum lets the deal grow without reopening the master terms."
+    },
+    {
+      "id": "interfaces-contain-change",
+      "statement": "Defines clean boundaries between the stable core and the parts that vary, so a change in one place stays contained.",
+      "nudge": "Trace what else would have to move if one part changed.",
+      "smaller_steps": [
+        "Where does the stable part meet the part that varies?"
+      ],
+      "reasoning": "Interface quality determines what a change costs. Clean interfaces isolate a change; messy ones let it ripple. In a contract stack, counsel checks whether the order-of-precedence clause lets a short order form quietly override a negotiated master term, and whether that is intended."
+    },
+    {
+      "id": "evolution-is-governed",
+      "statement": "Sets out who can change the framework, by what process, and how the move from one version to the next is handled.",
+      "nudge": "Consider who is allowed to change this, and how.",
+      "smaller_steps": [
+        "Who decides when this framework changes?",
+        "What notice and exit does the other party get if that change hurts it?"
+      ],
+      "reasoning": "Evolution requires governance. Without a clear process the framework either stagnates or drifts into chaos. In contracts the live question is leverage: a strong vendor will insist on updating its policies alone, and the customer's realistic ask is often notice, no material reduction in protection, and a right to exit."
+    },
+    {
+      "id": "stress-tested-before-relied-on",
+      "statement": "Runs the framework against events that break its assumptions and checks how it behaves at its edges.",
+      "nudge": "Picture the events that would make today's assumptions false.",
+      "smaller_steps": [
+        "What happens to this structure if one party is acquired or the product is retired?"
+      ],
+      "reasoning": "A framework is only as good as its behavior when assumptions fail. Counsel walks through likely shocks, such as a change of control, a product sunset, a new law, or a dispute over which version applied, and asks whether the documents give an answer or leave a gap. Where they leave a gap, the fix is cheaper now than mid-dispute."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who should have the power to change this framework, and through what process?",
+      "Who holds the leverage to insist on a right to change it alone?"
+    ],
+    "what": [
+      "What must stay stable here, and why?",
+      "What changes can you foresee, and where would each one land?"
+    ],
+    "why": [
+      "Why should any element of this framework sit in the stable core rather than in the part that is expected to change?"
+    ],
+    "how": [
+      "How would this framework cope with a change nobody has anticipated?"
+    ],
+    "whether": [
+      "Would this framework still make sense after several rounds of amendment, without having to be rebuilt?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The structure fits today's needs exactly and has no place for the next addition.",
+      "remedy": "Name the likely next additions and build a defined place for them."
+    },
+    {
+      "sign": "Every part is open to change at any time, so nothing can be relied on.",
+      "remedy": "Fix the core and confine change to defined extension points."
+    },
+    {
+      "sign": "Nobody owns changes to the framework, so it is patched ad hoc or left to go stale.",
+      "remedy": "Set out who may change it, by what process, and how transitions are handled."
+    },
+    {
+      "sign": "Incorporating the other side's online terms as updated from time to time without noticing it hands them the pen.",
+      "remedy": "Pin a version or require notice, no material reduction, and a right to object or exit; check how the governing law treats unilateral updates."
+    }
+  ],
+  "levels": {
+    "novice": "Drafts for today's deal only; the structure is rigid, with no thought about the next product, the next law, or who can change it.",
+    "competent": "Expects change and builds some flexibility, but treats every term as equally fixed or equally open and leaves amendment rights vague.",
+    "expert": "Justifies each fixed term, routes likely change to order forms and exhibits, tests the design against what could go sideways, and fits it to the leverage."
+  },
+  "examples": [
+    "A platform keeps its core stable while letting partners build at the edges through published interfaces, so the ecosystem grows without the core being rebuilt.",
+    "A durable charter fixes a short list of core principles and provides an amendment process for everything else.",
+    "Counsel for a software company sets up a master agreement with Halvorsen Freight that keeps liability, IP and data terms in the core and puts each new module in its own order form with a module exhibit, so a later analytics add-on is signed in a week without reopening the master terms."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-adaptive-strategy-design",
+      "u-constraint-reconciliation",
+      "u-process-optimization-competing-interests",
+      "u-representation-choice",
+      "u-strategy-adjustment"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-adaptive-framework-construction",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

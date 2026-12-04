@@ -1,0 +1,157 @@
+{
+  "id": "u-evidence-weighing",
+  "kind": "habit",
+  "name": "Weigh the evidence",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Judge each piece of evidence by its source, relevance and strength, and give it only the weight it earns before drawing a conclusion.",
+  "tags": [
+    "epistemic",
+    "evidence-evaluation",
+    "source-reliability",
+    "evidentiary-reasoning",
+    "vendor-security-claims",
+    "conflicting-accounts",
+    "fact-gathering"
+  ],
+  "when_to_use": [
+    "Several pieces of evidence of differing quality bear on the same question.",
+    "Accounts or documents conflict and someone must decide which to rely on.",
+    "A decision must be made on incomplete information from sources whose reliability is in doubt.",
+    "A vendor's questionnaire answers, its independent audit report and its incident history give different pictures of its security."
+  ],
+  "when_not": [
+    "The question turns on a clear contract term or rule rather than on disputed or uncertain facts.",
+    "The decision would be the same whichever way the evidence came out, so close weighing costs time and changes nothing.",
+    "The facts are not in yet: first find out what evidence exists and ask for the key documents, then weigh them."
+  ],
+  "key_ideas": [
+    "Evidence is not all equal: one well-founded piece can outweigh many weak ones, and even strong evidence shifts likelihood rather than creating certainty.",
+    "Weigh evidence by how well it separates a true claim from a false one: ask whether it could exist even if the claim were false.",
+    "A source's quality caps the quality of its evidence: consider its expertise, its track record and what might bias it.",
+    "Evidence on the exact question counts for more than evidence about a similar or different one.",
+    "Agreement among sources is strong only if they are independent; sources that share an origin should not be counted twice.",
+    "A statement against its maker's own interest, such as a vendor disclosing a past breach, often deserves more weight than one that serves the maker."
+  ],
+  "misconceptions": [
+    "More evidence always makes a stronger case.",
+    "Evidence for my view is sound, and evidence against it is flawed.",
+    "The most vivid or concrete evidence is the most convincing.",
+    "A source is either wholly trustworthy or wholly untrustworthy."
+  ],
+  "criteria": [
+    {
+      "id": "weigh-the-source",
+      "statement": "Weighs evidence by its source's expertise, track record and possible bias, giving more weight to expert, disinterested sources and discounting the rest.",
+      "nudge": "Consider who produced this evidence and what was at stake for them.",
+      "smaller_steps": [
+        "What would this source gain if you believed it?"
+      ],
+      "reasoning": "Experienced counsel ask who is speaking before deciding what a statement is worth. A vendor describing its own security, a sales lead describing what a customer agreed, and an independent auditor are not equal sources, even when they say the same thing. Bias does not erase a source: a concession against its own interest can be the most telling evidence of all. They also weigh a source point by point, since an engineer is strong on what a system does and weaker on what a contract promised."
+    },
+    {
+      "id": "check-it-fits-the-question",
+      "statement": "Gives most weight to evidence on the exact question, less to evidence that is indirect or by analogy, and little to evidence about a different question.",
+      "nudge": "Ask whether this evidence is about this issue or about something that resembles it.",
+      "smaller_steps": [
+        "What exactly would this evidence prove if it were true?"
+      ],
+      "reasoning": "Evidence often answers a nearby question instead of the one at hand. A report that a vendor's controls were sound last year says less about this year, and a clean review of one product says little about another."
+    },
+    {
+      "id": "judge-how-it-was-produced",
+      "statement": "Weighs evidence by the soundness of the method behind it, discounts it for known flaws, and gives it lower weight by default when the method is unknown.",
+      "nudge": "Look at how this evidence came to exist.",
+      "smaller_steps": [
+        "Could this evidence look the same even if the claim were false?",
+        "What could you ask for that would show the method behind this evidence?"
+      ],
+      "reasoning": "A self-completed questionnaire, a sample test and a full independent review differ in how hard they are to pass when the claim is false. When counsel cannot tell how evidence was produced, they treat it as weaker until they can. Where the stakes justify it, they ask for the underlying document rather than a summary, and how the other side answers that request is itself evidence."
+    },
+    {
+      "id": "count-independent-sources-once",
+      "statement": "Raises confidence when independent sources agree, and does not double-count sources that share an origin.",
+      "nudge": "Trace each agreeing source back to where its information started.",
+      "smaller_steps": [
+        "Did these sources learn this separately, or from the same place?"
+      ],
+      "reasoning": "Three colleagues repeating what one salesperson said are one source, not three. Real independence, such as a system log, a signed document and a separate witness pointing the same way, is what justifies real confidence."
+    },
+    {
+      "id": "name-what-would-change-it",
+      "statement": "States how confident the conclusion is and where the evidence is thin, names the evidence that would most change the view, and weighs whether getting it is worth the cost.",
+      "nudge": "Think about which single missing piece would move your conclusion most.",
+      "smaller_steps": [
+        "What is the one piece of evidence you would most like to have?"
+      ],
+      "reasoning": "Even strong evidence shifts likelihood rather than proving a point, so counsel report a conclusion with its confidence and its gaps. They name the evidence that would most change the view and ask whether it can be had in time, and at what cost in goodwill. Leverage decides what can be demanded: a large customer can insist on an audit report, while a small one may have to rely on contract promises and remedies instead."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who stands to gain if this evidence is believed?"
+    ],
+    "what": [
+      "What question does this evidence actually bear on, and how close is that to the one the client needs settled?",
+      "What single piece of evidence would most change your view?"
+    ],
+    "why": [
+      "Why does the evidence you find most convincing feel that way?"
+    ],
+    "how": [
+      "How many of these sources are truly independent of each other?"
+    ],
+    "whether": [
+      "Would this evidence look any different if the claim it supports were untrue?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Treating a long list of supporting points as a strong case.",
+      "remedy": "Rank the points by quality and rest the case on the strongest."
+    },
+    {
+      "sign": "Picking apart only the evidence that cuts against your view.",
+      "remedy": "Apply the same tests to the evidence on both sides."
+    },
+    {
+      "sign": "Relying on one memorable incident over a steady record.",
+      "remedy": "Ask whether the incident is typical before giving it weight."
+    },
+    {
+      "sign": "Accepting a summary or a cover letter when the underlying document is available.",
+      "remedy": "Ask for the full document and weigh that instead."
+    }
+  ],
+  "levels": {
+    "novice": "Counts every piece of evidence equally, is swayed by vivid stories, and does not ask where the evidence came from.",
+    "competent": "Spots evidence that is plainly weak but does not weigh the rest systematically.",
+    "expert": "Weighs each piece by source, relevance and method, asks whether it would exist even if the claim were false, avoids double-counting, and names what would change the view."
+  },
+  "examples": [
+    "A vendor answers yes to every question on a customer's security questionnaire. Counsel gives those answers modest weight, gives more to an independent auditor's report on the same controls, and asks why the report notes an exception the questionnaire does not mention.",
+    "A sales lead says the customer agreed on a call to drop its demand for unlimited liability. Counsel weighs this against the customer's latest written markup, which still asks for it, and gets the change confirmed in writing before relying on the call.",
+    "A vendor volunteers that it had a breach two years ago and explains the fix. Counsel weighs this disclosure more heavily than the vendor's general assurances and asks for its post-incident report before agreeing the security terms."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-assumption-surfacing",
+      "u-belief-revision",
+      "u-confidence-calibration",
+      "u-inference-marking",
+      "u-source-monitoring",
+      "u-uncertainty-tracking"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-evidence-weighing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

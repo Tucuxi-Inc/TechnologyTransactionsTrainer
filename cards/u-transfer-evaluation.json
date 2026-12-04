@@ -1,0 +1,150 @@
+{
+  "id": "u-transfer-evaluation",
+  "kind": "habit",
+  "name": "Test whether lessons transfer",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Before reusing what worked in a past situation, check whether the causes of that outcome are present in the new one.",
+  "tags": [
+    "transfer-assessment",
+    "analogy-validity",
+    "generalization",
+    "prior-deal-precedent",
+    "template-reuse",
+    "playbook-fit"
+  ],
+  "when_to_use": [
+    "Reusing a clause, fallback or playbook position from a past deal in a deal with a different product, customer or risk.",
+    "A colleague or client says the other side accepted this term last time, or that it is market, to justify it here.",
+    "Adapting a form built for one deal model, such as hosted software, to another, such as an on-premise license or services.",
+    "Advising a business team from your experience at another company, in another industry or under another regulator."
+  ],
+  "when_not": [
+    "The new matter is essentially identical to the earlier one, so the lesson can be applied directly.",
+    "The issue is new and there is no earlier matter to draw on; build the analysis from the facts and the law instead.",
+    "A low-stakes, easily reversed choice where a quick reuse costs less than the check, such as internal formatting."
+  ],
+  "key_ideas": [
+    "Surface similarity misleads: two matters can look alike but work differently, or look different but work alike.",
+    "The test is whether the features that caused the past outcome are present in the new situation.",
+    "Transfer is not all or nothing: a lesson can apply in part, once adapted to what differs.",
+    "The cost of a mistaken reuse sets how confident you must be before relying on an old lesson.",
+    "Prior learning can get in the way when the contexts differ in ways that matter; this is called negative transfer.",
+    "A term the other side accepted once reflects that deal's leverage, timing and size; it is weak evidence of what this counterparty will accept."
+  ],
+  "misconceptions": [
+    "If it worked before, it will work again.",
+    "More experience means more that can be reused as is.",
+    "A past lesson either applies in full or does not apply at all.",
+    "A term one counterparty accepted is market for every later deal."
+  ],
+  "criteria": [
+    {
+      "id": "structural-match",
+      "statement": "Tests whether the features that caused the earlier outcome are present in the new situation, not only whether it looks familiar.",
+      "nudge": "Look past what the two matters share on the surface.",
+      "smaller_steps": [
+        "What made the earlier approach work?",
+        "Is that cause present in this matter?"
+      ],
+      "reasoning": "Experienced counsel separate the features that drove the old result from the features that merely appeared alongside it. In a deal, the cause often sits outside the clause: who holds the data, who runs the software, what the deal is worth, which regulator watches. Where those match, reuse is warranted; where they differ, reuse is risky; where they are unclear, counsel find out before relying on the old answer."
+    },
+    {
+      "id": "risk-of-false-transfer",
+      "statement": "Weighs what a mistaken reuse would cost against what a sound reuse would gain, and sets the confidence needed to match.",
+      "nudge": "Consider what happens if the old lesson does not fit here.",
+      "smaller_steps": [
+        "What would it cost if this lesson does not apply here?",
+        "What would you lose by not reusing it?"
+      ],
+      "reasoning": "When a mistaken reuse is cheap and a sound one saves real effort, counsel reuse readily. When a mistaken reuse would be costly, such as an uncapped exposure or a regulatory gap, they demand more confidence first. They also price the other side: proposing an ill-fitting past position can cost credibility with a counterparty who knows the difference."
+    },
+    {
+      "id": "action-matched-to-confidence",
+      "statement": "Matches the action to the confidence in the match: reuse directly, reuse with monitoring, or test first and possibly hold back.",
+      "nudge": "Ask how sure you are, and what that should change about how you proceed.",
+      "smaller_steps": [
+        "How confident are you that the match holds?",
+        "How would you notice if the reuse failed?"
+      ],
+      "reasoning": "High confidence supports direct reuse; moderate confidence supports reuse with a check on how it plays out; low confidence calls for testing or not reusing. Counsel also decide in advance how they will learn whether the reuse worked."
+    },
+    {
+      "id": "adaptation-before-reuse",
+      "statement": "Identifies the differences that matter and adapts the lesson to them before applying it.",
+      "nudge": "Look at what differs between the two situations and whether it bears on the lesson.",
+      "smaller_steps": [
+        "Which differences between the two matters bear on the lesson?",
+        "What would the lesson need to change to fit?"
+      ],
+      "reasoning": "Where the contexts differ in important ways, counsel adapt before applying; where they are essentially identical, direct reuse is fine. Most real transfers sit in between and need some adaptation."
+    },
+    {
+      "id": "where-the-lesson-came-from",
+      "statement": "Checks the conditions under which the earlier result was reached, including leverage and timing, and whether they have changed since.",
+      "nudge": "Think about what was true of the parties when the earlier result was reached.",
+      "smaller_steps": [
+        "Who held leverage when the earlier term was agreed?",
+        "What has changed since then in the law, the market or the client's appetite for risk?"
+      ],
+      "reasoning": "A past outcome is evidence of what one party accepted under one set of pressures, not a rule. Experienced counsel ask whether it was a standard position, a hard-won concession or a compromise to close by a deadline, and whether the law or the client's risk appetite has moved since. That tells them whether to cite it, adapt it or set it aside."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who had the upper hand when the past result came about, and does that balance still hold today?"
+    ],
+    "what": [
+      "What caused the earlier outcome, and is that cause present here?",
+      "What would a mistaken reuse cost in this matter?",
+      "What do you not yet know about this deal that would change whether the old position fits?"
+    ],
+    "how": [
+      "How would you know if reusing this lesson had failed?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Citing a past matter as the reason for a position without saying why it fits this one.",
+      "remedy": "Name the feature that drove the earlier outcome and show it is present here."
+    },
+    {
+      "sign": "Treating a familiar-looking request as solved before checking what differs.",
+      "remedy": "List the differences first and ask whether each bears on the lesson."
+    },
+    {
+      "sign": "Carrying a clause from a form built for one deal model into another, such as hosted-service terms into an on-premise license.",
+      "remedy": "Check each clause's premise, such as who holds the data and who runs the software, against the new deal before reusing it."
+    }
+  ],
+  "levels": {
+    "novice": "Reuses a past answer because the situation looks familiar, without asking whether it still fits.",
+    "competent": "Notices some differences between the old and new situation and flags basic limits on reusing the lesson.",
+    "expert": "Asks what made the old result work, leverage included, checks those causes here, and chooses full, partial or no reuse with a way to spot failure."
+  },
+  "examples": [
+    "Asked to reuse the data-handling terms from an earlier customer deal with a new customer, counsel first checks whether the kind of data, where it is held and how it is used match before carrying the terms over.",
+    "A sales lead at Fernhill Software says a large customer accepted a low liability cap last year, so a new customer should too. Counsel asks what that customer got in exchange and how badly it needed the product, then treats the old cap as an opening position rather than a precedent."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-approach-selection",
+      "u-confidence-calibration",
+      "u-knowledge-boundary-awareness",
+      "u-learning-extraction",
+      "u-strategy-selection",
+      "u-uncertainty-tracking"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-transfer-evaluation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

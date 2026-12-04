@@ -1,0 +1,123 @@
+{
+  "title": "Negotiating Liability Caps for a Fintech Enterprise License",
+  "sizing": {
+    "stakes": 2,
+    "complexity": 2,
+    "reversibility": 2,
+    "time": 2
+  },
+  "ask": {
+    "name": "Sarah",
+    "role": "Sales Lead",
+    "text": "Hey! We're about to close the deal with ApexFlow for our core transaction processing engine. They're being super aggressive on the liability section. They want us to agree to 'uncapped liability' for any data breaches because they say their security is 'best-in-class.' Can you just give me a quick thumbs up that we can accept that? We need to sign by EOD tomorrow."
+  },
+  "brief": "You are Product Counsel for SwiftPay, a high-growth fintech startup providing payment processing tools. We are licensing 'ApexFlow,' a white-label transaction engine, to power our production environment. Sarah needs a quick legal green light to move forward with a counterparty who is pushing for uncapped liability on data breaches. Because we handle sensitive financial data, a breach could be catastrophic for our brand and regulatory standing. You need to evaluate if the current proposal is acceptable given our risk profile.",
+  "facts": {
+    "who": {
+      "question": "Who is the primary beneficiary of the ApexFlow software?",
+      "text": "SwiftPay uses ApexFlow as the sole engine for all incoming customer transactions.",
+      "matters": true,
+      "why": "A breach at the vendor level means a total loss of our transaction integrity.",
+      "who_knows": "Product Team"
+    },
+    "what": {
+      "question": "What is the current liability cap proposed by ApexFlow?",
+      "text": "ApexFlow wants an uncapped liability specifically for any 'loss of data' or 'security breach'.",
+      "matters": true,
+      "why": "This is the core legal risk being requested.",
+      "who_knows": "Sales Team"
+    },
+    "when": {
+      "question": "When does the signature deadline actually occur?",
+      "text": "The deal needs to be signed by tomorrow's end of day.",
+      "matters": false,
+      "why": "While it creates pressure, the actual risk is the liability, not the timing.",
+      "who_knows": "Sales Team"
+    },
+    "where": {
+      "question": "Where is the software actually hosted?",
+      "text": "ApexFlow manages the cloud infrastructure and the database.",
+      "matters": true,
+      "why": "Since they control the infrastructure, they have more control, but also more responsibility for breaches.",
+      "who_knows": "Engineering"
+    },
+    "why": {
+      "question": "Why is ApexFlow refusing a standard cap?",
+      "text": "ApexFlow claims that because their security costs are so high, they cannot risk an open-ended liability exposure.",
+      "matters": true,
+      "why": "This reveals their main pain point: exposure limits.",
+      "who_knows": "Sales Team"
+    },
+    "how": {
+      "question": "How much is the annual license fee?",
+      "text": "The license fee is $500,000 per year.",
+      "matters": true,
+      "why": "A standard cap is usually a multiple of the fee (e.g., 2x or 3x).",
+      "who_knows": "Finance"
+    }
+  },
+  "most": "how",
+  "points": {
+    "p1": {
+      "question": "Who will read your reply and what do they need first?",
+      "key": {
+        "label": "Identified the EOD deadline",
+        "text": "The deal needs to be signed by tomorrow's end of day."
+      },
+      "second": {
+        "label": "Identified the sales priority",
+        "text": "The Sales Lead needs a quick thumbs up to close the deal."
+      },
+      "third": {
+        "label": "Saw that the discount ends at renewal",
+        "text": "The renewal clause lets the vendor reset its price each year, so this year's discount lasts only twelve months."
+      },
+      "reveal": "The learner should acknowledge the deadline but clarify that a 'thumbs up' isn't possible without addressing the liability cap, as it impacts the company's risk profile."
+    },
+    "p2": {
+      "question": "What does your answer take for granted for it to hold?",
+      "key": {
+        "label": "Identified the product team",
+        "text": "SwiftPay uses ApexFlow as the sole engine for all incoming customer transactions."
+      },
+      "second": {
+        "label": "Identified the engineering team",
+        "text": "ApexFlow manages the cloud infrastructure and the database."
+      },
+      "third": {
+        "label": "Saw that the discount ends at renewal",
+        "text": "The renewal clause lets the vendor reset its price each year, so this year's discount lasts only twelve months."
+      },
+      "reveal": "The answer assumes that the Product and Engineering teams can accept the risk of a breach, as they will be the ones managing the fallout if a breach occurs."
+    },
+    "p3": {
+      "question": "How would the counterparty attack your answer, and does it meet their strongest objection?",
+      "key": {
+        "label": "Proposed a liability cap",
+        "text": "The learner suggests a cap based on the $500,000 license fee."
+      },
+      "second": {
+        "label": "Identified the vendor's security cost",
+        "text": "ApexFlow claims that because their security costs are so high, they cannot risk an open-ended liability exposure."
+      },
+      "third": {
+        "label": "Saw that the discount ends at renewal",
+        "text": "The renewal clause lets the vendor reset its price each year, so this year's discount lasts only twelve months."
+      },
+      "reveal": "The learner should offer a 'yes-if' where the deal is acceptable if we set a cap at a high multiple (e.g., 3x fees) to address the vendor's security cost concerns while still protecting the company."
+    }
+  },
+  "advise": {
+    "audience": "Sarah (Sales Lead)",
+    "good_points": [
+      "Explains why 'uncapped' is a high risk for a fintech",
+      "Provides a specific alternative (e.g., a 3x fee cap)",
+      "Acknowledges the tight deadline while maintaining the legal standard"
+    ]
+  },
+  "variant": {
+    "changed_fact": "The license fee is $5,000,000 per year.",
+    "still_holds": true,
+    "why": "A higher fee significantly increases the absolute dollar value of a liability cap, making the 'yes-if' proposal more attractive to the vendor because the cap would be a much larger sum of money."
+  }
+}

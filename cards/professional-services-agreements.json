@@ -1,0 +1,139 @@
+{
+  "id": "professional-services-agreements",
+  "kind": "topic",
+  "name": "Professional services agreements",
+  "what_it_is": "A contract for consulting, implementation, training or staff augmentation, often sold alongside a technology license. It usually takes the form of a master services agreement (MSA) holding the general terms plus a statement of work (SOW) for each project; a standalone professional services agreement for a one-time project; or a consulting agreement with an individual. The core issues are scope, ownership of the work product, staffing, acceptance of deliverables and handling of scope changes.",
+  "why_business_cares": "The pricing model decides who bears the cost of overruns: the provider under a fixed fee, the customer under time and materials. A vague scope or missing change process breeds scope creep and disputes, and the ownership terms decide whether the customer owns the custom work or the provider can reuse it. Projects stall more often over unmet customer dependencies than over provider breach, so the SOW works as the project plan both sides will argue from.",
+  "usual_positions": [
+    "Pricing: time and materials at agreed rates with a not-to-exceed cap, monthly invoices with timesheets and pre-approved expenses; or a fixed fee paid on milestones; or a monthly retainer for set availability.",
+    "Ownership, hybrid: the customer owns deliverables made specifically for it, by a present assignment rather than a work-made-for-hire label alone; the provider keeps pre-existing materials and reusable tools and licenses them perpetually as built into the deliverables.",
+    "Acceptance: a set review period, written rejection describing deficiencies, a time to fix and redeliver, deemed acceptance if the customer stays silent, and termination, withholding or third-party repair after repeated failure.",
+    "Change control: no work on a scope change until a written change order states its effect on scope, schedule and fees, with a small-change exception approved by email.",
+    "Key personnel: named people cannot be removed without the customer's consent, and any replacement must be equally qualified and approved.",
+    "Warranty and liability: services performed in a professional and workmanlike manner, deliverables conforming for a short period after acceptance, re-performance as the remedy, other warranties disclaimed, and liability capped at the fees for the SOW.",
+    "Exit: the customer may terminate for convenience on notice and pays for work done; either side may terminate for uncured material breach; the provider gives transition help to a successor at its rates."
+  ],
+  "what_to_ask": [
+    "Is the scope written as specific, measurable deliverables, with out-of-scope items listed?",
+    "What must the customer provide, and by when, and what happens to dates and fees if it is late?",
+    "Does the pricing model fit how settled the scope is?",
+    "Are payments tied to accepted deliverables rather than the passing of time?",
+    "Who owns the custom work, and what does the provider keep?",
+    "What objective criteria decide acceptance, and what happens if the customer does not respond?",
+    "Will provider staff work under the customer's day-to-day direction, and who carries the employment risk if they do?",
+    "How can each side exit, and what transition help is owed?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "Scope described only as meeting the customer's needs.",
+      "remedy": "List deliverables in measurable terms and name what is out of scope."
+    },
+    {
+      "sign": "No customer responsibilities in the SOW.",
+      "remedy": "Write down the access, people, decisions and data the customer must supply, with dates."
+    },
+    {
+      "sign": "Deliverables accepted without review or testing.",
+      "remedy": "Set objective acceptance criteria and a test plan, then calendar the review period and staff the review, since silence may count as acceptance."
+    },
+    {
+      "sign": "Most of the fee paid before anything is delivered.",
+      "remedy": "Tie payments to accepted milestones, and consider holding back part until final acceptance."
+    },
+    {
+      "sign": "Scope changes agreed informally in meetings or calls.",
+      "remedy": "Require written change orders before any changed work begins."
+    },
+    {
+      "sign": "Provider prices a fixed fee on a scope it has not yet understood.",
+      "remedy": "Document the assumptions behind the price and route anything outside them through change orders."
+    },
+    {
+      "sign": "No limit on rejection and redo cycles.",
+      "remedy": "Limit the number of remediation rounds and say what happens after the last one."
+    },
+    {
+      "sign": "The customer owns everything, including the provider's general tools.",
+      "remedy": "Separate custom deliverables from pre-existing and reusable materials, and license the latter."
+    }
+  ],
+  "check_questions": [
+    "Who bears the risk of overruns under a fixed fee, and who under time and materials?",
+    "Why should a SOW list the customer's responsibilities?",
+    "What does a hybrid ownership model let each side keep?",
+    "Why might deemed acceptance worry a customer and protect a provider?",
+    "If you represent a provider asked to quote a fixed fee before requirements are settled, what would you want written into the SOW first?"
+  ],
+  "glossary": [
+    {
+      "term": "master services agreement (MSA)",
+      "meaning": "The umbrella contract holding general terms that apply to every project ordered under it."
+    },
+    {
+      "term": "statement of work (SOW)",
+      "meaning": "The project document setting scope, deliverables, timeline, acceptance and fees."
+    },
+    {
+      "term": "time and materials (T&M)",
+      "meaning": "Pricing by hours worked at agreed rates, plus expenses."
+    },
+    {
+      "term": "staff augmentation",
+      "meaning": "Provider staff working under the customer's daily direction while the provider stays their employer; check worker-classification and joint-employer exposure before agreeing."
+    },
+    {
+      "term": "not-to-exceed cap",
+      "meaning": "A ceiling on T&M fees that cannot be passed without the customer's approval."
+    },
+    {
+      "term": "work made for hire",
+      "meaning": "A copyright term for works owned from creation by the party that hired them. Under the Copyright Act, a commissioned work by a contractor qualifies only in listed categories and with a signed writing, so software deliverables usually also need an assignment; check the current statute."
+    },
+    {
+      "term": "key personnel",
+      "meaning": "Named provider staff who cannot be removed or replaced without the customer's consent."
+    },
+    {
+      "term": "deemed acceptance",
+      "meaning": "A deliverable counts as accepted if the customer does not reject it within the review period."
+    },
+    {
+      "term": "change order",
+      "meaning": "A signed amendment to a SOW that changes scope, schedule or fees."
+    },
+    {
+      "term": "retainage",
+      "meaning": "A share of each payment held back until final acceptance and the end of the warranty period."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "acceptance-testing",
+      "business-strategy-implementation-planning",
+      "change-management",
+      "context-aware-risk-calibration",
+      "economic-incentive-design-practical-enforceability",
+      "hierarchical-due-diligence",
+      "ip-ownership",
+      "limitation-of-liability",
+      "multi-domain-expertise-synthesis",
+      "negotiation-capital-allocation-battle-selection",
+      "payment-terms",
+      "saas-agreements",
+      "scenario-based-contingency-planning",
+      "software-licensing",
+      "strategic-partnerships",
+      "temporal-factor-integration",
+      "termination",
+      "warranties-and-representations"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "professional-services-agreements",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

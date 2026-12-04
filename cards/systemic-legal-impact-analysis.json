@@ -1,0 +1,198 @@
+{
+  "id": "systemic-legal-impact-analysis",
+  "kind": "habit",
+  "name": "Follow a term beyond the parties",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "Follow a term or rule past the two parties to its later effects across systems, people, domains and time, then choose where to intervene.",
+  "tags": [
+    "stakeholder-analysis",
+    "second-order-effects",
+    "feedback-loops",
+    "platform-api-terms",
+    "open-source-licensing",
+    "situation-framing",
+    "data-localization",
+    "mfn-clause"
+  ],
+  "when_to_use": [
+    "A platform client wants to add a restriction to its API or developer terms, such as barring use of its data to train competing models.",
+    "A data localization, consent or transfer requirement lands on a product whose pipelines, analytics or model training span several regions.",
+    "An open source license problem turns up in a shipped product and the fix reaches distribution, customer warranties and diligence.",
+    "A reseller or partner asks for a most-favored-customer term (a promise to match better terms given to anyone else) that binds future deals."
+  ],
+  "when_not": [
+    "A routine contract on standard paper where the term touches only the two parties and nothing downstream depends on it.",
+    "The client needs a same-day answer on a narrow point and the downstream effects are already known; mapping them again delays without changing the call.",
+    "The open question is what a clause means or whether it was breached; settle text and facts first, and trace effects only once a decision follows."
+  ],
+  "key_ideas": [
+    "The most important consequences of a legal decision are often not the direct obligations but the effects that appear later and elsewhere.",
+    "Technology deals sit in connected systems: APIs, data pipelines, open source supply chains and network effects carry one restriction a long way.",
+    "Effects cross domains: a legal duty forces a technical change, which shifts cost or timing, which reshapes customer contracts and market position.",
+    "Some effects loop back and grow, such as a restriction that lowers adoption, which lowers the product's value, which lowers adoption further.",
+    "An intervention can change the originating term, interrupt the chain at a critical point, or soften the harm where it lands; each carries its own cost.",
+    "A map of effects is a set of guesses: each link has a likelihood, and the work pays off by finding the few links worth checking before advising."
+  ],
+  "misconceptions": [
+    "Once each party's obligations under the clause are clear, the analysis is done.",
+    "Only the parties who sign the contract are affected by it.",
+    "Effects run in one direction, so the size of the first impact sets the size of the last.",
+    "Every branch deserves equal depth, so a longer chain of effects means a better analysis."
+  ],
+  "criteria": [
+    {
+      "id": "beyond-first-order-effects",
+      "statement": "Traces what must happen for the direct obligations to be met, and what follows from that, at least two steps past the immediate consequence.",
+      "nudge": "Take the first consequence you found and ask what has to happen next.",
+      "smaller_steps": [
+        "What must change for the obligated party to comply with this term?",
+        "What does that change, in turn, cost or delay?"
+      ],
+      "reasoning": "Experienced counsel keep asking what must happen next until the chain reaches customers, revenue or market position. Pressure for a quick opinion is what usually cuts this short. At each step they also ask how sure they are of the link and what fact would break it, so the chain stays a tested guess rather than a story."
+    },
+    {
+      "id": "full-map-of-affected-parties",
+      "statement": "Identifies affected parties beyond the signatories: upstream suppliers, downstream customers and users, competitors and complementary providers, and regulators.",
+      "nudge": "Look past the two signatures to who sits on either side of them.",
+      "smaller_steps": [
+        "Who buys from or builds on the party taking on this obligation?",
+        "Who could respond to this change in a way that comes back to your client?"
+      ],
+      "reasoning": "For each affected party, an expert weighs how hard they are hit, whether the effect helps or hurts them, whether they can respond, and when they feel it. Parties able to respond matter most, because their responses create further effects, such as customers moving to a competitor. Leverage sits with whoever can walk away or work with a rival cheaply, and their likely move often decides what is achievable."
+    },
+    {
+      "id": "cross-domain-cascades",
+      "statement": "Follows effects from the legal domain into technical, business and regulatory consequences, and back again.",
+      "nudge": "Ask what engineering, sales and finance would each have to do about this.",
+      "smaller_steps": [
+        "What technical change does this obligation force?",
+        "Which existing customer promise does that technical change put at risk?"
+      ],
+      "reasoning": "A small legal restriction can become a large technical rebuild and a large cost, and a minor technical change can shift how a product is regulated. Counsel cannot see those amplifications alone, so the expert checks the pathway with the people who run each domain before settling a legal position."
+    },
+    {
+      "id": "time-horizons-and-loops",
+      "statement": "Places effects on a timeline and identifies loops that amplify, dampen or switch on once a threshold is crossed.",
+      "nudge": "Picture the same decision a year and three years out.",
+      "smaller_steps": [
+        "Which effect looks small now but adds up across more customers, countries or releases?",
+        "Does any effect feed back to make the original problem larger?"
+      ],
+      "reasoning": "Some effects show up only after a delay, and small costs can build past a point where they become prohibitive. An expert watches for effects that diverge over time, a sign of a reinforcing loop, and looks for what could break or reverse it."
+    },
+    {
+      "id": "chosen-intervention-point",
+      "statement": "Identifies where in the chain to intervene (the source term, a point along the path, the endpoint, or a loop) and weighs the cost and new effects of each option.",
+      "nudge": "Look along the chain for the point where a small change prevents the most.",
+      "smaller_steps": [
+        "Could the originating term be narrowed rather than accepted or refused whole?",
+        "What new effect would your preferred fix create?"
+      ],
+      "reasoning": "Experts consider changing the originating term, interrupting the chain at a critical point and softening the harm where it lands, often in combination. A change to the source term needs a counterparty willing to agree, while fixes along the path or at the endpoint are usually in the client's own hands. They ask whether a fix creates effects of its own and favor the point giving most for least, intervening early because loops speed up."
+    },
+    {
+      "id": "depth-matched-to-stakes",
+      "statement": "Scales the depth of the map to the stakes, reversibility and time available, and says which links are assumed and what would confirm them.",
+      "nudge": "Before mapping further, ask what this decision is worth getting right.",
+      "smaller_steps": [
+        "Which one link, if it failed, would change your advice?",
+        "What could you find out this week to test that link?"
+      ],
+      "reasoning": "This habit follows framing the situation and spotting the main risks, and its list of affected parties feeds a look at each party's point of view. A full map suits a platform-wide term or a regulatory shift and is too much for a narrow clause the client can easily unwind. Experienced counsel prune to the branches that are likely and material. The output is a few facts to verify, the likely result of each path, and advice that says how sure it is."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who outside the two parties is affected by this term, and which of them can respond?"
+    ],
+    "what": [
+      "What must happen for this obligation to be satisfied, and what follows from that?",
+      "What single fact, if you learned it, would rule out the largest set of later effects of this term?"
+    ],
+    "when": [
+      "When would the later effects of this term show up, and what might they look like two years from now?"
+    ],
+    "where": [
+      "Where along this chain could one change prevent the most harm at the least cost?"
+    ],
+    "why": [
+      "Why would whoever sets the rule or term at the start of this chain accept a narrower version of it?"
+    ],
+    "how": [
+      "How might the affected parties respond, and how would that response come back to the client?",
+      "How far is it worth tracing this, given what the decision is worth and how easily it can be undone?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The analysis lists each party's obligations and nothing more.",
+      "remedy": "For each obligation, ask what must happen next, and ask it at least three times."
+    },
+    {
+      "sign": "Only the signatories appear in the analysis.",
+      "remedy": "Map upstream, downstream, competing and regulatory parties, and ask who benefits, who is harmed and who can respond."
+    },
+    {
+      "sign": "A requirement is treated purely as a compliance item for the legal team.",
+      "remedy": "Walk the pathway with technical, business and operations colleagues before settling the legal position."
+    },
+    {
+      "sign": "Effects are drawn as a straight line with no arrows coming back.",
+      "remedy": "For each effect, ask whether it intensifies or counteracts the original, and project it six months, one year and three years out."
+    },
+    {
+      "sign": "The map grows to dozens of branches and the advice gets lost in it.",
+      "remedy": "Rank branches by likelihood and size, keep the few that would change the recommendation, and list the facts that would confirm them."
+    }
+  ],
+  "levels": {
+    "novice": "States what the clause obliges each party to do and stops there, treating the direct legal consequence as the whole answer.",
+    "competent": "Traces several downstream effects in technical or business terms but treats each link as certain, stays with the two parties, and does not ask how likely or how soon.",
+    "expert": "Traces the chain across domains, parties and time, then tests it: which links are assumed, what fact would cut a branch, who has leverage over the source term, where a fix costs least."
+  },
+  "examples": [
+    "Larkspur, a scheduling platform, wants to bar app developers from using its calendar data to train any competing assistant. Tracing the effects shows small developers dropping AI features, rival platforms courting them, and possible antitrust interest; counsel proposes a narrow ban on direct substitutes with listed safe uses.",
+    "A hospital network's order form with Quillfeather, an analytics vendor, requires processing only in the customer's home country. The chain runs to new regional hosting, a peer-benchmarking feature that no longer works, and promises to other customers at risk; counsel proposes regional processing under equivalent safeguards.",
+    "Weeks before a release, a Tamarind Labs engineer finds a copyleft library (one whose license can attach source-sharing conditions to distribution) in a desktop product. Counsel traces effects to customer non-infringement warranties, a pending financing's diligence and the ship date, then weighs replacing the component against isolating it."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "adaptive-strategy-formulation",
+      "cross-jurisdictional-complexity-analysis",
+      "dynamic-legal-framework-construction",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "situation-framing-stakeholder-identification",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-depth-calibration",
+        "adds": "Map fully for a platform-wide term or a regulatory shift, prune hard for a narrow clause the client can easily unwind, and name the one link whose failure would change the advice so it can be tested this week.",
+        "reviewed": true
+      },
+      {
+        "card": "u-stakeholder-ecosystem-mapping",
+        "adds": "In a technology deal, look hardest at developers, customers and rival platforms who can respond cheaply, since their moves create the next effects and decide how much leverage the client has over the source term.",
+        "reviewed": true
+      },
+      {
+        "card": "u-systemic-impact-tracing",
+        "adds": "Counsel follows the chain out of the legal domain into engineering, cost and customer promises, tags each link with how likely it is, and ends by picking the point along the chain where a small change prevents the most.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "systemic-legal-impact-analysis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

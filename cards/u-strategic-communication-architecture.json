@@ -1,0 +1,160 @@
+{
+  "id": "u-strategic-communication-architecture",
+  "kind": "habit",
+  "name": "Design communication for its effect",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Before writing, decide what the message must achieve, who reads it, what each needs, which channel reaches them, and how it all fits together.",
+  "tags": [
+    "strategic communication",
+    "message architecture",
+    "stakeholder communication",
+    "communication influence",
+    "risk escalation",
+    "privilege and forwarding",
+    "counterparty messaging"
+  ],
+  "when_to_use": [
+    "A legal risk must be escalated to executives while engineering, sales and the customer each need their own version of the same news.",
+    "A negotiating position, delay or refusal has to be explained to a counterparty and to your own business team at once.",
+    "A terms, privacy or pricing change will reach customers, support staff and regulators through different channels.",
+    "You are about to send a detailed legal analysis to a wide list and have not decided who actually needs it."
+  ],
+  "when_not": [
+    "A single reader has asked a plain factual question and only needs the answer.",
+    "A deadline is minutes away and the only need is to get an accurate fact to the person who must act on it.",
+    "The audience, channel and message are already fixed by a contract notice clause or a regulator's required form."
+  ],
+  "key_ideas": [
+    "Communication is an action taken to achieve something, not just a transfer of information.",
+    "Work in order: the objective, then the audiences and their needs, then the message for each, then the channel for each, then how the whole is coordinated.",
+    "Different audiences need different messages, and a channel that reaches one audience well may not reach another.",
+    "In legal work the channel is part of the message: anything written can be forwarded, kept and later read by people it was never meant for, so choose writing, a call or a meeting on purpose.",
+    "Strategy decides order, emphasis and channel; it never changes the facts. A message that is accurate for every audience is the one that survives being compared.",
+    "Check the objective before designing anything: the business client may want something different from what you assume, and the right message follows from their goal."
+  ],
+  "misconceptions": [
+    "The work is done once the information has been sent.",
+    "One message, written once, serves every audience equally well.",
+    "The longer and more fully caveated a message is, the safer it is."
+  ],
+  "criteria": [
+    {
+      "id": "names-the-objective-first",
+      "statement": "States what the communication must achieve before deciding what to say.",
+      "nudge": "Start from the result you want, not from the facts you hold.",
+      "smaller_steps": [
+        "What should be different once this message has been read?",
+        "Has the person who asked for this confirmed that this is the outcome they want?"
+      ],
+      "reasoning": "An experienced counsel decides the purpose before drafting a word, then checks it against what the business client actually wants. The purpose decides what to include, what to leave out and what goes first. If you cannot say what the reader should do next, you are not ready to write."
+    },
+    {
+      "id": "analyzes-each-audience",
+      "statement": "Identifies each audience and what each needs or wants from the communication.",
+      "nudge": "Think about who will read this, not only who it is addressed to.",
+      "smaller_steps": [
+        "Which readers need this, and what does each one need from it?",
+        "Who is likely to receive this message second-hand?"
+      ],
+      "reasoning": "Each audience reads the same facts through its own concerns, and some readers are not on the address line at all. Counsel asks who will be forwarded the message, and whether any reader could use it against the client, such as a counterparty or a regulator. Knowing those concerns is what lets the message do its job."
+    },
+    {
+      "id": "designs-a-message-per-audience",
+      "statement": "Shapes the message for each audience so that it serves the objective for that audience.",
+      "nudge": "Ask what this reader has to take away for the objective to be met.",
+      "smaller_steps": [
+        "What is the one point this reader must take away?"
+      ],
+      "reasoning": "A message built for one audience rarely serves another. Counsel writes for each reader's part in reaching the objective."
+    },
+    {
+      "id": "chooses-the-channel-deliberately",
+      "statement": "Selects a channel for each audience that reaches it effectively.",
+      "nudge": "Consider how this reader actually receives and acts on information.",
+      "smaller_steps": [
+        "Which channel will this reader actually see and act on?",
+        "What record will this channel leave, and who could see it later?"
+      ],
+      "reasoning": "The same message can succeed in one channel and fail in another. Counsel matches the channel to how each audience works, and also asks what the channel leaves behind: a call can test a position before anything is written, while an email becomes a record that can be forwarded or produced later. Where legal advice is involved, counsel checks the organization's privilege guidance before choosing a wide written channel."
+    },
+    {
+      "id": "coordinates-the-whole",
+      "statement": "Coordinates communication across audiences and channels so that the pieces support one another.",
+      "nudge": "Look at the messages together, not one at a time.",
+      "smaller_steps": [
+        "In what order should each audience hear this?"
+      ],
+      "reasoning": "Separate messages that are each sound can still undercut one another if they conflict or arrive out of order. Counsel decides who must hear first, often the decision-maker, so that no one learns of a problem from a forwarded note. Counsel then reads all the messages side by side to check that no two say different things."
+    },
+    {
+      "id": "predicts-reactions-and-leverage",
+      "statement": "Predicts how each audience, including any counterparty, is likely to react, and adjusts the plan to who holds leverage.",
+      "nudge": "Picture each reader's next move after reading.",
+      "smaller_steps": [
+        "What is the most likely reply from the reader with the most power over the outcome?"
+      ],
+      "reasoning": "A message to a party who needs the deal more can be firmer and shorter; one to a party who can walk away has to show what is in it for them. Counsel walks through each audience's likely response and asks what would change the plan. A plan that only works if everyone reacts well is not yet a plan."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who needs to hear about this, and what does each of them need?",
+      "Who is likely to see this message without being sent it?"
+    ],
+    "what": [
+      "What should the reader believe or do differently after taking in this message?",
+      "What would you say differently to each audience if every reader, including anyone across the table, could see what the others were told?"
+    ],
+    "how": [
+      "How should the messages to each audience be sequenced?"
+    ],
+    "whether": [
+      "Should this be said in a call before anything is put in writing?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The draft is organized around everything you know rather than what the reader must do.",
+      "remedy": "Restate the objective, then cut or move whatever does not serve it."
+    },
+    {
+      "sign": "One email goes to executives, engineers and the counterparty's team at the same time.",
+      "remedy": "Split it: a short decision note for leaders, working detail for the team, and a separate, deliberate message to the other side."
+    },
+    {
+      "sign": "A full legal risk analysis is sent to a wide internal list.",
+      "remedy": "Send the analysis to the few who need it, check your privilege guidance first, and give the wider group a short action note."
+    },
+    {
+      "sign": "The audiences hear different versions of the facts.",
+      "remedy": "Read every message side by side before any is sent and fix each place where they diverge."
+    }
+  ],
+  "levels": {
+    "novice": "Sends the same information to everyone at once and treats the job as done once it is sent, without asking what anyone should do next.",
+    "competent": "Names an objective, tailors a message to each audience, and picks a channel suited to each.",
+    "expert": "Tests its own objective first, asks how each audience will react and who will forward what, then sequences channels so the whole brings about the decision needed."
+  },
+  "examples": [
+    "A product team asks counsel to tell the sales team, the executives and a key customer that a feature launch is delayed for a legal review. Counsel names the objective, writes a different note for each group, picks a channel for each, and decides who hears first.",
+    "A vendor tells counsel it will not accept an uncapped data breach indemnity. Counsel calls the vendor's lawyer to test a capped alternative before writing anything, briefs the deal owner with two options and a recommendation, and only then sends the written proposal."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-multi-perspective-analysis",
+      "u-stakeholder-ecosystem-mapping"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-strategic-communication-architecture",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

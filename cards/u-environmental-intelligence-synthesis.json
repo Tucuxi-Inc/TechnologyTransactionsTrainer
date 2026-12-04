@@ -1,0 +1,143 @@
+{
+  "id": "u-environmental-intelligence-synthesis",
+  "kind": "habit",
+  "name": "Reading the wider landscape",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Gather and synthesize what competitors, regulators and the market are doing, then turn it into what it means for the decision in front of you.",
+  "tags": [
+    "environmental-scanning",
+    "competitive-intelligence",
+    "intelligence-synthesis",
+    "situational-awareness",
+    "regulatory-horizon-scanning",
+    "product-launch-review"
+  ],
+  "when_to_use": [
+    "A strategic decision depends on what competitors, regulators or the market are doing right now",
+    "Developments outside the company may be forming a trend that affects the client's plans",
+    "Reviewing a product launch or new data use while a regulator, competitor or court has just moved on the same practice",
+    "A counterparty suddenly insists on a new clause, such as an AI-use or data-location term, that suggests the market standard is shifting"
+  ],
+  "when_not": [
+    "A narrow drafting question whose answer does not turn on anything happening outside the deal",
+    "An urgent call where the landscape would not change the answer: decide on what you know and note what to watch later",
+    "Stating what the law currently requires: that needs the primary text and its effective date, not a synthesis of commentary"
+  ],
+  "key_ideas": [
+    "Strategy does not happen in a vacuum: competitors, regulators, markets and technology keep changing, and advice that ignores them goes stale.",
+    "Start by choosing sources. What you watch decides what you can see.",
+    "Single developments matter less than the pattern they form. Look for trends, including faint early signals.",
+    "Intelligence is only useful once it is tied to a decision: ask what each development means for the choice in front of you.",
+    "Scan across categories so none is missed: political, economic, social, technological, legal and environmental forces.",
+    "Weigh each source before you rely on it. A proposed rule, an enforcement action, a press report and a vendor's marketing claim carry very different weight; go to the primary text before advising on law."
+  ],
+  "misconceptions": [
+    "Collecting more news is the same as having intelligence.",
+    "The external environment is background, separate from the legal question.",
+    "The faster synthesis always wins. Speed matters, but a quick read built on an unconfirmed report can push the client into a costly change."
+  ],
+  "criteria": [
+    {
+      "id": "identifies-relevant-sources",
+      "statement": "Names the sources that would show relevant competitive, regulatory and market developments.",
+      "nudge": "Ask where news that matters to this decision would first appear.",
+      "smaller_steps": [
+        "Which outside group's actions would most change this decision?",
+        "Who inside the client hears about competitor and customer moves before the legal team does?"
+      ],
+      "reasoning": "What you see depends on where you look, so an experienced counsel picks sources to match the decision rather than reading everything. Inside the company, sales, product and procurement often hear about competitor terms and customer demands first. The expert also asks which sources they are missing and whose view each source reflects."
+    },
+    {
+      "id": "finds-patterns-and-trends",
+      "statement": "Connects separate developments into patterns or forming trends instead of listing them one by one.",
+      "nudge": "Look for what several developments have in common.",
+      "smaller_steps": [
+        "Do any of these developments point in the same direction?"
+      ],
+      "reasoning": "A single event can be noise; several pointing the same way may be a trend, and early recognition gives the client time to prepare. The expert asks what else would explain the pattern and what evidence would show it is not a trend at all. They hold the conclusion loosely until that check is done."
+    },
+    {
+      "id": "draws-out-implications",
+      "statement": "Explains what the developments mean for the client's strategy.",
+      "nudge": "Move from what happened to what it means here.",
+      "smaller_steps": [
+        "If this trend continues, what does the client have to do differently?"
+      ],
+      "reasoning": "Information becomes intelligence when it is tied to consequences for this client. The same development means different things to a market leader, who may be a regulator's first target, and to a small entrant, who may gain from a rival's retreat. The expert sketches the likely outcomes of acting now, waiting, or preparing quietly."
+    },
+    {
+      "id": "integrates-into-the-decision",
+      "statement": "Uses the synthesis to shape the decision currently being made.",
+      "nudge": "Bring the findings back to the choice on the table.",
+      "smaller_steps": [
+        "Which part of the current decision would change because of what you found?"
+      ],
+      "reasoning": "The point of scanning is a better decision now, so a synthesis that does not touch the current choice is a briefing, not advice. The expert sizes the effort to the stakes and how reversible the decision is, and names what new development would reopen it. That turns a one-time scan into a short watch list."
+    },
+    {
+      "id": "weighs-source-reliability",
+      "statement": "Separates confirmed facts from reports, proposals and rumor, and checks primary sources before advising on what the law requires.",
+      "nudge": "Ask how solid each piece of what you found really is.",
+      "smaller_steps": [
+        "Is this development final, proposed, or only reported?",
+        "Where is the primary text that would confirm it?"
+      ],
+      "reasoning": "A proposed rule may never take effect, and a press account of an enforcement action may miss its limits. An experienced counsel labels each input by how firm it is and lets the advice carry the same confidence. Where the law itself is the point, they read the statute or regulation and its effective date."
+    }
+  ],
+  "question_stems": {
+    "what": [
+      "What is happening outside the company that affects this decision?",
+      "What development would change the view you are forming about this decision?"
+    ],
+    "how": [
+      "How does this development change the strategy the client is considering?",
+      "How would you confirm what you have heard about this development against a primary source before relying on it?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "A long list of developments with no conclusion.",
+      "remedy": "For each item, say what it means for the decision or drop it."
+    },
+    {
+      "sign": "Advice based only on the deal documents.",
+      "remedy": "Ask what competitors, regulators and the market are doing before advising."
+    },
+    {
+      "sign": "Treating a proposed rule or a news report as settled law.",
+      "remedy": "Label each input as final, proposed or reported, and check the primary text before relying on it."
+    },
+    {
+      "sign": "Copying a competitor's move without asking why they made it.",
+      "remedy": "Ask what the competitor knows or faces that your client does not before following."
+    }
+  ],
+  "levels": {
+    "novice": "Advises as if the decision sits in a vacuum, without asking what competitors, regulators or the market are doing.",
+    "competent": "Gathers recent developments from sources suited to the decision and says which bear on it, though it may treat each development alone and accept secondary reports at face value.",
+    "expert": "Matches sources to the decision, separates confirmed fact from report and rumor, reads the trend, says what would change its view, and sizes the effort to the stakes."
+  },
+  "examples": [
+    "A product counsel asked to approve a new data-sharing feature notices that two competitors recently pulled similar features and a regulator has announced a study of the practice. She advises launching with an opt-in and a review date rather than the default-on design.",
+    "Counsel for a software vendor sees three enterprise customers in a quarter ask for a new clause limiting how the vendor trains models on their data. She flags this to the product team as a forming market standard and drafts a fallback position before the next negotiation."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-source-monitoring",
+      "u-stakeholder-ecosystem-mapping"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-environmental-intelligence-synthesis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

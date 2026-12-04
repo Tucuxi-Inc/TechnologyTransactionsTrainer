@@ -1,0 +1,120 @@
+{
+  "id": "securities-law",
+  "kind": "topic",
+  "name": "Securities law for tech deals",
+  "what_it_is": "The federal rules that apply whenever a company offers or sells a security: stock, notes, convertible instruments, and any investment contract, meaning an arrangement where people put in money expecting profit from someone else's efforts. Every offer or sale must be registered with the SEC or fit an exemption; anti-fraud rules apply either way; and companies that grow large enough, or go public, take on ongoing reporting and insider-trading controls.",
+  "why_business_cares": "A raise that does not fit an exemption can give every investor the right to get their money back, and misstatements to investors expose the company and its officers to fraud claims and enforcement. Technology deals create securities without anyone intending to: SAFEs, convertible notes, revenue-share funding, tokens and employee equity all qualify or may qualify.",
+  "usual_positions": [
+    "Stock, notes, SAFEs and convertible notes are securities, and so is an investment contract: under the Howey test, money invested in a common enterprise with profits expected solely from the efforts of a promoter or third party. Later cases have refined the test; check how courts apply it to the facts at hand.",
+    "Private companies raise under an exemption, most often Regulation D, Rule 506(b), which turns on who may buy, how the offer is made and a notice filing; check the current conditions and filing deadline.",
+    "A company that wants to advertise its round uses Rule 506(c) instead: the manner of offering is not limited, but every purchaser must be accredited and the company must take reasonable steps to verify that, not rely on self-certification (17 CFR 230.506(c), checked November 2026).",
+    "Raises from the general public use Regulation Crowdfunding through a registered portal, with caps on the amount raised and on what some investors may buy, or Regulation A, in tiers with different caps, qualified by the SEC. Check the current figures; they are adjusted from time to time.",
+    "Employee options and restricted stock units in a private company are securities too, usually issued under Rule 701, an exemption for compensatory grants; its size limits and disclosure triggers should be checked before each large grant cycle.",
+    "Anti-fraud rules, notably Rule 10b-5, apply to every securities transaction, registered or exempt: a material misstatement or omission can expose the company and its officers to investor suits and enforcement. What a private plaintiff must prove, including the required state of mind, comes from case law; check it before advising on exposure.",
+    "Who counsel is advising changes the job: for the issuer, fit the exemption and keep the record; for an investor, diligence what was said and how the company counts holders; for a commercial counterparty, spot when a prepayment, revenue share or token turns a supply deal into an investment."
+  ],
+  "what_to_ask": [
+    "Is what is being sold or granted a security, including a token, a revenue share or a SAFE?",
+    "Which exemption does the raise rely on, and has every condition of it been met?",
+    "Has anyone said anything public about the raise, on a website, on social media or at a demo day, that could count as general solicitation?",
+    "Are all purchasers accredited, and how was that established and recorded?",
+    "Has the Form D been filed on time?",
+    "How many holders of record does the company have, and how close is it to the asset and holder counts that force registration under Section 12(g)? Check the current counts, and whether holders who got their securities under an employee compensation plan may be excluded.",
+    "Who is the client in this matter, issuer, investor or commercial counterparty, and is this a point to resolve now or to send to securities counsel?",
+    "What has been said to investors in decks, emails and data rooms, and does each figure match the company's own records?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "A revenue-share or prepaid token deal is treated as an ordinary commercial contract.",
+      "remedy": "Test it as a possible investment contract: is money put in, pooled, with profits expected from the company's efforts rather than the buyer's?"
+    },
+    {
+      "sign": "The company announces a 506(b) round on its website or social media.",
+      "remedy": "Keep 506(b) offers to investors the company already knows, or decide before any publicity to use 506(c) and verify every buyer."
+    },
+    {
+      "sign": "SAFEs or notes go out to many small investors with no exemption analysis.",
+      "remedy": "Pick and document the exemption before the first sale. A sale that is neither registered nor exempt lets the buyer recover the price paid with interest, on returning the security; check the current remedy under the Securities Act."
+    },
+    {
+      "sign": "No one tracks how many people hold the company's equity.",
+      "remedy": "Track holders of record as part of each financing and equity grant cycle so the reporting threshold is never a surprise."
+    },
+    {
+      "sign": "Insiders of a public company trade while holding material nonpublic information.",
+      "remedy": "Adopt an insider-trading policy with blackout periods and use Rule 10b5-1 trading plans adopted while not holding such information. The rule sets a cooling-off period before the first trade that differs for directors and officers; check its current length."
+    },
+    {
+      "sign": "A company approaching the holder threshold moves employee shares into a single nominee entity to keep the count down.",
+      "remedy": "Check the current rule first: it can treat the beneficial owners as holders of record where the holding form is used primarily to avoid registration."
+    },
+    {
+      "sign": "A buyer in a 506(c) round simply ticks a box saying it is accredited.",
+      "remedy": "Take and keep reasonable steps to verify, such as reviewing income or asset documents or obtaining a confirmation from the buyer's lawyer or accountant. Accredited status turns on income, net worth or certain credentials, and for most entities on assets or investments; check the current thresholds."
+    },
+    {
+      "sign": "An investor in the company's private round wants to resell its shares soon after buying.",
+      "remedy": "Treat them as restricted securities. Rule 144 sets a holding period that depends on whether the issuer reports to the SEC, and affiliates face further volume and notice conditions; check the current periods."
+    }
+  ],
+  "check_questions": [
+    "A startup founder posts that the company is raising a seed round and invites anyone interested to reach out. What has the company just put at risk?",
+    "Why does Rule 506(c) require verification of accredited status when 506(b) does not?",
+    "A customer prepays for future tokens that the company promotes as likely to rise in value. What test would you apply, and to which facts?",
+    "A supplier offers your client a discount in return for an upfront payment plus a share of the supplier's future revenue. What facts would tell you whether this is a commercial deal or an investment contract?",
+    "A company with 1,900 equity holders plans a large option grant. What would you check before saying whether it will cross the registration threshold?"
+  ],
+  "glossary": [
+    {
+      "term": "Security",
+      "meaning": "A financial instrument such as stock, a note or an investment contract, whose offer and sale federal securities law regulates. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Howey test",
+      "meaning": "The Supreme Court's test for an investment contract: money invested in a common enterprise with an expectation of profit from others' efforts."
+    },
+    {
+      "term": "Accredited investor",
+      "meaning": "A person or entity meeting SEC income, net-worth, asset or credential tests, treated as able to fend for itself."
+    },
+    {
+      "term": "General solicitation",
+      "meaning": "Offering securities through advertising or public communication to people without a prior relationship with the company."
+    },
+    {
+      "term": "Form D",
+      "meaning": "A short notice filed with the SEC after the first sale in a Regulation D offering."
+    },
+    {
+      "term": "Restricted securities",
+      "meaning": "Securities bought in a private placement that cannot be freely resold until a safe harbor such as Rule 144 is met."
+    },
+    {
+      "term": "Material nonpublic information",
+      "meaning": "Information not yet public that a reasonable investor would consider important to a decision to buy or sell."
+    },
+    {
+      "term": "Rescission",
+      "meaning": "Undoing a sale: the buyer returns the security and gets the purchase price back with interest."
+    },
+    {
+      "term": "Holder of record",
+      "meaning": "A person shown in the company's records as owning a security; the count used for the registration threshold, subject to exclusions."
+    },
+    {
+      "term": "Rule 10b5-1 plan",
+      "meaning": "A trading plan adopted while not holding material nonpublic information that gives an insider a defense to an insider-trading claim, if its conditions are met."
+    }
+  ],
+  "links": {
+    "works_with": []
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "securities-law",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "audit-rights",
+  "kind": "topic",
+  "name": "Audit and compliance rights",
+  "what_it_is": "Contract terms that let one party check that the other is keeping its promises: who may audit whom, how often, on what notice, over what scope, by which auditor, at whose cost, and what happens when the audit finds a problem. The same part of a deal usually covers the security reports a vendor must keep up, the records each side must retain, and the deadline to fix what an audit finds.",
+  "why_business_cares": "A customer that cannot verify a vendor's security, data handling or billing has promises it cannot test, and may be unable to answer its own regulators. A vendor that grants open-ended audits faces repeated disruption, cost, and exposure of confidential information, and a licensee facing a usage audit can owe back fees, interest and the audit bill. In practice routine audits are often never exercised; the right does most of its work after an incident, in front of a regulator, or as leverage in a billing dispute, so the terms for those moments matter most.",
+  "usual_positions": [
+    "Customer audit of a vendor: one routine audit a year, plus for-cause audits after a security incident, a suspected breach, a regulator's demand or a material change in the vendor's practices; longer notice for routine audits, much shorter for incidents.",
+    "Vendor-favorable attestation model: in place of direct audits, the vendor supplies an annual independent security report, a security certificate, a penetration test summary and answers to standard questionnaires, with targeted audits kept only after an incident or when a regulator requires one.",
+    "Licensor-favorable usage audit: once a year on advance written notice, during business hours and without unreasonable interference; the licensee pays any shortfall with interest, and the audit costs too if the shortfall passes a set percentage.",
+    "Licensee-favorable usage audit: self-certification first; an audit only on a reasonable belief of material non-compliance based on specific facts; an independent, mutually agreed auditor who is not a competitor; scope limited to the license metrics in dispute; and the licensor bears the cost.",
+    "Threshold-based cost allocation: the auditing party pays for a routine audit, the audited party pays if the audit finds material non-compliance, and the contract defines material (an underpayment over a set percentage, a significant security deficiency, or a failure exposing the other side to regulatory action).",
+    "Remediation tied to severity: findings graded from critical to low, each with its own deadline to fix and a remediation plan due soon after the report; missing a deadline on serious findings allows termination for cause, outside remediation at the vendor's expense, or service credits.",
+    "Regulated customers: the vendor cooperates, at no charge, when the customer's regulator requires access to its systems, documents and people, and a direct audit right is expected rather than attestation alone. Which regime applies (banking, health, payment card, federal cloud) and what it currently demands should be checked at the regulator's own guidance, not assumed."
+  ],
+  "what_to_ask": [
+    "What specific risk am I trying to verify (security controls, data handling, usage, billing, regulatory compliance), and would a report I can get today already answer it?",
+    "Would independent reports and certificates satisfy routine verification, and what carve-outs for incidents and regulators must sit beside them?",
+    "Does a regulator require this party to hold audit rights over this provider, and on what terms?",
+    "Who may conduct the audit: the auditing party's own staff, an independent auditor, either, and is a competitor excluded?",
+    "Who pays for the audit, and at what finding does the cost shift to the audited party?",
+    "When the audit finds a problem, what is the deadline to fix it, what evidence of the fix is owed, and what happens if it is missed?",
+    "Can audit findings be shared with regulators, insurers and counsel, while staying out of public use and away from competitors?",
+    "Which side has the bargaining power here (deal size, how hard it is to switch, how many customers ask the same, whether the customer's regulator insists), and does it support direct audits or attestation only?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The contract gives no audit right at all.",
+      "remedy": "Secure at least a for-cause audit right and a duty to deliver independent security reports."
+    },
+    {
+      "sign": "The audit would cost more than the value it brings.",
+      "remedy": "Rely on independent reports for routine verification and keep direct audits for incidents and regulators, but read the report: check that it covers the service being bought, that its period is recent, what exceptions it records, and which controls the customer is expected to run itself."
+    },
+    {
+      "sign": "Only scheduled audits are allowed, so nothing can be done after an incident.",
+      "remedy": "Add for-cause audits triggered by a security incident, suspected breach or regulator demand, on short notice."
+    },
+    {
+      "sign": "The vendor agrees to be audited but not to fix what is found.",
+      "remedy": "Add remediation deadlines by severity, evidence of the fix, and a termination right if serious findings stay open."
+    },
+    {
+      "sign": "Audit results are confidential to the vendor, so the customer cannot show them to its regulator.",
+      "remedy": "List permitted disclosures: regulators, counsel, insurers, and use in disputes between the parties."
+    },
+    {
+      "sign": "A vendor faces audits every quarter at its own expense.",
+      "remedy": "Cap routine audits at one a year and shift costs only when an audit finds material non-compliance."
+    },
+    {
+      "sign": "The customer may send a competitor's auditor or demand a source code review.",
+      "remedy": "Exclude competitors as auditors and limit scope to the obligations in the agreement, without proprietary technology."
+    },
+    {
+      "sign": "The audit scope is vague, inviting disputes over what may be examined.",
+      "remedy": "Require the notice to state the scope, and limit access to what is reasonably needed to verify the obligations audited."
+    }
+  ],
+  "check_questions": [
+    "A software-as-a-service vendor offers its annual independent security report in place of any audit, and your client is a regulated lender. What would you keep beside the report?",
+    "A licensor wants usage audits by its own employees on short notice. As licensee's counsel, which protections would you ask for first?",
+    "An audit finds an underpayment below the contract's cost-shifting threshold. Who pays what?",
+    "A large cloud vendor refuses any routine audit and your client is a mid-sized unregulated buyer. Which single audit term would you spend your leverage on, and why?",
+    "When would self-certification by a licensee be enough in place of an audit?"
+  ],
+  "glossary": [
+    {
+      "term": "For-cause audit",
+      "meaning": "An audit outside the routine schedule, triggered by an event such as a security incident, a suspected breach, a regulator's demand or a material change in practices."
+    },
+    {
+      "term": "Attestation in lieu of audit",
+      "meaning": "An arrangement where independent reports, certificates and questionnaire answers stand in for the customer's own audit."
+    },
+    {
+      "term": "Self-certification",
+      "meaning": "A written statement by the licensee of its user counts, installations and usage, where a false statement is a material breach."
+    },
+    {
+      "term": "SOC 2 Type II report",
+      "meaning": "A certified public accountant's report on an examination of a service provider's controls, as the AICPA describes it (checked November 2026); a report, not a certificate. Type II looks at how controls operated over a period, so check the period and any exceptions."
+    },
+    {
+      "term": "ISO 27001",
+      "meaning": "A certification for a vendor's information security management, evidenced by a certificate and an audit summary."
+    },
+    {
+      "term": "True-up",
+      "meaning": "Paying for usage beyond what was licensed, once an audit or count shows it."
+    },
+    {
+      "term": "Pooled audit",
+      "meaning": "One qualified third-party audit shared among several customers of the same vendor, in place of separate audits."
+    },
+    {
+      "term": "Materiality threshold",
+      "meaning": "The level of finding, such as an underpayment over a set percentage, that shifts audit costs or triggers other consequences."
+    },
+    {
+      "term": "Subprocessor",
+      "meaning": "A third party the vendor uses to process the customer's data, expected to meet the same compliance standards as the vendor."
+    },
+    {
+      "term": "Standard security questionnaire",
+      "meaning": "A widely used set of security questions a vendor answers once and shares with many customers, in place of each customer's own form."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "confidentiality",
+      "context-aware-risk-calibration",
+      "data-agreements",
+      "data-protection",
+      "economic-incentive-design-practical-enforceability",
+      "hierarchical-due-diligence",
+      "indemnification",
+      "multi-domain-expertise-synthesis",
+      "payment-terms",
+      "service-levels",
+      "situation-framing-stakeholder-identification",
+      "software-licensing",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "audit-rights",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "situation": {
+    "title": "The Uncapped Data Breach Loophole",
+    "sizing": {
+      "stakes": 3,
+      "complexity": 2,
+      "reversibility": 3,
+      "time": 2
+    },
+    "ask": {
+      "name": "Sarah",
+      "role": "Head of Partnerships",
+      "text": "Hey! We are so close to closing the license with ZenithPay. They just sent over the final redlines on the liability section. I saw that we agreed to a general cap on liability, but they carved out 'data breaches' from that cap. Since we are a fintech startup, they say it's standard for them to have unlimited exposure there. I want to tell them we accept this so we can launch by the end of Q3. Can I give them the green light?"
+    },
+    "brief": "You are Product Counsel for LedgerFlow, a fintech startup providing payment processing software. You are reviewing a software license deal with ZenithPay, a major payment processor. Sarah, the Head of Partnerships, wants to sign the deal quickly to meet a Q3 launch deadline. The current draft limits total liability to 2x the annual fees, but specifically excludes data breaches from this cap. Because LedgerFlow handles sensitive financial data, an uncapped breach could lead to catastrophic losses that the company cannot afford. You need to advise Sarah on whether to accept this 'standard' request or how to push back.",
+    "facts": {
+      "who": {
+        "question": "Who is responsible for the data security infrastructure?",
+        "text": "ZenithPay manages the core database, but LedgerFlow manages the encryption keys.",
+        "matters": true,
+        "why": "Determines if ZenithPay's 'standard' argument holds weight given our shared responsibility.",
+        "who_knows": "CTO"
+      },
+      "what": {
+        "question": "What is the specific wording of the data breach carve-out?",
+        "text": "The clause says: 'Neither party shall be liable for any breach of confidentiality or data privacy laws beyond the agreed Cap, except in the case of a Data Breach.'",
+        "matters": true,
+        "why": "Shows the ambiguity of what constitutes a 'Data Breach' versus a simple privacy violation.",
+        "who_knows": "Outside Counsel"
+      },
+      "when": {
+        "question": "When is the hard deadline for the Q3 launch?",
+        "text": "The marketing team needs the signed contract by Friday to begin the press release and onboarding.",
+        "matters": false,
+        "why": "Provides context on urgency but doesn't change the liability risk.",
+        "who_knows": "Sarah"
+      },
+      "where": {
+        "question": "Where will the data be stored?",
+        "text": "All data will reside on ZenithPay's private cloud servers.",
+        "matters": false,
+        "why": "Infrastructure location is secondary to the liability limit.",
+        "who_knows": "Engineering Team"
+      },
+      "why": {
+        "question": "Why does ZenithPay insist on an uncapped breach?",
+        "text": "They claim their cyber-insurance policy only covers liabilities up to a specific limit, and they don't want to pay out of pocket for anything above that.",
+        "matters": true,
+        "why": "Reveals that their 'standard' position is actually a limitation of their insurance coverage.",
+        "who_knows": "ZenithPay Legal"
+      },
+      "how": {
+        "question": "How much is the total annual fee for this license?",
+        "text": "The annual fee is $500,000.",
+        "matters": true,
+        "why": "Establishes the baseline for the 2x cap ($1M) vs. the infinite risk of an uncapped breach.",
+        "who_knows": "Finance"
+      }
+    },
+    "most": "why",
+    "advise": {
+      "audience": "Sarah",
+      "good_points": [
+        "Identifies the specific risk of an uncapped liability for data breaches.",
+        "Explains why ZenithPay's 'standard' argument is actually a reflection of their own insurance limits.",
+        "Provides a 'yes-if' solution by proposing a specific dollar cap for the breach.",
+        "Notes the involvement of the Finance team in approving the risk exposure."
+      ]
+    },
+    "variant": {
+      "changed_fact": "ZenithPay has confirmed they are willing to accept a $5 million cap on data breaches specifically to close the deal this week.",
+      "still_holds": true,
+      "why": "The good answer remains the same: counsel should advise Sarah to accept this specific cap because it moves the risk from 'infinite' to a 'planned' figure that Finance can approve, satisfying the Q3 deadline while protecting the company."
+    }
+  },
+  "point": {
+    "question": "Why is it important for Sarah to hit the Q3 launch deadline specifically?",
+    "key": {
+      "label": "Saw that",
+      "text": "The Q3 launch deadline is the primary driver for accepting the uncapped liability clause."
+    },
+    "second": {
+      "label": "Identified",
+      "text": "The marketing team requires the signed contract by Friday to initiate the press release and onboarding."
+    },
+    "third": {
+      "label": "Noted",
+      "text": "The company faces catastrophic losses from an uncapped breach, creating a conflict between the launch schedule and risk tolerance."
+    },
+    "reveal": "At this point, we must identify the business driver behind the deadline. Sarah wants to move quickly to hit a Q3 goal, but we need to understand if that goal outweighs the existential risk of an uncapped data breach. Knowing exactly what the deadline is tied to allows us to determine if there is room to negotiate a compromise, such as a higher cap, rather than accepting an unlimited liability just to satisfy a calendar date."
+  }
+}

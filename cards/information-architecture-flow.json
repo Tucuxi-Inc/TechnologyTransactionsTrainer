@@ -1,0 +1,185 @@
+{
+  "id": "information-architecture-flow",
+  "kind": "habit",
+  "name": "Route information by audience",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Map who knows and needs what, shape the detail for each audience, and join parallel threads so the organization speaks consistently.",
+  "tags": [
+    "information-management",
+    "knowledge-orchestration",
+    "strategic-communication",
+    "audience-segmentation",
+    "thread-integration",
+    "need-to-know",
+    "privilege",
+    "one-voice-to-counterparty"
+  ],
+  "when_to_use": [
+    "One update has to reach very different groups, such as engineering, support, sales and executives, before a launch or a deal closes.",
+    "Two teams are working the same issue in parallel, for example support is issuing guidance while legal is still reviewing it.",
+    "How much technical or legal detail each audience gets has not been decided.",
+    "It is unclear who in the organization knows the facts or holds the expertise a decision needs."
+  ],
+  "when_not": [
+    "A single person asks a single question with a single need: answer it directly, since there is no flow to design.",
+    "The question is whether and when to reveal something to the other side: settle that disclosure-timing choice first, then shape the internal flow.",
+    "A live incident whose response plan already fixes who speaks and who is told: follow that plan rather than redesign the flow mid-crisis."
+  ],
+  "key_ideas": [
+    "Information is not neutral: its structure, timing and amount of detail shape how it is received and acted on, so design the flow as carefully as the content.",
+    "Start by mapping who knows what, who needs what to decide well, and where the gaps between them lie.",
+    "One message for everyone often fits no one: structure one update in sections by audience, or send separate versions.",
+    "More detail is not always better: match the depth to each audience, and ask them what they want rather than assuming.",
+    "Where internal views may differ, align inside the organization before anything goes outside it, and respect what depends on what.",
+    "Parallel workstreams on the same issue produce contradictory messages unless someone checks for them and brings them together."
+  ],
+  "misconceptions": [
+    "Sending everything to everyone keeps everyone properly informed.",
+    "More information is always better.",
+    "Your own workstream is the only one touching this issue.",
+    "You already know how much detail each audience wants."
+  ],
+  "criteria": [
+    {
+      "id": "knowledge-mapped",
+      "statement": "Identifies who holds the relevant facts and expertise, who needs which information to make a good decision, and where information is unevenly held.",
+      "nudge": "Before writing anything, list who is involved and what each one knows.",
+      "smaller_steps": [
+        "Who has the facts this decision turns on, and are they in the conversation?",
+        "What am I assuming about who already knows, and how could I confirm it?"
+      ],
+      "reasoning": "Coordination depends on knowing who knows what. Bringing the person closest to the system or the customer into the thread often settles a question that would otherwise go around in circles. Mapping needs as well as knowledge shows who must be told and who need not be."
+    },
+    {
+      "id": "audiences-segmented",
+      "statement": "Structures information for each audience with different needs, using sections or separate versions where one format will not serve.",
+      "nudge": "Picture each reader finding the part meant for them.",
+      "smaller_steps": [
+        "What does each group need to do once it reads this?"
+      ],
+      "reasoning": "Different groups act on different parts of the same news. A single structured update with a section per audience can serve many readers at once. Where needs conflict, separate versions work better."
+    },
+    {
+      "id": "sequence-respected",
+      "statement": "Aligns internally before communicating externally where views may differ, and follows the order that dependencies between pieces of information require.",
+      "nudge": "Ask who should hear this before anyone outside does.",
+      "smaller_steps": [
+        "Is there anyone inside whose view could change the message?"
+      ],
+      "reasoning": "The order in which people learn things affects how they receive it and what follows. Going outside before the inside agrees invites a public reversal. Some information only makes sense once something else is known."
+    },
+    {
+      "id": "detail-calibrated",
+      "statement": "Simplifies where more detail would confuse, gives depth where the audience needs real understanding, and checks with the audience when unsure.",
+      "nudge": "Think about what this reader will do with each paragraph.",
+      "smaller_steps": [
+        "Which detail here could raise a question this reader would not otherwise have?"
+      ],
+      "reasoning": "The right amount of detail depends on the reader and the purpose. An executive needs the decision and its risk; an engineer may need the specifics. Offering a summary or asking whether the detail is useful avoids guessing."
+    },
+    {
+      "id": "threads-integrated",
+      "statement": "Checks for parallel workstreams that touch the same issue, brings them together, and coordinates so communications do not contradict one another.",
+      "nudge": "Look sideways for anyone else already working on this.",
+      "smaller_steps": [
+        "Has any other team already said something about this issue?"
+      ],
+      "reasoning": "Uncoordinated information creates confusion inside and outside the organization. When an urgent issue appears, other teams may already be issuing guidance. In a negotiation, mixed messages from sales and legal hand the other side leverage, since it can press whichever answer suits it. Naming one owner for each open point keeps the position consistent."
+    },
+    {
+      "id": "distribution-limits-checked",
+      "statement": "Checks whether confidentiality terms, privilege or internal policy limit who may receive the information, and shapes the distribution list to fit before sending.",
+      "nudge": "Look at the list of recipients as carefully as the content.",
+      "smaller_steps": [
+        "Does a confidentiality agreement limit this information to people with a need to know?",
+        "Does this message mix legal advice with a business update going to a wide list?"
+      ],
+      "reasoning": "Information received from a counterparty often comes under an agreement that limits it to people who need it for the deal. Legal advice spread across a wide business list may be harder to protect as privileged, so keep advice in a narrower message and check with counsel when unsure. Competitively sensitive data in a deal between competitors may need a restricted group, which antitrust counsel should set. Who receives something is hard to undo."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who knows the facts here, and who needs them to decide?",
+      "Who should speak for the organization on this, so parallel teams do not send different messages?"
+    ],
+    "what": [
+      "What else is in motion in the organization that anything said about this could contradict?",
+      "Which of the people involved might be missing a fact everyone else takes for granted?"
+    ],
+    "how": [
+      "How much detail does this audience actually need?"
+    ],
+    "whether": [
+      "Does anything need internal agreement before anyone communicates about this outside the team?",
+      "Does any confidentiality term, privilege or policy limit who may receive what you know here?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "One long, unstructured update goes to a large list across many teams.",
+      "remedy": "Break it into sections by audience, or send separate versions."
+    },
+    {
+      "sign": "Support publishes customer guidance while legal is still reviewing the same issue.",
+      "remedy": "Check for parallel threads and join them before anything is published."
+    },
+    {
+      "sign": "A customer receives technical detail that raises a concern they never had.",
+      "remedy": "Match the detail to what the customer needs to act, while keeping it accurate."
+    },
+    {
+      "sign": "Legal advice is pasted into a broad business update.",
+      "remedy": "Send the advice separately to those who need it, and check with counsel before widening the list."
+    },
+    {
+      "sign": "Sales and legal each tell the counterparty something different about the same open point.",
+      "remedy": "Name one owner for each open point and route the other side's questions to that person."
+    }
+  ],
+  "levels": {
+    "novice": "Sends the same message to everyone in one format and is unaware of other threads on the same issue.",
+    "competent": "Adapts some messages to their audience and sometimes joins related threads, but not as a matter of course.",
+    "expert": "Maps who knows and needs what and checks that map, limits distribution to who may and must know, sizes detail per audience, and keeps one voice to the other side."
+  },
+  "examples": [
+    "Before a product launch at Corvid Systems, counsel's update on the new terms of service goes to engineering, support, regional sales and executives in one message with a section for each: what changes, what support should say, which markets differ, and the one decision executives must make.",
+    "Reviewing a customer complaint about data retention, counsel at Tallis Health learns the support team has already drafted a reply. She brings the support lead and the engineer who runs the storage system into one thread so a single, checked answer goes out.",
+    "A prospective partner shares its pricing model under a confidentiality agreement limited to employees who need it for the evaluation. Counsel at Brennick Software removes the wider sales list from the deal thread, sets up a small evaluation group, and sends the rest of the team a summary that leaves out the partner's figures."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "cross-functional-constraint-synthesis",
+      "document-lifecycle-intelligence",
+      "information-revelation-strategy",
+      "post-task-reflection-process-improvement",
+      "stakeholder-mental-model-construction",
+      "strategic-communication-architecture",
+      "strategic-communication-framing",
+      "strategic-timing-window-recognition-enhanced",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-stakeholder-ecosystem-mapping",
+        "adds": "Map who holds the facts as well as who needs them, and bring the person closest to the system or customer into the thread, since that often settles a question going in circles.",
+        "reviewed": true
+      },
+      {
+        "card": "u-strategic-communication-architecture",
+        "adds": "Give each audience its own section or version, align inside before anything goes out, check confidentiality and privilege limits on the recipient list, and name one voice per open point.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "information-architecture-flow",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

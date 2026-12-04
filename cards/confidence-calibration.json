@@ -1,0 +1,189 @@
+{
+  "id": "confidence-calibration",
+  "kind": "habit",
+  "name": "Say how sure you are",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Judge whether what you know is enough for the stakes and the timeline, then answer, research or escalate, and say how sure you are.",
+  "tags": [
+    "knowledge-assessment",
+    "uncertainty-management",
+    "confidence-threshold",
+    "research-optimization",
+    "self-monitoring",
+    "launch-review",
+    "quick-legal-question",
+    "escalation"
+  ],
+  "when_to_use": [
+    "A business partner wants a clear answer now, and you know part of the law or the contract but are unsure it is enough.",
+    "More research would improve the answer but would cost time the deal or launch does not have.",
+    "The question crosses several areas, such as privacy and export rules on one feature, and your knowledge is uneven across them.",
+    "Someone expects a confident recommendation and the cost of being off varies sharply with what is at stake."
+  ],
+  "when_not": [
+    "A question governed by a settled rule you know well and have applied recently: answer it, since weighing your confidence adds nothing.",
+    "A formal legal opinion, filing or certification that carries its own required standard of diligence: meet that standard regardless of the stakes calculation.",
+    "The question sits wholly outside your field, such as tax on a cross-border deal: route it to the right expert first instead of rating your own thin knowledge."
+  ],
+  "key_ideas": [
+    "Perfect information is rarely available and never free, so the confidence you need depends on the stakes and the time available.",
+    "Sound directional guidance with its uncertainty stated serves better than delaying indefinitely or guessing with false confidence.",
+    "There is no single threshold: the confidence a decision needs rises with the stakes, with how hard it is to reverse, and with how risk-averse the people relying on it are.",
+    "Sort each gap: one you can research quickly, one that needs long investigation, and one that is uncertain by nature. Each calls for a different response.",
+    "There are four ways to respond: answer now with caveats, research a targeted point first, give a preliminary view with a plan to follow up, or escalate to someone better placed.",
+    "State what you are confident about and what you are not, in a way that still lets the business act."
+  ],
+  "misconceptions": [
+    "Saying you are unsure undermines your credibility.",
+    "Every question deserves the same level of certainty before you answer it.",
+    "If you cannot be sure, the safer course is not to answer.",
+    "More research always improves the answer enough to justify the time."
+  ],
+  "criteria": [
+    {
+      "id": "stakes-matched-to-confidence",
+      "statement": "Matches the confidence it requires to what is at stake: researching or escalating when stakes are high and confidence low, answering with qualifiers when stakes are low, and answering with conviction when confidence is high.",
+      "nudge": "Weigh what it would cost to be off against what it would cost to wait.",
+      "smaller_steps": [
+        "How bad would it be if this answer turned out to be off?"
+      ],
+      "reasoning": "The investment in confidence should match the impact of being off. Ask too how easily the decision can be undone: an internal plan can be revised, but a signed commitment, a concession given to the other side or a public statement usually cannot. A high-stakes, hard-to-reverse question answered on thin knowledge needs research or a more expert view. Where confidence is already high, hedging only weakens useful advice."
+    },
+    {
+      "id": "research-sized-to-the-gap",
+      "statement": "Researches gaps that can be closed quickly, gives preliminary guidance where a gap needs long investigation, and acknowledges uncertainty where the gap cannot be closed.",
+      "nudge": "Ask what kind of gap this is before deciding how to fill it.",
+      "smaller_steps": [
+        "Could an hour of targeted research close this gap, or not?"
+      ],
+      "reasoning": "Research is worth doing where it meaningfully raises confidence for its cost. Some gaps close with one targeted check. Others need weeks, so a preliminary view now is more useful. Some cannot be closed at all, and saying so is the honest answer."
+    },
+    {
+      "id": "timeline-weighed",
+      "statement": "Balances the quality of the answer against when it is needed: answering with qualifiers when time is short, researching first when the timeline allows, and giving a best view with clear uncertainty when a decision is urgent.",
+      "nudge": "Find out when the answer is really needed.",
+      "smaller_steps": [
+        "What happens if the answer comes tomorrow instead of today?"
+      ],
+      "reasoning": "A good answer that arrives after the decision is made has no value. When the timeline is flexible, close the significant gaps first. When it is not, give the best view available and be clear about what is uncertain."
+    },
+    {
+      "id": "stakeholder-tolerance-read",
+      "statement": "Reads how much uncertainty the person relying on the answer can accept, and either raises confidence, communicates uncertainty clearly, or escalates accordingly.",
+      "nudge": "Think about the person who will act on this answer.",
+      "smaller_steps": [
+        "Does this person want a firm answer, or a direction they can test?"
+      ],
+      "reasoning": "A stakeholder who expects certainty needs either more research or a clear statement of the limits. One comfortable with uncertainty can work from directional guidance. A risk-averse one may need higher confidence or a more senior view."
+    },
+    {
+      "id": "uncertainty-stated-usefully",
+      "statement": "Communicates its confidence level and its limits in a way that stays credible and still gives guidance the business can act on.",
+      "nudge": "Separate what you are sure of from what you are not, in the answer itself.",
+      "smaller_steps": [
+        "Which one part of your answer is least certain?"
+      ],
+      "reasoning": "Being explicit about limits is part of the advice, not a weakness in it. A clear split between what is firm and what is open lets the reader act on the firm part. A qualifier that names the open point is more useful than general hedging."
+    },
+    {
+      "id": "own-certainty-tested",
+      "statement": "Checks whether its confidence rests on knowledge or on familiarity, by asking when the rule was last checked, what assumption could fail, and whether the area is one where the law or the facts change quickly.",
+      "nudge": "Ask where your feeling of certainty comes from.",
+      "smaller_steps": [
+        "When did you last confirm this rule against a current source?",
+        "What single fact, if it turned out differently, would change your answer?"
+      ],
+      "reasoning": "Feeling sure is not the same as being right, and people tend to feel most sure in areas they know a little about. A rule remembered from an earlier matter may have changed, especially in fast-moving areas such as privacy. Naming the one fact that would flip the answer shows whether the confidence is warranted. Looking back at past calls shows whether your confidence has tended to run high or low."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who will rely on what you tell the business, and will your caveats reach them?"
+    ],
+    "what": [
+      "What do you know here with high confidence, and what are you assuming?",
+      "What would it cost to be off here, compared with the cost of waiting?"
+    ],
+    "when": [
+      "When did you last check the rule this turns on, and could it have changed since?"
+    ],
+    "why": [
+      "Why are you as sure as you are about this: from checking, or from familiarity?"
+    ],
+    "how": [
+      "How much would another hour of research actually change what you would tell the business?"
+    ],
+    "whether": [
+      "Should this go to someone with deeper expertise before you give a view?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "A low-stakes, easily reversed question waits days for exhaustive research.",
+      "remedy": "Time-box the research and give a directional answer with its caveats."
+    },
+    {
+      "sign": "A confident yes is given on a point never checked.",
+      "remedy": "Say what you are sure of and what you are assuming, or check the point first."
+    },
+    {
+      "sign": "The answer is so hedged that the business cannot act on it.",
+      "remedy": "Give a recommendation, then name the conditions that would change it."
+    },
+    {
+      "sign": "A quick, hedged chat reply is forwarded upward and treated as the legal position.",
+      "remedy": "Put the confidence level and the open point in writing with the answer, and say what would change it."
+    }
+  ],
+  "levels": {
+    "novice": "Either researches everything to exhaustion or answers with confidence it has not earned, and does not say how sure it is.",
+    "competent": "Spots the gaps in what it knows but sometimes over-researches or understates the uncertainty in the answer it gives.",
+    "expert": "Matches the confidence it needs to stakes and reversibility, tests its own certainty, time-boxes research to gaps that matter, and states what is firm and what is open."
+  },
+  "examples": [
+    "A product manager at Fernwood Labs asks whether a new data feature can launch in another state next week. Counsel knows the general framework but not that state's rules. She gives a preliminary view, names the one open point, and commits to a one-day targeted check before launch is confirmed.",
+    "A sales lead asks whether a customer's demand for uncapped liability for data incidents can be accepted to close the quarter. The stakes are high and counsel is confident it falls outside company policy, so she answers firmly and offers the capped alternatives the policy allows.",
+    "A business lead asks whether a court would enforce a broad non-solicitation clause in a reseller agreement. Counsel recognizes the answer turns on unsettled law and on facts not yet known, so no research will make it certain. She says so, gives the likely range, and suggests drafting a narrower clause that holds up either way."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "document-lifecycle-intelligence",
+      "epistemic-validation-reconciliation",
+      "expertise-authority-boundary-recognition-enhanced",
+      "post-task-reflection-process-improvement",
+      "resource-allocation-under-uncertainty",
+      "stakeholder-mental-model-construction",
+      "strategic-communication-framing",
+      "strategic-timing-window-recognition-enhanced",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-confidence-calibration",
+        "adds": "Put the confidence level and the one open point in writing beside a clear recommendation, since a hedged chat reply often travels upward and is read as the settled legal position.",
+        "reviewed": true
+      },
+      {
+        "card": "u-information-sufficiency-calibration",
+        "adds": "Sort each gap as quick to close, slow to close or unknowable, then answer with caveats, time-box a targeted check, give a preliminary view with follow-up, or escalate, by stakes and how hard the call is to undo.",
+        "reviewed": true
+      },
+      {
+        "card": "u-overconfidence-detection",
+        "adds": "Ask when you last checked the rule against a current source, whether the area moves fast, such as privacy, and which single fact would flip the answer.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "confidence-calibration",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

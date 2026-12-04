@@ -1,0 +1,87 @@
+{
+  "id": "friday-signature",
+  "title": "Friday signature",
+  "kind": "routine",
+  "level": "guided",
+  "sizing": { "stakes": 2, "complexity": 1, "reversibility": 2, "time": 2 },
+  "ask": {
+    "name": "Dana",
+    "role": "VP Sales",
+    "text": "We need the Northwind order form signed by Friday. Their lawyer wants our liability cap removed for data breaches. Can you just say yes?"
+  },
+  "brief": "Dana, your VP of Sales at a software company, wants a customer order form signed by Friday. The customer, Northwind, wants the cap on liability removed for data breaches. You are the company's product counsel.",
+  "suggestions": [
+    { "id": "sg-who", "word": "who", "text": "Who else is affected if we agree?", "fact": "f-who" },
+    { "id": "sg-what", "word": "what", "text": "What data do we hold for them?", "fact": "f-what" },
+    { "id": "sg-when", "word": "when", "text": "When does the contract start?", "fact": "f-when" },
+    { "id": "sg-where", "word": "where", "text": "Where does their data live?", "fact": "f-where" },
+    { "id": "sg-why", "word": "why", "text": "Why Friday?", "fact": "f-why" },
+    { "id": "sg-how", "word": "how", "text": "How big is this deal?", "fact": "f-how" }
+  ],
+  "facts": [
+    { "id": "f-who", "text": "If something goes wrong, support takes the first call from Northwind, and finance carries the cost. Neither team has seen this term.", "word": "who", "matters": "yes", "why": "It shows who lives with the term after the sale closes.", "who_knows": "Head of support and the finance lead" },
+    { "id": "f-what", "text": "We only hold their usage logs. There is no personal data in the account.", "word": "what", "matters": "most", "why": "What is exposed decides how large a breach could really be.", "who_knows": "Product and security" },
+    { "id": "f-when", "text": "The contract starts on the first of next month.", "word": "when", "matters": "no", "why": "The start date does not change the risk of the term.", "who_knows": "Dana" },
+    { "id": "f-where", "text": "Their data sits in our US region.", "word": "where", "matters": "no", "why": "The location is ordinary and raises no special rules here.", "who_knows": "Engineering" },
+    { "id": "f-why", "text": "Friday is quarter end. If it slips, the deal moves to next quarter.", "word": "why", "matters": "yes", "why": "It shows what the deadline is attached to and what slipping costs.", "who_knows": "Dana" },
+    { "id": "f-how", "text": "It is about 4% of this quarter's target.", "word": "how", "matters": "yes", "why": "The size of the deal tells you how much risk it is worth carrying.", "who_knows": "Dana and finance" }
+  ],
+  "points": [
+    {
+      "habit": "who-else-is-affected",
+      "target": "after-the-sale",
+      "question": "Dana asked you for a yes. Who besides Dana will have to live with that yes once the deal is signed?",
+      "notices": [
+        { "label": "Named support and finance as the teams who carry it", "text": "Support and finance carry this after the sale closes: support takes the first call, finance pays." },
+        { "label": "Saw that neither team has seen the term", "text": "Neither of those teams has seen the term yet." },
+        { "label": "Saw that Dana is paid for the signature, not the aftermath", "text": "Dana is paid for the signature, not for the aftermath." }
+      ],
+      "reveal": "Support and finance carry this term after the sale closes. Support takes the first call from Northwind after a breach, and finance carries the cost. Neither has seen the request, and Dana is paid for the signature, not the aftermath. Asking who gets the first phone call finds them."
+    },
+    {
+      "habit": "why-now",
+      "target": "what-date-is-for",
+      "question": "Friday feels pressing. What do you think that date is attached to?",
+      "notices": [
+        { "label": "Tied Friday to the quarter end", "text": "Friday is quarter end, and the deal moves a quarter if it slips." },
+        { "label": "Told Dana's date apart from a date Northwind needs", "text": "A date that belongs to Dana's sales target is not the same as a date Northwind needs." },
+        { "label": "Saw that a short question to Dana would settle it", "text": "A short question to Dana is enough to find the reason." }
+      ],
+      "reveal": "Friday is Dana's quarter end, and the deal moves to next quarter if it slips. That is a cost to Dana's target. It is not a legal deadline, and nothing in Northwind's position says they need Friday. Knowing that tells you how much weight the date deserves."
+    },
+    {
+      "habit": "offer-a-yes-if",
+      "target": "a-condition",
+      "question": "You do not want to say a flat yes, and a flat no will stall the deal. What is a version of yes you could offer Dana?",
+      "notices": [
+        { "label": "Named a condition for agreeing", "text": "A middle path is a yes with a condition attached: you say what would have to be true, or which term would change, for you to agree." },
+        { "label": "Kept the cap a stated number", "text": "The cap is never removed, even on a condition: our liability for a data breach keeps a stated limit, a number." },
+        { "label": "Gave Dana something she can take to Northwind today", "text": "The condition should be one Dana can take to Northwind this afternoon." }
+      ],
+      "reveal": "Offer a yes-if: we could agree to a separate, higher cap for data breaches, set at a stated sum. Because Northwind's account holds only usage logs, a figure like that is a small exposure, and Dana has something specific to take to their lawyer today.",
+      "press": {
+        "notice": 1,
+        "question": "Under your condition, what number would you put on our liability for a data breach?",
+        "tell": "A yes with no number attached leaves finance an exposure it cannot plan for. Keep your condition, and put a stated sum or a multiple of the fees on the cap, so the yes is one the company can carry."
+      }
+    }
+  ],
+  "topics": ["liability-caps"],
+  "advise": {
+    "audience": "Dana, who is not a lawyer",
+    "good_points": [
+      "Name the people who carry the term after signing.",
+      "Say what Friday is attached to and what slipping costs.",
+      "Offer a specific conditional yes that Dana can act on."
+    ]
+  },
+  "variant": {
+    "changed_fact": "Northwind's account holds patient records",
+    "still_holds": false,
+    "why": "Patient records are sensitive personal data. A breach could be far larger and carry its own legal duties, so the earlier comfort with a higher cap no longer holds without much more care."
+  },
+  "source": "seed",
+  "reviewed": true,
+  "reviewer": "Kevin Keller",
+  "reviewed_on": "2026-11-26"
+}

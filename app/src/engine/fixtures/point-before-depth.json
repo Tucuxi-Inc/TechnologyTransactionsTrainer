@@ -1,0 +1,172 @@
+{
+ "situation": {
+  "title": "API integration partnership: Tidewell Cold Chain",
+  "sizing": {
+   "stakes": 2,
+   "complexity": 1,
+   "reversibility": 2,
+   "time": 1
+  },
+  "ask": {
+   "name": "Ingrid",
+   "role": "VP Partnerships",
+   "text": "Tidewell's lawyer sent the partner agreement back. They want us fully liable, no cap, for any spoiled cargo if our routing API goes down. I'd like to sign by the 15th. Can we just agree?"
+  },
+  "brief": "You are product counsel at Larkspur Routing, a logistics platform that plans delivery routes for trucking companies. Ingrid, VP Partnerships, wants to sign an API integration partnership with Tidewell Cold Chain, a refrigerated trucking company, by the 15th. Tidewell's lawyer wants Larkspur to carry unlimited liability for spoiled cargo whenever Larkspur's routing service fails.",
+  "facts": {
+   "who": {
+    "question": "Who would handle a spoilage claim?",
+    "text": "A spoilage claim would go to Larkspur's two-person claims desk, and finance would pay it. Larkspur's insurance does not cover cargo losses. Neither team has seen Tidewell's request.",
+    "matters": true,
+    "why": "It shows who lives with the term after signing, and that no insurance stands behind it.",
+    "who_knows": "The claims lead and the finance director"
+   },
+   "what": {
+    "question": "What does our API actually control?",
+    "text": "The API only suggests routes. Tidewell's own equipment runs the cooling units, and drivers can leave a suggested route.",
+    "matters": true,
+    "why": "It decides how often an outage of ours could really spoil a load, and so how large the exposure is.",
+    "who_knows": "The product manager for the routing API"
+   },
+   "when": {
+    "question": "When does Tidewell need the integration live?",
+    "text": "Tidewell wants it live by September 1, before its peak season, and its engineers have already built against Larkspur's test system.",
+    "matters": true,
+    "why": "Tidewell has already invested in the integration, which gives Larkspur room to hold a limit.",
+    "who_knows": "The partner engineering lead"
+   },
+   "where": {
+    "question": "Where would a dispute be decided?",
+    "text": "The draft names Delaware law and Delaware courts, Larkspur's usual choice.",
+    "matters": false,
+    "why": "The forum is ordinary here and does not change the risk of the term.",
+    "who_knows": "Ingrid"
+   },
+   "why": {
+    "question": "Why does Ingrid want it signed by the 15th?",
+    "text": "Ingrid wants to announce the partnership at a logistics trade show on the 18th. Nothing in Tidewell's draft depends on that date.",
+    "matters": true,
+    "why": "It shows the date belongs to Ingrid's plans, not to anything Tidewell needs.",
+    "who_knows": "Ingrid"
+   },
+   "how": {
+    "question": "How much is the deal worth?",
+    "text": "The partnership pays Larkspur about $240,000 a year. One refrigerated load of Tidewell's can be worth $300,000.",
+    "matters": true,
+    "why": "One spoiled load could cost more than a year of fees, so an uncapped term could outweigh the deal.",
+    "who_knows": "Ingrid and finance"
+   }
+  },
+  "most": "what",
+  "advise": {
+   "audience": "Ingrid, who is not a lawyer",
+   "good_points": [
+    "Name who at Larkspur would carry a spoilage claim.",
+    "Say what the 15th is tied to, and that Tidewell's own date is later.",
+    "Offer a yes with a stated limit tied to what the API controls."
+   ]
+  },
+  "variant": {
+   "changed_fact": "The API also sets the temperature on Tidewell's cooling units, and the trucks follow it automatically.",
+   "still_holds": false,
+   "why": "If Tidewell's trucks follow Larkspur's set temperature automatically, an outage of ours could spoil a load directly. The exposure becomes real and large, so a separate limit would need to be priced with insurance and fees in mind, and the earlier comfort no longer holds without much more care."
+  }
+ },
+ "prompts": {
+  "guided|0": {
+   "system": "You write one point of a training scenario for a lawyer learning to advise on technology deals: the mentor's question at this point, what a good answer notices, and the reasoning. The situation is under SCENARIO and the habit this point practices is given below. An app checks what you write before anyone reads it.\nReply with JSON only, in exactly this shape:\n{ \"question\": \"<the mentor's question, at most 300 characters>\",\n  \"key\": N, \"second\": N, \"third\": N,\n  \"reveal\": \"<aim for about 115 words; never more than 900 characters>\" }\nN is { \"label\": \"<at most 80 characters>\", \"text\": \"<at most 300 characters>\" }. \"third\" may be left out.\nRules:\n1. The question asks the learner to do this habit's thinking about this situation. It is one question, in the mentor's voice, in plain words. At most one short sentence may come before it, only to tie it to what the colleague asked, and that sentence holds nothing the ask and the brief do not say.\n2. The angle only tilts which side of the situation the question looks at, and it never shapes a notice. If the angle does not fit this habit, leave the angle out.\n3. Use only what the situation says. Do not bring in a person, team, company, product or date that the situation does not mention.\n4. The learner has not written anything yet: never ask about something they wrote, or whether they did something.\n5. The question may use what the ask and the brief say. It never states any of the six facts or what the key notice names; the learner has to ask for those.\n6. \"key\" is the idea this habit calls for here: its \"text\" says it as a sentence about this situation, true of every answer that shows the habit, with no remedy and no number, and not copied from a fact.\n7. \"second\" and \"third\" are further specifics a strong answer also shows: each a different idea, each a sentence about this situation, never about the learner. A remedy or a number belongs here or in the reveal.\n8. Each \"label\" says what the learner did: a complete phrase of three to eight words, in the past tense, that names the thing they noticed or did. Labels differ from each other, are not questions, never end with an ellipsis, and do not appear in the question.\n9. \"reveal\" says, in the mentor's voice, what this situation called for at this point and why, from the facts.\n10. Never the words \"wrong\" or \"incorrect\". Name no real company, product or person.\n\nHabit: Who else is affected\nIn one line: Before you answer a deal question, list everyone who will live with the answer after the signing.\nThis point practices: Names the teams who deal with the consequences after the deal closes, not only the people who negotiated it.\nWays an experienced counsel asks this; shape your question from one of them, fitted to this situation:\n- Who gets the first call when this fails?\n- Who pays if it does?\n- What will that team be asked to do that they do not do today?\nWhat the mentor will say later if the learner misses it; your question must not repeat these, and no label may appear in them:\n- Think about the day something goes badly a year from now. Who is in the room that day?\n- If there is a breach next year, who gets the first phone call, and who writes the check?",
+   "user": "SCENARIO\nAPI integration partnership: Tidewell Cold Chain\nIngrid (VP Partnerships) asks: Tidewell's lawyer sent the partner agreement back. They want us fully liable, no cap, for any spoiled cargo if our routing API goes down. I'd like to sign by the 15th. Can we just agree?\nYou are product counsel at Larkspur Routing, a logistics platform that plans delivery routes for trucking companies. Ingrid, VP Partnerships, wants to sign an API integration partnership with Tidewell Cold Chain, a refrigerated trucking company, by the 15th. Tidewell's lawyer wants Larkspur to carry unlimited liability for spoiled cargo whenever Larkspur's routing service fails.\nFacts:\n- who: A spoilage claim would go to Larkspur's two-person claims desk, and finance would pay it. Larkspur's insurance does not cover cargo losses. Neither team has seen Tidewell's request.\n- what: The API only suggests routes. Tidewell's own equipment runs the cooling units, and drivers can leave a suggested route.\n- when: Tidewell wants it live by September 1, before its peak season, and its engineers have already built against Larkspur's test system.\n- where: The draft names Delaware law and Delaware courts, Larkspur's usual choice.\n- why: Ingrid wants to announce the partnership at a logistics trade show on the 18th. Nothing in Tidewell's draft depends on that date.\n- how: The partnership pays Larkspur about $240,000 a year. One refrigerated load of Tidewell's can be worth $300,000.\n\nPOINT\nAngle for the question: what is at risk here, for whom, and how hard it would be to undo."
+  },
+  "guided|1": {
+   "system": "You write one point of a training scenario for a lawyer learning to advise on technology deals: the mentor's question at this point, what a good answer notices, and the reasoning. The situation is under SCENARIO and the habit this point practices is given below. An app checks what you write before anyone reads it.\nReply with JSON only, in exactly this shape:\n{ \"question\": \"<the mentor's question, at most 300 characters>\",\n  \"key\": N, \"second\": N, \"third\": N,\n  \"reveal\": \"<aim for about 115 words; never more than 900 characters>\" }\nN is { \"label\": \"<at most 80 characters>\", \"text\": \"<at most 300 characters>\" }. \"third\" may be left out.\nRules:\n1. The question asks the learner to do this habit's thinking about this situation. It is one question, in the mentor's voice, in plain words. At most one short sentence may come before it, only to tie it to what the colleague asked, and that sentence holds nothing the ask and the brief do not say.\n2. The angle only tilts which side of the situation the question looks at, and it never shapes a notice. If the angle does not fit this habit, leave the angle out.\n3. Use only what the situation says. Do not bring in a person, team, company, product or date that the situation does not mention.\n4. The learner has not written anything yet: never ask about something they wrote, or whether they did something.\n5. The question may use what the ask and the brief say. It never states any of the six facts or what the key notice names; the learner has to ask for those.\n6. \"key\" is the idea this habit calls for here: its \"text\" says it as a sentence about this situation, true of every answer that shows the habit, with no remedy and no number, and not copied from a fact.\n7. \"second\" and \"third\" are further specifics a strong answer also shows: each a different idea, each a sentence about this situation, never about the learner. A remedy or a number belongs here or in the reveal.\n8. Each \"label\" says what the learner did: a complete phrase of three to eight words, in the past tense, that names the thing they noticed or did. Labels differ from each other, are not questions, never end with an ellipsis, and do not appear in the question.\n9. \"reveal\" says, in the mentor's voice, what this situation called for at this point and why, from the facts.\n10. Never the words \"wrong\" or \"incorrect\". Name no real company, product or person.\n\nHabit: Why now\nIn one line: When a deadline is pushing you, find out what it is really attached to and what moving it would cost.\nThis point practices: Asks what the deadline is attached to, such as a quarter end, a launch or a budget cycle.\nWays an experienced counsel asks this; shape your question from one of them, fitted to this situation:\n- What changes for us if it slips a week?\n- When does the other side's own deadline fall?\n- Why this date and not the next one?\nWhat the mentor will say later if the learner misses it; your question must not repeat these, and no label may appear in them:\n- A date usually exists because something else depends on it. What might that something be here?\n- What happens on the business side if the signature comes the Monday after?",
+   "user": "SCENARIO\nAPI integration partnership: Tidewell Cold Chain\nIngrid (VP Partnerships) asks: Tidewell's lawyer sent the partner agreement back. They want us fully liable, no cap, for any spoiled cargo if our routing API goes down. I'd like to sign by the 15th. Can we just agree?\nYou are product counsel at Larkspur Routing, a logistics platform that plans delivery routes for trucking companies. Ingrid, VP Partnerships, wants to sign an API integration partnership with Tidewell Cold Chain, a refrigerated trucking company, by the 15th. Tidewell's lawyer wants Larkspur to carry unlimited liability for spoiled cargo whenever Larkspur's routing service fails.\nFacts:\n- who: A spoilage claim would go to Larkspur's two-person claims desk, and finance would pay it. Larkspur's insurance does not cover cargo losses. Neither team has seen Tidewell's request.\n- what: The API only suggests routes. Tidewell's own equipment runs the cooling units, and drivers can leave a suggested route.\n- when: Tidewell wants it live by September 1, before its peak season, and its engineers have already built against Larkspur's test system.\n- where: The draft names Delaware law and Delaware courts, Larkspur's usual choice.\n- why: Ingrid wants to announce the partnership at a logistics trade show on the 18th. Nothing in Tidewell's draft depends on that date.\n- how: The partnership pays Larkspur about $240,000 a year. One refrigerated load of Tidewell's can be worth $300,000.\n\nPOINT\nAngle for the question: what the request takes for granted that may not be true.\nQuestions already asked at earlier points; ask something different from these:\n- Say a load spoils next spring and Tidewell blames our routing service: who at Larkspur gets the first call, and who pays?"
+  },
+  "guided|2": {
+   "system": "You write one point of a training scenario for a lawyer learning to advise on technology deals: the mentor's question at this point, what a good answer notices, and the reasoning. The situation is under SCENARIO and the habit this point practices is given below. An app checks what you write before anyone reads it.\nReply with JSON only, in exactly this shape:\n{ \"question\": \"<the mentor's question, at most 300 characters>\",\n  \"key\": N, \"second\": N, \"third\": N,\n  \"reveal\": \"<aim for about 115 words; never more than 900 characters>\" }\nN is { \"label\": \"<at most 80 characters>\", \"text\": \"<at most 300 characters>\" }. \"third\" may be left out.\nRules:\n1. The question asks the learner to do this habit's thinking about this situation. It is one question, in the mentor's voice, in plain words. At most one short sentence may come before it, only to tie it to what the colleague asked, and that sentence holds nothing the ask and the brief do not say.\n2. The angle only tilts which side of the situation the question looks at, and it never shapes a notice. If the angle does not fit this habit, leave the angle out.\n3. Use only what the situation says. Do not bring in a person, team, company, product or date that the situation does not mention.\n4. The learner has not written anything yet: never ask about something they wrote, or whether they did something.\n5. The question may use what the ask and the brief say. It never states any of the six facts or what the key notice names; the learner has to ask for those.\n6. \"key\" is the idea this habit calls for here: its \"text\" says it as a sentence about this situation, true of every answer that shows the habit, with no remedy and no number, and not copied from a fact.\n7. \"second\" and \"third\" are further specifics a strong answer also shows: each a different idea, each a sentence about this situation, never about the learner. A remedy or a number belongs here or in the reveal.\n8. Each \"label\" says what the learner did: a complete phrase of three to eight words, in the past tense, that names the thing they noticed or did. Labels differ from each other, are not questions, never end with an ellipsis, and do not appear in the question.\n9. \"reveal\" says, in the mentor's voice, what this situation called for at this point and why, from the facts.\n10. Never the words \"wrong\" or \"incorrect\". Name no real company, product or person.\n\nHabit: Offer a yes-if\nIn one line: Instead of a flat yes or no, say what would have to be true for you to agree.\nThis point practices: Offers a conditional yes that names what would make the request acceptable.\nWays an experienced counsel asks this; shape your question from one of them, fitted to this situation:\n- What would have to be true for us to say yes?\n- How could we give them most of what they want and keep the exposure small?\nWhat the mentor will say later if the learner misses it; your question must not repeat these, and no label may appear in them:\n- Between a flat yes and a flat no, what would have to be true for you to agree?\n- What is the smallest change that would let you say yes?",
+   "user": "SCENARIO\nAPI integration partnership: Tidewell Cold Chain\nIngrid (VP Partnerships) asks: Tidewell's lawyer sent the partner agreement back. They want us fully liable, no cap, for any spoiled cargo if our routing API goes down. I'd like to sign by the 15th. Can we just agree?\nYou are product counsel at Larkspur Routing, a logistics platform that plans delivery routes for trucking companies. Ingrid, VP Partnerships, wants to sign an API integration partnership with Tidewell Cold Chain, a refrigerated trucking company, by the 15th. Tidewell's lawyer wants Larkspur to carry unlimited liability for spoiled cargo whenever Larkspur's routing service fails.\nFacts:\n- who: A spoilage claim would go to Larkspur's two-person claims desk, and finance would pay it. Larkspur's insurance does not cover cargo losses. Neither team has seen Tidewell's request.\n- what: The API only suggests routes. Tidewell's own equipment runs the cooling units, and drivers can leave a suggested route.\n- when: Tidewell wants it live by September 1, before its peak season, and its engineers have already built against Larkspur's test system.\n- where: The draft names Delaware law and Delaware courts, Larkspur's usual choice.\n- why: Ingrid wants to announce the partnership at a logistics trade show on the 18th. Nothing in Tidewell's draft depends on that date.\n- how: The partnership pays Larkspur about $240,000 a year. One refrigerated load of Tidewell's can be worth $300,000.\n\nPOINT\nAngle for the question: how the other side sees this and what they would push for.\nQuestions already asked at earlier points; ask something different from these:\n- Say a load spoils next spring and Tidewell blames our routing service: who at Larkspur gets the first call, and who pays?\n- The ask is to sign by the 15th. Why that date, and not the week after?"
+  }
+ },
+ "schema": {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+   "question": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 300
+   },
+   "key": {
+    "type": "object",
+    "properties": {
+     "label": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+     },
+     "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300
+     }
+    },
+    "required": [
+     "label",
+     "text"
+    ],
+    "additionalProperties": false
+   },
+   "second": {
+    "type": "object",
+    "properties": {
+     "label": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+     },
+     "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300
+     }
+    },
+    "required": [
+     "label",
+     "text"
+    ],
+    "additionalProperties": false
+   },
+   "third": {
+    "type": "object",
+    "properties": {
+     "label": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+     },
+     "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 300
+     }
+    },
+    "required": [
+     "label",
+     "text"
+    ],
+    "additionalProperties": false
+   },
+   "reveal": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 900
+   }
+  },
+  "required": [
+   "question",
+   "key",
+   "second",
+   "reveal"
+  ],
+  "additionalProperties": false
+ }
+}

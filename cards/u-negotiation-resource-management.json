@@ -1,0 +1,150 @@
+{
+  "id": "u-negotiation-resource-management",
+  "kind": "habit",
+  "name": "Choosing which points to fight",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Count what you have to spend in a negotiation, fight hard on the issues that matter most, concede the rest on purpose, and adjust as it moves.",
+  "tags": [
+    "negotiation",
+    "battle-selection",
+    "capital-allocation",
+    "resource-optimization",
+    "concession-trading",
+    "markup-triage"
+  ],
+  "when_to_use": [
+    "A negotiation with many open issues and not enough time, goodwill or leverage to win them all",
+    "Two or more negotiation goals pull against each other and their ranking is not settled",
+    "Deciding whether a point is worth spending goodwill with the other side, or your client's patience, to win",
+    "The other side's markup comes back with dozens of changes and the business wants the deal signed by a near deadline"
+  ],
+  "when_not": [
+    "A negotiation over a single issue, where there is nothing to trade and no capital to spread across points",
+    "A term that law or company policy forbids you to accept: hold it as a floor, do not treat it as capital to trade",
+    "A take-it-or-leave-it form from a far larger party where no point is open; the question is whether to sign, not where to push"
+  ],
+  "key_ideas": [
+    "Negotiation capital is finite. Time, goodwill with the other side, leverage and your alternatives are all spent as you push, so each fight draws down what is left for the next one.",
+    "Take stock of your capital before ranking the issues: you cannot plan where to spend what you have not counted.",
+    "Your best alternative to this deal is itself a resource. The stronger it is, the more firmly you can afford to insist.",
+    "The allocation is not fixed. Re-rank the issues and move capital as the negotiation reveals new information.",
+    "Value is two-sided. A point that costs you little and matters a great deal to the other side is your best trade; the reverse is where to stand firm. Ask what they rank highest before fixing your own list.",
+    "Capital includes your own side's: the business sponsor's patience, an executive's willingness to make a call, the date the deal must close. Know who on your side pays for each fight."
+  ],
+  "misconceptions": [
+    "Winning more of the points means getting a better deal.",
+    "Conceding a point is a loss, rather than a payment that keeps capital for an issue that matters more.",
+    "Your own ranking of the issues is the business's ranking. Often the deal's value turns on a term the lawyer would have ranked low."
+  ],
+  "criteria": [
+    {
+      "id": "takes-stock-of-capital",
+      "statement": "Names the negotiating resources available, such as time, goodwill, leverage and alternatives, before deciding how hard to push.",
+      "nudge": "Before ranking the issues, look at what you have to spend.",
+      "smaller_steps": [
+        "What could your side do if this deal never closed?",
+        "Who on your side has to approve or support a hard stand on this point?"
+      ],
+      "reasoning": "An experienced counsel starts from the budget, not the wish list: how long the business can wait, how much goodwill exists, and what alternatives are real. Each of these is an estimate, so they ask what they are assuming and how they could find out, for example whether the other side has a competing bid. Leverage shifts the whole plan: with little of it, pick one or two points; with a lot, the risk is overreaching and souring a relationship you will need later."
+    },
+    {
+      "id": "ranks-issues-by-value",
+      "statement": "Ranks the open issues by what each is worth, rather than treating every point alike.",
+      "nudge": "Not every open point carries the same weight.",
+      "smaller_steps": [
+        "Which open issue would hurt most if it went the other side's way?",
+        "What does the business say this deal is mainly for?"
+      ],
+      "reasoning": "A ranked list turns a long markup into a short set of decisions, with effort on the top few and the rest as candidates to give. The expert checks the ranking against two things they may not know yet: what the business sees as the deal's real value, and what the other side seems to care about most. If either would reorder the list, they find out before spending any capital."
+    },
+    {
+      "id": "picks-battles-on-purpose",
+      "statement": "Says where to hold firm and where to concede, and ties each concession to what it preserves elsewhere.",
+      "nudge": "Think about what giving up a point lets you keep.",
+      "smaller_steps": [
+        "Which point could you give up at little real cost?"
+      ],
+      "reasoning": "Choosing not to fight a minor point keeps capital for the major one, and a concession made on purpose is a decision while one made from fatigue is a leak. The expert prefers to give a point in exchange for movement elsewhere, so concessions buy something. They also ask how each path is likely to end: will a hard stand here close the deal on better terms, stall it, or cost goodwill needed after signing?"
+    },
+    {
+      "id": "reallocates-as-it-moves",
+      "statement": "Adjusts the plan as the negotiation develops, rather than fixing it at the start.",
+      "nudge": "Consider what might change between the first round and the last.",
+      "smaller_steps": [
+        "What would you do if a new issue surfaced late in the deal?"
+      ],
+      "reasoning": "Negotiations reveal information as they go: what the other side cares about, how firm a deadline really is, which issues are already settled. The allocation should follow that information."
+    },
+    {
+      "id": "reads-the-other-side",
+      "statement": "Estimates what the other side values most and uses that to find trades that cost little and gain much.",
+      "nudge": "Look at the deal from across the table.",
+      "smaller_steps": [
+        "Which of your asks has the other side resisted hardest so far?",
+        "What could you give that matters more to them than to you?"
+      ],
+      "reasoning": "The other side's markup, their repeated objections and who they bring to calls all show what they value. An experienced counsel treats that as evidence and tests it, for example by offering a small trade and watching the response. The best allocations come from pairing your low-value points with their high-value ones."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who on your side will pay for the fight you most want to pick?"
+    ],
+    "what": [
+      "What would you concede here, and what does conceding it preserve?",
+      "What does the other side seem to need most from this deal, and how do you know?"
+    ],
+    "where": [
+      "Where should you spend your negotiating capital in this deal?"
+    ],
+    "how": [
+      "How would your side's approach change if its best alternative to this deal fell away?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Pushing back on every change in the other side's markup.",
+      "remedy": "Rank the issues first, then let the low-value ones go on purpose."
+    },
+    {
+      "sign": "Spending goodwill early on minor points.",
+      "remedy": "Keep some capital in reserve for the issues that matter most."
+    },
+    {
+      "sign": "Conceding points one at a time with nothing asked in return.",
+      "remedy": "Package concessions: give a low-value point in exchange for movement on a high-value one."
+    },
+    {
+      "sign": "Using up all leverage before signing with a party you will depend on for years.",
+      "remedy": "Count the relationship after signing as capital too, and leave room for the other side to save face."
+    }
+  ],
+  "levels": {
+    "novice": "Treats every open issue as equally worth fighting and pushes back on all of them, or gives way on whatever meets resistance.",
+    "competent": "Ranks the open issues by value, decides where to hold firm and where to concede, and spends leverage and goodwill on the top few.",
+    "expert": "Ranks issues by their value to both sides, tests what the other side most needs, spends capital where it buys most, and holds some back for issues not yet raised."
+  },
+  "examples": [
+    "Counsel for a software vendor receives a customer's markup with forty changes to a subscription agreement. She accepts most wording changes, holds firm on the liability cap and the vendor's rights to use service data, and saves an escalation to the vendor's sales chief for the cap alone.",
+    "A small company buying a cloud service from a far larger provider expects little movement on the provider's form. Its counsel spends the one real ask on the right to export its data at the end of the term, and lets the rest go."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-adaptive-strategy-design",
+      "u-opportunity-qualification",
+      "u-strategic-priority-setting"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-negotiation-resource-management",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

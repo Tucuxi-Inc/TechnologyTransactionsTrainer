@@ -1,0 +1,165 @@
+{
+  "id": "u-crisis-intelligence-synthesis",
+  "kind": "habit",
+  "name": "Read a crisis fast",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "When a breach, outage or public incident breaks, counsel builds a fast, sourced picture of what is known, suspected and missing, and keeps it current.",
+  "tags": [
+    "crisis intelligence",
+    "rapid synthesis",
+    "situational awareness",
+    "crisis operations",
+    "security incident",
+    "data breach response",
+    "service outage",
+    "incident fact-finding"
+  ],
+  "when_to_use": [
+    "Security or engineering reports a possible intrusion or data exposure, and counsel must understand it before notice decisions are due.",
+    "A major outage is breaching customer SLAs and reports from engineering, support and sales conflict about scope and cause.",
+    "A regulator, journalist or large customer asks about an incident while the internal facts are still unsettled.",
+    "A product defect or harmful AI output is spreading online and leadership wants to know how bad it is within the hour."
+  ],
+  "when_not": [
+    "A past incident is being reviewed after the fact, with time for a full investigation and a considered report.",
+    "The facts are settled and the open question is what the contract or law requires; move to analysis, not more sense-making.",
+    "Someone else owns the incident picture under an agreed response plan; feed and test that picture rather than building a second one."
+  ],
+  "key_ideas": [
+    "In a crisis, speed of understanding matters as much as depth: get to good-enough situational awareness fast, then refine.",
+    "Not every source is equally reliable; sort them before relying on them.",
+    "Name the critical information that is still missing, not only what is known.",
+    "Assess both the current state and how it is changing.",
+    "The picture is never final: build a cycle for updating it as new information arrives.",
+    "Keep confirmed facts, working assumptions and unknowns apart, each with its source and time, and hold back legal labels such as calling an event a breach until the facts and the applicable definitions support them."
+  ],
+  "misconceptions": [
+    "A decision should wait until the picture is complete.",
+    "The newest report is the most accurate one.",
+    "The first technical estimate of scope is close enough to report as fact.",
+    "Counsel's job begins once the technical facts are settled."
+  ],
+  "criteria": [
+    {
+      "id": "sources-are-triaged",
+      "statement": "Lists the available sources of information and judges how reliable each is.",
+      "nudge": "Consider where each piece of information came from.",
+      "smaller_steps": [
+        "Which of these sources would you trust most, and why?",
+        "Which source has a stake in how this incident is described?"
+      ],
+      "reasoning": "In a crisis, information arrives faster than it can be checked. Counsel asks of each report whether it is firsthand, from logs or from someone relaying what they heard, and how the source might be biased, such as a vendor playing down its own fault. A report from a party with a stake in the outcome gets a second source before anything rests on it."
+    },
+    {
+      "id": "picture-is-synthesized",
+      "statement": "Pulls the information together quickly into one coherent picture of the situation.",
+      "nudge": "Try stating what is going on in a few sentences.",
+      "smaller_steps": [
+        "In two sentences, what is happening?"
+      ],
+      "reasoning": "Scattered facts do not support a decision; a short, rough picture does. Counsel writes it as what happened, what is affected and what is being done, and checks it with the incident lead before it travels. Counsel then asks what single fact, if different, would most change that picture."
+    },
+    {
+      "id": "gaps-are-named",
+      "statement": "Identifies the critical information that is still missing.",
+      "nudge": "Look at what you do not know yet.",
+      "smaller_steps": [
+        "What is the most important thing you do not know?",
+        "Which missing fact would decide whether anyone must be notified?"
+      ],
+      "reasoning": "A picture that hides its gaps looks more certain than it is. Counsel puts first the gaps that drive duties: whose data, which systems, what kind of data, where those people live, and which customer contracts promise notice. Those answers decide which obligations may apply, so they come before the gaps that are only interesting."
+    },
+    {
+      "id": "trajectory-is-assessed",
+      "statement": "Describes the current state of the situation and how it is evolving.",
+      "nudge": "Ask where this is heading, not only where it is.",
+      "smaller_steps": [
+        "Is the situation getting worse, better, or holding steady?"
+      ],
+      "reasoning": "A crisis moves, so counsel asks whether it is contained, spreading or about to become public. The trajectory decides which clocks matter: notice duties in contracts and in law may run from when the problem was discovered or confirmed, so counsel checks which apply rather than assuming. Counsel asks what each path is likely to lead to over the next day."
+    },
+    {
+      "id": "updates-are-cycled",
+      "statement": "Sets up a way to update the picture continuously as new information arrives.",
+      "nudge": "Think about how this picture will stay current.",
+      "smaller_steps": [
+        "When will you next revisit this picture?"
+      ],
+      "reasoning": "The first picture will be partly off. Counsel sets a fixed rhythm for updates, keeps a dated log of what changed and why, and names who may send what outside the company. A log that shows when each fact became known protects the company later when someone asks what it knew and when."
+    },
+    {
+      "id": "labels-stay-provisional",
+      "statement": "Records facts, assumptions and unknowns separately and avoids legal conclusions the facts do not yet support.",
+      "nudge": "Look at the words you are using to describe the event.",
+      "smaller_steps": [
+        "Which statements in your summary are confirmed, and which are assumptions?",
+        "Is there a word in your summary that carries a legal meaning the facts may not yet support?"
+      ],
+      "reasoning": "In a legal crisis, the words in an early summary can outlast the facts. Counsel writes what is confirmed, what is suspected and what is unknown, and holds back labels such as breach or compromise until the facts and the applicable definitions support them. Counsel also asks whether early work should run at counsel's direction, checking under current law whether privilege could attach."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who is the most reliable source for the fact you most need?"
+    ],
+    "what": [
+      "What is the situation, and how is it evolving?",
+      "What would have to be true for your first reading of this incident to be off?"
+    ],
+    "how": [
+      "How will you keep your view of this incident current as new information comes in?"
+    ],
+    "whether": [
+      "Would your first reading of this incident still hold if it turned out to reach much further than first thought?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Every new report is treated as equally reliable.",
+      "remedy": "Sort sources by reliability before acting on them."
+    },
+    {
+      "sign": "The first picture is treated as final.",
+      "remedy": "Set a cycle to update it as information arrives."
+    },
+    {
+      "sign": "An early chat message calls the event a breach before anyone knows what data was touched.",
+      "remedy": "Describe what was observed, and hold legal labels until the facts and definitions support them."
+    },
+    {
+      "sign": "The picture has no times or sources, so nobody can tell what was known when.",
+      "remedy": "Date each entry and note its source, so the timeline can be rebuilt later."
+    },
+    {
+      "sign": "Every gap is chased at once and the ones that drive notice duties wait.",
+      "remedy": "Chase first the facts that decide who must be told and by when."
+    }
+  ],
+  "levels": {
+    "novice": "Waits for engineering to finish before forming any view, or repeats the latest message as fact, with no note of its source or certainty.",
+    "competent": "Builds a quick summary from the reports, but mixes confirmed facts with guesses and does not name the gaps that would change the legal answer.",
+    "expert": "Keeps a dated picture split into confirmed, suspected and unknown, chases the gaps that drive notice and contract duties, and asks what would prove the picture off."
+  },
+  "examples": [
+    "Engineers at Quillmark see unusual downloads from a customer database. Counsel keeps a dated picture of what is confirmed, suspected and unknown, chases which customers and data types were touched, and checks which contracts promise notice.",
+    "A six-hour outage at Vantor Cloud breaches several customer SLAs. Support, sales and engineering give different counts of affected customers; counsel asks each for its source before any customer is told a number."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-cognitive-load-sensing",
+      "u-multi-source-data-reconciliation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-crisis-intelligence-synthesis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

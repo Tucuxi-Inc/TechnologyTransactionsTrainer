@@ -1,0 +1,205 @@
+{
+  "id": "systematic-risk-assessment-regulatory-overlay",
+  "kind": "habit",
+  "name": "Risk assessment with regulatory overlay",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "Sweep legal, technical, business and regulatory risks, rank them by more than odds and size, then choose to avoid, reduce, transfer or accept each.",
+  "tags": [
+    "regulatory-compliance",
+    "enforcement-risk",
+    "risk-allocation",
+    "liability-assessment",
+    "exposure-management",
+    "compliance-requirements",
+    "due-diligence",
+    "risk-prioritization"
+  ],
+  "when_to_use": [
+    "A deal touches regulated data or a regulated industry (health, financial, children's data) and the business wants a go, no-go or fix-first view.",
+    "Diligence on an acquisition or vendor turns up gaps, such as a missing security audit report or change-of-control clauses, that need ranking.",
+    "A product or licensing deal raises legal, engineering and commercial risks at once and the team asks which ones are worth a fight.",
+    "A business lead asks whether an indemnity, warranty or service-level clause would actually protect the company if the other side fails."
+  ],
+  "when_not": [
+    "A low-value routine renewal on the company's own form with no regulated data, where a full risk sweep would cost more than any loss it could find.",
+    "A live incident where hours matter: triage the fastest-moving risks first and leave the full inventory until the fire is out.",
+    "The question is only what one statute requires, a pure research question with no deal tradeoffs, allocation or leverage to weigh."
+  ],
+  "key_ideas": [
+    "Regulation is not just one more risk category; it is a lens. Where a regime applies, engineering choices, business model choices and contract allocations all become compliance questions, and some duties cannot be contracted away.",
+    "Rank each risk on five dimensions, not two: probability, impact, detectability (will we see it coming?), velocity (how fast does it land?) and cascade (what else does it set off?). Hard-to-detect, fast or cascading risks move up.",
+    "Compliance is a spectrum: clear compliance, probable compliance, uncertain, probable non-compliance, clear non-compliance. It also decays, so it needs ongoing monitoring rather than a one-time sign-off.",
+    "Each ranked risk gets a chosen response: avoid it by restructuring, reduce it with controls, transfer it by contract, insurance or credit support, or accept it knowingly with sign-off. The top risks usually need layers: reduce, transfer and monitor.",
+    "A contract protection is worth only what you would actually enforce. If recovery costs more than it yields, the other side cannot pay, or suing would end a relationship you need, prefer self-executing terms such as credits, escrow or automatic termination rights.",
+    "The same risk weighs differently for different companies and deals. Compare the cost of mitigating with the expected loss, and spend negotiating effort on the critical risks the other side can actually concede, accepting the minor ones."
+  ],
+  "misconceptions": [
+    "A completed diligence checklist means the risks have been understood and managed.",
+    "A company is either compliant or not, and once compliant it stays that way.",
+    "Each risk can be weighed on its own, apart from what it sets off in other areas.",
+    "A strong indemnity or damages clause on paper is real protection whatever the other side's finances or the cost of suing."
+  ],
+  "criteria": [
+    {
+      "id": "sweeps-every-domain",
+      "statement": "Identifies risks across legal, technical, business and regulatory domains, through the deal's life from signing to exit and from each party's point of view, rather than only working down a checklist.",
+      "nudge": "Look past the contract column.",
+      "smaller_steps": [
+        "What could turn out badly for the engineers, the finance team or a regulator, not only under the contract?",
+        "What does each party most fear about this deal?"
+      ],
+      "reasoning": "An experienced counsel walks the deal from signing through steady state to exit and asks what can fail at each stage. They view it from each side, because the other party's fears show where it will push. They also ask what they do not yet know and could still find out, such as the engineers' view of the architecture, before trusting the list. Checklists serve as memory aids, not as the analysis."
+    },
+    {
+      "id": "ranks-beyond-odds-and-size",
+      "statement": "Prioritizes risks using detectability, velocity and cascade potential as well as probability and impact, raising those that give little warning, land fast or trigger other risks.",
+      "nudge": "Ask how much warning you would get.",
+      "smaller_steps": [
+        "If this risk began to happen, how soon would anyone notice?",
+        "What other problems would follow from it?"
+      ],
+      "reasoning": "A slow risk with good monitoring can be managed by watching it; a sudden one with no warning needs prevention up front. Experts move a medium-probability, high-impact risk with poor detectability into the critical tier, and treat a risk that sets off several others as critical in its own right."
+    },
+    {
+      "id": "applies-the-regulatory-overlay",
+      "statement": "Maps which regimes apply, places compliance on a spectrum rather than yes or no, weighs enforcement history, priorities and interpretive uncertainty, and lifts risks with a regulatory dimension in the ranking.",
+      "nudge": "Consider what the regulator is focused on now.",
+      "smaller_steps": [
+        "Which requirements here are clear, and which are still unsettled?",
+        "Could this failure carry criminal exposure or draw public attention?"
+      ],
+      "reasoning": "Regulatory risks behave differently: enforcement is selective, standards shift, and scrutiny draws wider attention. So an expert raises any risk with a regulatory dimension by at least one tier and treats possible criminal liability as critical regardless of probability. Before relying on a past enforcement pattern, they check whether the agency's current guidance or priorities have moved, and ask how the regime constrains design and contract allocation."
+    },
+    {
+      "id": "matches-response-to-the-risk",
+      "statement": "Chooses for each ranked risk whether to avoid, reduce, transfer or accept it, by the conditions that fit each, layers responses for the top risks, and records any acceptance with the decision-maker's approval.",
+      "nudge": "Ask who is best placed to control this risk.",
+      "smaller_steps": [
+        "What value would be lost by restructuring to avoid this risk?",
+        "Who has approved accepting what is left over?"
+      ],
+      "reasoning": "Avoid when the risk is unacceptable and restructuring keeps the core value; reduce when reasonable controls cut it materially; transfer when another party can manage it better; accept when mitigation costs more than the loss or the risk is the point of the deal. Critical risks rarely rest on one control, so experts add backups in case the first fails."
+    },
+    {
+      "id": "tests-whether-protection-is-real",
+      "statement": "Asks of each contractual protection whether it would be economically rational and practical to enforce, considering cost, proof, collectability, timing and the relationship, and prefers self-executing mechanisms.",
+      "nudge": "Picture actually having to use this clause.",
+      "smaller_steps": [
+        "Could the other side pay a judgment if you won?",
+        "Would you still need this vendor while you sued it?"
+      ],
+      "reasoning": "A damages claim must prove breach, causation and loss, and may take years when the business needs relief now. Experts discount protections that depend on litigation and favor ones that work on their own: service credits, escrow releases, termination rights, insurance and performance bonds. They also check whether a fixed-sum remedy could be treated as an unenforceable penalty under the governing law, so the self-executing term holds up."
+    },
+    {
+      "id": "calibrates-to-context-and-cost",
+      "statement": "Weighs each mitigation's cost against the expected loss, calibrates tolerance to the company's size, stage and strategy, identifies true deal-breakers, and concentrates negotiating effort on the critical tier.",
+      "nudge": "Compare the price of the fix with the loss.",
+      "smaller_steps": [
+        "What would this mitigation cost, including delay to the deal?",
+        "Could the worst case here threaten the company's survival?"
+      ],
+      "reasoning": "Mitigate when the fix costs less than the expected loss; otherwise accept or restructure. A risk is a deal-breaker when its expected loss exceeds the deal's value, its worst case threatens survival, it cannot be mitigated economically, or it breaches a strategic limit such as a regulatory bar. Leverage shapes the path: a party that needs the deal more will get fewer protections, so experts ask which outcome each push is likely to produce before spending effort."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who, between the client and the other side, has the most practical control over the biggest risk in this deal?"
+    ],
+    "what": [
+      "What are you assuming about this deal that, if false, would most change which risks you worry about?",
+      "What would it cost the client to enforce the main protection in this contract, compared with what it would recover?",
+      "What fact could you still find out before signing that would most change how serious the risks in this deal look?"
+    ],
+    "when": [
+      "When would you get the first warning that the most serious risk in this deal is coming true?"
+    ],
+    "why": [
+      "Why would the other side agree to carry the biggest risk in this deal, given its leverage?"
+    ],
+    "how": [
+      "How would the most serious failure in this deal spread into contract, regulatory and customer consequences?"
+    ],
+    "whether": [
+      "Should the client avoid the most serious risk in this deal, or is reducing, transferring or accepting it better?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The assessment reads as a list of items reviewed, in checklist order, with equal effort on each.",
+      "remedy": "Ask what could go wrong in this deal, rank by priority, and spend effort in proportion to it."
+    },
+    {
+      "sign": "The memo answers whether the company is compliant with a single yes or no.",
+      "remedy": "Place each requirement on the compliance spectrum, flag where the rules are unsettled, and plan ongoing monitoring."
+    },
+    {
+      "sign": "Security, regulatory and contract risks are each assessed in separate sections with no links between them.",
+      "remedy": "Map the single events that trigger several categories at once and design mitigation that covers all of them."
+    },
+    {
+      "sign": "Risks are ranked only by probability times impact.",
+      "remedy": "Add detectability and velocity, and shift fast or hidden risks from monitoring to prevention."
+    },
+    {
+      "sign": "The main protection is an indemnity from a thinly funded party, or a duty you have no way to verify.",
+      "remedy": "Add self-executing terms, audit rights, escrow or credit support so that protection does not depend on a lawsuit."
+    }
+  ],
+  "levels": {
+    "novice": "Lists the risks that come to mind or follows a checklist, treats compliance as yes or no, and asks for every protection with equal force.",
+    "competent": "Sweeps legal, technical, business and regulatory risks, ranks them by probability and impact, and picks a mitigation for each top risk.",
+    "expert": "Ranks by warning time, speed and knock-on effects too, enforces only what it would really use, asks which unknown fact could reorder the list, and spends leverage where the other side can move."
+  },
+  "examples": [
+    "A buyer's diligence on Larkspur Cloud, a small hosting company, finds no current independent security audit report and change-of-control termination rights in several top customer contracts. Counsel ranks the termination rights first because they can bite the day the deal is announced, and proposes customer consents before closing plus a holdback; the audit gap gets a funded remediation plan and a seller indemnity.",
+    "Quillfeather, a startup selling scheduling software to clinics, will hold patient records. Counsel treats the regulatory regime as a lens on everything: the hosting design, the vendor contracts and the customer terms each become compliance questions, and the gaps are ranked by how fast and how visibly they could surface.",
+    "A mid-size retailer's analytics contract with Bramble Data lets it sue for damages if reports are late. The contract is small, proving lost sales would be hard and a suit would take years, so counsel asks instead for service credits and a right to terminate without penalty after repeated failures."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "adaptive-strategy-formulation",
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "cross-jurisdictional-complexity-analysis",
+      "dynamic-legal-framework-construction",
+      "economic-incentive-design-practical-enforceability",
+      "hierarchical-due-diligence",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification",
+      "systematic-information-gap-identification",
+      "systemic-legal-impact-analysis",
+      "temporal-factor-integration"
+    ],
+    "general_moves": [
+      {
+        "card": "u-compliance-strategy-integration",
+        "adds": "Where a regime applies, treat hosting design, vendor contracts and customer terms as compliance questions, place each requirement on a spectrum from clear to unsettled, and plan ongoing monitoring.",
+        "reviewed": true
+      },
+      {
+        "card": "u-contextual-risk-calibration",
+        "adds": "Compare each fix's cost, including deal delay, with the expected loss, name the true deal-breakers for this company's size and stage, and spend leverage only where the other side can actually concede.",
+        "reviewed": true
+      },
+      {
+        "card": "u-multi-dimensional-risk-assessment",
+        "adds": "Add warning time, speed and knock-on effects to odds and size, move hidden or fast risks from monitoring to prevention, and discount any protection that only pays after a lawsuit.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "systematic-risk-assessment-regulatory-overlay",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,190 @@
+{
+  "id": "strategic-system-bypass-decision-framework",
+  "kind": "habit",
+  "name": "Cite precedent for a process exception",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Decide when a standard internal process cannot secure the specialized help you need, and build a principled, precedent-backed case for an exception.",
+  "tags": [
+    "system bypass",
+    "specialized resource acquisition",
+    "precedent-based justification",
+    "stakeholder alignment",
+    "exception management",
+    "political risk",
+    "outside counsel selection",
+    "procurement exception"
+  ],
+  "when_to_use": [
+    "The approved-firm panel or procurement route keeps failing to supply the niche outside counsel or expert witness a matter needs.",
+    "The specialist you want will not engage through the generic intake, recruiting portal or approved-vendor channel.",
+    "Fixes to the central process have made its results worse, and a similar exception already exists elsewhere in the organization.",
+    "A deadline means the specialized help is needed now and the standard route cannot deliver it in time."
+  ],
+  "when_not": [
+    "The process is merely slow or awkward for you, and the exception would serve your convenience rather than the organization's goals.",
+    "You have little standing or goodwill to spend, no precedent supports an exception, and the stakes do not justify spending it.",
+    "The step you want to skip is a legal or audit control, such as a conflicts check, vendor security review or sanctions screening."
+  ],
+  "key_ideas": [
+    "A process built for generalists can be structurally unable to secure a highly specialized resource; the more specialized, frequent and strategic the need, the stronger the case for acquiring it directly.",
+    "Tell a temporary dip from a declining trend: if each fix to the process leaves its output worse, more effort spent inside it is wasted.",
+    "Precedent turns a request from rule-breaking into a principled exception: find an existing analogous exception, show the material similarities, and meet the differences head on.",
+    "Every exception becomes a precedent, so state a limiting principle that stops other teams from stretching it to cases it was never meant for.",
+    "Approval comes either from decision makers who agree on their own or from a credible escalation path; open with the low-cost request and keep escalation in reserve.",
+    "Put the exception in writing with its reasons, its limits and a measure against the standard route, so it survives a later audit and tells the process owner what to fix."
+  ],
+  "misconceptions": [
+    "Compliance is a yes-or-no choice: either follow the process or break it.",
+    "A process that is inconvenient is, for that reason alone, a process worth going around.",
+    "Once the resource is secured, the exception has done its job and needs no follow-up.",
+    "Once the business approves the exception, the legal and audit requirements behind the skipped process no longer apply."
+  ],
+  "criteria": [
+    {
+      "id": "specialization-outstrips-the-process",
+      "statement": "Shows that the need is more specialized than the standard process can handle and that the people or firms wanted will not engage through it, before treating an exception as justified.",
+      "nudge": "Look at what the standard route assumes about the person or firm you need.",
+      "smaller_steps": [
+        "What would it cost to bring a generalist up to the level this work needs?",
+        "Would the specialist you want respond to the generic channel at all?"
+      ],
+      "reasoning": "Highly specialized needs make a process designed for common cases systematically inefficient. The case is strongest when two facts line up: the need exceeds what the process can screen for, and the people who could meet it have better options than a generic channel. Before blaming the process, experienced counsel ask whether the request itself was framed so the process could not succeed, and whether the process has its own expedite or exception route not yet tried."
+    },
+    {
+      "id": "the-process-trend",
+      "statement": "Tests whether the process is getting worse despite attempts to fix it and whether confidence in it is falling, and uses that to time the request.",
+      "nudge": "Compare how the process performed before and after its last fix.",
+      "smaller_steps": [
+        "Are the changes to the process aimed at the cause or at the symptom?",
+        "How do the people who rely on the process rate it now compared with before?"
+      ],
+      "reasoning": "A process in decline absorbs effort without return, and waiting it out can weaken the case for an exception later. A single bad result is a snapshot; a run of results that worsen after each fix is a trend. The trend, not the frustration, is what makes the timing right."
+    },
+    {
+      "id": "a-precedent-that-holds",
+      "statement": "Identifies an existing analogous exception, argues the similarity, answers the likely objection, and checks the new exception would not spread past its purpose.",
+      "nudge": "Look for an exception the organization has already accepted, and ask how an opponent would distinguish it.",
+      "smaller_steps": [
+        "Which earlier exception is closest to this one in the facts that matter?",
+        "What limit would stop other teams from claiming the same exception?"
+      ],
+      "reasoning": "Reasoning from precedent is a lawyer's native move, and here it turns a request from a favor into a principled decision. The precedent must be analogous in the facts that matter, and the expansion it invites must be sustainable. An argument that would let every team skip the process will be refused, and should be."
+    },
+    {
+      "id": "a-path-to-approval",
+      "statement": "Gauges whether the decision makers are likely to agree on their own and, if not, whether a credible escalation path exists.",
+      "nudge": "Think about what each approver is measured on and what this exception does to that measure.",
+      "smaller_steps": [
+        "How does this exception affect what each approver is measured on?",
+        "What would escalating cost you in goodwill you will need later?"
+      ],
+      "reasoning": "Either natural agreement or a strong escalation path makes execution risk manageable. Experienced counsel start with the request most likely to be granted at the lowest level and keep escalation as an option, not an opening move. They also weigh leverage: escalation that wins this time can cost the goodwill of a process owner whose help they will need on the next matter, and a process owner may read the request as a verdict on their work."
+    },
+    {
+      "id": "strategic-stakes-justify-it",
+      "statement": "Ties the exception to a strategic objective that fails without the resource and shows the alternatives are limited.",
+      "nudge": "Follow what happens to the business objective if the resource never arrives.",
+      "smaller_steps": [
+        "What happens to the objective if the resource is not secured?",
+        "What other route could reach a comparable result?"
+      ],
+      "reasoning": "An exception spends organizational goodwill, so it has to buy something that matters. When failure to secure the resource would materially harm a strategic objective and no other route gets there, the risk of the exception is worth taking."
+    },
+    {
+      "id": "control-or-preference",
+      "statement": "Separates the parts of the process that exist for legal, audit or insurance reasons, which any exception must still satisfy, from the parts that are internal preference.",
+      "nudge": "Ask why each step of the process exists before deciding which ones you are asking to skip.",
+      "smaller_steps": [
+        "Which step of this process would an auditor or insurer expect to see completed?",
+        "How will that step be satisfied on the route you are proposing?"
+      ],
+      "reasoning": "Many standard routes carry controls inside them: conflicts checks for outside counsel, security review for vendors that touch data, sanctions and anti-corruption screening, or counsel approved by an insurer. An exception can change who chooses the resource and how fast; it cannot quietly drop those controls. Experienced counsel name the controls in the request and say how each will be met, which also makes approval easier."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Whose success measures does this exception touch?"
+    ],
+    "what": [
+      "What does the standard process assume that this need breaks?",
+      "What limit would keep this exception from becoming everyone's exception?",
+      "What exception or expedite route does the process itself already offer?"
+    ],
+    "when": [
+      "When would the approvers be most receptive to this request?"
+    ],
+    "why": [
+      "Why might the process owner read this request as a judgment on their work?"
+    ],
+    "how": [
+      "How will you show the exception did better than the standard route would have?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The request rests on convenience or personal preference.",
+      "remedy": "Build the economic case: why the standard route costs more, or cannot deliver, for this particular need."
+    },
+    {
+      "sign": "The precedent offered has no stated limit.",
+      "remedy": "Name the limiting principle that keeps other teams from stretching it."
+    },
+    {
+      "sign": "The first request goes straight over the approver's head.",
+      "remedy": "Open with the request most likely to be granted at the usual level and hold escalation in reserve."
+    },
+    {
+      "sign": "Nothing is recorded once the resource is secured.",
+      "remedy": "Set a measure against the standard route and share the learning with the process owner."
+    },
+    {
+      "sign": "The route around the process also skips a check that exists for legal or audit reasons.",
+      "remedy": "Complete the conflicts, security or screening step yourself and record it, even when the exception is approved."
+    }
+  ],
+  "levels": {
+    "novice": "Goes around the process because it is slow or awkward, focused on the immediate need, with no economic case and no precedent behind the request.",
+    "competent": "Shows the process fails for this specialized need and cites a similar earlier exception, but treats the choice as either comply or break the rules.",
+    "expert": "First tests whether the gap lies in the process or the request, keeps every legal control intact, argues from a bounded precedent, and holds escalation in reserve."
+  },
+  "examples": [
+    "An in-house team at Halvorsen Robotics needs outside counsel with deep experience in a narrow export-control question. The approved-firm panel has no one with that background, and the panel manager's suggestions keep missing the issue. Counsel points to an earlier approved off-panel engagement for a patent dispute, shows the parallel, proposes a cap on scope and fees for this one matter, and asks the deputy general counsel for a single-matter exception.",
+    "A product group at Corvane Health wants to hire a clinical-safety engineer who ignores the general recruiting portal. Counsel helping the group frames the request around the skill the portal cannot screen for, cites the existing direct-hire route used for research physicians, and limits the ask to roles needing a clinical license.",
+    "At Pellworth Foods a manager asks counsel to sign a data-analytics vendor directly because vendor onboarding takes weeks. Counsel finds the delay is the security review, which the data involved makes necessary, and asks for an expedited review instead of an exception."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-analogy-selection",
+        "adds": "Look first for an exception the organization has already granted, match it on the facts that matter, meet the differences head on, and state a limit so the new exception does not become everyone's.",
+        "reviewed": true
+      },
+      {
+        "card": "u-constraint-reconciliation",
+        "adds": "Sort each step of the process by why it exists: conflicts checks, security review and sanctions screening are hard limits any exception must still meet, while internal preferences are the soft ones you ask to skip.",
+        "reviewed": true
+      },
+      {
+        "card": "u-strategy-adjustment",
+        "adds": "Compare how the process performed before and after each fix; when results worsen after every repair, stop investing effort inside it and time the exception request to that trend.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "strategic-system-bypass-decision-framework",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

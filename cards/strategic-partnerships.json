@@ -1,0 +1,131 @@
+{
+  "id": "strategic-partnerships",
+  "kind": "topic",
+  "name": "Strategic partnership agreements",
+  "what_it_is": "A contract under which two independent companies work together toward shared business goals: co-developing technology, selling together, integrating their products, or sharing revenue, without merging and usually without forming a new legal entity. It sits between a license (one side grants rights, the other pays), a distribution agreement (one side resells the other's product) and a joint venture (a new entity the parties own), and often borrows pieces of each.",
+  "why_business_cares": "Both sides commit people, money and technology, and the deal works only while each keeps finding cooperation worth more than its alternatives. A split that looks fair on paper can fail when a better option pulls one party's sales force or engineers away, and leverage shifts as one party comes to depend on the other. Who owns what is built, who keeps the customers, and how each side can leave decide most of the value, and they are cheapest to settle before the term sheet is agreed. What is achievable depends on which side counsel is on: the larger party and the smaller one want different things from the same clauses.",
+  "usual_positions": [
+    "Each party keeps the IP it brings in (background IP) and licenses it to the other only for partnership purposes; IP created in the partnership (foreground IP) is allocated by who made it, by field, jointly, or to one owner with a license to the other.",
+    "A joint steering committee oversees plans, budgets and scope changes, with technical and commercial working teams beneath it and a path out of deadlock: escalation to executives, mediation, or one party's final say on defined subjects.",
+    "Revenue is shared by a defined formula (a split of net revenue, a split of gross profit, a split that changes with scale, or a split favoring whichever sales force closed the deal), and the agreement defines net revenue and which costs are shared.",
+    "Development and revenue milestones are goals rather than guarantees: missing them triggers a meeting to revise the plan, with an exit right if performance falls far behind.",
+    "Either party may terminate for convenience on long notice, for a material breach left uncured, or on the other's insolvency, followed by a wind-down period in which customers are served and transitioned.",
+    "Exclusivity is limited: the deal is non-exclusive, or exclusive only within a defined field or territory, with listed exceptions.",
+    "Positions follow size: the larger party presses for control of key decisions, ownership of new IP, exit flexibility and limits on its contributions; the smaller party presses for a real voice in governance, licenses, a fair share, protection from termination and a buyout at fair value."
+  ],
+  "what_to_ask": [
+    "Which kind of partnership is this: co-development, joint selling, technology integration, or revenue sharing, and does the structure fit it?",
+    "Would a license, a referral arrangement, an acquisition or a joint venture deliver the same benefit with less cost and risk?",
+    "If either party could earn more with a different partner or by going alone, what in the deal keeps it cooperating?",
+    "Who owns IP created during the partnership, and may either party use or license jointly owned IP to the other's competitors?",
+    "Who owns each customer relationship, and what happens to customers the parties won together when the deal ends?",
+    "Do each sales team's commissions and quotas make selling the joint offering more rewarding than selling its own product alone?",
+    "Which party will depend more on the partnership in two years, judged by whose investment is useful only here and whose revenue is concentrated in it, and what protects that party?",
+    "Does personal data flow between the parties, and if so, which party decides how it is used and is a data processing agreement needed?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "New IP is jointly owned with no limits on how either party may use or license it.",
+      "remedy": "Do not treat silence as neutral. In the United States, absent an agreement, each co-owner of a patent may make, use, sell or import the invention without the other's consent and without sharing profits; copyrights have different co-owner rules; check the current law. Allocate exclusive fields, bar licensing to named competitors, or add a right of first refusal."
+    },
+    {
+      "sign": "The steering committee must decide unanimously and nothing says what happens when it cannot.",
+      "remedy": "Add an escalation ladder ending in mediation and a final decision-maker by subject."
+    },
+    {
+      "sign": "An even revenue split is called fair without asking what each party could earn elsewhere.",
+      "remedy": "Test each party's alternatives and add commitment devices: minimum commitments, field exclusivity, or a split that moves with performance."
+    },
+    {
+      "sign": "Sales reps earn more by selling their own product alone than by selling the joint offering.",
+      "remedy": "Align commissions, set quotas for joint deals, and consider early-adoption bonuses."
+    },
+    {
+      "sign": "The agreement says only that each party may continue to serve joint customers after termination.",
+      "remedy": "Spell out a customer choice process, the revenue split during wind-down, and the terminating party's duty to help with migration."
+    },
+    {
+      "sign": "Revenue targets carry no consequence and net revenue is undefined.",
+      "remedy": "Define the calculation and attach a consequence to a material shortfall, such as renegotiation or an exit right."
+    },
+    {
+      "sign": "One party's investment is useful only inside the partnership, or most of its revenue comes from it.",
+      "remedy": "Protect against hold-up: lock the split for a set period, require a transition payment for early termination for convenience, or give a buyout option on joint IP."
+    },
+    {
+      "sign": "Partners that compete elsewhere agree on exclusivity, a non-compete, or who may sell to which customers.",
+      "remedy": "Bring in antitrust counsel early and keep each restraint no broader in scope or time than the collaboration needs."
+    }
+  ],
+  "check_questions": [
+    "What distinguishes a strategic partnership from a license, a distribution agreement and a joint venture?",
+    "Your client is offered an even revenue split. What would you need to know about each party's alternatives before calling it fair?",
+    "What is hold-up risk, and which facts signal that it is present?",
+    "What does each way of allocating newly created IP (by contributor, by field, jointly, or to one owner) gain and give up?",
+    "What should the agreement say about customers won together when the partnership ends?"
+  ],
+  "glossary": [
+    {
+      "term": "Background IP",
+      "meaning": "Intellectual property a party owned before the partnership or develops outside it."
+    },
+    {
+      "term": "Foreground IP",
+      "meaning": "Intellectual property created in the course of the partnership."
+    },
+    {
+      "term": "Joint steering committee",
+      "meaning": "A committee of representatives from each party that oversees plans, budgets and changes to the partnership."
+    },
+    {
+      "term": "Deadlock",
+      "meaning": "A stalemate where a required joint decision cannot be reached."
+    },
+    {
+      "term": "Field-of-use exclusivity",
+      "meaning": "Exclusivity limited to a defined market or application, leaving the parties free elsewhere."
+    },
+    {
+      "term": "Net revenue",
+      "meaning": "Gross sales less agreed deductions such as returns, taxes and processing costs; the base for many revenue splits, so it must be defined."
+    },
+    {
+      "term": "Wind-down period",
+      "meaning": "A set time after termination during which existing customers are served and transitioned."
+    },
+    {
+      "term": "Hold-up",
+      "meaning": "When one party, having become dependent on the other through specialized investment, is pressed to accept worse terms."
+    },
+    {
+      "term": "SPIF",
+      "meaning": "Sales performance incentive fund: a short-term bonus paid to sales reps for selling a particular product."
+    },
+    {
+      "term": "Right of first refusal",
+      "meaning": "A right to be offered a deal on the same terms before it is made with a third party."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "confidentiality",
+      "ip-ownership",
+      "multi-domain-expertise-synthesis",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification",
+      "systemic-legal-impact-analysis",
+      "termination"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "strategic-partnerships",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

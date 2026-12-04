@@ -1,0 +1,165 @@
+{
+  "id": "u-multi-vector-recovery-coordination",
+  "kind": "habit",
+  "name": "Coordinate parallel recovery workstreams",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "After an incident, outage or failed launch, run the legal, customer, regulator, insurer and product workstreams as one plan, ordered by their dependencies.",
+  "tags": [
+    "crisis operations",
+    "recovery",
+    "coordination",
+    "multi-vector",
+    "security incident response",
+    "breach notification",
+    "insurance notice",
+    "litigation hold"
+  ],
+  "when_to_use": [
+    "A security incident or outage triggers customer notices, regulator questions, insurer notice and a product fix all at once.",
+    "A key vendor fails or is terminated, and migration, data return, service credits and customer commitments must all be handled together.",
+    "A launch is pulled or a deal collapses, and the business, legal and communications teams have each started their own fix.",
+    "Counsel is asked what to do first after a setback that touches contracts, regulators and customers at the same time."
+  ],
+  "when_not": [
+    "One contained problem with one owner, such as a single disputed invoice; a coordination structure would only add meetings.",
+    "An incident commander or crisis lead already runs the response; your job is the legal workstream and feeding facts in, not a parallel plan.",
+    "It is not yet clear there is a problem at all; establish the basic facts first, then decide which workstreams exist."
+  ],
+  "key_ideas": [
+    "Recovery is rarely one thread: it is several parallel workstreams that must stay synchronized.",
+    "How the workstreams depend on each other decides the order: one workstream's output is often another's input.",
+    "People, budget and attention are shared across workstreams, so deciding how to split them is part of the plan.",
+    "Alignment does not hold by itself; progress has to be synchronized on purpose, or the workstreams diverge.",
+    "In a legal recovery some dependencies are fixed by contract or law: notice clocks, insurer consent and preservation duties run whether or not the plan is ready.",
+    "Every workstream must speak from one fact record; a customer notice that conflicts with what the insurer or a regulator was told creates a new problem."
+  ],
+  "misconceptions": [
+    "Recovery is a single task that can be worked through in a straight line.",
+    "Once each workstream has an owner, the workstreams will stay aligned on their own.",
+    "Moving every workstream as fast as it can go is the quickest route to recovery."
+  ],
+  "criteria": [
+    {
+      "id": "workstreams-are-identified",
+      "statement": "Names each domain or workstream that needs recovery, not only the most visible one.",
+      "nudge": "Look past the problem everyone is already talking about.",
+      "smaller_steps": [
+        "Which other parts of the business or the deal does this setback touch?",
+        "Which customer or vendor contracts have a notice or cooperation clause this setback may trigger?"
+      ],
+      "reasoning": "Recovery efforts fail when a workstream nobody named is left to drift. Counsel lists every domain the setback touches, then asks what is being assumed about scope: whose data, which contracts, which regions. A contract with a notice or cooperation clause can be a workstream of its own, so reading the key agreements is part of finding them."
+    },
+    {
+      "id": "dependencies-are-mapped",
+      "statement": "Shows how the workstreams depend on each other and which outputs feed which.",
+      "nudge": "Ask what each workstream needs from the others.",
+      "smaller_steps": [
+        "Which workstream cannot finish until another one does?",
+        "Which of these dependencies is set by a contract or a legal duty, and which only by habit?"
+      ],
+      "reasoning": "Workstreams that look independent often are not. In an incident, the forensic findings feed the notices, and the notices must match what the insurer is told. Whether an outside expert's work can be kept confidential may turn on how and why it was engaged, which counsel checks against current case law before engaging anyone. Counsel also asks which dependencies are fixed by law or contract and which only by habit, since only the second kind can be reordered."
+    },
+    {
+      "id": "sequence-is-chosen",
+      "statement": "Chooses an order that serves the overall recovery, not the order in which the issues arrived.",
+      "nudge": "Think about what has to come first for everything else to go well.",
+      "smaller_steps": [
+        "What would happen if you started with a different workstream?"
+      ],
+      "reasoning": "The best sequence follows the dependencies and the hard deadlines, not the noise. Counsel puts first what protects everything else: containment, preserving evidence and how fact-finding is set up, then the notices on their clocks. Counsel also asks where each order is likely to lead, since an early public statement can fix facts that later turn out differently."
+    },
+    {
+      "id": "resources-are-coordinated",
+      "statement": "Says how shared people, budget and attention are split across the workstreams.",
+      "nudge": "Consider who and what more than one workstream is counting on.",
+      "smaller_steps": [
+        "Which person or budget are two workstreams both relying on?"
+      ],
+      "reasoning": "Shared resources are where parallel workstreams collide, and the scarcest is often the few people who know the facts. Counsel decides the split in advance and asks who holds leverage. A key customer threatening to terminate, or an insurer whose consent is needed, may deserve attention ahead of a louder but weaker claim."
+    },
+    {
+      "id": "progress-stays-synchronized",
+      "statement": "Sets a way to keep the workstreams aligned as each moves forward.",
+      "nudge": "Think about how each team will learn what the others have done.",
+      "smaller_steps": [
+        "How will a change in one workstream reach the others?"
+      ],
+      "reasoning": "Without a regular point of alignment, workstreams diverge and start telling different stories. Counsel sets a cadence, one owner and one fact record that every outgoing statement is checked against. Each new fact prompts the question of which workstreams it changes and whether the order still holds."
+    },
+    {
+      "id": "end-points-are-defined",
+      "statement": "Says what finished looks like for each workstream and weighs where the main paths are likely to lead.",
+      "nudge": "Think about how you will know each workstream is done.",
+      "smaller_steps": [
+        "What would count as finished for the customer workstream?",
+        "Which path is most likely to end in a dispute?"
+      ],
+      "reasoning": "Workstreams with no end point run on and absorb resources. Counsel defines done for each, such as notices sent, credits settled or a claim tendered to the insurer. A forecast of where each path leads is what lets the business choose between settling fast and holding a position."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who holds a deadline or a consent right that could force the order of work?"
+    ],
+    "what": [
+      "What workstreams does this recovery actually involve?",
+      "What are you assuming about the scope of this recovery that you have not yet confirmed?"
+    ],
+    "when": [
+      "When should each workstream start, given what it needs from the rest?"
+    ],
+    "why": [
+      "Why would one workstream here need to come before another?"
+    ],
+    "how": [
+      "How does each workstream depend on the others?",
+      "How would the order of work change if the party most hurt by this setback moved to end its relationship with the client?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Each team reports progress, but no one checks whether the pieces still fit together.",
+      "remedy": "Set one regular point where all workstreams compare status and changes."
+    },
+    {
+      "sign": "Work starts in the order the problems were raised.",
+      "remedy": "Map the dependencies first and sequence from them."
+    },
+    {
+      "sign": "Customers, a regulator and the insurer each hear a slightly different account of what happened.",
+      "remedy": "Keep one fact record and check every outgoing statement against it before it is sent."
+    },
+    {
+      "sign": "A contract notice deadline passes while the team is still focused on the product fix.",
+      "remedy": "List every notice and cooperation deadline at the start and give each an owner."
+    }
+  ],
+  "levels": {
+    "novice": "Treats recovery as one task and works on whatever is loudest, so the workstreams drift apart and undo each other.",
+    "competent": "Lists the workstreams and gives each an owner, but runs them side by side without mapping how one depends on another.",
+    "expert": "Maps dependencies and hard deadlines, puts containment and fact-finding before notices, keeps one fact record, and re-tests the order each time a fact changes."
+  },
+  "examples": [
+    "After a pulled product launch, an invented software company must fix the product, reassure customers and settle with a supplier; counsel maps what each workstream needs from the others before work starts.",
+    "An invented payments startup learns a vendor exposed customer records. Counsel maps the vendor contract rights, customer notices, insurer notice and the product fix, and sequences fact-finding before any statement."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-cross-functional-decision-coordination",
+      "u-scenario-construction-contingency-planning",
+      "u-strategy-to-execution-translation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-multi-vector-recovery-coordination",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

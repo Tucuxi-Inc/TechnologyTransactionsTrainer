@@ -1,0 +1,153 @@
+{
+  "id": "u-authority-boundary-navigation",
+  "kind": "habit",
+  "name": "Navigate unclear decision authority",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "When product, privacy, security, sales or a counterpart's own team all claim a decision, find who can really decide or sign, then work the boundary.",
+  "tags": [
+    "stakeholder coordination",
+    "authority",
+    "boundary navigation",
+    "organizational politics",
+    "decision rights",
+    "signature authority",
+    "risk acceptance",
+    "escalation"
+  ],
+  "when_to_use": [
+    "Product, privacy and security each say a launch or data-use decision is theirs, and counsel is asked to sign off.",
+    "A sales lead wants to agree to a nonstandard term and it is unclear who may approve it or sign under the company's approval policy.",
+    "The counterpart's negotiator agrees to a point, but you doubt they can commit their company to it.",
+    "Counsel is asked to accept a business risk that the business owner, not legal, should decide."
+  ],
+  "when_not": [
+    "Authority is set by a written approval policy that everyone follows; use the policy rather than reopening who decides.",
+    "An urgent legal or safety risk is unfolding; get it to the right senior decision maker now and sort out the boundaries afterward.",
+    "Professional duties may require reporting a serious matter up the chain; check your state's rules of professional conduct, not the politics."
+  ],
+  "key_ideas": [
+    "Organizational authority is never as clean as the org chart suggests.",
+    "For each claim of authority, ask who is making it and what it rests on.",
+    "Working effectively in a boundary zone means making progress without starting a turf conflict.",
+    "Escalation is a calibrated choice: sometimes the boundary should be pushed, sometimes respected.",
+    "Counsel usually advises and the business owner accepts the risk; a lawyer who quietly makes the business call takes on authority that is not theirs.",
+    "Authority matters on both sides of a deal: check who may approve and sign for your client, and whether the counterpart's negotiator can commit their company."
+  ],
+  "misconceptions": [
+    "The org chart shows who actually decides.",
+    "When authority is unclear, the fastest path is to act and let others object.",
+    "Legal sign-off settles who owns the decision."
+  ],
+  "criteria": [
+    {
+      "id": "unclear-boundaries-mapped",
+      "statement": "Identifies where authority over the decision is unclear, overlapping or contested.",
+      "nudge": "Look for the places where more than one person thinks the decision is theirs.",
+      "smaller_steps": [
+        "Who else might believe this decision belongs to them?",
+        "Does a written approval policy cover this decision, and is it followed in practice?"
+      ],
+      "reasoning": "Problems start where authority is ambiguous, not where it is clear. Counsel finds those zones before stepping into them, and asks what is being assumed: is there a written approval policy, and does practice actually follow it? A gap between the policy and how decisions are really made is itself a boundary."
+    },
+    {
+      "id": "claims-and-bases-analyzed",
+      "statement": "Says who claims authority over what, and what each claim rests on.",
+      "nudge": "Think about where each person's authority comes from.",
+      "smaller_steps": [
+        "What gives this person the authority they claim?"
+      ],
+      "reasoning": "Claims differ in strength. Knowing the basis of each, whether a written delegation, role, expertise or past practice, shows which carry real weight. Counsel asks whose budget or metric the decision affects, since that often explains who is pressing a claim and how hard they will fight."
+    },
+    {
+      "id": "navigation-strategy-set",
+      "statement": "Chooses a way to make progress in the boundary zone that the claimants can accept.",
+      "nudge": "Consider how to move forward without needing to settle every claim first.",
+      "smaller_steps": [
+        "What could you do next that no claimant would object to?",
+        "Who is the one person whose decision the others would accept?"
+      ],
+      "reasoning": "Progress rarely waits for every boundary to be settled. Counsel finds a path that works with the claims as they are, often by putting the options and risks in writing for the person who can decide. A short written recommendation addressed to the right owner tends to settle the question without a fight."
+    },
+    {
+      "id": "relationships-maintained",
+      "statement": "Acts in a way that avoids needless turf conflict with the people involved.",
+      "nudge": "Think about how each claimant will see your next step.",
+      "smaller_steps": [
+        "Who would feel bypassed if you took this step without them?"
+      ],
+      "reasoning": "Today's boundary partner is tomorrow's ally or obstacle. Counsel keeps the relationship intact by bringing claimants in early and crediting their role. Leverage matters too: a team whose cooperation counsel will need again deserves more care than a one-time claimant."
+    },
+    {
+      "id": "escalation-calibrated",
+      "statement": "Decides deliberately when to push on a boundary and when to respect it.",
+      "nudge": "Weigh what pushing would gain against what it would cost.",
+      "smaller_steps": [
+        "What would you gain, and lose, by escalating this now?"
+      ],
+      "reasoning": "Pushing every boundary spends goodwill, and respecting every boundary stalls the work. Counsel weighs the stakes, how reversible the decision is and the likely outcome of each path. A reversible, low-stakes call can be made at the boundary, while a decision with serious legal exposure goes up even if it costs some goodwill."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who claims authority over this decision?",
+      "Who in the business owns the risk if this decision goes badly?"
+    ],
+    "what": [
+      "What does each claim of authority rest on?",
+      "What are you assuming about who can make this decision that you have not checked?"
+    ],
+    "when": [
+      "When should you push this boundary rather than respect it?"
+    ],
+    "why": [
+      "Why does each claimant want to own this decision?"
+    ],
+    "how": [
+      "How easily could this decision be undone if someone without authority makes it?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The decision goes to the person the org chart names, and another team later reverses it.",
+      "remedy": "Map who else claims the decision before taking it anywhere."
+    },
+    {
+      "sign": "Every disagreement over ownership is escalated at once.",
+      "remedy": "Weigh what pushing would gain against the relationships it would cost."
+    },
+    {
+      "sign": "Counsel's email reads as approval of a business risk that the business owner never decided.",
+      "remedy": "Give the advice and name the person who should accept the risk."
+    },
+    {
+      "sign": "A concession from the other side's negotiator is later disowned by their company.",
+      "remedy": "Ask early who on their side must approve the point, and get it confirmed."
+    }
+  ],
+  "levels": {
+    "novice": "Trusts the org chart, takes a decision to whoever seems to own it, and is surprised when someone else claims it.",
+    "competent": "Notices that authority overlaps and finds the people involved, but either avoids the boundary or pushes through it without reading the cost.",
+    "expert": "Learns who can actually decide and sign, keeps legal advice apart from the business's risk call, works the boundary with goodwill, and escalates when the stakes require it."
+  },
+  "examples": [
+    "An invented product team and an invented security team both claim the call on a new feature's launch; counsel learns what each claim rests on and proposes a path both accept.",
+    "An invented vendor's account manager agrees to an unusually broad warranty in a call. Counsel for the invented buyer asks who on the vendor's side must approve such terms before relying on it."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-decision-authority-mapping"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-authority-boundary-navigation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,153 @@
+{
+  "id": "u-compliance-strategy-integration",
+  "kind": "habit",
+  "name": "Build compliance into strategy",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Map which requirements apply, see how they shape the strategy, build them in, find where they create advantage, and keep them aligned as rules change.",
+  "tags": [
+    "compliance",
+    "strategy integration",
+    "regulatory",
+    "process governance",
+    "product launch review",
+    "privacy by design",
+    "new market entry",
+    "customer security reviews"
+  ],
+  "when_to_use": [
+    "A product team is planning a feature that collects new personal data, and the roadmap is still open.",
+    "The business plans to sell into a regulated sector, such as health care, finance or government, or into a new country.",
+    "Enterprise customers keep sending long security and privacy questionnaires that slow deals down.",
+    "A new or amended law or rule will take effect after a product has already launched."
+  ],
+  "when_not": [
+    "No compliance requirement bears on the decision at hand.",
+    "A regulator, auditor or court has already raised a specific problem; respond to that first, and plan strategy later.",
+    "The question is only whether one clause or one practice is allowed, with no strategy decision behind it."
+  ],
+  "key_ideas": [
+    "Compliance is not only a constraint; handled as part of strategy, it can become a competitive advantage.",
+    "Work in order: which requirements apply, how they affect the strategy, how to build them in, where they create advantage, and how to stay aligned as they change.",
+    "Requirements evolve, so alignment between compliance and strategy has to be maintained, not achieved once.",
+    "Whether a regime applies usually turns on tests such as the kind of data, the number of people affected, revenue, or where customers are. Those tests change, so check the current text from the regulator rather than relying on memory.",
+    "An advantage from compliance is real only if customers value it; ask sales which requirements actually block deals before calling one a selling point.",
+    "Not every requirement deserves the same investment: weigh the likelihood of enforcement, the harm to users, and the cost of fixing it later when deciding what to build in first."
+  ],
+  "misconceptions": [
+    "Compliance is a box to check once the strategy is decided.",
+    "Compliance can only slow a business down.",
+    "Saying the product complies with a standard is a safe marketing claim even before every control is in place."
+  ],
+  "criteria": [
+    {
+      "id": "maps-applicable-requirements",
+      "statement": "Identifies which compliance requirements apply to the plan.",
+      "nudge": "Start by asking what rules this plan is subject to.",
+      "smaller_steps": [
+        "Which requirements does this plan trigger?",
+        "What fact about this plan would change which rules apply?"
+      ],
+      "reasoning": "An experienced counsel establishes what actually applies, checking each regime's tests against current official text rather than assuming. Counsel also asks what is still unknown, such as which data the feature will collect or where customers are, since those facts decide which rules apply. Everything later depends on that map."
+    },
+    {
+      "id": "analyzes-strategic-impact",
+      "statement": "Explains how each requirement affects the strategy.",
+      "nudge": "Connect each requirement to a part of the plan it changes.",
+      "smaller_steps": [
+        "Which part of the plan does this requirement change?"
+      ],
+      "reasoning": "A requirement matters to the business through its effect on the plan. Tracing that effect turns a rule into a business input."
+    },
+    {
+      "id": "designs-compliance-into-strategy",
+      "statement": "Builds the requirements into the strategy rather than adding them afterward.",
+      "nudge": "Ask how the plan would look if the requirement were part of it from the start.",
+      "smaller_steps": [
+        "How could the plan meet this requirement by design?"
+      ],
+      "reasoning": "Compliance added at the end is costly and fragile. Built in from the start, it shapes choices while they are still cheap to change. Counsel asks which requirements to build in now and which can wait, weighing enforcement risk, harm to users, and the cost of a later fix."
+    },
+    {
+      "id": "identifies-compliance-advantage",
+      "statement": "Identifies where meeting a requirement gives the business an advantage.",
+      "nudge": "Look at the requirement from the customer's side.",
+      "smaller_steps": [
+        "Where would meeting this requirement make customers more willing to buy?",
+        "Which deals have actually stalled over this requirement?"
+      ],
+      "reasoning": "What is a burden to one business can set it apart from competitors who handle it poorly, for example when an independent audit report lets enterprise customers skip a long security review. Counsel tests the claimed advantage with sales and customers before relying on it, and makes sure any public claim matches what has actually been done."
+    },
+    {
+      "id": "maintains-alignment-over-time",
+      "statement": "Plans how to keep compliance and strategy aligned as requirements evolve.",
+      "nudge": "Think about what happens when the rules change next.",
+      "smaller_steps": [
+        "How will the business learn that a requirement has changed?"
+      ],
+      "reasoning": "Requirements move. A plan that was aligned at launch can drift out of alignment without anyone deciding it should. Counsel names who watches for changes, where official updates are published, and when the plan will be reviewed."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who would be the first to know if a rule that applies to this business changed?"
+    ],
+    "what": [
+      "What rules apply to what the business is doing or planning here?",
+      "What fact do you still need before you know which rules apply?"
+    ],
+    "where": [
+      "Where could meeting the rules that apply here give the business an edge with customers?"
+    ],
+    "how": [
+      "How does each rule that applies here change what the business is planning to do?"
+    ],
+    "whether": [
+      "Would customers pay more, or buy sooner, if the business could show it meets the rules that apply here?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Compliance review is scheduled for the week before launch.",
+      "remedy": "Bring the requirements in while the plan is still being shaped."
+    },
+    {
+      "sign": "Counsel states that a law applies because the company is in a covered industry, without checking the law's tests.",
+      "remedy": "Check each test in the current official text against the facts of this plan."
+    },
+    {
+      "sign": "Marketing describes the product as compliant before the controls are finished.",
+      "remedy": "Agree the wording with the team that owns the controls and claim only what is in place."
+    },
+    {
+      "sign": "Every requirement gets equal priority, so nothing ships on time.",
+      "remedy": "Rank requirements by enforcement risk, harm to users and cost of a later fix, and build the top ones first."
+    }
+  ],
+  "levels": {
+    "novice": "Treats compliance as a checklist completed at the end, after the strategy is set.",
+    "competent": "Maps the requirements that actually apply, checking whether each regime's tests are met, and explains how each affects the strategy before it is fixed.",
+    "expert": "Builds compliance into the plan while it is cheap to change, tests any claimed advantage against what customers will pay for, and sets a way to catch rule changes."
+  },
+  "examples": [
+    "A company plans to sell its software to hospitals. Counsel maps the health data rules that apply, shows how they shape the product's data handling, builds those controls into the design, and points out that meeting them can be a selling point against rivals that have not.",
+    "A startup's product team wants to add voice recordings to its app. Counsel asks what will be recorded, from whom and where, finds that the answers decide which consent rules apply, and helps the team design consent and deletion into the first release instead of retrofitting them."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-multi-dimensional-risk-assessment",
+      "u-multi-system-complexity-navigation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-compliance-strategy-integration",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

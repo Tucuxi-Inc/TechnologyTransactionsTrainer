@@ -1,0 +1,187 @@
+{
+  "id": "multi-loop-assessment-data-reconciliation",
+  "kind": "habit",
+  "name": "Reconcile conflicting interview loops",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When interview loops for a senior hire disagree, weigh each loop by how well it tested the role's real demands instead of averaging.",
+  "tags": [
+    "contradictory assessment data",
+    "assessment reliability weighting",
+    "competency gap mapping",
+    "cultural fit prediction",
+    "scenario-based validation",
+    "expertise domain transfer",
+    "senior counsel hiring",
+    "interview panel disagreement"
+  ],
+  "when_to_use": [
+    "Two interview loops for a senior legal hire reached opposite conclusions about the same candidate.",
+    "A candidate scores high on technical skill but one panel doubts how they would handle the role's high-pressure moments.",
+    "The hire would be one of very few people handling critical negotiations, so a hiring mistake is costly.",
+    "The candidate's expertise comes from the other side of the practice, such as licensing out versus defending licensing claims."
+  ],
+  "when_not": [
+    "The loops broadly agree, or the role is junior enough that a miss is cheap to correct through supervision.",
+    "The split turns on one checkable fact, such as a reference or a past deal's outcome, that a single call can settle.",
+    "A panel's doubt rests on something unrelated to the job, such as background or personal style; route that to employment counsel."
+  ],
+  "key_ideas": [
+    "Each interview loop is an instrument of uneven reliability: a loop staffed by people who do this work, using realistic scenarios, deserves more weight than one that did not.",
+    "Sort every gap into role-critical (needed on day one) or developable (can be built with time and support); only the first kind should end the candidacy.",
+    "Fit here means fit for the specific high-pressure situations the role will face, and it counts as a main predictor of performance, not a tiebreaker.",
+    "Expertise from one side of a practice does not automatically carry to the other side; test whether the candidate grasps the principles underneath.",
+    "How a candidate handles realistic, progressively harder scenarios outweighs credentials and self-description.",
+    "Hold the decision as a probability, name the evidence that would change it, and compare the likely cost of each path: a mistaken senior hire, a lost strong candidate, or a delay for one more test."
+  ],
+  "misconceptions": [
+    "Averaging the loops or following the majority produces a fair answer.",
+    "Fit is a nice-to-have to look at only after technical skill is settled.",
+    "Strong experience on one side of a practice means the candidate can do the other side.",
+    "Impressive credentials and a confident account of past work prove senior capability."
+  ],
+  "criteria": [
+    {
+      "id": "weight-loops-by-reliability",
+      "statement": "Weights each assessment loop by how closely its interviewers and methods match the role, rather than averaging the verdicts.",
+      "nudge": "Look at who did the asking in each loop, not only what they concluded.",
+      "smaller_steps": [
+        "Which loop had interviewers who do the work this role will do?",
+        "Which loop tested the candidate on realistic scenarios rather than general questions?"
+      ],
+      "reasoning": "When the loops diverge sharply and one was staffed by people with clearly closer expertise, an experienced counsel gives that loop most of the weight, roughly 70 to 80 percent against 20 to 30. Interviewers who do the work predict performance in the role better than generalists do. First they ask why the loops differ: a hostile panel or a format that rewarded polish can explain a gap. They also check whether one loop heard the other's verdict first, since an anchored loop is not independent."
+    },
+    {
+      "id": "separate-critical-from-developable-gaps",
+      "statement": "Classifies each gap as needed for immediate effectiveness or as developable, and treats only the first kind as disqualifying.",
+      "nudge": "Ask what the hire must do in the first month without help.",
+      "smaller_steps": [
+        "Which gap would cause a problem on the first live matter?",
+        "How long would it take, and with what support, to close each other gap?"
+      ],
+      "reasoning": "A gap in a competency the role needs on day one ends the candidacy, however strong the rest. A gap that can be closed in under about six months supports a conditional path instead. Senior roles rarely leave room to learn the critical part on the job. They test their own sorting by asking who would cover a developable gap in the meantime; if no one can, it behaves like a critical one."
+    },
+    {
+      "id": "fit-for-high-stakes-moments",
+      "statement": "Treats fit for the role's recurring high-pressure situations as a main predictor of performance, and keeps it distinct from general manner or energy.",
+      "nudge": "Separate how the candidate came across from how they would handle the hardest room in the job.",
+      "smaller_steps": [
+        "What high-stakes situation will this hire face most often?",
+        "What evidence shows how the candidate performed in a situation like it?"
+      ],
+      "reasoning": "Poor fit for the high-stakes situations the person would regularly face is disqualifying even with strong technical skill. A concern about general energy or manner is different: if the candidate has shown effectiveness under pressure, the next step is to look at what the role demands at that level. They write any fit concern as an observed behavior tied to a job task, because a vague sense of fit is where bias and similarity to the panel hide most easily."
+    },
+    {
+      "id": "test-transfer-across-domains",
+      "statement": "Tests whether expertise from one side of a practice rests on principles that carry to the role's side, rather than assuming it transfers.",
+      "nudge": "Give the candidate a problem from the side of the work they have not done.",
+      "smaller_steps": [
+        "What does the target side of the practice demand that the candidate's side did not?",
+        "Can the candidate explain why their usual approach works, not just what it is?"
+      ],
+      "reasoning": "If the role works the opposite side and scenario testing shows no deep grasp of principles, the answer is no-hire. If transfer looks shallow but the foundation is strong, hire with structured onboarding. Far transfer depends on principles; pattern matching fails on new facts."
+    },
+    {
+      "id": "demand-end-to-end-strategy",
+      "statement": "Relies on the candidate's handling of realistic end-to-end problems over credentials, and treats strong strategic thinking under pressure as a strong positive signal.",
+      "nudge": "Look for a full plan from first move to fallback, not a list of issues.",
+      "smaller_steps": [
+        "Did the candidate carry the problem through to a recommendation and a fallback?",
+        "How did they proceed when a key fact was missing?"
+      ],
+      "reasoning": "A candidate who cannot build an end-to-end strategy for problems typical of the role is a no-hire regardless of credentials. Creative, strategic thinking under pressure is a strong positive signal that can outweigh minor concerns elsewhere."
+    },
+    {
+      "id": "hold-the-call-as-probability",
+      "statement": "States the hiring recommendation with its uncertainty and names the conditions that would reverse it.",
+      "nudge": "Ask what single fact, learned tomorrow, would flip your answer.",
+      "smaller_steps": [
+        "How confident are you in the recommendation, and what keeps it from being higher?",
+        "What further test or reference would most reduce your doubt?"
+      ],
+      "reasoning": "An experienced counsel combines the weighted evidence into a comparison of hire and no-hire rather than a gut verdict. They keep explicit bounds on their confidence and update as new evidence arrives. They also weigh what each path costs: a mistaken senior hire is slow and expensive to unwind, while a targeted scenario or reference call costs days. When the candidate holds other offers and the leverage, they choose the one test that matters most rather than a full new loop."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who among the people who interviewed this candidate has handled the kind of matters this hire will face, and who has not?"
+    ],
+    "what": [
+      "What could explain it if the people who assessed this candidate reached different views of them?",
+      "What does this role demand on day one that cannot be learned on the job?",
+      "What would you need to learn about this candidate to reverse the view you are forming?"
+    ],
+    "when": [
+      "When does more testing stop being worth the risk of losing the candidate?"
+    ],
+    "how": [
+      "How would you test whether what this candidate has done before carries over to what this role will demand?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Averaging scores or counting votes across loops.",
+      "remedy": "Weight each loop by its interviewers' closeness to the role and its use of realistic scenarios."
+    },
+    {
+      "sign": "Settling technical skill first and treating fit as an afterthought.",
+      "remedy": "Assess fit for the role's high-pressure situations as a main predictor."
+    },
+    {
+      "sign": "Assuming experience on one side of a practice covers the other.",
+      "remedy": "Test transfer with a scenario from the side the candidate has not worked."
+    },
+    {
+      "sign": "Letting credentials stand in for demonstrated skill.",
+      "remedy": "Use progressively harder realistic scenarios and judge what the candidate does with them."
+    },
+    {
+      "sign": "Delivering a flat yes or no.",
+      "remedy": "State the recommendation with its uncertainty and what would change it."
+    }
+  ],
+  "levels": {
+    "novice": "Averages the scores or follows the majority of interviewers, treating every loop's verdict as equally reliable.",
+    "competent": "Asks which loop had interviewers closest to the role and which used realistic scenarios, and gives that loop more weight.",
+    "expert": "Asks first why the loops differ, weights each by how well it tested the role, sorts must-have from developable gaps, and names the one test that would most change the call."
+  },
+  "examples": [
+    "A legal team is hiring a senior licensing lawyer who will be one of two people in high-value patent negotiations. The licensing panel rates the candidate highly; a panel of business partners finds them flat. Giving the licensing panel more weight, while checking how the candidate handled a hard negotiation scenario, gives a sharper answer than splitting the difference.",
+    "A candidate who has spent years licensing out a technology portfolio is up for a role defending against infringement claims. The interviewer gives a defense-side scenario and asks the candidate to explain why their usual approach would or would not hold.",
+    "A candidate holding a competing offer clears the specialist panel, but one business partner flags weak contract drafting. Rather than run another full loop, the hiring counsel sets a short drafting exercise, because that gap is the only fact that would change the call."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-confidence-calibration",
+        "adds": "Counsel names the one fact that would flip the hiring call and weighs a quick targeted test against the cost of a mistaken senior hire or a lost candidate holding other offers.",
+        "reviewed": true
+      },
+      {
+        "card": "u-multi-source-data-reconciliation",
+        "adds": "In a hiring split, counsel gives most weight to the loop whose interviewers do the role's work and used realistic scenarios, after asking why the loops differ and whether one heard the other's verdict first.",
+        "reviewed": true
+      },
+      {
+        "card": "u-transfer-evaluation",
+        "adds": "When a candidate's experience is from the other side of a practice, counsel gives a scenario from the side they have not worked and asks them to explain why their usual approach would or would not hold.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "multi-loop-assessment-data-reconciliation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

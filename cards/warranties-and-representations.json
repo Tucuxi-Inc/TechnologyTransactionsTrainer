@@ -1,0 +1,132 @@
+{
+  "id": "warranties-and-representations",
+  "kind": "topic",
+  "name": "Representations and warranties",
+  "what_it_is": "A representation is a statement of past or present fact, made when the contract is signed, that helps persuade the other side to enter it; a warranty is a promise about a present or future state that is part of the bargain itself. Most contracts say a party \"represents and warrants\" so that both theories of recovery are available. Around these statements sit the terms that shape what they are worth: disclaimers of warranties the law would otherwise imply, exclusive remedies, qualifiers such as knowledge and materiality, disclosure schedules, survival periods, and the links to indemnity and liability caps.",
+  "why_business_cares": "Representations and warranties allocate the risk that a stated fact is untrue to the party that states it. They let the receiving party rely on what it is told instead of verifying everything itself, they force the stating party to investigate and disclose, and they are usually what triggers indemnity or a right to terminate. For a vendor they are exposure that lasts as long as the contract says; for a customer they may be the only protection if the product fails, infringes, or carries a compliance problem. Experienced counsel start from the failure that would actually hurt this business (an infringement claim, an outage, a data incident, a defect found after go-live) and check that a statement and a remedy reach that failure; the rest is usually standard text.",
+  "usual_positions": [
+    "Vendor-favorable: few, narrow statements (it has the right to license; the product performs substantially as documented), a short warranty period from delivery, repair or replacement at the vendor's option as the sole and exclusive remedy, and a broad disclaimer of everything else.",
+    "Customer-favorable: broad statements on title, non-infringement, no malicious code, security, disclosed open-source components and data handling; a longer period running from acceptance; remedies at the customer's option that add to, rather than replace, other remedies; narrow disclaimers.",
+    "Middle ground: a limited express warranty paired with a disclaimer of implied warranties; repair first, then replace, then refund; the exclusive-remedy limit does not cover fraud or gross negligence; a defined window to report defects.",
+    "Both sides give basic statements on organization, authority, due authorization, binding effect and no conflict with other agreements or law; these are rarely qualified and are often treated as fundamental, surviving longer and sitting outside the cap.",
+    "Non-infringement: the vendor offers a statement limited to its knowledge, backed by an infringement indemnity; the customer wants it unqualified. A common settlement defines knowledge as named people after reasonable inquiry, keeps the indemnity regardless of knowledge, and excludes infringement caused by customer modification, combination with other products, or use outside the license.",
+    "Subscription software: the warranty runs for the subscription term, availability is handled through service-level credits with a termination right for material failure, and the vendor does not promise uninterrupted service.",
+    "Leverage decides where on this range a deal lands. A customer buying a mission-critical or custom system with real alternatives can push toward the customer side; a customer buying a dominant vendor's standard product usually gets the standard paper plus a few targeted changes, so it should spend them on the statement and remedy tied to its own biggest risk."
+  ],
+  "what_to_ask": [
+    "Does each party state that it is duly organized and has authority to sign, and has whoever must approve the deal on each side actually approved it?",
+    "If intellectual property is licensed or delivered, does the vendor state that it owns it or has the right to license it, with assignments from its employees and contractors, and is non-infringement warranted, with what exceptions?",
+    "What standard does the product warranty set (substantial conformance to documentation, free of material defects), how long does it last, and does it start at delivery or at acceptance? When, realistically, will the customer first use the product under real load and find defects?",
+    "What is the remedy for a breach of warranty: repair, replace or refund, who chooses, is it exclusive, how long does the vendor have to cure, and what happens if repair keeps failing?",
+    "Are the implied warranties disclaimed by name and conspicuously, and is the disclaimer enforceable where this contract will be governed?",
+    "Where a statement is limited \"to the knowledge\" of a party or to \"material\" matters, are those words defined: whose knowledge, after what inquiry, and how large a problem counts as material?",
+    "How long do the statements survive signing, closing or termination, and are they backed by an indemnity that sits inside or outside the liability cap?",
+    "Is this a sale of goods, a software license, or a service such as hosted software, and which state's law governs? The answer decides whether the Uniform Commercial Code's implied warranties arise at all and how much the disclaimer matters."
+  ],
+  "pitfalls": [
+    {
+      "sign": "The draft promises the software will be error-free, meet all of the customer's requirements, or that data is completely accurate.",
+      "remedy": "Replace an absolute promise no one can keep with substantial conformance to the documentation, qualified by materiality where it fits."
+    },
+    {
+      "sign": "The product is offered \"as is\" with no express warranty, and there is no statement on non-infringement or compliance with law.",
+      "remedy": "Ask for a limited express warranty and a non-infringement statement, and decide whether a compliance statement matters for this deal."
+    },
+    {
+      "sign": "The only remedy is repair, with no replacement, no refund, and no deadline for the fix.",
+      "remedy": "Add a sequence (repair, then replace, then refund and terminate) and a time by which each step must happen."
+    },
+    {
+      "sign": "A statement is limited to a party's knowledge, but knowledge is undefined.",
+      "remedy": "Define it as the actual knowledge of named people or roles after reasonable inquiry."
+    },
+    {
+      "sign": "Materiality appears both in the statement and again in the indemnity threshold, so a claim must clear the bar twice.",
+      "remedy": "Read materiality out of the statements when measuring loss, or out of the threshold, so it is counted once."
+    },
+    {
+      "sign": "The disclaimer of implied warranties is in ordinary type or does not name merchantability or fitness for a particular purpose.",
+      "remedy": "The UCC sets form rules for disclaiming the implied warranties of merchantability and fitness, such as wording and conspicuousness; check the current law. Name each implied warranty and set the text apart, typically in capitals or bold."
+    },
+    {
+      "sign": "The warranty, the service-level terms and the indemnity each set a different remedy for the same failure.",
+      "remedy": "Decide which provision governs which failure and say so, so the remedies do not contradict each other."
+    },
+    {
+      "sign": "Business-to-business disclaimer text is copied into terms for consumers that also include a written limited warranty.",
+      "remedy": "Check who the buyers are. Federal and state consumer warranty law may limit how far a supplier that gives a consumer a written warranty can disclaim or shorten implied warranties; check the current law."
+    }
+  ],
+  "check_questions": [
+    "A vendor's draft says its software will be error-free and meet all of the customer's requirements. Why might the customer's counsel still want something different?",
+    "The customer's sole remedy is repair, and after six months of attempts the software still does not work. What argument does the customer have?",
+    "A statement is limited to \"Vendor's knowledge\" and the word is not defined. How would you define it for the customer?",
+    "What does a disclaimer of warranties do that a cap on liability does not?",
+    "Before you ask for a longer warranty period, what would you want to know about when and how the customer will actually discover defects?"
+  ],
+  "glossary": [
+    {
+      "term": "Representation",
+      "meaning": "A statement of past or present fact made to induce the other party to sign; if untrue when made, it can support a misrepresentation claim."
+    },
+    {
+      "term": "Warranty",
+      "meaning": "A contractual promise that a fact is or will be true; if it is not, the remedy is a claim for breach of contract. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Implied warranty of merchantability",
+      "meaning": "A promise the law reads into a sale of goods by a merchant that the goods are fit for their ordinary purpose, unless properly disclaimed."
+    },
+    {
+      "term": "Implied fitness warranty",
+      "meaning": "A promise the law reads in when the seller knows the buyer's specific purpose and the buyer relies on the seller's skill to choose suitable goods."
+    },
+    {
+      "term": "Exclusive remedy",
+      "meaning": "A clause making a listed remedy, such as repair, replacement or refund, the only one available for a breach of warranty."
+    },
+    {
+      "term": "Failure of essential purpose",
+      "meaning": "When an exclusive remedy cannot deliver what it was meant to (for example, repairs that never work), the UCC may let the buyer seek other remedies; check the current law. Whether a separate cap or exclusion of consequential damages still holds varies by state."
+    },
+    {
+      "term": "Knowledge qualifier",
+      "meaning": "Words limiting a statement to what a party knows; the definition decides whose knowledge counts and whether inquiry is required."
+    },
+    {
+      "term": "Disclosure schedule",
+      "meaning": "An attachment listing exceptions to the statements, so a party can disclose known problems while still making the general statement."
+    },
+    {
+      "term": "Survival period",
+      "meaning": "How long after signing, closing or termination a party may still bring a claim that a statement was untrue."
+    },
+    {
+      "term": "Sandbagging",
+      "meaning": "Claiming for breach of a statement the claiming party knew was untrue before signing or closing; a contract may allow it, forbid it, or stay silent and leave it to state law."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "economic-incentive-design-practical-enforceability",
+      "hierarchical-due-diligence",
+      "indemnification",
+      "limitation-of-liability",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "systematic-information-gap-identification",
+      "temporal-factor-integration"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "warranties-and-representations",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

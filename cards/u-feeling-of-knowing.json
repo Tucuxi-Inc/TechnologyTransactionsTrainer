@@ -1,0 +1,142 @@
+{
+  "id": "u-feeling-of-knowing",
+  "kind": "habit",
+  "name": "Recall or look it up",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Judge how strongly you sense you know something before searching memory, and use that sense to persist, change cues or look it up.",
+  "tags": [
+    "feeling-of-knowing",
+    "memory-assessment",
+    "retrieval-prediction",
+    "verify-before-advising",
+    "on-the-spot-question",
+    "precedent-recall"
+  ],
+  "when_to_use": [
+    "On a call, a client asks what a clause usually says or what a rule requires, and the answer feels close but will not come.",
+    "You half remember a past deal, memo or fallback position and must decide whether to keep recalling or search the files.",
+    "A point feels like one you know, such as a notice period or a defined term, and you are deciding how long to keep trying.",
+    "An answer came back from memory, and whether it is safe to state to a client or needs checking is unclear."
+  ],
+  "when_not": [
+    "The question is about a statute, regulation or deadline that may have changed since you learned it: look it up whatever your feeling says.",
+    "The answer is a fact about this client's deal, such as a price or a signed term, that the record holds and you can check in seconds."
+  ],
+  "key_ideas": [
+    "A feeling of knowing is a prediction of whether you can retrieve something; it is informative but imperfect.",
+    "A strong feeling of knowing usually means the information is there and needs a different cue, not more effort on the same one.",
+    "A weak feeling of knowing, when the answer matters, means stop searching memory and look it up.",
+    "The feeling often comes from easy access to related information, so a strong feeling can mislead.",
+    "Check what the feeling rests on: recognizing a topic is weaker evidence than recalling part of the answer.",
+    "How much to trust a feeling of knowing depends on the stakes: a recalled point that a client will act on gets checked, however sure you feel."
+  ],
+  "misconceptions": [
+    "You should exhaust your memory before looking anything up.",
+    "If you feel you know something, you must know it.",
+    "Every feeling of knowing is equally reliable, whatever it rests on.",
+    "Either you remember something or you do not; a tip-of-the-tongue state means nothing."
+  ],
+  "criteria": [
+    {
+      "id": "persist-or-stop-searching",
+      "statement": "Uses the strength of the feeling of knowing to decide whether to keep searching memory with new cues or to turn to an outside source.",
+      "nudge": "Notice how strong your sense of knowing is before deciding how long to search.",
+      "smaller_steps": [
+        "How strongly do you sense the answer is in your memory?",
+        "Will anyone act on this answer before you have checked it?"
+      ],
+      "reasoning": "A strong feeling of knowing predicts that retrieval will succeed, so continue with varied cues; a weak one predicts failure, so stop and use an outside source. An experienced counsel also asks what the search is for: a point for her own thinking can rest on memory, but a point a client will rely on is checked anyway. So the feeling decides where to look first and how long to try, not whether to verify."
+    },
+    {
+      "id": "match-strategy-to-the-feeling",
+      "statement": "Chooses a retrieval approach that fits what the feeling of knowing rests on.",
+      "nudge": "Ask what kind of knowing this is: recognizing, or partly recalling.",
+      "smaller_steps": [
+        "Would you recognize the answer if you saw it?",
+        "What fragment of the answer can you already recall?"
+      ],
+      "reasoning": "If the feeling rests on recognition, a recognition test will succeed better than recalling cold; if it includes partial features, use them as cues. For a lawyer, recognition is easy to set up: pull the form, the precedent list or the table of contents and scan. Partial features are often context: the client, the counterparty, the month, who else was on the deal."
+    },
+    {
+      "id": "check-results-against-the-feeling",
+      "statement": "Sets confidence in a recalled answer by whether it matched the feeling of knowing, and verifies when it did not.",
+      "nudge": "Compare how the answer arrived with how sure you felt beforehand.",
+      "smaller_steps": [
+        "Did the answer come as easily as you expected?",
+        "What surprised you about how it came back?"
+      ],
+      "reasoning": "When retrieval matches what the feeling predicted, confidence in the result can be higher. When it contradicts it, for example the answer comes too easily after a weak feeling, verify it. The match between feeling and result calibrates confidence."
+    },
+    {
+      "id": "weigh-your-own-track-record",
+      "statement": "Trusts or discounts the feeling of knowing according to how accurate it has been before in that domain.",
+      "nudge": "Think about how often this feeling has been right for you on this kind of point.",
+      "smaller_steps": [
+        "When you last felt this sure in this area, were you right?",
+        "Is this an area where your memory has misled you before?"
+      ],
+      "reasoning": "If your past feelings of knowing have been accurate, trust the current one more; if they have been miscalibrated, discount it. Accuracy varies by domain: you may be reliable on the deals you do every week and unreliable on a rule you learned once. Feelings are least reliable where things change, such as thresholds, deadlines and recent rules."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who will rely on this answer if you give it from memory?"
+    ],
+    "what": [
+      "What partial information about this comes to mind?",
+      "What is your sense of knowing this resting on: familiarity with the topic, or a fragment of the point itself?"
+    ],
+    "how": [
+      "How strong is your feeling that you know this?"
+    ],
+    "whether": [
+      "Is it worth continuing to search memory for this?",
+      "Could what you remember about this point have changed since you last checked it?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Trying harder with the same cue when the answer feels close.",
+      "remedy": "Change the cue: approach the point from a related term, case or document."
+    },
+    {
+      "sign": "Treating familiarity with a topic as knowledge of the specific answer.",
+      "remedy": "Ask whether you can recall part of the answer, not just recognize the subject."
+    },
+    {
+      "sign": "Giving a client a figure or rule from memory because it felt certain.",
+      "remedy": "Say you will confirm it, then check the current source before they act."
+    }
+  ],
+  "levels": {
+    "novice": "Persists too long or quits too soon when trying to recall a point, and does not notice a tip-of-the-tongue state.",
+    "competent": "Tells a strong sense of knowing from a weak one and acts on it, but states a recalled point to a client without asking what the feeling rests on.",
+    "expert": "Decides quickly between recalling and looking up, changes cues when the answer is close, and checks any recalled rule or figure before it reaches a client."
+  },
+  "examples": [
+    "An associate is asked what notice period a standard reseller form uses. The figure feels close but will not come. Instead of straining, she recalls the deal where she last used the form and the number follows.",
+    "A junior lawyer has a vague sense that a licensing question was answered in a past memo but cannot recall anything specific. He stops trying to remember and searches the memo bank.",
+    "Asked on a call whether a privacy law covers a client's new feature, a counsel feels sure she knows the threshold. She gives her working view, says she will confirm the current figure, and checks the statute before the client decides."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-confidence-calibration",
+      "u-effort-allocation",
+      "u-help-seeking-judgment",
+      "u-judgment-of-learning",
+      "u-knowledge-boundary-awareness"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-feeling-of-knowing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

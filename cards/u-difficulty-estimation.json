@@ -1,0 +1,147 @@
+{
+  "id": "u-difficulty-estimation",
+  "kind": "habit",
+  "name": "Estimate how hard this is",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Before starting, judge how hard a task really is from similar past work or its parts, correct for your usual bias, and give a range with margin.",
+  "tags": [
+    "meta-cognitive",
+    "calibration",
+    "difficulty-prediction",
+    "task-assessment",
+    "effort-forecasting",
+    "matter-scoping",
+    "fee-estimates",
+    "first-of-kind-deals"
+  ],
+  "when_to_use": [
+    "A new matter lands, such as a first reseller program or a data deal with an unusual structure, and someone asks how big a job it is.",
+    "The business asks when legal will be done with a contract or review so it can set a launch or signing date.",
+    "How to split time among several open deals, or whether to send one to outside counsel, is undecided.",
+    "An outside counsel budget or estimate needs a sanity check before you approve it."
+  ],
+  "when_not": [
+    "A deal already under way and on schedule, with no early sign of a misestimate: keep the estimate rather than redoing it.",
+    "A standard NDA or order form reviewed against a playbook, with steady past times and no one building a plan on the date."
+  ],
+  "key_ideas": [
+    "First estimates tend to run low; leave margin for what you cannot see yet.",
+    "Start from how long similar tasks actually took, not from a picture of this one going smoothly.",
+    "Match the method to the task: similar past work for familiar tasks, a breakdown into parts for new ones.",
+    "Give a range, not a single number, when uncertainty is high.",
+    "Revise early when signals suggest the estimate is off.",
+    "In deals, much of the difficulty sits with other people: the other side's speed, internal approvers, security or privacy reviews. Estimate those, not only your own drafting."
+  ],
+  "misconceptions": [
+    "A single precise number is more useful than a range.",
+    "If no obstacle is visible now, none will appear.",
+    "The same way of estimating fits every task.",
+    "A task that looks like a past one will take as long, whatever has changed."
+  ],
+  "criteria": [
+    {
+      "id": "choose-the-estimating-method",
+      "statement": "Chooses how to estimate from the kind of task: comparing with similar past tasks when they exist, breaking a new task into parts, and widening the range when uncertainty is high.",
+      "nudge": "Ask whether you have done anything truly like this before.",
+      "smaller_steps": [
+        "What past task is close enough to this one to use as a guide?"
+      ],
+      "reasoning": "Different situations need different ways of estimating. Where similar tasks exist, their actual results correct the optimism of picturing this one. Where the task is new, estimating its parts makes the hidden steps visible."
+    },
+    {
+      "id": "size-the-buffer-to-unknowns",
+      "statement": "Sets the margin by the number of unknowns and the firmness of the deadline: more for many unknowns or a hard deadline, less for a well-understood task.",
+      "nudge": "Count what you do not yet know about this task.",
+      "smaller_steps": [
+        "Which parts of this task depend on something I cannot see or control?",
+        "Whose form will we negotiate from, and how quickly does that side usually respond?"
+      ],
+      "reasoning": "A buffer should match uncertainty. In a negotiation the biggest unknowns are usually other people: whether the other side will insist on its own paper, how many rounds it tends to need, whether security or privacy review is required, who signs. The expert asks those questions before sizing the margin, and leans conservative when the deadline is hard because a launch or signing rests on it."
+    },
+    {
+      "id": "report-a-range-when-unsure",
+      "statement": "Reports a range rather than a single number when uncertainty is high, and narrows the range only where past estimates have proved accurate.",
+      "nudge": "Think about what a single number implies about your certainty.",
+      "smaller_steps": [
+        "How accurate have my past estimates on this kind of task been?"
+      ],
+      "reasoning": "A single number implies precision the estimate does not have. A range tells the listener how much to rely on it. A narrow range is earned by a record of accurate estimates on similar work."
+    },
+    {
+      "id": "revise-on-early-signals",
+      "statement": "Revises the estimate quickly when early signals suggest it was off, and keeps it when the work is on track.",
+      "nudge": "Watch what the first stage of the work tells you.",
+      "smaller_steps": [
+        "What did the first round of work show that my estimate did not expect?"
+      ],
+      "reasoning": "An estimate should update with information. The first exchange of drafts often shows whether the task is harder than expected: a heavily marked first turn or a new approver on the other side is a signal. Revising early and saying so gives the business time to move a date instead of missing it."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who outside your control does this task depend on, and how fast do they usually move?"
+    ],
+    "what": [
+      "What makes tasks like this one hard or easy?",
+      "What could derail this task that is not visible yet?"
+    ],
+    "when": [
+      "When would you expect to learn whether this task is bigger than it first looks?"
+    ],
+    "how": [
+      "How did your past estimates for similar tasks compare with what actually happened?"
+    ],
+    "whether": [
+      "Do you tend to underestimate this kind of task?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Planning as if every step will go right.",
+      "remedy": "Plan for the realistic obstacles that similar tasks have met."
+    },
+    {
+      "sign": "Telling the business a single date with no range.",
+      "remedy": "Give a range and say how confident you are in it."
+    },
+    {
+      "sign": "Using the same quick estimate for a routine NDA and a first-of-its-kind deal.",
+      "remedy": "Match the method to the task: past results for familiar work, a breakdown into parts for new work."
+    },
+    {
+      "sign": "Holding to the original estimate after the first round shows the deal is harder than expected.",
+      "remedy": "Revise as soon as the signal appears, and tell those relying on the date."
+    }
+  ],
+  "levels": {
+    "novice": "Gives a gut-feel estimate that assumes everything will go smoothly, and the task then runs well past it.",
+    "competent": "Names some factors that make the task hard, but still gives a single number that runs somewhat low.",
+    "expert": "Fits the method to the task, names the unknowns that drive the range, such as whose paper and who approves, and says what early sign would trigger a revision."
+  },
+  "examples": [
+    "Asked how long a first reseller agreement will take, counsel at Silverbirch breaks it into parts (pricing, territory, support duties, intellectual property) and estimates each, since she has no close past example.",
+    "Counsel at Kestrel Point looks at her last five software license negotiations, sees they took three to six weeks, and quotes four to six weeks instead of the two she first pictured.",
+    "After the first markup on a data sharing deal comes back with a new approver from the other side's privacy team, counsel at Wrenfield moves her estimate out two weeks and tells the product lead that day."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-approach-selection",
+      "u-effort-allocation",
+      "u-goal-decomposition",
+      "u-resource-pre-allocation",
+      "u-time-estimation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-difficulty-estimation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

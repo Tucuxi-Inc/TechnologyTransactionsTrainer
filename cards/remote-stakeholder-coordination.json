@@ -1,0 +1,170 @@
+{
+  "id": "remote-stakeholder-coordination",
+  "kind": "habit",
+  "name": "Structured updates for remote deciders",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When the people who decide sit apart from the people who know the facts, build a regular, filtered, layered flow of information instead of ad hoc updates.",
+  "tags": [
+    "information asymmetry",
+    "remote stakeholders",
+    "stakeholder alignment",
+    "status reporting",
+    "feedback calibration",
+    "exception approvals",
+    "deal desk escalation"
+  ],
+  "when_to_use": [
+    "The person who must approve sits in another office or team and decides on what field or deal teams report to them",
+    "A recurring decision where the approver needs a filtered summary but cannot afford to miss a critical detail",
+    "Several offices or teams report the same kind of matter in different ways and the approver is confused by the mix",
+    "A general counsel or deal desk elsewhere is sitting on a backlog of contract exceptions negotiated by sales or regional counsel"
+  ],
+  "when_not": [
+    "A one-off question that a single call or email will settle; designing a reporting structure costs more than it saves",
+    "A live negotiation needs a decision today: call the approver directly instead of fitting the item into the next scheduled update",
+    "The facts themselves are still disputed or unknown: get them settled before designing how to package them"
+  ],
+  "key_ideas": [
+    "When the people who hold the facts and the people who decide are apart, the quality of what reaches the decider drifts unless someone gives the flow a structure.",
+    "More information is not better information: an approver has limited attention, so filter for what the decision needs and make the filtering criteria visible.",
+    "A predictable rhythm of updates lowers the cost of coordinating each time the same kind of decision comes around.",
+    "Layer each package so the reader can scan the headline and recommendation, then drill into the detail only where needed.",
+    "Build in a way to hear back from the approver, so the flow is recalibrated as needs change rather than corrected once.",
+    "Standardize how different teams report where inconsistency causes confusion, but keep room for genuine local differences."
+  ],
+  "misconceptions": [
+    "Sending complete information to everyone leads to better decisions.",
+    "Coordination trouble is a messaging problem, solved by more frequent meetings or better-worded emails.",
+    "One reporting template works for every team and every decision-maker.",
+    "A regular update schedule removes the need to escalate anything between updates."
+  ],
+  "criteria": [
+    {
+      "id": "size-the-information-gap",
+      "statement": "Identifies where the facts sit and where the decision is made, and, where the gap is significant, sets up structured reporting with explicit quality standards.",
+      "nudge": "Look at who knows the details and who carries the consequences.",
+      "smaller_steps": [
+        "Who holds the detailed knowledge here, and who makes the call?"
+      ],
+      "reasoning": "An information gap between the people who know and the people who decide widens over time if nothing bridges it. An experienced counsel names the gap before choosing how to bridge it, because its size decides how much structure is worth building. Counsel also asks how the field team knows what it reports, since a summary inherits every unchecked assumption in its inputs."
+    },
+    {
+      "id": "fit-the-approver-s-attention",
+      "statement": "Filters and structures information to the decision-maker's realistic attention, using judgment to decide what is enough to decide on.",
+      "nudge": "Think about how much the reader can take in before deciding.",
+      "smaller_steps": [
+        "How much time will the approver realistically give this decision?",
+        "What did you leave out, and would the approver want to know it was left out?"
+      ],
+      "reasoning": "Overload degrades decisions and pushes stakeholders to disengage, so counsel pre-filters with their own expertise. But filtering moves the risk of a missed point onto the filterer: the approver cannot ask about what they never saw. An experienced counsel therefore lists briefly what was left out and why, so the approver can pull it back."
+    },
+    {
+      "id": "set-a-rhythm-for-recurring-decisions",
+      "statement": "Where coordination recurs, sets a regular schedule and a consistent package rather than relying on ad hoc messages.",
+      "nudge": "Ask whether this kind of decision will come around again.",
+      "smaller_steps": [
+        "How often will this approver need to decide something like this?"
+      ],
+      "reasoning": "Recurring coordination repays an investment in process with every cycle. When the cost of each round compounds, the time spent designing the flow is recovered quickly."
+    },
+    {
+      "id": "harmonize-across-teams",
+      "statement": "When several teams or offices are involved, standardizes how they report while keeping room for genuine local differences.",
+      "nudge": "Look for where inconsistent practice is creating confusion.",
+      "smaller_steps": [
+        "Which differences between the teams matter, and which are only habit?"
+      ],
+      "reasoning": "Without a common approach, coordination across several units grows complex fast. Standardize where inconsistency confuses the approver, and leave flexibility where local conditions really differ."
+    },
+    {
+      "id": "build-in-feedback",
+      "statement": "Builds in a way to learn what the decision-maker wants from the updates and adjusts the flow as needs change.",
+      "nudge": "Consider how you will know the updates are working.",
+      "smaller_steps": [
+        "How will you learn what the approver actually wants from these updates?"
+      ],
+      "reasoning": "A fixed reporting system degrades as needs change. When the approver's preferences are unclear at the start, asking for explicit calibration early is faster than guessing."
+    },
+    {
+      "id": "escalate-by-stakes-not-schedule",
+      "statement": "Sets a rule for which items skip the regular rhythm and go to the approver at once, matched to the stakes and to deadlines or leverage on the other side.",
+      "nudge": "Think about which open items cannot wait for the next scheduled update.",
+      "smaller_steps": [
+        "Which open item would the approver be unhappy to hear about only at the next review?"
+      ],
+      "reasoning": "A regular cadence suits routine items but can bury the one that needs a decision now. Experienced counsel agrees an escalation line with the approver up front: a deviation past an agreed risk level, a counterparty deadline, or a moment when the other side gains leverage from delay. Asking what would change the approver's answer if they saw it sooner keeps the rhythm from becoming a bottleneck."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who here can see the facts up close, and how far are they from the person who must approve?",
+      "Who on the other side gains leverage if your approver decides slowly?"
+    ],
+    "what": [
+      "What happens to the deal if coordination between these people breaks down?",
+      "What detail, if it never reached the approver, could change the approver's decision?"
+    ],
+    "how": [
+      "How much information can the approver realistically take in before deciding?"
+    ],
+    "whether": [
+      "Will this kind of matter recur often enough to justify a set reporting rhythm?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Updates go out only after a problem has already surfaced.",
+      "remedy": "Set a regular rhythm and a feedback loop so drift is caught before it becomes a problem."
+    },
+    {
+      "sign": "Every stakeholder receives every detail.",
+      "remedy": "Pre-filter for the decision at hand and state the criteria used to filter."
+    },
+    {
+      "sign": "The same template goes to every team and every approver.",
+      "remedy": "Work out who decides, what they need and how often before designing the flow."
+    },
+    {
+      "sign": "The summary repeats what the field team reported without asking how they know it.",
+      "remedy": "Ask for the basis of each key fact and flag in the package what has not been verified."
+    }
+  ],
+  "levels": {
+    "novice": "Sends updates only after a problem surfaces, forwards every detail to every stakeholder, and treats coordination as a matter of more emails or meetings.",
+    "competent": "Sets a regular rhythm and filters what the approver sees, but uses one template for every audience and never tests whether the filter dropped something the approver would want.",
+    "expert": "Maps who knows and who decides, filters on stated criteria and asks what the approver would want that was cut, escalates urgent items outside the rhythm, and recalibrates on feedback."
+  },
+  "examples": [
+    "Product counsel at Larkspur Software supports sales teams in three regions negotiating enterprise subscriptions, while the general counsel in another office approves exceptions. Instead of forwarding each redline, counsel sends a weekly one-page list of open exceptions, each with a recommendation and a link to the full markup, and asks the general counsel each month what to add or drop."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-information-sufficiency-calibration",
+        "adds": "Counsel filters to what the decision needs, briefly lists what was left out so the approver can ask for it, and agrees in advance which items skip the rhythm, such as a counterparty deadline.",
+        "reviewed": true
+      },
+      {
+        "card": "u-strategic-communication-architecture",
+        "adds": "Counsel layers each update so the approver can scan the headline and recommendation first, sets a regular rhythm for recurring decisions, and standardizes how teams report where inconsistency would confuse.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "remote-stakeholder-coordination",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,158 @@
+{
+  "id": "u-multi-perspective-analysis",
+  "kind": "habit",
+  "name": "See it from each side",
+  "layer": "universal",
+  "tier": 1,
+  "one_line": "Look at the matter through each party's eyes to find where views clash, where they align, and what trades or reframes could serve them all.",
+  "tags": [
+    "perspective-taking",
+    "conflict analysis",
+    "interest mapping",
+    "strategic assessment",
+    "internal deadlock",
+    "package trades",
+    "multi-party deals"
+  ],
+  "when_to_use": [
+    "Internal teams (sales, security, finance, product) disagree on a deal term and counsel must find a position all of them can live with.",
+    "Three or more parties, such as a customer, a reseller and a vendor, must agree on one set of terms.",
+    "A negotiation is stuck on positions and nobody has asked what each side is trying to protect.",
+    "The same proposal goes to audiences who care about different things: executives, engineers, procurement."
+  ],
+  "when_not": [
+    "You do not yet understand a party's view well enough to engage it; gather information first.",
+    "A pure price or single-term bargain where both sides want the same thing and no trade or reframe exists; work the leverage instead.",
+    "Testing whether your own position survives attack; the habit of building the other side's best case against you fits better."
+  ],
+  "key_ideas": [
+    "Every conflict looks different from the other side; being able to state each party's view as well as they would is the foundation for progress, and understanding is not agreement.",
+    "Disagreements have different sources, interests, values or beliefs, and each calls for a different approach.",
+    "When parties value different things, trades become possible; when they value the same thing, integration is harder.",
+    "Parties also frame the same situation differently, so perspective includes how each one sees the problem, not only what it wants.",
+    "Engagement is tailored to each perspective: what resonates, in what order, and which coalitions are possible.",
+    "Your reading of another party's view is a guess until tested: ask a question that would confirm or upset it before building a proposal on it."
+  ],
+  "misconceptions": [
+    "Others see the situation as you do.",
+    "The way forward is to convince others of your own position.",
+    "Every disagreement is opposition.",
+    "A solution every party accepts is always within reach if you look hard enough."
+  ],
+  "criteria": [
+    {
+      "id": "passes-the-other-side-test",
+      "statement": "States each party's perspective in a form that party would recognize as its own.",
+      "nudge": "Imagine each party reading your account of its view.",
+      "smaller_steps": [
+        "What does success look like from this party's position?",
+        "What constraint does this party face that you do not?"
+      ],
+      "reasoning": "A perspective is captured when its holder would recognize it. If they would say that is not what they mean, more work is needed. Experienced counsel look for the constraint behind a stance, such as a quota, an internal policy or a boss's instruction, because it often explains more than the stated position. Superficial perspective-taking is worse than none."
+    },
+    {
+      "id": "conflict-type-identified",
+      "statement": "Classifies each disagreement as one of interests, values or beliefs, and matches the approach to the type.",
+      "nudge": "Ask what the parties actually disagree about underneath.",
+      "smaller_steps": [
+        "Is this a clash over what each wants, what each thinks is right, or what each thinks is true?"
+      ],
+      "reasoning": "An interest-based conflict calls for trades. A value-based one calls for a shared value at a higher level. A belief-based one calls for evidence or a reframe: in tech deals, often a factual question about how the product handles data, which an engineer can settle. Experienced counsel ask what fact would end the disagreement before arguing it."
+    },
+    {
+      "id": "integration-structure-read",
+      "statement": "Reads the structure of the parties' interests to judge whether a trade, a reframe or a harder zero-sum bargain lies ahead.",
+      "nudge": "Look at what each party values most and least.",
+      "smaller_steps": [
+        "Does each party value different things that could be traded?",
+        "Is the conflict real, or does an underlying alignment sit behind it?"
+      ],
+      "reasoning": "When parties value different things, a trade is possible, often by packaging terms together rather than settling them one at a time. When they value the same thing, the bargain is zero-sum (one side's gain is the other's loss) and leverage will decide more than insight. When the conflict is only apparent and interests align underneath, a reframe resolves it."
+    },
+    {
+      "id": "understand-before-engaging",
+      "statement": "Engages a party only once its perspective is understood, and gathers more information where it is not.",
+      "nudge": "Check how well you really know this party's view.",
+      "smaller_steps": [
+        "What about this party's view are you still guessing at?",
+        "Who could tell you what this party cares about before you make a proposal?"
+      ],
+      "reasoning": "A well-understood perspective can be engaged effectively. An unclear one calls for more information first, from people who work with that party or from exploratory questions that commit to nothing. Engaging with a proposal before understanding risks anchoring on the point that matters least to them."
+    },
+    {
+      "id": "engagement-sequenced-and-framed",
+      "statement": "Decides how to present the matter to each party, in what order, and which coalitions to build, and forecasts each party's likely reaction.",
+      "nudge": "Think about whom to speak with first and why.",
+      "smaller_steps": [
+        "Whose agreement would make the others easier to win?"
+      ],
+      "reasoning": "The same proposal lands differently framed as risk reduction for finance, speed for sales, or control for security. Experienced counsel decide who hears it first, often the party others defer to, and predict each reaction so the response is ready. They also weigh who has leverage, since a party that can block may need its concern met even if its view is the minority one."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who should you talk to first, given whose view the other parties listen to?"
+    ],
+    "what": [
+      "What would each party count as a good outcome here, in terms it would recognize as its own?",
+      "What does each party value that the others value less?",
+      "What fact, if it were established, would bring the parties' views closer together?"
+    ],
+    "where": [
+      "Where do the parties' views align, and where do they conflict?"
+    ],
+    "why": [
+      "Why might a party here hold its position even when it costs them?"
+    ],
+    "how": [
+      "How would you frame this matter differently for each party, given what each one cares about most?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Assuming the other parties see the situation as you do.",
+      "remedy": "Work through each party's view in turn: what matters to it, what constrains it, what success means for it."
+    },
+    {
+      "sign": "Treating every disagreement as opposition to be overcome.",
+      "remedy": "Ask whether the disagreement is about interests, values or beliefs, and respond to that."
+    },
+    {
+      "sign": "Presenting the same pitch to every party.",
+      "remedy": "Tailor the presentation to what resonates with each perspective."
+    },
+    {
+      "sign": "Splitting the difference on each term one at a time.",
+      "remedy": "Look for terms each party values differently and trade them as a package."
+    }
+  ],
+  "levels": {
+    "novice": "Argues from one team's view and is surprised when another team or the counterparty reacts badly to the proposal.",
+    "competent": "Describes each party's view and where they clash, but treats every clash the same way and stops short of a proposal.",
+    "expert": "States each view as its holder would, sorts clashes into interests, values or beliefs, finds trades or reframes, and checks its reading with each party."
+  },
+  "examples": [
+    "Counsel at Marlowe Cloud is stuck between the sales team, which wants a customer's custom indemnity accepted, and the finance team, which refuses open-ended exposure. Working through each view, she sees sales cares about closing this quarter and finance about predictable risk. She proposes the indemnity with a fixed cap, which both can accept.",
+    "A reseller, a software vendor and an end customer at Pinecrest Grocers disagree over who supports the product. Counsel for the vendor sees the reseller wants to keep the customer relationship, the customer wants one number to call, and the vendor wants to avoid first-line support costs. He proposes the reseller handles first-line support with the vendor as backup, which gives each party what it values most."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-adversarial-perspective-taking",
+      "u-creative-option-generation",
+      "u-incentive-alignment-design",
+      "u-stakeholder-assessment-validation",
+      "u-systemic-impact-tracing"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-multi-perspective-analysis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

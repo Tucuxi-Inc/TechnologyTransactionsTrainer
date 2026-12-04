@@ -1,0 +1,157 @@
+{
+  "id": "u-diminishing-returns-detection",
+  "kind": "habit",
+  "name": "Knowing when to stop",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Track what each extra round of effort still buys, and stop, switch or accept good enough once the gain no longer covers the cost.",
+  "tags": [
+    "diminishing-returns",
+    "stopping-rules",
+    "good-enough",
+    "efficiency-monitoring",
+    "redline-rounds",
+    "due-diligence-review",
+    "negotiation-impasse"
+  ],
+  "when_to_use": [
+    "You are on the fourth markup round of a routine agreement and each turn moves fewer words.",
+    "You are polishing work that already meets what was asked for.",
+    "Legal research keeps turning up sources that repeat what you already have, and the answer has not changed.",
+    "The other side has refused the same clause twice with the same reason, and you are drafting a third ask."
+  ],
+  "when_not": [
+    "The work does not yet meet its basic requirements; slowing returns are no reason to stop short of them.",
+    "A single missed issue could be severe and hard to undo, such as ownership of core intellectual property in an acquisition.",
+    "You are early in the task and each pass is still finding real issues."
+  ],
+  "key_ideas": [
+    "Effort has diminishing returns: early passes catch the big issues, later passes catch smaller ones at the same cost.",
+    "The question is not whether more work would help, but whether it helps more than the next best use of the same time.",
+    "Once requirements are met, further improvement is a choice, not a duty.",
+    "Leaving something deliberately incomplete is rational when what remains is worth little.",
+    "Anxiety about stopping is worth one question before it is dismissed: is it perfectionism, or an unexamined risk you have not named yet?",
+    "In negotiation the cost of another round includes the other side's goodwill and the deal's timing, not only your hours."
+  ],
+  "misconceptions": [
+    "More effort always yields a better result.",
+    "You should finish everything you start.",
+    "Quality has no ceiling, so it is always worth one more pass."
+  ],
+  "criteria": [
+    {
+      "id": "marginal-gain-versus-cost",
+      "statement": "Compares what the last round of effort added with what it cost, and stops once the gain falls below the cost.",
+      "nudge": "Look at what the most recent pass changed.",
+      "smaller_steps": [
+        "What did your last round of review actually change?",
+        "How does that compare with what the first round changed?"
+      ],
+      "reasoning": "An experienced counsel tracks the return on each increment, not the total so far. In legal review, return means risk removed, so a pass that finds one serious issue outweighs one that fixes ten typos. When the last pass changed little and the remaining risk is minor, the curve has flattened and continuing is hard to justify."
+    },
+    {
+      "id": "compare-the-alternatives",
+      "statement": "Weighs the value of continuing against the value of the best other use of the same effort, and switches when the alternative is worth more.",
+      "nudge": "Think about what is waiting while you continue.",
+      "smaller_steps": [
+        "What is the next most valuable thing you could do with this hour?"
+      ],
+      "reasoning": "Effort should flow to where it is worth most. Continuing is justified only while the current task still holds the highest marginal value."
+    },
+    {
+      "id": "requirements-first",
+      "statement": "Checks whether the work meets its requirements, continues despite slowing gains if it does not, and treats further polish as optional once it does.",
+      "nudge": "Pin down what the work has to do before deciding it is done.",
+      "smaller_steps": [
+        "What does this work have to achieve to be acceptable?",
+        "Who decides what counts as acceptable here, you or the client?"
+      ],
+      "reasoning": "Requirements set a floor. Below it, slowing returns do not justify stopping; above it, extra effort must earn its place. An experienced counsel checks that the floor is the client's, not their own, because a bar set by habit can be higher than the deal's value or risk warrants."
+    },
+    {
+      "id": "check-for-perfectionism",
+      "statement": "Asks whether the urge to continue comes from a clear reason or from anxiety, and stops when it is anxiety.",
+      "nudge": "Ask yourself what you expect the next pass to find.",
+      "smaller_steps": [
+        "If you had to name the issue another pass would catch, what would it be?"
+      ],
+      "reasoning": "Productive effort has a stated purpose; perfectionism does not. If no concrete gain can be named, the effort is probably serving comfort rather than the client. Before stopping, an experienced counsel asks once whether the unease points to a risk not yet named, and if it does, names it and checks that one thing."
+    },
+    {
+      "id": "read-the-other-side",
+      "statement": "In a negotiation, judges whether another round can still move the counterparty, given its leverage and stated reasons, before spending more on the point.",
+      "nudge": "Look at what the other side's last two answers have in common.",
+      "smaller_steps": [
+        "What new fact or trade could change their answer on this clause?",
+        "What does pressing this point a third time cost in goodwill or timing?"
+      ],
+      "reasoning": "Repeating an ask without a new argument or a trade rarely moves a party that holds the leverage. An experienced counsel either brings something new, trades the point for another, or banks the position and escalates it to the business as an accepted risk. Each further round spends goodwill the deal may need for a later issue."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who would notice, and care, if this work went out as it stands now?"
+    ],
+    "what": [
+      "What did the most recent round of work on this matter actually change?",
+      "What is the most serious issue another pass could plausibly find?"
+    ],
+    "when": [
+      "When would the cost of another round exceed what it could add?"
+    ],
+    "how": [
+      "How would you tell whether another round with the other side has any chance of moving it?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "You keep working until you are exhausted or someone stops you.",
+      "remedy": "Check the return on each round and set a point at which you will stop."
+    },
+    {
+      "sign": "You keep polishing work that already meets the request.",
+      "remedy": "Ask whether the remaining improvement is worth more than your next task."
+    },
+    {
+      "sign": "You stop abruptly and leave loose ends nobody can pick up.",
+      "remedy": "Spend a little effort on a clean stop: record where things stand and hand over what has value."
+    },
+    {
+      "sign": "You stop review once changes become rare, though the remaining sections hold the high-risk terms.",
+      "remedy": "Order review by risk so the severe terms get attention before returns are judged."
+    },
+    {
+      "sign": "You send a third request on a point the other side has refused twice, with no new argument.",
+      "remedy": "Bring a new reason or a trade, or record the point as an accepted risk and move on."
+    }
+  ],
+  "levels": {
+    "novice": "Keeps going until the work feels finished or someone stops it, without asking what the latest effort added.",
+    "competent": "Stops when returns have plainly collapsed, but misses the earlier point where effort began to cost more than it gave.",
+    "expert": "Tracks what each round adds, weighs severity as well as frequency of what remains, compares the best other use of the time, and stops cleanly once requirements are met."
+  },
+  "examples": [
+    "Counsel at Halverson Labs has reviewed a vendor's standard terms twice and fixed every point that matters for a small, low-risk subscription. A third pass would only tidy wording. She sends the markup, notes the two cosmetic points she let go, and moves to a launch review that is waiting on her.",
+    "Counsel for Lindqvist Robotics has twice asked a much larger customer to raise its liability cap and twice been refused on the ground of its standard policy. Rather than draft a third ask, she offers to trade the cap for a narrower indemnity, and tells her business lead the cap is otherwise an accepted risk."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-effort-allocation",
+      "u-progress-monitoring",
+      "u-satisficing-vs-optimizing",
+      "u-strategic-priority-setting",
+      "u-strategy-adjustment"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-diminishing-returns-detection",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

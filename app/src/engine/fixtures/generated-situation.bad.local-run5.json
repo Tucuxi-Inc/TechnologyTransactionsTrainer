@@ -1,0 +1,71 @@
+{
+  "title": "Machine Learning Accuracy Guarantees in Marketplace Partnership",
+  "sizing": {
+    "stakes": 2,
+    "complexity": 2,
+    "reversibility": 2,
+    "time": 2
+  },
+  "ask": {
+    "text": "I need a draft of the license agreement for the new ML model integration with VertexFlow by EOD tomorrow. Can you make sure we are protected?"
+  },
+  "brief": "You are a product counsel at Zenith Market, an e-commerce marketplace that allows independent sellers to list unique goods. The company is forming a strategic partnership with NeuralPath, a startup that provides specialized machine learning models for fraud detection and personalized pricing. The engineering team has already begun integrating NeuralPath's weights into the Zenith internal platform. Fatima, the Finance Director, is pushing for the legal documentation to be finalized quickly to ensure the partnership goes live on schedule.",
+  "facts": {
+    "who": {
+      "question": "Who is the primary counterparty and what is their role?",
+      "text": "NeuralPath is a boutique AI lab that provides predictive modeling as a service.",
+      "matters": true,
+      "why": "Understanding their scale helps determine their ability to meet warranty obligations.",
+      "who_knows": "Product Management"
+    },
+    "what": {
+      "question": "What specific performance metric is the business team expecting?",
+      "text": "The product team wants 'industry-leading accuracy' for fraud detection to minimize lost revenue.",
+      "matters": true,
+      "why": "Without a specific metric, the warranty is unenforceable and potentially creates infinite liability.",
+      "who_knows": "Product Engineering"
+    },
+    "when": {
+      "question": "When will the performance of the model be evaluated?",
+      "text": "The engineers want to check performance monthly as the model retrains on new marketplace data.",
+      "matters": true,
+      "why": "Establishment of a measurement schedule is necessary to validate the warranty.",
+      "who_knows": "Product Engineering"
+    },
+    "where": {
+      "question": "Where will the model be deployed and tested?",
+      "text": "The model will run on Zenith's production environment using real-time buyer transactions.",
+      "matters": false,
+      "why": "The location is internal and does not affect the licensing structure significantly.",
+      "who_knows": "DevOps"
+    },
+    "why": {
+      "question": "Why does Zenith want this specific model over a standard rule-based system?",
+      "text": "Zenith believes the ML model will reduce fraud by 40% compared to the current static rules.",
+      "matters": true,
+      "why": "This identifies the business value and the baseline for evaluating failure.",
+      "who_knows": "Finance"
+    },
+    "how": {
+      "question": "How will the data for the warranty audit be provided?",
+      "text": "NeuralPath will provide a static validation dataset to test the model weights.",
+      "matters": true,
+      "why": "Validation on a representative production dataset is required to ensure the warranty is meaningful.",
+      "who_knows": "Product Engineering"
+    }
+  },
+  "most": "what",
+  "advise": {
+    "audience": "Fatima",
+    "good_points": [
+      "Identifies the lack of a specific metric in the current request",
+      "Suggests a named metric and a representative dataset",
+      " Proposes a fixed measurement schedule to validate performance"
+    ]
+  },
+  "variant": {
+    "changed_fact": "The product team agrees to a 95% precision rate on a monthly audited dataset.",
+    "still_holds": true,
+    "why": "The core advice remains valid because the learner must still ensure the contract specifies the metric, the dataset, and the schedule even when the business team provides the parameters."
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "u-assumption-surfacing",
+  "kind": "habit",
+  "name": "Surfacing hidden assumptions",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Before relying on a conclusion or plan, state what must be true for it to work, then test, flag or disclose each premise by how solid it is.",
+  "tags": [
+    "assumption identification",
+    "hidden premises",
+    "premise awareness",
+    "testing beliefs",
+    "unstated deal facts",
+    "business team requests",
+    "advice to executives"
+  ],
+  "when_to_use": [
+    "A business team asks for sign-off on a vendor or customer deal and its request rests on unstated facts, like 'no personal data' or 'standard terms'",
+    "A plan carries requirements nobody has spelled out, or an argument rests on a premise left unsaid",
+    "You are explaining a position to someone who may not start from the same premises you do",
+    "A key fact shifts mid-deal (a new data flow, use case or customer) after positions and redlines were built on the old one"
+  ],
+  "when_not": [
+    "The conclusion holds whichever way the assumption turns out, so checking it changes nothing",
+    "The premise is truly common ground for everyone who will read or act on the advice",
+    "Signing is hours away: surface only the one or two premises the outcome turns on, not a full audit"
+  ],
+  "key_ideas": [
+    "Every conclusion sits on premises that go unstated, and the riskiest are the ones you have not noticed you are relying on.",
+    "Assumptions come in kinds that are tested differently: factual (the world is this way), value (this outcome is better), definitional (this term means that) and method (this approach is sound).",
+    "Handle each premise by its strength: proceed on a solid one but note it, flag an uncertain one for checking, state a contested one openly, and revise when one proves false.",
+    "A conclusion is only as sound as the premises under it, so when a premise changes, every position built on it needs another look.",
+    "Many deal assumptions are facts someone else already holds: engineers know the data flows, sales knows what was promised. Often the cheapest test is one question to the right person.",
+    "Beliefs about leverage are assumptions too. 'They will never accept changes' or 'we have to take their paper' should be tested against the deal's size, the alternatives and the timing before they shape what you ask for."
+  ],
+  "misconceptions": [
+    "Assumptions are fixed background rather than beliefs that can be tested and revised.",
+    "The client, the business team and the other side all start from the same premises you do.",
+    "A position is strongest when its shaky premises are kept out of view.",
+    "Doing this well means listing every possible assumption, when the skill lies in finding the few the answer turns on."
+  ],
+  "criteria": [
+    {
+      "id": "focus-on-load-bearing-premises",
+      "statement": "Identifies which assumptions the conclusion depends on most and checks those first, giving less attention to ones the conclusion would survive without.",
+      "nudge": "Think about which premise, if it failed, would move your answer.",
+      "smaller_steps": [
+        "If this assumption were false, would your recommendation change?",
+        "What would it cost the client if this premise turned out to be off?"
+      ],
+      "reasoning": "An experienced counsel does not check every premise with the same care. They ask whether the conclusion survives if a premise fails, and spend their checking where it would not. They also ask what being off would cost: a premise behind a liability cap or a data-use right earns more checking than one behind a notice address."
+    },
+    {
+      "id": "handle-by-confidence",
+      "statement": "Matches the handling of each assumption to how well supported it is: proceeds on solid ones, tests or flags uncertain ones, and states contested ones openly.",
+      "nudge": "Consider how sure you are of each premise, and on what basis.",
+      "smaller_steps": [
+        "What evidence do you have that this assumption holds?",
+        "Who told you this, and how would they know?"
+      ],
+      "reasoning": "Confidence should come from evidence rather than familiarity. A premise with support can carry the analysis; one without gets tested or flagged; one that reasonable people dispute gets named rather than buried. An experienced counsel also asks where their confidence came from: a business team's assurance is a report to note, not a fact they have checked."
+    },
+    {
+      "id": "state-premises-the-reader-lacks",
+      "statement": "Makes explicit the assumptions the audience may not share, and leaves implicit only those that are truly common ground.",
+      "nudge": "Picture the person who will read this and where they start from.",
+      "smaller_steps": [
+        "Would the reader of this advice begin from the same premise you did?"
+      ],
+      "reasoning": "Shared understanding needs shared premises. Advice that rests on a premise the reader does not hold will be read as saying something it does not. Advice is also reread later by people who were not in the room, so a counsel states the facts the advice was given on, which shows what would change it."
+    },
+    {
+      "id": "trace-a-changed-premise",
+      "statement": "When an assumption proves false or changes, revisits every conclusion that depended on it.",
+      "nudge": "Look back at what was built on the premise that just moved.",
+      "smaller_steps": [
+        "Which earlier positions relied on this fact?"
+      ],
+      "reasoning": "Conclusions inherit the soundness of their premises. When one moves, an experienced counsel traces its consequences rather than patching only the place where the change was noticed."
+    },
+    {
+      "id": "turn-doubts-into-questions",
+      "statement": "Converts each uncertain, load-bearing assumption into a specific question for the person or record that can settle it, before relying on it.",
+      "nudge": "Think about who already knows the answer you are guessing at.",
+      "smaller_steps": [
+        "Which one question, to which person, would settle this premise?"
+      ],
+      "reasoning": "Flagging an assumption is half the work; an experienced counsel also gets it answered. They aim the question at whoever holds the fact, ask it narrowly enough to get a yes or no, and set what they will advise if no answer comes in time."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who is actually placed to confirm or refute the facts this request takes for granted?"
+    ],
+    "what": [
+      "What must be true for this deal to work the way the business expects?",
+      "What are you taking for granted that someone else would question?",
+      "What would someone who starts from different premises say you are assuming about who holds the leverage here?"
+    ],
+    "how": [
+      "How would you phrase the main assumption behind this request as a claim someone could check?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The advice reasons carefully from facts nobody confirmed.",
+      "remedy": "List the premises it relies on and mark which ones were checked and how."
+    },
+    {
+      "sign": "An unranked list of assumptions as long as the analysis itself.",
+      "remedy": "Rank them by how much the conclusion depends on each, and check the top few."
+    },
+    {
+      "sign": "A key fact changed, but earlier positions still rest on the old version of it.",
+      "remedy": "Trace each position that relied on the fact and update or flag it."
+    },
+    {
+      "sign": "Treating the business team's 'it's fine' as a checked fact.",
+      "remedy": "Ask what the statement rests on, record it as an assurance, and state it as a premise in the advice."
+    }
+  ],
+  "levels": {
+    "novice": "Takes the premises of the request for granted and reasons only from what has been stated.",
+    "competent": "Lists assumptions when prompted, but does not rank them by how much the conclusion depends on each.",
+    "expert": "Names the few premises the advice turns on as checkable claims, says what fact would change the answer and who can confirm it, and discloses the contested ones."
+  },
+  "examples": [
+    "A product manager at Brightwell asks counsel to approve a vendor's standard license for a note-taking tool, saying it touches no customer data. Counsel writes down what the approval assumes (no customer data, internal use only, the vendor's terms unchanged) and asks how the tool will be connected; the answer is that it will read support tickets, and the review changes.",
+    "Counsel for Lanternfly, a small software company, assumes a large retail customer will refuse any change to its contract form. Testing that belief (how central the product is to the customer's launch, whether its team has accepted changes for other vendors) shows room to ask for a cap on liability, and the customer agrees to a modest one."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-adversarial-perspective-taking",
+      "u-belief-revision",
+      "u-contradiction-detection",
+      "u-source-monitoring",
+      "u-uncertainty-tracking"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-assumption-surfacing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

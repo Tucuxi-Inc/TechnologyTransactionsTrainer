@@ -1,0 +1,134 @@
+{
+  "id": "limitation-of-liability",
+  "kind": "topic",
+  "name": "Limitation of liability",
+  "what_it_is": "A limitation of liability clause sets how much one party can recover from the other when the deal goes badly. It usually has three working parts: an exclusion of consequential (indirect) damages such as lost profits, a cap on total liability often measured by the fees, and carve-outs, the claims that sit outside the cap or the exclusion or under a separate higher cap (a super cap).",
+  "why_business_cares": "This clause decides who absorbs the loss when a service fails, data leaks or a third party sues. For a vendor it keeps exposure in proportion to the fees and within what it can insure, so it is effectively part of the price; for a customer it decides whether the vendor has real skin in the game and whether the customer must buy its own insurance for the gap. Because the deal's risk economics are set here, it is among the most heavily negotiated clauses in a technology agreement, and the right answer depends on how the deal could realistically fail, not on a market number alone.",
+  "usual_positions": [
+    "Vendor opening: liability capped at the fees paid in the 12 months before the claim, one aggregate cap for all claims combined, a broad mutual exclusion of consequential damages, and as few carve-outs as possible.",
+    "Customer counter: a higher cap (24 months' fees, two to three times annual fees, or total contract value), a dollar floor written as the greater of the fees or a fixed amount, and carve-outs for data breach and security failures.",
+    "Common middle ground is a tiered structure: a general cap of 12 to 24 months' fees, a super cap of about twice that for confidentiality, data breach and IP indemnity, and no cap for fraud, willful misconduct, bodily injury and payment obligations.",
+    "Carve-outs usually accepted: indemnification, breach of confidentiality, gross negligence or willful misconduct, and payment obligations. Data breach, security failure and regulatory fines are the contested ones, often resolved by a higher cap backed by insurance.",
+    "By deal type: SaaS caps sit at 12 to 24 months' fees; professional services cap at the project fees, often matched to the provider's errors-and-omissions insurance; licenses cap at license fees with IP indemnity often uncapped; a data processing agreement often carries a higher cap and may name breach costs such as notice, forensics and credit monitoring as direct damages so the exclusion cannot swallow them.",
+    "Leverage moves the number: a large, strategic customer with real alternatives can obtain caps of three times fees or more and separate super caps; a vendor with a unique product or an urgent buyer can hold the 12-month cap; small and mid-market buyers usually take standard terms.",
+    "Regulated or mission-critical services (health care, financial services) tend toward 24 to 36 months' fees and regulatory carve-outs, and may win a capped exception letting the customer recover foreseeable consequential losses caused by uptime failures."
+  ],
+  "what_to_ask": [
+    "What is the cap amount and its basis: fees paid or payable, which 12 months, aggregate or per incident, and does it include professional services fees?",
+    "What are the two or three realistic ways this deal could fail, and roughly what would each cost the customer and the vendor?",
+    "Is the consequential damages exclusion mutual, does it list the excluded losses, and what is carved out of it?",
+    "Which claims are carved out of the cap, and does that list match the real risks of this service, such as data, IP and downtime?",
+    "Counting uncapped carve-outs such as indemnity, what is the total exposure, not just the cap?",
+    "Does the policy behind the cap actually respond: what are its limits, does it exclude liability assumed by contract, and could the party pay if the insurance falls short?",
+    "Who has leverage here, given deal size, alternatives and timing, and what will the other side realistically trade for a higher cap?",
+    "Will the limitation be enforced under the governing law, given consumer protections, gross negligence and claims under statutes that do not allow limits?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "Someone reports the exposure as the cap figure while indemnity, confidentiality or data breach claims sit outside it uncapped.",
+      "remedy": "Add the carve-outs back in and state exposure as the cap plus a realistic estimate of each uncapped category."
+    },
+    {
+      "sign": "A mission-critical service carries a cap that is a small fraction of what an outage would cost the customer.",
+      "remedy": "Tie the cap to contract value or add a dollar floor, and pair it with service-level credits and a termination right for repeated failures."
+    },
+    {
+      "sign": "A carve-out reaches any breach of security obligations, so any security lapse becomes unlimited liability.",
+      "remedy": "Narrow it to breaches caused by a failure to implement the specific security measures the contract requires, or give it a super cap."
+    },
+    {
+      "sign": "A mutual cap is applied where only one side holds the other's sensitive data.",
+      "remedy": "Use an asymmetric cap or a data breach carve-out or super cap that tracks who actually holds the risk."
+    },
+    {
+      "sign": "The cap is measured by fees paid in the prior 12 months, so a claim early in the term, during a free pilot or after prepayment lapses meets a cap near zero.",
+      "remedy": "Use fees paid or payable, add a dollar floor, and name every fee stream that counts, professional services included."
+    },
+    {
+      "sign": "The main agreement and the data processing agreement each set a different cap for the same loss.",
+      "remedy": "Settle which cap governs data claims with an order-of-precedence clause or a single cross-referenced cap."
+    },
+    {
+      "sign": "An uncapped indemnity comes from a small licensor that could not pay a large judgment.",
+      "remedy": "Require insurance, financial-stability commitments or escrow, and check the counterparty's ability to pay, not just the clause."
+    },
+    {
+      "sign": "The customer's only protection is a right to sue for damages on a claim too small to be worth litigating.",
+      "remedy": "Add remedies that work without a lawsuit: automatic service-level credits, payment holdbacks tied to acceptance, and termination rights with refunds."
+    }
+  ],
+  "check_questions": [
+    "A customer runs most of its online sales through a vendor platform, and the cap is 12 months' fees. What would you want to know before deciding whether to push for a higher cap?",
+    "The vendor's team says its maximum exposure under a deal is the cap. What else would you count before agreeing?",
+    "A customer asks to carve out any breach of security obligations. As vendor counsel, what narrower carve-out would still answer the customer's real concern?",
+    "Why might automatic service-level credits protect a customer better than a higher cap?",
+    "A cap is mutual, but only the vendor holds the other side's sensitive data. Why might that mutual cap not be balanced?"
+  ],
+  "glossary": [
+    {
+      "term": "Consequential damages",
+      "meaning": "Losses that flow indirectly from a breach, such as lost profits, lost business, harm to goodwill and business interruption, as opposed to the immediate cost of the failure itself. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Direct damages",
+      "meaning": "Losses that arise naturally and immediately from the breach, such as the cost to fix or replace what was not delivered."
+    },
+    {
+      "term": "Liability cap",
+      "meaning": "The most one party can be required to pay the other under the agreement, often stated as the fees for a period or a fixed dollar amount."
+    },
+    {
+      "term": "Aggregate cap",
+      "meaning": "One cap that covers all claims combined, so each payout uses up part of it; contrasted with a per-incident cap that applies to each claim separately."
+    },
+    {
+      "term": "Super cap",
+      "meaning": "A separate, higher cap for named risks such as data breach, confidentiality or IP indemnity, sitting between the general cap and unlimited liability."
+    },
+    {
+      "term": "Carve-out",
+      "meaning": "A category of claim taken outside the cap, the consequential damages exclusion, or both."
+    },
+    {
+      "term": "Failure of essential purpose",
+      "meaning": "Under the UCC's sales rules, if an exclusive limited remedy fails of its essential purpose, ordinary remedies revive. It governs sales of goods; whether it reaches software or SaaS depends on the state; check current law."
+    },
+    {
+      "term": "Gross negligence and willful misconduct",
+      "meaning": "Reckless or intentional wrongdoing. Many states will not enforce limits on liability for it, but the rule varies, so check the governing state's law; it is a standard carve-out either way."
+    },
+    {
+      "term": "Service-level credit",
+      "meaning": "An automatic fee reduction when a service misses a promised standard such as uptime, applied without proving damages."
+    },
+    {
+      "term": "Foreseeability rule",
+      "meaning": "The common-law rule, traced to Hadley v. Baxendale, that damages are recoverable if they arise naturally from the breach or were foreseeable to both parties at contracting; check how the governing state applies it."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "economic-incentive-design-practical-enforceability",
+      "indemnification",
+      "insurance",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "service-levels",
+      "situation-framing-stakeholder-identification",
+      "temporal-factor-integration",
+      "termination",
+      "warranties-and-representations"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "limitation-of-liability",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

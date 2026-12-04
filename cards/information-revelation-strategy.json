@@ -1,0 +1,192 @@
+{
+  "id": "information-revelation-strategy",
+  "kind": "habit",
+  "name": "Time what you reveal",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Decide what must be disclosed, what may be held, and in what order and frame to reveal it, since what is revealed cannot be taken back.",
+  "tags": [
+    "information-strategy",
+    "disclosure",
+    "negotiation",
+    "disclosure-timing",
+    "crisis-communication",
+    "settlement-talks",
+    "breach-notification",
+    "privilege-waiver"
+  ],
+  "when_to_use": [
+    "You hold information the other side lacks, and when or in what order you tell them could change how it lands, as in a settlement talk or deal negotiation.",
+    "A problem has to be told to a customer, regulator or partner, and you are deciding when, who hears first and with what context.",
+    "Several audiences will hear the same news, such as internal teams, a key partner and the market, and who hears first matters.",
+    "You need information from the other side and are weighing what you could offer in return for it."
+  ],
+  "when_not": [
+    "A deal or diligence task where no question of when or in what order to disclose has actually come up; the subject alone is not the cue.",
+    "Disclosure is compelled in full on a fixed date, leaving no choice about sequence.",
+    "Drafting representations and warranties, which allocates risk rather than timing what is revealed."
+  ],
+  "key_ideas": [
+    "What is revealed cannot be un-revealed, and the order in which people learn things shapes how they read everything that follows.",
+    "Separate what must be disclosed under law, ethics or contract from what may legitimately be held: requirements decide whether; strategy decides only when and how.",
+    "Strategic timing is not deception: never lie or create a false impression, and frame the truth rather than bend it.",
+    "Information flows both ways: what you disclose can be exchanged for information you need.",
+    "Align internally before speaking externally, and give an early signal to anyone who would be hurt by surprise.",
+    "More detail is not always better: detail beyond what the audience needs can raise concerns that did not exist, so match detail to need while staying truthful."
+  ],
+  "misconceptions": [
+    "Being transparent means telling everyone everything at once.",
+    "Holding back as much as possible always gives the most advantage.",
+    "Information should go out in the order it becomes available.",
+    "Disclosure only gives something away; it cannot be used to obtain anything."
+  ],
+  "criteria": [
+    {
+      "id": "required-disclosure-fixed-first",
+      "statement": "Identifies what law, ethics or contract requires to be disclosed, treats that as settled, and applies strategy only to its timing and framing.",
+      "nudge": "Start by sorting what you must say from what you may choose to say.",
+      "smaller_steps": [
+        "Which part of this information is someone entitled to receive?",
+        "Which contract clause or statute sets the latest date by which this must be told?"
+      ],
+      "reasoning": "Failing to disclose what is required creates liability and damages trust, and no sequencing advantage outweighs that. Check the contract's notice clauses and any notification law first, because they set the latest date and sometimes the content. Ask too whether you have already spoken on the topic in a way that a partial account could make misleading. Only the remaining choices are about timing and frame."
+    },
+    {
+      "id": "sequence-shapes-interpretation",
+      "statement": "Orders disclosures so that information which shapes how other information is read comes first, and places negative news inside context that allows a constructive reading.",
+      "nudge": "Ask which fact the listener needs first to read the rest fairly.",
+      "smaller_steps": [
+        "If they heard the bad news first, what would they assume about everything after it?"
+      ],
+      "reasoning": "If fact A changes how fact B is read, A goes first. Negative news delivered with its context and a plan reads differently from the same news alone. The order is a choice, so make it deliberately."
+    },
+    {
+      "id": "timing-for-impact",
+      "statement": "Times each disclosure with an eye to outside events that will affect how it is read and to how quickly the information loses value.",
+      "nudge": "Look at the calendar around the disclosure, not just the disclosure.",
+      "smaller_steps": [
+        "What upcoming event would change how this news is received?"
+      ],
+      "reasoning": "The same information lands differently at different times. A pending announcement, a renewal date or a board meeting can change its weight. Some information, such as competitive intelligence, decays, so waiting has a cost."
+    },
+    {
+      "id": "exchange-value-used",
+      "statement": "Identifies what it needs to learn from others and what it can offer in return, and structures reciprocal disclosure where both sides gain.",
+      "nudge": "Consider what you want to learn from them before deciding what to tell them.",
+      "smaller_steps": [
+        "What do you need to know from the other side that you do not know now?"
+      ],
+      "reasoning": "Information has exchange value. Treating disclosure as one-way gives that value away. Pairing a disclosure with a request, or structuring a step-by-step mutual exchange, gets information that would otherwise stay hidden."
+    },
+    {
+      "id": "truthful-framing-kept",
+      "statement": "Frames information truthfully, creates no false impression, meets every disclosure obligation, and recognizes when plain transparency serves better than strategy.",
+      "nudge": "Read the planned message as the recipient will once they learn the rest.",
+      "smaller_steps": [
+        "Would the recipient feel misled once they learned everything you know?"
+      ],
+      "reasoning": "Strategic timing is not lying, and framing truth is not creating a false impression. Disclosure obligations override strategy. Sometimes full transparency is itself the best strategy."
+    },
+    {
+      "id": "leverage-and-exposure-weighed",
+      "statement": "Weighs who holds leverage, how likely the other side is to learn the information anyway, and what each path of telling, delaying or withholding is likely to lead to.",
+      "nudge": "Picture the moment the other side learns this from someone other than you.",
+      "smaller_steps": [
+        "How would they find out if you said nothing, and how soon?",
+        "What would that discovery do to the relationship and to any claim they might bring?"
+      ],
+      "reasoning": "Holding information back is worth something only if it stays hidden. If diligence, discovery, a regulator or the press will surface it, early voluntary disclosure buys credibility that late discovery destroys. A party that needs the deal more has less room to delay. Compare the likely outcomes of each path before choosing one."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who would be hurt most by hearing this second?"
+    ],
+    "what": [
+      "What here must be disclosed, and what may legitimately be held back?",
+      "What do you need to learn from them, and what could you offer in exchange?",
+      "What are you assuming the other side already knows?"
+    ],
+    "when": [
+      "When would this information do the least harm and the most good?"
+    ],
+    "how": [
+      "How should this be framed so it is read fairly and truthfully?"
+    ],
+    "whether": [
+      "Will the other side learn this anyway, through diligence, discovery or the press?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Everything is laid out in the first call because full disclosure feels like the honest course.",
+      "remedy": "Separate required from discretionary, then plan the order and frame of the rest."
+    },
+    {
+      "sign": "A problem the contract requires you to report is held back to protect a negotiating position.",
+      "remedy": "Disclose what is required; plan only when and how."
+    },
+    {
+      "sign": "A key stakeholder learns the news from someone else and is caught by surprise.",
+      "remedy": "Align internally first and give an early signal to those most affected."
+    },
+    {
+      "sign": "Outside counsel's memo is forwarded to the counterparty to show good faith.",
+      "remedy": "Sharing legal advice outside the client can give up privilege over it; share the facts or a summary only after checking with counsel."
+    },
+    {
+      "sign": "Detail is trimmed until the message, though accurate, leaves a false impression.",
+      "remedy": "Read the draft as the recipient will once they learn the rest, and restore what is needed to avoid misleading them."
+    }
+  ],
+  "levels": {
+    "novice": "Discloses as things come up, in the order they were learned, without weighing timing or sequence.",
+    "competent": "Weighs what to disclose and what may be held back, but gives little thought to the order or the moment of each disclosure.",
+    "expert": "Fixes what must be disclosed and by when, asks whether the other side will learn it anyway, then sets a sequence, timing and truthful frame for each audience."
+  },
+  "examples": [
+    "Counsel at Halden Robotics learns that a product feature will slip past the date promised in a reseller agreement. She confirms the new date with engineering, calls the reseller's channel lead before the written notice goes out, and pairs the news with a revised launch plan and a question about the reseller's own inventory.",
+    "In a settlement talk over a disputed license fee, counsel for Ostrow Media holds back its internal usage audit until the other side has explained how it calculated the claim, then shares the audit's figures to show where the calculation departs from actual use.",
+    "A vendor finds that a misconfigured server exposed some of a customer's records. Before anything else, counsel checks the data processing agreement's notice clause and applicable notification law, gathers confirmed facts with engineering, calls the customer's security lead, then sends written notice that separates what is known from what is still under review."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "behavioral-trajectory-forecasting",
+      "document-lifecycle-intelligence",
+      "information-architecture-flow",
+      "post-task-reflection-process-improvement",
+      "stakeholder-mental-model-construction",
+      "strategic-communication-architecture",
+      "strategic-communication-framing",
+      "strategic-timing-window-recognition-enhanced",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-message-sequencing-strategy",
+        "adds": "Fix first what law or contract requires and by when, then put the fact that shapes how the rest is read at the front, and deliver bad news with its context and a plan.",
+        "reviewed": true
+      },
+      {
+        "card": "u-relationship-leverage-analysis",
+        "adds": "Ask how and how soon the other side would learn the fact anyway through diligence, discovery, a regulator or the press, since a secret is worth holding only while it stays hidden.",
+        "reviewed": true
+      },
+      {
+        "card": "u-temporal-strategic-analysis",
+        "adds": "Look at the calendar around the disclosure, such as a renewal, an announcement or a board meeting, and weigh how fast the information loses value if you wait.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "information-revelation-strategy",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

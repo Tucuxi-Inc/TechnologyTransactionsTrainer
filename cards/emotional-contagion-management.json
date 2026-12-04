@@ -1,0 +1,179 @@
+{
+  "id": "emotional-contagion-management",
+  "kind": "habit",
+  "name": "Set the room's emotional tone",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "In tense, high-stakes moments, choose your own tone on purpose, because the group tends to take on the emotion you show.",
+  "tags": [
+    "emotional-intelligence",
+    "group-dynamics",
+    "crisis-communication",
+    "de-escalation",
+    "incident-response",
+    "escalated-negotiation",
+    "difficult-conversations"
+  ],
+  "when_to_use": [
+    "A crisis call where anxiety or fear is running high and people are looking to you for how worried to be.",
+    "A negotiation or internal dispute where anger or defensiveness is rising and starting to spread.",
+    "A high-pressure decision or difficult conversation where stress could spread and cloud judgment.",
+    "A security incident or outage where an alarmed executive or customer asks counsel what this means for the company."
+  ],
+  "when_not": [
+    "A calm, routine exchange where no one's emotions are affecting the decision.",
+    "Someone's distress signals a real problem, such as harassment or a safety concern; address the problem, not the mood.",
+    "Calming the room would mean playing down a risk the decision makers need to hear plainly."
+  ],
+  "key_ideas": [
+    "The group tends to take on the emotion you show. In a crisis, calm spreads; in a win, enthusiasm spreads.",
+    "Before choosing a tone, read where each party is and predict where the mood is heading if no one steps in.",
+    "Match intensity to the moment: too calm can sound dismissive, and too intense can escalate.",
+    "Choosing a tone is not faking. When the gap with what you feel is large, acknowledge the real feeling first, because a performance is usually detected and backfires.",
+    "Set the emotional context before the substance: steady anxiety before analysis, acknowledge feelings before problem solving, lift energy before asking for action.",
+    "Calm is not reassurance. A steady tone must sit alongside accurate content: what is known, what is not yet known, and when you will know more."
+  ],
+  "misconceptions": [
+    "Being authentic means expressing whatever you feel in the moment.",
+    "Professionals should suppress all emotion at work.",
+    "You build rapport by matching the room's intensity.",
+    "Written messages are emotionally neutral, so tone matters only on calls and in meetings."
+  ],
+  "criteria": [
+    {
+      "id": "ride-or-redirect",
+      "statement": "Judges whether the current emotional direction is helping, then amplifies a productive mood or counters an unproductive one.",
+      "nudge": "Ask whether the mood in the room is helping the decision.",
+      "smaller_steps": [
+        "What is each party feeling right now?",
+        "If no one changes anything, where will the mood be in an hour?"
+      ],
+      "reasoning": "Experienced counsel first decide whether the emotion in play serves the outcome. Urgency that drives action may need amplifying, while panic that freezes judgment needs a contrasting calm. They also doubt their own read, especially in writing where tone is easy to misjudge, and check it with a question before acting on it."
+    },
+    {
+      "id": "pace-the-shift",
+      "statement": "Calibrates intensity and moves the group's mood gradually rather than all at once.",
+      "nudge": "Think about how fast a mood can change and still feel real.",
+      "smaller_steps": [
+        "How far is the room from the state you need?",
+        "What would a first, small step toward that state sound like?"
+      ],
+      "reasoning": "A sudden drop from alarm to calm feels dismissive, and a sudden jump to energy feels forced. Experienced counsel meet people near where they are and move them in steps. Pacing is what makes the shift feel genuine."
+    },
+    {
+      "id": "acknowledge-before-steering",
+      "statement": "When the tone the situation calls for conflicts sharply with what is genuinely felt, acknowledges the genuine feeling first.",
+      "nudge": "Consider what people will notice if your words and your manner disagree.",
+      "smaller_steps": [
+        "What do you actually feel about this situation?",
+        "How could you say that briefly before steering forward?"
+      ],
+      "reasoning": "People detect a performance, and once they do, the calm or energy loses its effect. Experienced counsel name the real concern in a sentence, then turn to what can be done. Honesty about the feeling earns the credibility the steering needs."
+    },
+    {
+      "id": "know-when-to-step-back",
+      "statement": "Recognizes when emotional management is not working and considers stepping out or bringing in a different person.",
+      "nudge": "Consider whether the messenger has become part of the problem.",
+      "smaller_steps": [
+        "Is the mood shifting the way you intended?",
+        "Who else could deliver this message with less friction?"
+      ],
+      "reasoning": "Sometimes the person speaking is the obstacle, because of history, role or a position already taken. Experienced counsel watch whether their approach is landing and, if it is not, hand off to someone with fresh standing rather than pressing harder. In a negotiation, a call between peers, such as one executive to another, often resets a tone that the deal teams could not."
+    },
+    {
+      "id": "steady-tone-plain-facts",
+      "statement": "Keeps a calm or encouraging tone without softening the facts that the decision makers need.",
+      "nudge": "Separate how you sound from what you say.",
+      "smaller_steps": [
+        "What would a listener believe about the risk from your tone alone?",
+        "Which known fact or open question still has to be said plainly?"
+      ],
+      "reasoning": "In an incident or a failing deal, a soothing tone can be heard as a promise that things are fine. Experienced counsel pair a steady manner with plain content: what is known, what is not yet known, and when the next update comes. They avoid predicting outcomes they cannot stand behind, since those words may be forwarded and read later by people outside the room."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who in this group sets the mood for the others, and what is that person feeling?"
+    ],
+    "what": [
+      "What is each person in the room feeling right now, and how do you know?",
+      "What will the tone you set here sound like to someone who reads about it later, without your voice?"
+    ],
+    "when": [
+      "When would it be better for someone else to set the tone here instead of you?"
+    ],
+    "how": [
+      "How fast can you move the group's mood and still have it feel genuine?"
+    ],
+    "whether": [
+      "Is the mood in the room helping this decision or getting in its way?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Matching the room's panic or anger.",
+      "remedy": "Choose a contrasting tone and bring the group toward it in steps."
+    },
+    {
+      "sign": "Jumping straight to problem solving while people are still angry.",
+      "remedy": "Acknowledge the feeling first, then turn to solutions."
+    },
+    {
+      "sign": "Projecting a calm you plainly do not feel.",
+      "remedy": "Name your genuine concern briefly, then steer."
+    },
+    {
+      "sign": "Telling an alarmed executive that everything will be fine before the facts are in.",
+      "remedy": "Give what is known, what is not, and when the next update will come."
+    },
+    {
+      "sign": "Sending a sharp reply to an angry message while still upset.",
+      "remedy": "Wait, reread it as the other side and any later reader would, then send."
+    }
+  ],
+  "levels": {
+    "novice": "Reacts to the room: mirrors its panic or anger, or shows whatever is felt, without seeing how that spreads.",
+    "competent": "Notices the emotional dynamics and names them, but does little to shift them or picks a tone that does not fit the intensity.",
+    "expert": "Reads each party's state, picks a tone that moves the group at the right pace, stays plain about the risk, adjusts as it watches the effect, and knows when to hand off."
+  },
+  "examples": [
+    "On a customer escalation call over a missed service level, the customer's operations head is angry and the vendor's sales lead is getting defensive. Counsel first acknowledges the disruption to the customer, slows the pace, and only then turns to the remedy, and the defensiveness on both sides eases.",
+    "A deal team is flat after losing a negotiation point and has to finish redlines by Friday. Counsel names the setback, points to the terms that came out well, and raises the energy step by step before asking for the next round of work.",
+    "On the first call after a suspected data breach, a vendor's chief executive is alarmed and wants to tell customers it is nothing. Counsel keeps a steady tone, lays out what is confirmed and what is not, and sets a time for the next update, which calms the room without promising an outcome."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "behavioral-trajectory-forecasting",
+      "coalition-possibility-mapping",
+      "document-lifecycle-intelligence",
+      "post-task-reflection-process-improvement",
+      "reputation-credibility-maintenance",
+      "stakeholder-mental-model-construction",
+      "stakeholder-mental-state-inference",
+      "strategic-communication-framing",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-crisis-communication-sequencing",
+        "adds": "Pair a steady tone with plain content, saying what is known, what is not yet known and when the next update comes, and avoid predicting outcomes, since your words may be forwarded and read later.",
+        "reviewed": true
+      },
+      {
+        "card": "u-message-sequencing-strategy",
+        "adds": "Apply the sequence to mood as well as argument: acknowledge the real concern first, then move the group's emotion in small steps from where it is, since a sudden swing from alarm to calm reads as dismissive.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "emotional-contagion-management",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

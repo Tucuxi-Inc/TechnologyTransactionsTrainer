@@ -1,0 +1,2080 @@
+{
+ "next 0": {
+  "calls": 0,
+  "plan": {
+   "source": "seed",
+   "scenarioId": "friday-signature",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Part of this reviewed scenario."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Part of this reviewed scenario."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Part of this reviewed scenario."
+    }
+   ]
+  }
+ },
+ "look-alike 0": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "concede",
+      "statement": "zq42orchard",
+      "tags": [
+       {
+        "dimension": "leverage",
+        "pole": "ours_weak"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "legal tech company",
+   "dealType": "platform integration",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "stakes",
+    "depth",
+    "audience"
+   ],
+   "anchor": "why-now",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "easy",
+    "time": "ample",
+    "leverage": "ours_weak",
+    "resources": "ample",
+    "relationship": "ongoing",
+    "watching": "outlier"
+   }
+  }
+ },
+ "next 1": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "go_ahead",
+      "statement": "zq43kiln",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "AI/ML startup",
+   "dealType": "enterprise software license",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "evidence",
+    "assumptions",
+    "adversary"
+   ],
+   "anchor": "why-now",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "even",
+    "resources": "ample",
+    "relationship": "ongoing",
+    "watching": "in_line"
+   }
+  }
+ },
+ "look-alike 1": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "go_ahead",
+      "statement": "zq43kiln",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "logistics platform",
+   "dealType": "data processing agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "assumptions",
+    "evidence",
+    "depth"
+   ],
+   "anchor": "why-now",
+   "context": {
+    "stakes": "high",
+    "complexity": "low",
+    "reversibility": "hard",
+    "time": "short",
+    "leverage": "ours_strong",
+    "resources": "ample",
+    "relationship": "ongoing",
+    "watching": "in_line"
+   }
+  }
+ },
+ "next 2": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "legal tech company",
+   "dealType": "co-development agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "stakes",
+    "adversary",
+    "evidence"
+   ],
+   "anchor": "why-now",
+   "context": {
+    "stakes": "high",
+    "complexity": "low",
+    "reversibility": "hard",
+    "time": "ample",
+    "leverage": "ours_strong",
+    "resources": "ample",
+    "relationship": "one_off",
+    "watching": "unwatched"
+   }
+  }
+ },
+ "look-alike 2": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "go_ahead",
+      "statement": "zq43kiln",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "gaming company",
+   "dealType": "enterprise software license",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "evidence",
+    "depth",
+    "assumptions"
+   ],
+   "anchor": "why-now",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "hard",
+    "time": "short",
+    "leverage": "even",
+    "resources": "ample",
+    "relationship": "ongoing",
+    "watching": "outlier"
+   }
+  }
+ },
+ "next 3": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "lightly",
+      "statement": "zq44lantern",
+      "tags": [
+       {
+        "dimension": "resources",
+        "pole": "scarce"
+       },
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    }
+   ],
+   "industry": "gaming company",
+   "dealType": "white-label licensing",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "stakes",
+    "adversary",
+    "audience"
+   ],
+   "anchor": "offer-a-yes-if",
+   "context": {
+    "stakes": "low",
+    "complexity": "low",
+    "reversibility": "hard",
+    "time": "short",
+    "leverage": "ours_strong",
+    "resources": "scarce",
+    "relationship": "ongoing",
+    "watching": "in_line"
+   }
+  }
+ },
+ "look-alike 3": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session.",
+     "ask": {}
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "lightly",
+      "statement": "zq44lantern",
+      "tags": [
+       {
+        "dimension": "resources",
+        "pole": "scarce"
+       },
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    }
+   ],
+   "industry": "e-commerce marketplace",
+   "dealType": "data licensing deal",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "audience",
+    "stakes",
+    "evidence"
+   ],
+   "anchor": "offer-a-yes-if",
+   "context": {
+    "stakes": "low",
+    "complexity": "high",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "even",
+    "resources": "scarce",
+    "relationship": "ongoing",
+    "watching": "outlier"
+   }
+  }
+ },
+ "next 4": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case."
+    }
+   ],
+   "industry": "cloud infrastructure provider",
+   "dealType": "OEM agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "assumptions",
+    "evidence",
+    "depth"
+   ],
+   "anchor": "offer-a-yes-if",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "easy",
+    "time": "ample",
+    "leverage": "even",
+    "resources": "scarce",
+    "relationship": "one_off",
+    "watching": "unwatched"
+   }
+  }
+ },
+ "look-alike 4": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session.",
+     "ask": {}
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "lightly",
+      "statement": "zq44lantern",
+      "tags": [
+       {
+        "dimension": "resources",
+        "pole": "scarce"
+       },
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    }
+   ],
+   "industry": "logistics platform",
+   "dealType": "enterprise software license",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "depth",
+    "audience",
+    "stakes"
+   ],
+   "anchor": "offer-a-yes-if",
+   "context": {
+    "stakes": "low",
+    "complexity": "high",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "ours_strong",
+    "resources": "scarce",
+    "relationship": "one_off",
+    "watching": "in_line"
+   }
+  }
+ },
+ "next 5": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "lightly",
+      "statement": "zq44lantern",
+      "tags": [
+       {
+        "dimension": "resources",
+        "pole": "scarce"
+       },
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    }
+   ],
+   "industry": "AI/ML startup",
+   "dealType": "data processing agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "evidence",
+    "depth",
+    "stakes"
+   ],
+   "anchor": "offer-a-yes-if",
+   "context": {
+    "stakes": "low",
+    "complexity": "low",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "ours_strong",
+    "resources": "scarce",
+    "relationship": "ongoing",
+    "watching": "in_line"
+   }
+  }
+ },
+ "look-alike 5": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "lightly",
+      "statement": "zq44lantern",
+      "tags": [
+       {
+        "dimension": "resources",
+        "pole": "scarce"
+       },
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    }
+   ],
+   "industry": "real estate tech",
+   "dealType": "technology acquisition",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "adversary",
+    "assumptions",
+    "depth"
+   ],
+   "anchor": "offer-a-yes-if",
+   "context": {
+    "stakes": "low",
+    "complexity": "high",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "ours_strong",
+    "resources": "scarce",
+    "relationship": "ongoing",
+    "watching": "outlier"
+   }
+  }
+ },
+ "next 6": {
+  "calls": 0,
+  "plan": {
+   "source": "seed",
+   "scenarioId": "friday-signature",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Part of this reviewed scenario."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Part of this reviewed scenario."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Part of this reviewed scenario."
+    }
+   ]
+  }
+ },
+ "look-alike 6": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "defer",
+      "statement": "zq47weir",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "confirmed",
+      "placed": false,
+      "detailReworded": true
+     }
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "cybersecurity vendor",
+   "dealType": "reseller arrangement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "assumptions",
+    "adversary",
+    "evidence"
+   ],
+   "anchor": "who-else-is-affected",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "ours_strong",
+    "resources": "ample",
+    "relationship": "ongoing",
+    "watching": "unwatched"
+   }
+  }
+ },
+ "next 7": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "defer",
+      "statement": "zq47weir",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "confirmed",
+      "placed": false,
+      "detailReworded": true
+     }
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "enterprise SaaS company",
+   "dealType": "reseller arrangement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "depth",
+    "assumptions",
+    "stakes"
+   ],
+   "anchor": "who-else-is-affected",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "hard",
+    "time": "short",
+    "leverage": "ours_strong",
+    "resources": "ample",
+    "relationship": "one_off",
+    "watching": "unwatched"
+   }
+  }
+ },
+ "look-alike 7": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "defer",
+      "statement": "zq47weir",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "confirmed",
+      "placed": false,
+      "detailReworded": true
+     }
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session.",
+     "ask": {}
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "media streaming service",
+   "dealType": "platform integration",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "adversary",
+    "evidence",
+    "assumptions"
+   ],
+   "anchor": "who-else-is-affected",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "even",
+    "resources": "ample",
+    "relationship": "one_off",
+    "watching": "unwatched"
+   }
+  }
+ },
+ "next 8": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "defer",
+      "statement": "zq47weir",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "confirmed",
+      "placed": false,
+      "detailReworded": true
+     }
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session.",
+     "ask": {}
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "enterprise SaaS company",
+   "dealType": "OEM agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "evidence",
+    "depth",
+    "audience"
+   ],
+   "anchor": "who-else-is-affected",
+   "context": {
+    "stakes": "high",
+    "complexity": "low",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "even",
+    "resources": "ample",
+    "relationship": "ongoing",
+    "watching": "unwatched"
+   }
+  }
+ },
+ "look-alike 8": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "defer",
+      "statement": "zq47weir",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "confirmed",
+      "placed": false,
+      "detailReworded": true
+     }
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session.",
+     "ask": {}
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "media streaming service",
+   "dealType": "enterprise software license",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "depth",
+    "evidence",
+    "assumptions"
+   ],
+   "anchor": "who-else-is-affected",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "even",
+    "resources": "ample",
+    "relationship": "ongoing",
+    "watching": "outlier"
+   }
+  }
+ },
+ "next 9": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "go_ahead",
+      "statement": "zq43kiln",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "legal tech company",
+   "dealType": "reseller arrangement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "adversary",
+    "evidence",
+    "audience"
+   ],
+   "anchor": "why-now",
+   "context": {
+    "stakes": "high",
+    "complexity": "low",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "even",
+    "resources": "ample",
+    "relationship": "one_off",
+    "watching": "in_line"
+   }
+  }
+ },
+ "look-alike 9": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "concede",
+      "statement": "zq42orchard",
+      "tags": [
+       {
+        "dimension": "leverage",
+        "pole": "ours_weak"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "media streaming service",
+   "dealType": "data processing agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "audience",
+    "evidence",
+    "assumptions"
+   ],
+   "anchor": "why-now",
+   "context": {
+    "stakes": "high",
+    "complexity": "low",
+    "reversibility": "hard",
+    "time": "ample",
+    "leverage": "ours_weak",
+    "resources": "ample",
+    "relationship": "ongoing",
+    "watching": "in_line"
+   }
+  }
+ },
+ "next 10": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session.",
+     "ask": {
+      "basis": {
+       "statement": "zq45bridge",
+       "call": "expert",
+       "placed": false
+      }
+     }
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "go_ahead",
+      "statement": "zq43kiln",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "media streaming service",
+   "dealType": "data processing agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "audience",
+    "evidence",
+    "stakes"
+   ],
+   "anchor": "why-now",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "ours_strong",
+    "resources": "ample",
+    "relationship": "ongoing",
+    "watching": "in_line"
+   }
+  }
+ },
+ "look-alike 10": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "go_ahead",
+      "statement": "zq43kiln",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "HR tech company",
+   "dealType": "consulting services agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "audience",
+    "adversary",
+    "evidence"
+   ],
+   "anchor": "why-now",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "ours_strong",
+    "resources": "ample",
+    "relationship": "one_off",
+    "watching": "outlier"
+   }
+  }
+ },
+ "next 11": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "concede",
+      "statement": "zq42orchard",
+      "tags": [
+       {
+        "dimension": "leverage",
+        "pole": "ours_weak"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "real estate tech",
+   "dealType": "joint venture",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "assumptions",
+    "depth",
+    "adversary"
+   ],
+   "anchor": "why-now",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "hard",
+    "time": "ample",
+    "leverage": "ours_weak",
+    "resources": "ample",
+    "relationship": "one_off",
+    "watching": "outlier"
+   }
+  }
+ },
+ "look-alike 11": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "go_ahead",
+      "statement": "zq43kiln",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "gaming company",
+   "dealType": "data processing agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "adversary",
+    "evidence",
+    "stakes"
+   ],
+   "anchor": "why-now",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "ours_strong",
+    "resources": "ample",
+    "relationship": "ongoing",
+    "watching": "outlier"
+   }
+  }
+ },
+ "next 12": {
+  "calls": 0,
+  "plan": {
+   "source": "seed",
+   "scenarioId": "friday-signature",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Part of this reviewed scenario."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Part of this reviewed scenario."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Part of this reviewed scenario."
+    }
+   ]
+  }
+ },
+ "look-alike 12": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session.",
+     "ask": {}
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "lightly",
+      "statement": "zq46kite",
+      "tags": [
+       {
+        "dimension": "stakes",
+        "pole": "low"
+       }
+      ],
+      "call": "confirmed",
+      "detail": "confirmed",
+      "placed": false,
+      "reworded": true
+     }
+    }
+   ],
+   "industry": "healthtech platform",
+   "dealType": "co-development agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "depth",
+    "audience",
+    "adversary"
+   ],
+   "anchor": "offer-a-yes-if",
+   "context": {
+    "stakes": "low",
+    "complexity": "low",
+    "reversibility": "hard",
+    "time": "ample",
+    "leverage": "even",
+    "resources": "ample",
+    "relationship": "ongoing",
+    "watching": "outlier"
+   }
+  }
+ },
+ "next 13": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "lightly",
+      "statement": "zq46kite",
+      "tags": [
+       {
+        "dimension": "stakes",
+        "pole": "low"
+       }
+      ],
+      "call": "confirmed",
+      "detail": "confirmed",
+      "placed": false,
+      "reworded": true
+     }
+    }
+   ],
+   "industry": "logistics platform",
+   "dealType": "consulting services agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "assumptions",
+    "evidence",
+    "depth"
+   ],
+   "anchor": "offer-a-yes-if",
+   "context": {
+    "stakes": "low",
+    "complexity": "high",
+    "reversibility": "easy",
+    "time": "ample",
+    "leverage": "even",
+    "resources": "scarce",
+    "relationship": "ongoing",
+    "watching": "in_line"
+   }
+  }
+ },
+ "look-alike 13": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "lightly",
+      "statement": "zq44lantern",
+      "tags": [
+       {
+        "dimension": "resources",
+        "pole": "scarce"
+       },
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    }
+   ],
+   "industry": "gaming company",
+   "dealType": "data processing agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "audience",
+    "depth",
+    "assumptions"
+   ],
+   "anchor": "offer-a-yes-if",
+   "context": {
+    "stakes": "low",
+    "complexity": "high",
+    "reversibility": "hard",
+    "time": "short",
+    "leverage": "ours_strong",
+    "resources": "scarce",
+    "relationship": "ongoing",
+    "watching": "in_line"
+   }
+  }
+ },
+ "next 14": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "lightly",
+      "statement": "zq44lantern",
+      "tags": [
+       {
+        "dimension": "resources",
+        "pole": "scarce"
+       },
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    }
+   ],
+   "industry": "edtech company",
+   "dealType": "SaaS vendor agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "audience",
+    "depth",
+    "stakes"
+   ],
+   "anchor": "offer-a-yes-if",
+   "context": {
+    "stakes": "low",
+    "complexity": "low",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "even",
+    "resources": "scarce",
+    "relationship": "one_off",
+    "watching": "outlier"
+   }
+  }
+ },
+ "look-alike 14": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session.",
+     "ask": {
+      "basis": {
+       "statement": "zq45bridge",
+       "call": "expert",
+       "placed": false
+      }
+     }
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "lightly",
+      "statement": "zq44lantern",
+      "tags": [
+       {
+        "dimension": "resources",
+        "pole": "scarce"
+       },
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "expert",
+      "placed": false
+     }
+    }
+   ],
+   "industry": "media streaming service",
+   "dealType": "OEM agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "stakes",
+    "assumptions",
+    "evidence"
+   ],
+   "anchor": "offer-a-yes-if",
+   "context": {
+    "stakes": "high",
+    "complexity": "low",
+    "reversibility": "hard",
+    "time": "short",
+    "leverage": "ours_strong",
+    "resources": "scarce",
+    "relationship": "ongoing",
+    "watching": "unwatched"
+   }
+  }
+ },
+ "next 15": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "defer",
+      "statement": "zq47weir",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "confirmed",
+      "placed": false,
+      "detailReworded": true
+     }
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "enterprise SaaS company",
+   "dealType": "joint venture",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "depth",
+    "stakes",
+    "evidence"
+   ],
+   "anchor": "who-else-is-affected",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "hard",
+    "time": "short",
+    "leverage": "even",
+    "resources": "ample",
+    "relationship": "ongoing",
+    "watching": "unwatched"
+   }
+  }
+ },
+ "look-alike 15": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "defer",
+      "statement": "zq47weir",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "confirmed",
+      "placed": false,
+      "detailReworded": true
+     }
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "edtech company",
+   "dealType": "reseller arrangement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "adversary",
+    "evidence",
+    "depth"
+   ],
+   "anchor": "who-else-is-affected",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "hard",
+    "time": "short",
+    "leverage": "even",
+    "resources": "ample",
+    "relationship": "ongoing",
+    "watching": "unwatched"
+   }
+  }
+ },
+ "next 16": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "enterprise SaaS company",
+   "dealType": "reseller arrangement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "audience",
+    "evidence",
+    "stakes"
+   ],
+   "anchor": "who-else-is-affected",
+   "context": {
+    "stakes": "high",
+    "complexity": "low",
+    "reversibility": "easy",
+    "time": "ample",
+    "leverage": "even",
+    "resources": "scarce",
+    "relationship": "one_off",
+    "watching": "in_line"
+   }
+  }
+ },
+ "look-alike 16": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "defer",
+      "statement": "zq47weir",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "confirmed",
+      "placed": false,
+      "detailReworded": true
+     }
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session.",
+     "ask": {}
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "enterprise SaaS company",
+   "dealType": "platform integration",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "evidence",
+    "depth",
+    "adversary"
+   ],
+   "anchor": "who-else-is-affected",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "even",
+    "resources": "ample",
+    "relationship": "ongoing",
+    "watching": "outlier"
+   }
+  }
+ },
+ "next 17": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "defer",
+      "statement": "zq47weir",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "confirmed",
+      "placed": false,
+      "detailReworded": true
+     }
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "healthtech platform",
+   "dealType": "joint venture",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "adversary",
+    "audience",
+    "depth"
+   ],
+   "anchor": "who-else-is-affected",
+   "context": {
+    "stakes": "high",
+    "complexity": "low",
+    "reversibility": "easy",
+    "time": "short",
+    "leverage": "ours_strong",
+    "resources": "ample",
+    "relationship": "ongoing",
+    "watching": "outlier"
+   }
+  }
+ },
+ "look-alike 17": {
+  "calls": 15,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case.",
+     "depth": {
+      "level": "defer",
+      "statement": "zq47weir",
+      "tags": [
+       {
+        "dimension": "time",
+        "pole": "short"
+       }
+      ],
+      "call": "expert",
+      "detail": "confirmed",
+      "placed": false,
+      "detailReworded": true
+     }
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "HR tech company",
+   "dealType": "strategic partnership",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "g-earlier",
+   "lenses": [
+    "depth",
+    "assumptions",
+    "adversary"
+   ],
+   "anchor": "who-else-is-affected",
+   "context": {
+    "stakes": "high",
+    "complexity": "high",
+    "reversibility": "hard",
+    "time": "short",
+    "leverage": "even",
+    "resources": "ample",
+    "relationship": "one_off",
+    "watching": "unwatched"
+   }
+  }
+ }
+}

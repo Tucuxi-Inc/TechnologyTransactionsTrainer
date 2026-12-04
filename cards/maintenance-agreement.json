@@ -1,0 +1,130 @@
+{
+  "id": "maintenance-agreement",
+  "kind": "topic",
+  "name": "Maintenance and support agreements",
+  "what_it_is": "A contract for ongoing help after a product is delivered: bug fixes, updates, repair or replacement of equipment, and service levels (measurable promises such as uptime or response time). It may stand alone or sit inside a software license or cloud subscription, and it comes in several forms: software maintenance, hardware maintenance, a service level agreement, managed services, or pay-as-you-go break/fix support.",
+  "why_business_cares": "The customer depends on the supported system working, and the provider is paid a recurring fee to keep it working. When the agreement leaves out severity definitions, response times, a clear list of exclusions or an end-of-life policy, the predictable results are fights over priority, no accountability when service is slow, surprise charges, and support that ends without warning. Because the fee recurs for as long as the product is used, these terms often outweigh the original purchase price, and they are usually renegotiated at renewal, when switching is hardest for the customer.",
+  "usual_positions": [
+    "Scope is set by an exhibit of covered products and versions, a list of support types (helpdesk, remote troubleshooting, bug fixes, updates, a knowledge base) and channels, and an express list of what is not covered, such as customizations, third-party products, training, on-site work and problems the customer caused.",
+    "Issues are sorted into about four severity levels, from production down with no workaround to cosmetic defects and general questions. The customer sets the first severity, the provider may propose a change with reasons, and disagreements go up to management.",
+    "Each severity level carries an initial response time, a rhythm of status updates and a resolution target, measured during support hours. 'Response' usually means acknowledging the issue and assigning an engineer; 'resolution' means a fix or a workaround the customer accepts. Elapsed time on the top severities triggers escalation to more senior provider staff, and the customer may escalate at any time.",
+    "An availability commitment is measured monthly, with service credits (a percentage of the monthly fee) that grow as availability falls, a cap on total credits, a short window to claim them, and language making credits the sole remedy, applied to future invoices rather than paid in cash.",
+    "Updates and patches come at no extra charge and the customer is expected to install them within a set time; major upgrades may cost extra; the provider supports the current version and a set number of prior major versions, with older ones limited to the most severe issues.",
+    "The annual fee is paid in advance; the term renews automatically unless a party gives notice; increases at renewal are capped and announced ahead of time; and a customer that lets maintenance lapse pays the missed fees plus a reinstatement fee to come back. Some states have statutes requiring a reminder before a service or maintenance contract renews automatically, so check the governing state's law before relying on the renewal clause.",
+    "Leverage decides what moves. A large provider's standard terms rarely change on credit percentages, but definitions often do: when the clock starts, what counts as downtime, what is excluded, and whether repeated misses let the customer leave. A customer with a critical system and a credible alternative gets more; one locked in at renewal usually gets less."
+  ],
+  "what_to_ask": [
+    "Which products and versions are covered, and what does the exclusions list leave the customer to pay for separately?",
+    "Are support hours business hours or around the clock, in which time zone, and which channels handle the most severe issues?",
+    "Who decides an issue's severity, and what happens when the parties disagree?",
+    "How does the agreement define 'response' and 'resolution', and does a workaround count as resolution only if the customer accepts it?",
+    "How is availability measured, what is the credit cap, how long is the claim window, and are credits the sole remedy?",
+    "How many prior versions are supported, and what notice comes before a version stops being supported?",
+    "What must the customer do (name contacts, give complete information, install updates, allow remote access, keep backups), and what happens to the provider's commitments if it does not?",
+    "How critical is the supported system, and what does an hour of outage actually cost the customer, so that each ask is sized to the real exposure?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "Severity levels are named but not defined.",
+      "remedy": "Give each level objective criteria, and say who sets it and how a disagreement is resolved."
+    },
+    {
+      "sign": "Response times are missing or only aspirational.",
+      "remedy": "Tie a response time and a resolution target to each severity, and define both words."
+    },
+    {
+      "sign": "Exclusions are vague.",
+      "remedy": "List exclusions specifically so the customer knows what will trigger extra charges."
+    },
+    {
+      "sign": "There is no end-of-life policy.",
+      "remedy": "State how many versions are supported and how much notice comes before support for one ends."
+    },
+    {
+      "sign": "There is no escalation path.",
+      "remedy": "Add an escalation matrix with time triggers and named roles, plus a right to escalate at any time."
+    },
+    {
+      "sign": "There is no remedy for missed service levels.",
+      "remedy": "Add service credits with a stated measurement method, calculation, cap and claim process."
+    },
+    {
+      "sign": "Downtime excludes scheduled maintenance, with no limit on how much or when.",
+      "remedy": "Cap scheduled maintenance, require advance notice, and keep it outside the customer's peak hours."
+    },
+    {
+      "sign": "Credits are the sole remedy, so a provider that misses every month owes only a small, capped discount.",
+      "remedy": "Ask for a right to terminate, with a refund of prepaid fees, after repeated misses, and confine the sole-remedy wording to the availability promise."
+    }
+  ],
+  "check_questions": [
+    "Why is a definition of 'resolution' that counts any workaround weaker for the customer than one requiring a workaround the customer accepts?",
+    "Which terms does a customer usually push hardest, and which does a provider usually push hardest?",
+    "If the customer does not install a mandatory update, what can happen to its support?",
+    "What does a customer that let maintenance lapse typically have to pay to restore it?",
+    "Before asking for higher credit percentages, what would you want to know about the provider's actual track record and the client's ability to switch?"
+  ],
+  "glossary": [
+    {
+      "term": "service level agreement (SLA)",
+      "meaning": "A set of measurable service promises, such as uptime or response time, usually with a stated remedy when they are missed."
+    },
+    {
+      "term": "severity level",
+      "meaning": "A ranking of how badly an issue affects the customer, which sets how fast the provider must respond."
+    },
+    {
+      "term": "service credit",
+      "meaning": "A reduction in future fees owed to the customer when a service level is missed."
+    },
+    {
+      "term": "sole remedy",
+      "meaning": "Language saying a stated remedy, such as service credits, is the only relief available for a particular failure."
+    },
+    {
+      "term": "update",
+      "meaning": "A patch, bug fix or maintenance release, normally included in the maintenance fee."
+    },
+    {
+      "term": "upgrade",
+      "meaning": "A new major version, which the provider may charge extra for."
+    },
+    {
+      "term": "advance replacement",
+      "meaning": "Shipping a replacement part before the defective part is returned."
+    },
+    {
+      "term": "reinstatement fee",
+      "meaning": "An extra charge, on top of missed fees, to restore maintenance after the customer let it lapse."
+    },
+    {
+      "term": "end of life",
+      "meaning": "The date after which the provider stops supporting a product version, often with only limited help in a period before it."
+    },
+    {
+      "term": "chronic failure right",
+      "meaning": "A customer's right to terminate when service levels are missed repeatedly, for example in several months within a set period."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "economic-incentive-design-practical-enforceability",
+      "hierarchical-due-diligence",
+      "multi-domain-expertise-synthesis",
+      "saas-agreements",
+      "temporal-factor-integration",
+      "termination",
+      "warranties-and-representations"
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "maintenance-agreement",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

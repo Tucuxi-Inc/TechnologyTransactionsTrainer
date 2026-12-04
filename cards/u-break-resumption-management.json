@@ -1,0 +1,156 @@
+{
+  "id": "u-break-resumption-management",
+  "kind": "habit",
+  "name": "Pause and resume cleanly",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Time breaks at natural stopping points and leave yourself enough of a trail to pick the work back up without redoing it.",
+  "tags": [
+    "break timing",
+    "context preservation",
+    "resumption",
+    "cognitive fatigue",
+    "long document review",
+    "handoff notes",
+    "interrupted markup"
+  ],
+  "when_to_use": [
+    "A long stretch of close work, such as reviewing a lengthy agreement, where your attention is starting to slip.",
+    "You are pulled off a task by an interruption and will need to come back to it later.",
+    "You have just finished a natural unit of work, such as one section of a markup, and must decide whether to stop.",
+    "A redline, issues list or diligence review will be resumed after days away, or by a colleague, so where it stands must be written down."
+  ],
+  "when_not": [
+    "A short task you can finish in one sitting, where stopping and restarting would cost more than it saves.",
+    "A live negotiation call or closing-day sign-off where the other side sets the pace; capture state between turns rather than plan breaks."
+  ],
+  "key_ideas": [
+    "The best time to stop is just after finishing a subgoal; the worst is mid-thought with nothing written down, because you then pay to rebuild your thinking twice.",
+    "Before stopping, write down where you were, what your working view was, and the next step you intended; that note is what makes resumption fast.",
+    "When the quality of the work is visibly slipping, stop even at a poor stopping point, since work done tired may have to be redone.",
+    "Match the break to what has run out: rest or movement for mental fatigue, a different task when stuck or frustrated.",
+    "A break taken while stuck can let a fresh view of the problem surface; a break is not only rest.",
+    "The deal does not pause when you do: a new turn of the draft, a client instruction or a moved deadline can make your notes stale, so check what changed before acting on them."
+  ],
+  "misconceptions": [
+    "Any time is a fine time to stop, and all breaks are the same.",
+    "You will remember where you were, so notes are not needed.",
+    "Breaks are only for rest, not for solving problems.",
+    "On return, the quickest path is to jump back in where you remember leaving off."
+  ],
+  "criteria": [
+    {
+      "id": "stopping-point-chosen",
+      "statement": "Chooses where to stop by how costly resumption will be from that point, either pushing on to a natural break or writing down the state of the work.",
+      "nudge": "Think about what the return will cost from where you are now.",
+      "smaller_steps": [
+        "Have you just finished a unit of work, or are you mid-thought?",
+        "If you stop here, what would you need to write down to pick it up?"
+      ],
+      "reasoning": "Resumption cost varies greatly by where you stop. Stopping right after a subgoal is cheap because the progress is already captured. Stopping mid-thought means either pushing on to a cleaner point or writing out the half-formed thinking in detail."
+    },
+    {
+      "id": "quality-versus-pushing-on",
+      "statement": "Weighs whether continuing will degrade the quality of the work, and stops when it will, even at a poor stopping point.",
+      "nudge": "Ask what the next hour of work will look like at your current level.",
+      "smaller_steps": [
+        "Is the quality of your work already slipping?",
+        "Would work done now likely need to be redone?"
+      ],
+      "reasoning": "If quality is holding, pushing on to a better breakpoint is worth it. If it is slipping noticeably, the tired work may need redoing anyway, so the break pays for itself even at an awkward point."
+    },
+    {
+      "id": "break-matched-to-need",
+      "statement": "Picks the kind of break that fits the kind of depletion.",
+      "nudge": "Consider what, exactly, has run out.",
+      "smaller_steps": [
+        "Is this mental fatigue, physical fatigue, or being stuck?",
+        "What kind of break would actually restore that?"
+      ],
+      "reasoning": "Mental fatigue calls for rest or movement. Being stuck or frustrated calls for doing something else for a while, so a fresh view can surface. A break that does not match the depletion restores little."
+    },
+    {
+      "id": "notes-matched-to-gap",
+      "statement": "Scales how much of the work's state is written down to how long the break will be and how certain the return is.",
+      "nudge": "Picture yourself coming back later than you plan.",
+      "smaller_steps": [
+        "How long will you be away, and is the return date certain?",
+        "What would you need to know if you came back after a week?"
+      ],
+      "reasoning": "A short break needs little more than a pointer to where you were. A long or open-ended interruption needs the full state: where you were, your working view, and the next intended steps. Experienced counsel also ask who will resume: if a colleague may pick it up, they write for a reader without their context, marking what is settled, what is open, and what the client has and has not approved."
+    },
+    {
+      "id": "careful-resumption",
+      "statement": "On return, reviews the preserved state and confirms understanding before proceeding, starting with lower-risk steps.",
+      "nudge": "Before picking up the pen, look at what you left yourself.",
+      "smaller_steps": [
+        "What did your notes say the next step was?",
+        "What might have changed in the file or the deal since you stopped?"
+      ],
+      "reasoning": "Jumping back in from memory invites resumption errors, such as marking up a draft the other side has since replaced. Experienced counsel first ask what may have changed while they were away: a new turn, a client instruction, a moved deadline. They confirm the notes still match the file, then start with a lower-risk step to regain momentum."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who else might need to pick this work up if you are pulled away?"
+    ],
+    "what": [
+      "What would you need to note now so the work could be picked up after a long gap?",
+      "What could have changed in the deal while you were away?"
+    ],
+    "when": [
+      "When is the next natural stopping point in this task?"
+    ],
+    "how": [
+      "How will you know where to start when you come back?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Stopping mid-clause with no note, then rereading the whole document to find your place.",
+      "remedy": "Before stopping, write one line saying where you were and what came next."
+    },
+    {
+      "sign": "Pushing on while tired and missing points that must later be fixed.",
+      "remedy": "When quality slips, stop and note the state of the work, even at an awkward point."
+    },
+    {
+      "sign": "A short break that stretches into the rest of the afternoon.",
+      "remedy": "Decide the break's length and what will end it before you start."
+    },
+    {
+      "sign": "Resuming from your notes and marking up a draft the other side has since replaced.",
+      "remedy": "On return, check for new turns, emails or instructions before relying on the notes."
+    }
+  ],
+  "levels": {
+    "novice": "Stops at random or only when exhausted, leaves no notes, and on return loses the thread, picks up from a stale point or redoes finished work.",
+    "competent": "Breaks when tired and jots some notes, so resumption works but takes a while to rebuild where the analysis stood.",
+    "expert": "Stops after finishing a subgoal, writes down where things stand and what comes next, and on return checks what changed while away before trusting those notes."
+  },
+  "examples": [
+    "An associate reviewing a long software license finishes the indemnity section, notes that the limitation of liability section is next and that the cap looked low, then takes a walk before starting it.",
+    "A junior lawyer stuck on how two definitions in a supply agreement interact sets the problem aside to draft a routine confidentiality agreement, and returns with a fresh reading.",
+    "Pulled onto an urgent matter mid-review, a counsel leaves a note on a reseller agreement listing settled sections, open points with her working view, and one question for the client; the colleague who picks it up first checks for a newer draft."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-attention-allocation",
+      "u-cognitive-load-sensing",
+      "u-effort-allocation",
+      "u-progress-monitoring",
+      "u-strategy-adjustment"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-break-resumption-management",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

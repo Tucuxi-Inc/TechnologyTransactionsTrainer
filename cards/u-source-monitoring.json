@@ -1,0 +1,149 @@
+{
+  "id": "u-source-monitoring",
+  "kind": "habit",
+  "name": "Track where facts came from",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Keep track of whether each thing you believe was seen, read, told to you or inferred, and set your confidence by that source.",
+  "tags": [
+    "source-attribution",
+    "epistemic-hygiene",
+    "memory-accuracy",
+    "vendor-claims-diligence",
+    "which-draft-governs",
+    "fact-vs-inference",
+    "deal-summary-memo"
+  ],
+  "when_to_use": [
+    "A salesperson or vendor says the product does or does not do something, such as train on customer data, and how far to rely on it is unclear.",
+    "Writing a deal summary, issues list or advice memo that states facts others will act on.",
+    "You remember a term being agreed but are not sure whether it was in the signed version, a draft, or a call.",
+    "Two people give different accounts of what was agreed, how a system works, or what the other side said."
+  ],
+  "when_not": [
+    "You are reading the signed contract or the statute itself and the question is what it means, not where the point came from.",
+    "Early brainstorming where everyone knows the ideas are guesses and nothing will be relied on yet."
+  ],
+  "key_ideas": [
+    "Ask not only what you believe but why you believe it and how you came to believe it.",
+    "Memory keeps content and source separately, so it is easy to remember a fact and forget, or confuse, where it came from.",
+    "Something you imagined, planned or inferred can later feel like something you saw or were told.",
+    "Each step a fact passes through, from the original source to you, can drop or add something.",
+    "How strongly you believe something and how good its source is are separate questions; check both.",
+    "In a deal, a fact you cannot verify can still be backed: if it matters, turn the other side's statement into a written promise with a remedy."
+  ],
+  "misconceptions": [
+    "If I know something, it does not matter how I came to know it.",
+    "Memories are accurate recordings of what happened.",
+    "Information can be passed along without its source.",
+    "A strongly held belief must be well sourced."
+  ],
+  "criteria": [
+    {
+      "id": "set-confidence-by-source",
+      "statement": "Gives more confidence to what was directly observed and less to inference or secondhand report, and flags the weaker ones.",
+      "nudge": "Before relying on a fact, name where it came from.",
+      "smaller_steps": [
+        "Did you see this yourself, or were you told it?",
+        "Was the person who told you in a position to know it firsthand?"
+      ],
+      "reasoning": "When the source is direct observation, confidence can be higher; when it is inference or hearsay, it is lower and should be flagged. An experienced counsel also asks whether the person was in a position to know: a salesperson describing data handling is reporting what engineering told them, at best. When a weak source carries a vital fact, the move is to go to the person who knows or get the point in writing."
+    },
+    {
+      "id": "make-claims-traceable",
+      "statement": "Makes sure any claim made to others can be traced to its source, and signals uncertainty when the source is unclear.",
+      "nudge": "Think about what the reader would need to check this claim.",
+      "smaller_steps": [
+        "Could you point someone to where this came from?",
+        "If not, how will you signal that it is uncertain?"
+      ],
+      "reasoning": "A claim made to others needs a traceable source, and when the source is unclear you say so up front. In a memo or issues list this can be as simple as noting who said it, when, and in what document. Readers act on your summary without rechecking, so an unsourced line becomes the record."
+    },
+    {
+      "id": "resolve-conflicting-sources",
+      "statement": "When sources disagree, weighs the quality of each, and keeps more than one possibility open when quality cannot be judged.",
+      "nudge": "Compare the sources, not just their answers.",
+      "smaller_steps": [
+        "Which source was in a position to know?",
+        "If you cannot tell, which versions should you keep open?"
+      ],
+      "reasoning": "When sources disagree, evaluate each one's quality; when you cannot, hold more than one possibility. For contract terms, the signed document and its amendments usually settle it, so find the executed copy before weighing anyone's memory. For facts about a product or practice, ask who is closest to the work and what record they rely on."
+    },
+    {
+      "id": "separate-memory-from-inference",
+      "statement": "Treats a point as inference when unsure whether it was remembered or worked out, and verifies remembered details that seem doubtful.",
+      "nudge": "Ask whether you recall this happening or only expect that it did.",
+      "smaller_steps": [
+        "Do you remember this being said, or do you assume it was?",
+        "Can you check this detail against a record?"
+      ],
+      "reasoning": "If you are unsure whether something was remembered or inferred, treat it as inference; if it feels like memory but the details are suspect, verify it. Deals generate many versions and calls, and a term you discussed can later feel like a term you agreed. Check what the executed version says before telling anyone what was agreed."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who is closest to the work that this fact describes?"
+    ],
+    "what": [
+      "What would happen if this fact turned out to be untrue?"
+    ],
+    "where": [
+      "Where did this piece of information first come from?",
+      "Where would you look to confirm that a point you are relying on was actually agreed, and on what record?"
+    ],
+    "how": [
+      "How many steps is this from the original source?"
+    ],
+    "whether": [
+      "Was the source in a position to know this?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Passing information on without noting where it came from.",
+      "remedy": "Keep the source with the content whenever you pass it on."
+    },
+    {
+      "sign": "Presenting an inference as a fact.",
+      "remedy": "Label inferences and tentative conclusions as such."
+    },
+    {
+      "sign": "Relying on what a vendor said on a sales call about how it handles data.",
+      "remedy": "Ask for it in the contract or the data terms, or confirm it with the vendor's technical team."
+    },
+    {
+      "sign": "Quoting a term from a draft as if it were in the signed agreement.",
+      "remedy": "Check the executed copy and any amendments before stating what was agreed."
+    }
+  ],
+  "levels": {
+    "novice": "Tracks no sources, presents inferences as facts, and is confident without a basis.",
+    "competent": "Separates fact from opinion and attributes some claims, but treats what the business or vendor said as settled without asking who was in a position to know.",
+    "expert": "Says where each key fact came from, weighs who was in a position to know, flags inferences, and gets a weak but vital fact confirmed in writing or covered by a contract promise."
+  },
+  "examples": [
+    "An associate writing a deal summary states that the customer approved a price cap. Asked where that came from, she realizes she inferred it from a friendly call, and marks it as unconfirmed.",
+    "Two colleagues remember different renewal terms for the same contract. Instead of choosing the more confident memory, counsel asks which of them actually read the signed copy.",
+    "A product manager says a new vendor never stores customer files. Counsel asks who told him, learns it came from a sales deck, and asks for a written commitment on data storage with a right to audit before the deal closes."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-assumption-surfacing",
+      "u-confidence-calibration",
+      "u-error-detection",
+      "u-knowledge-boundary-awareness",
+      "u-uncertainty-tracking"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-source-monitoring",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

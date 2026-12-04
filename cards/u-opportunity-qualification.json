@@ -1,0 +1,156 @@
+{
+  "id": "u-opportunity-qualification",
+  "kind": "habit",
+  "name": "Qualify before you invest",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Before committing effort, weigh an opportunity's likely value against its cost and the alternatives it would crowd out, and say no when it falls short.",
+  "tags": [
+    "opportunity-assessment",
+    "go-no-go",
+    "expected-value",
+    "resource-allocation",
+    "negotiation-capital",
+    "which-points-to-fight",
+    "partnership-evaluation",
+    "legal-intake-triage"
+  ],
+  "when_to_use": [
+    "A redline holds a dozen open points and counsel must decide which are worth spending negotiating capital on.",
+    "The business brings a proposed partnership, pilot or reseller deal and asks legal how much effort it deserves.",
+    "Several deal requests reach a small legal team at once and must be ranked for attention.",
+    "A long negotiation or dispute has dragged on and the original reasons for pursuing it may no longer hold."
+  ],
+  "when_not": [
+    "A clause that is required by law or by a policy the client cannot waive, where the point must be held whatever it costs.",
+    "A small, standard request, such as an NDA on the approved template, where qualifying it would cost more than just doing it."
+  ],
+  "key_ideas": [
+    "The question is not whether something could succeed, but whether its expected value (each outcome's value weighted by its likelihood) exceeds the investment and the opportunity cost.",
+    "Opportunity cost, the value of the best alternative given up, is a real cost; in a negotiation it includes the goodwill and concessions a point uses up that could have won a different point.",
+    "Judge an opportunity against the alternatives: better alternatives raise the bar, and being the best available lowers it.",
+    "Count strategic value beyond direct returns, and count the cost of failure as well as the cost of pursuit.",
+    "Match risk to the client's tolerance, and remember that leverage sets the odds: a point the other side cannot afford to give is a low-probability win however valuable it is.",
+    "Qualification is not one-time: re-qualify as information emerges and exit when an opportunity no longer qualifies."
+  ],
+  "misconceptions": [
+    "An opportunity is worth pursuing if it could succeed.",
+    "Each opportunity can be judged on its own, apart from the alternatives.",
+    "The upside is what matters most.",
+    "Once qualified, an opportunity can be pursued indefinitely."
+  ],
+  "criteria": [
+    {
+      "id": "expected-value-threshold",
+      "statement": "Checks that the probability-weighted value exceeds the investment, treating a large margin as strong qualification and a shortfall as disqualifying.",
+      "nudge": "Weigh what this is likely to return against what it will take.",
+      "smaller_steps": [
+        "What is a realistic chance this succeeds?",
+        "What could you learn cheaply that would change your estimate of the odds?"
+      ],
+      "reasoning": "Positive expected value is the minimum threshold, and the upside must be weighted by its probability with downside costs included. An experienced counsel doubts her own estimate of the odds: she asks what she is assuming about the other side's position and what she could learn cheaply, such as their standard paper or how they handled the point before. A rough estimate made honestly usually beats a precise one built on hope."
+    },
+    {
+      "id": "relative-ranking",
+      "statement": "Raises the bar when better alternatives exist and accepts a lower bar when this is the best available.",
+      "nudge": "Ask what else these resources could be doing.",
+      "smaller_steps": [
+        "What is the best alternative use of this time?"
+      ],
+      "reasoning": "Opportunity cost depends on the alternatives, so qualification happens relative to them. In a redline, an experienced counsel ranks the open points together rather than one by one, since each concession sought spends goodwill another point may need. She asks which two or three points carry most of the client's risk and lets the rest go or trades them."
+    },
+    {
+      "id": "strategic-fit",
+      "statement": "Gives credit for alignment with strategic priorities and discounts or disqualifies misaligned opportunities.",
+      "nudge": "Consider how this fits what matters most right now.",
+      "smaller_steps": [
+        "Which current priority does this advance?"
+      ],
+      "reasoning": "Strategic fit affects total value. An aligned opportunity is worth more than its direct return; a misaligned one is worth less."
+    },
+    {
+      "id": "risk-profile",
+      "statement": "Proceeds when the risk fits the tolerance, and passes or mitigates when it exceeds it.",
+      "nudge": "Look at what failure would cost and whether that is bearable.",
+      "smaller_steps": [
+        "What would failure cost here?",
+        "Who on the client side decides how much of this risk is acceptable?"
+      ],
+      "reasoning": "Risk-adjusted value matters, not just expected value, and a risk beyond tolerance calls for passing or mitigating. An experienced counsel asks the business owner what loss the client could absorb, since the tolerance is theirs to set, and looks for mitigation outside the contract, such as insurance or a narrower scope, before walking away."
+    },
+    {
+      "id": "re-qualification",
+      "statement": "Sets the conditions that would change the assessment and revisits the decision as new information arrives, exiting when the opportunity no longer qualifies.",
+      "nudge": "Think about what news would make you stop.",
+      "smaller_steps": [
+        "What fact, if it turned up, would make this no longer worth pursuing?"
+      ],
+      "reasoning": "An opportunity that qualified at the start may not qualify later. An experienced counsel names in advance the facts that would change her view, such as a new competing bid or a counterparty that will not move on a key term. Time already spent is not a reason to continue; only the remaining cost and value count."
+    }
+  ],
+  "question_stems": {
+    "what": [
+      "What is the realistic probability of success here?",
+      "What would this cost if it failed?",
+      "What would make you stop pursuing this?"
+    ],
+    "how": [
+      "How does this compare with the alternatives for the same resources?"
+    ],
+    "whether": [
+      "Does anything in this situation give the client a real chance of getting what this effort is meant to win?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Effort goes to whatever could succeed.",
+      "remedy": "Weigh likely value against cost and alternatives before committing."
+    },
+    {
+      "sign": "Only the upside is discussed.",
+      "remedy": "Weight the upside by its probability and include downside costs."
+    },
+    {
+      "sign": "A commitment continues long after the facts changed.",
+      "remedy": "Re-qualify as information emerges and exit when it no longer qualifies."
+    },
+    {
+      "sign": "Time already spent on a negotiation is offered as the reason to keep going.",
+      "remedy": "Decide on the remaining cost and value only."
+    },
+    {
+      "sign": "Every redline point is pressed with equal force.",
+      "remedy": "Rank the points together and spend effort and goodwill on the few that carry the most risk."
+    }
+  ],
+  "levels": {
+    "novice": "Fights every redline point and takes every request in order, with no sense of which ones are worth the time or the goodwill they cost.",
+    "competent": "Ranks points by importance, but guesses at the chance of winning each and ignores what the effort crowds out.",
+    "expert": "Estimates value, odds and cost for each point given the parties' leverage, spends capital on the few that matter, and revisits the call as facts change."
+  },
+  "examples": [
+    "A small firm is invited to bid on two projects due the same week. It estimates its chance of winning each and the work each bid would take, and bids only on the one where the expected return is higher.",
+    "Counsel at Larkspur Analytics has fourteen open points on a customer's paper. She ranks them by risk and by the chance the customer will move, presses three, and concedes the rest to close two weeks sooner.",
+    "A reseller deal has been in negotiation for four months. When the reseller's projected sales are cut in half, counsel asks the business owner whether the deal still justifies the remaining work, and they pause it."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-multi-dimensional-risk-assessment",
+      "u-negotiation-resource-management",
+      "u-portfolio-resource-optimization",
+      "u-satisficing-vs-optimizing",
+      "u-strategic-priority-setting"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-opportunity-qualification",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

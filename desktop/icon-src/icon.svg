@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- The Mac app's icon, chosen by the lead on 2026-12-02: T cubed, for Technology Transactions Trainer, in the app's dawn colours
+       (accent, sheet, lantern). Drawn as shapes, not type, so it renders the same without any font.
+       Regenerate the PNGs with `npm run icons` in desktop/. -->
+  <rect x="100" y="100" width="824" height="824" rx="184" fill="#1F5F63"/>
+  <g transform="translate(-8 26)">
+    <rect x="240" y="280" width="420" height="96" rx="12" fill="#FBFDFC"/>
+    <rect x="402" y="280" width="96" height="480" rx="12" fill="#FBFDFC"/>
+    <path d="M 640 238 H 772 L 704 318 A 62 62 0 1 1 636 404"
+          fill="none" stroke="#F0B24A" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

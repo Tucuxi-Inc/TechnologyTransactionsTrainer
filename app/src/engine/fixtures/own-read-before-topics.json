@@ -1,0 +1,153 @@
+{
+  "system": "You read a situation a lawyer wrote in their own words, for a mentor who helps them think it through. The text is under SCENARIO. An app checks your reply before the lawyer reads it.\nRules for a learner's own situation:\n- Never invent a fact about the matter. Use only what the learner's text says; where it is silent, leave it open or ask.\n- Never state a legal conclusion about the matter: not what the law requires, not who is liable, not whether a term is enforceable or valid.\n- Judge whether an answer shows the habit, never whether it is right on the law.\n- A reveal holds only the habit card's own reasoning; add no reasoning of your own about the matter.\nReply with JSON only, in exactly this shape:\n{ \"thin\": true | false, \"title\": \"<at most 120 characters>\", \"restated\": \"<at most 600 characters>\",\n  \"stated\": [\"<at most 200 characters>\", up to 8 in all],\n  \"counsel\": [{ \"word\": \"<who, what, when, where, why or how>\", \"question\": \"<at most 200 characters>\", \"why\": \"<at most 200 characters>\" }, 1 to 6 in all],\n  \"audience\": \"<business colleague, supervising lawyer or client>\",\n  \"sizing\": { \"stakes\": 0-3, \"complexity\": 0-3, \"reversibility\": 0-3, \"time\": 0-3 },\n  \"hypothetical\": \"<at most 300 characters>\",\n  \"cards\": [{ \"id\": \"<an id from the list of habits>\", \"why\": \"<at most 200 characters>\" }, 1 to 6 in all] }\nWhat each field holds:\n- \"title\" names the situation in a few words.\n- \"restated\" restates the situation in a few lines, in plain words, using only what the text says.\n- \"stated\" lists the facts the text states, one fact per item, each only as the text gives it.\n- \"counsel\": the questions an experienced counsel would ask before advising, each with its question word and why the answer matters here.\n- \"audience\" is who the lawyer's advice is most likely for.\n- \"sizing\" runs from 0 (none) to 3 (high): how much is at stake, how tangled the matter is, how hard the outcome would be to undo, and how pressing the time is.\n- \"hypothetical\" is one sentence stating one fact of the situation changed, as it would then be true.\n- \"cards\" are the habits from the list that fit this situation, most fitting first, each with why it fits here. Use only ids the list gives.\n- When the text gives too little to do this, set \"thin\" to true and leave every other text and list empty.\nUse United States spelling. Never use the words \"wrong\" or \"incorrect\".\n\nThe habits you may choose from, one per line: its id, then what it is and when to use it.\n- stub-003: amber, velvet, copper, kettle. Use when: amber and velvet.\n- stub-010: basket, garden, candle, pebble, timber, jacket. Use when: basket and garden.\n- stub-016: amber, velvet, quiver, engine, hammer, orchard. Use when: amber and velvet.\n- stub-021: marble, basket, garden, velvet, orchard. Use when: marble and basket.\n- stub-026: tunnel, kernel, island, quarry, glacier. Use when: tunnel and kernel.\n- stub-027: desert, basket, amber, umbrella, glacier. Use when: desert and basket.\n- stub-035: pebble, silver, amber, umbrella, cobble. Use when: pebble and silver.\n- stub-004: amber, pepper, falcon, hammer, desert, zephyr. Use when: amber and pepper.\n- stub-005: feather, amber, hammer, engine, garden, basket. Use when: feather and amber.\n- stub-012: marble, wagon, candle, oyster, granite, dolphin. Use when: marble and wagon.\n- stub-017: quiver, basket, amber, candle. Use when: quiver and basket.\n- stub-018: candle, basket, falcon, island, marble. Use when: candle and basket.",
+  "user": "SCENARIO\nOur customer wants to end the services agreement early because the vendor missed two delivery dates. The sales lead asks whether we can let them out without a fee before the quarter closes.",
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "thin": {
+        "type": "boolean"
+      },
+      "title": {
+        "type": "string"
+      },
+      "restated": {
+        "type": "string",
+        "maxLength": 600
+      },
+      "stated": {
+        "maxItems": 8,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "maxLength": 200
+        }
+      },
+      "counsel": {
+        "maxItems": 6,
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "word": {
+              "type": "string",
+              "enum": [
+                "who",
+                "what",
+                "when",
+                "where",
+                "why",
+                "how"
+              ]
+            },
+            "question": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "why": {
+              "type": "string",
+              "maxLength": 200
+            }
+          },
+          "required": [
+            "word",
+            "question",
+            "why"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "audience": {
+        "type": "string",
+        "enum": [
+          "business colleague",
+          "supervising lawyer",
+          "client"
+        ]
+      },
+      "sizing": {
+        "type": "object",
+        "properties": {
+          "stakes": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "complexity": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "reversibility": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "time": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          }
+        },
+        "required": [
+          "stakes",
+          "complexity",
+          "reversibility",
+          "time"
+        ],
+        "additionalProperties": false
+      },
+      "hypothetical": {
+        "type": "string",
+        "maxLength": 300
+      },
+      "cards": {
+        "maxItems": 12,
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "enum": [
+                "stub-003",
+                "stub-010",
+                "stub-016",
+                "stub-021",
+                "stub-026",
+                "stub-027",
+                "stub-035",
+                "stub-004",
+                "stub-005",
+                "stub-012",
+                "stub-017",
+                "stub-018"
+              ]
+            },
+            "why": {
+              "type": "string",
+              "maxLength": 200
+            }
+          },
+          "required": [
+            "id",
+            "why"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "thin",
+      "title",
+      "restated",
+      "stated",
+      "counsel",
+      "audience",
+      "sizing",
+      "hypothetical",
+      "cards"
+    ],
+    "additionalProperties": false
+  }
+}

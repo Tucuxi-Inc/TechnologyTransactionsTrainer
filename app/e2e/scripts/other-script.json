@@ -1,0 +1,14 @@
+[
+  { "purpose": "match_fact", "reply": { "fact": "f-why" } },
+  { "purpose": "read_answer", "reply": { "specifics": [{ "shown": true, "quote": "attached to quarter end" }, { "shown": false, "quote": "" }, { "shown": false, "quote": "" }], "gap": "none", "touched": ["why-now"], "placement": "expert" } },
+  { "purpose": "acknowledge", "reply": "Scripted acknowledgement held back: you tied the date to the quarter end. Our tech팀 reads where Friday comes from.\n\nScripted reason held back: this answer found where the date comes from." },
+  { "purpose": "acknowledge", "reply": "Scripted acknowledgement one: you tied the date to the quarter end, which is where Friday comes from.\n\nScripted reason one: this answer reads as Expert because it found where the date comes from with no further question." },
+  { "purpose": "read_answer", "reply": { "specifics": [{ "shown": false, "quote": "" }, { "shown": false, "quote": "" }, { "shown": false, "quote": "" }], "gap": "incomplete", "touched": [], "placement": "novice" } },
+  { "purpose": "follow_up", "reply": "Scripted follow-up: you would turn it down as it stands. What is the smallest change that would let you say yes to Dana?" },
+  { "purpose": "read_answer", "reply": { "specifics": [{ "shown": true, "quote": "offer a higher cap for data breaches" }, { "shown": true, "quote": "at a stated number" }, { "shown": false, "quote": "" }], "gap": "none", "touched": ["offer-a-yes-if"], "placement": "competent" } },
+  { "purpose": "acknowledge", "reply": "Scripted acknowledgement two: a higher cap with a stated number is a yes Dana can carry to Northwind.\n\nScripted reason two: this answer reads as Competent because it came after a smaller question; finding the condition unprompted would move it up." },
+  { "purpose": "draft_note", "reply": { "note": "Scripted first note: your reply gives Dana something she can act on this afternoon." } },
+  { "purpose": "draft_note", "reply": { "note": "Scripted second note: the revision names who carries the term after signing." } },
+  { "purpose": "variant", "reply": { "note": "Scripted variant note: patient records change the size of a breach, so the earlier comfort no longer holds." } },
+  { "purpose": "reflect_narrative", "reply": "Scripted narrative: your answers were strongest on where the deadline comes from; who else carries the term after signing stays open." }
+]

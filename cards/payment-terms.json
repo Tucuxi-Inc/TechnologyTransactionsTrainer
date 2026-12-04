@@ -1,0 +1,136 @@
+{
+  "id": "payment-terms",
+  "kind": "topic",
+  "name": "Payment and pricing terms",
+  "what_it_is": "The contract terms that set how a technology product or service is priced (flat subscription, per user, usage-based, per transaction, time and materials, or by milestone), when and how invoices are paid, what happens when payment is late or disputed, who bears taxes, how prices may change, when fees are refunded or credited, and who may audit usage and billing.",
+  "why_business_cares": "Pricing decides how the vendor gets paid, how well the customer can budget, and who carries the risk that usage swings up or down. Payment timing moves cash from one side to the other, and the way payments are staged shapes each side's incentive to keep performing. These terms also reach into other clauses: a liability cap measured by fees paid, refunds on termination, and service credits all depend on them.",
+  "usual_positions": [
+    "Net 30 from the invoice date is the common middle. A vendor with leverage asks for Net 15 and invoices deemed accepted unless objected to quickly; large enterprise and public-sector customers expect Net 60 or longer, counted from receipt of a proper invoice.",
+    "Subscriptions are usually invoiced in advance, monthly or annually; usage fees are invoiced in arrears on actual usage. Vendors often offer a discount for paying a year up front.",
+    "Late payment carries interest at a stated monthly rate (around 1 to 1.5 percent is common) or the maximum the governing law allows, whichever is less; state law sets that maximum and it varies, so check it. The vendor may suspend service once an amount is well overdue and after written notice; customers push to limit suspension to undisputed amounts above a floor.",
+    "For disputed invoices, the customer pays the undisputed part on time, gives written notice of the dispute with reasons within a set period, and disputed amounts accrue no interest while the parties work it out.",
+    "Prices are locked for the initial term; on renewal, increases are capped at a fixed percentage or a consumer price index (CPI) change, with advance written notice. Customers ask for the lesser of the two and a right to leave if an increase passes a threshold.",
+    "Fees are stated exclusive of tax: the customer pays sales, use and similar transaction taxes, and the vendor pays taxes on its own income. Whether the customer grosses up for withholding on cross-border payments is negotiated either way.",
+    "Fees are non-refundable except that prepaid fees for the unused period are refunded pro rata if the customer terminates for the vendor's uncured breach. Service credits for missed service levels are often the sole remedy and capped."
+  ],
+  "what_to_ask": [
+    "What is the pricing model, and are the fees fixed or variable?",
+    "If fees depend on usage or tiers, what happens at a limit (overage, automatic upgrade or throttling), is the customer warned as it nears it, and is there a minimum commitment whose unused part rolls over?",
+    "Which side do we act for, what does its finance team actually need (budget certainty, cash early, invoices its payables process accepts), and how much leverage does it have to get it?",
+    "When exactly is each payment due, measured from what event, and what happens if a payment fails?",
+    "Can the vendor raise prices during the term, by how much and on what notice, and can the customer leave if it does?",
+    "Who pays which taxes, does withholding apply to any payment, and is there a gross-up?",
+    "Are any fees refundable, what does a missed service level earn the customer, and are credits the sole remedy?",
+    "Who may audit usage or billing, how often, on what notice, by whom, and who pays if the audit finds a shortfall?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The clause never says exactly when payment is due or what event starts the clock.",
+      "remedy": "Tie each payment to a defined trigger, such as receipt of a proper invoice or acceptance of a milestone, and state the number of days."
+    },
+    {
+      "sign": "There is no process for disputed invoices, so a disagreement holds the whole payment hostage.",
+      "remedy": "Require payment of undisputed amounts when due, written notice of the dispute with specific reasons within a set time, and no interest on amounts disputed in good faith; a vendor should insist on the specificity so a vague dispute cannot become a way to delay payment."
+    },
+    {
+      "sign": "Late fees or interest are set very high.",
+      "remedy": "Use a moderate rate capped at the maximum the governing law allows; check that state's rules on interest and late charges, since an excessive charge may be unenforceable as a penalty."
+    },
+    {
+      "sign": "The vendor may suspend service immediately for any late payment, with no notice or grace period.",
+      "remedy": "Allow suspension only for undisputed amounts that are past a set number of days overdue, after written notice."
+    },
+    {
+      "sign": "The vendor may raise prices at any time, by any amount, or automatically each year without notice.",
+      "remedy": "Lock prices for the initial term, cap renewal increases, require advance notice, and give the customer a right to leave above a threshold."
+    },
+    {
+      "sign": "Usage-based fees have no cap, no usage alerts, or tier upgrades happen without the customer's approval.",
+      "remedy": "Add a cap or approval step, alerts as usage approaches the limit, and a clear upgrade and downgrade process."
+    },
+    {
+      "sign": "The tax clause makes the customer pay all taxes, including the vendor's income taxes, or says nothing about withholding.",
+      "remedy": "Carve out taxes on the vendor's income and decide expressly whether withholding is grossed up."
+    },
+    {
+      "sign": "A fixed fee for an uncertain custom build is paid mostly up front or mostly at the end.",
+      "remedy": "Stage payments across milestones tied to acceptance, so each payment is earned by demonstrated progress."
+    }
+  ],
+  "check_questions": [
+    "A customer disputes part of an invoice in good faith: under a balanced clause, what must it still pay on time, and what happens to interest on the rest?",
+    "Why does a customer care whether a renewal increase is capped at the lesser of a percentage or the CPI change, rather than the greater of the two?",
+    "If a customer must withhold 10 percent of a 100,000 dollar fee, how much does the vendor receive with a gross-up and without one?",
+    "For a custom build with uncertain scope, why might payments tied to accepted milestones work better than a fixed fee paid mostly at the end?",
+    "A large buyer asks a cash-constrained startup vendor for Net 90: what trade could close the gap without the vendor simply absorbing the cost of financing the buyer?"
+  ],
+  "glossary": [
+    {
+      "term": "Net 30",
+      "meaning": "Payment is due 30 days after a stated starting point, usually the invoice date or receipt of the invoice."
+    },
+    {
+      "term": "In advance / in arrears",
+      "meaning": "Paying before the service period (in advance) or after it, usually on actual usage (in arrears)."
+    },
+    {
+      "term": "Minimum commitment",
+      "meaning": "A floor on what the customer will pay over a period, owed even if actual usage is lower."
+    },
+    {
+      "term": "Overage",
+      "meaning": "Charges for usage beyond what the base fee or tier includes."
+    },
+    {
+      "term": "True-up",
+      "meaning": "A periodic reconciliation of what the customer actually used against what it paid for, with a charge for the excess."
+    },
+    {
+      "term": "Gross-up",
+      "meaning": "An increase in the payment so the payee still receives the full agreed fee after tax is withheld."
+    },
+    {
+      "term": "Withholding tax",
+      "meaning": "Tax the payer must deduct from a payment and send to a tax authority, common on some cross-border payments."
+    },
+    {
+      "term": "Service credit",
+      "meaning": "A reduction in fees the customer earns when the vendor misses a promised service level."
+    },
+    {
+      "term": "Most favored customer clause",
+      "meaning": "A promise that the customer's pricing is no worse than what similarly situated customers get."
+    },
+    {
+      "term": "Set-off",
+      "meaning": "Deducting an amount the other side owes you from an amount you owe it."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "audit-rights",
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "economic-incentive-design-practical-enforceability",
+      "international-tax",
+      "limitation-of-liability",
+      "multi-domain-expertise-synthesis",
+      "negotiation-capital-allocation-battle-selection",
+      "service-levels",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay",
+      "systemic-legal-impact-analysis",
+      "temporal-factor-integration",
+      "termination"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "payment-terms",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

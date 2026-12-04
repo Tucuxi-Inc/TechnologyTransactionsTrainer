@@ -1,0 +1,143 @@
+{
+  "id": "u-satisficing-vs-optimizing",
+  "kind": "habit",
+  "name": "Good enough or best?",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Decide whether a choice deserves a search for the best option or a stop at the first acceptable one, by stakes, search cost and spread.",
+  "tags": [
+    "satisficing",
+    "optimizing",
+    "decision mode",
+    "search cost",
+    "resource allocation",
+    "redline priorities",
+    "vendor selection",
+    "clause negotiation"
+  ],
+  "when_to_use": [
+    "You face a choice with many options to compare, and comparing them all would take real time or money.",
+    "There is a clear tradeoff between doing this better and getting it done sooner.",
+    "The best answer is unclear or cannot be known, and you need a rule for when to stop looking.",
+    "A counterparty's draft has dozens of points you could push on, and which to fight for and which to accept is undecided."
+  ],
+  "when_not": [
+    "There is only one realistic option, or law or policy dictates the choice; there is nothing to search.",
+    "The client has already set the bar, such as an approved fallback position; the task is to meet it, not to re-decide how hard to look."
+  ],
+  "key_ideas": [
+    "Good enough is a rational choice when the cost of finding the best exceeds what the best would add; it is not settling.",
+    "The costly error is a mismatched mode: searching hard on trivia, or stopping at the first acceptable option on something that cannot be undone.",
+    "Settling for good enough needs a bar set in advance: the attributes an option must meet, and the point at which you stop looking.",
+    "Many choices are mixed: accept good enough on minor features and push for the best on the few that matter.",
+    "In a negotiation, pushing for the best on a point costs more than time: it spends goodwill and leverage you may need for a point that matters more, and it can delay the deal."
+  ],
+  "misconceptions": [
+    "I should always try to find the best option.",
+    "Accepting good enough means I did not try hard enough.",
+    "One approach to decisions fits every choice."
+  ],
+  "criteria": [
+    {
+      "id": "match-mode-to-stakes",
+      "statement": "Leans toward seeking the best when the choice is high-stakes and hard to undo, and accepts good enough readily when it is low-stakes or reversible.",
+      "nudge": "Ask what rides on this choice and whether it can be undone.",
+      "smaller_steps": [
+        "If this choice turns out poorly, what does it cost, and can you change it later?",
+        "What are you assuming about how hard this would be to change later, and how could you check it?"
+      ],
+      "reasoning": "Effort should follow stakes. A choice that is important and lasting earns a fuller search; one that is minor or easily changed does not."
+    },
+    {
+      "id": "weigh-the-search-cost",
+      "statement": "Weighs how expensive and slow it is to find and compare options, seeking the best when search is cheap and settling for good enough when it is costly.",
+      "nudge": "Think about what each additional option costs you to examine.",
+      "smaller_steps": [
+        "What does looking at one more option cost in time, money or goodwill?"
+      ],
+      "reasoning": "Searching has its own price, including the opportunity cost of what else could be done. In a negotiation the price also includes the other side's patience and your leverage: each point you press is one fewer you can press elsewhere. When that price exceeds the gain from a better outcome, more effort loses value, and returns usually shrink as you go."
+    },
+    {
+      "id": "check-the-quality-spread",
+      "statement": "Asks how much the options actually differ, pursuing the best where differences are large and settling where options are close.",
+      "nudge": "Compare the best realistic outcome with an acceptable one.",
+      "smaller_steps": [
+        "How much better is the best realistic option than the first acceptable one?"
+      ],
+      "reasoning": "Optimizing pays only when there is value to capture. If the options cluster together, the search buys little; if one could be far better, the search may be worth it."
+    },
+    {
+      "id": "let-reversibility-lower-the-bar",
+      "statement": "Settles more readily when the decision can be changed later, and searches harder when it cannot.",
+      "nudge": "Consider what it would take to change course later.",
+      "smaller_steps": [
+        "What would it take to undo this choice six months from now?"
+      ],
+      "reasoning": "Reversibility shrinks the downside of a good-enough choice, because you can adjust once you learn more. A choice that locks in removes that safety net, so it deserves more care up front."
+    },
+    {
+      "id": "push-on-the-few",
+      "statement": "Identifies the few attributes that decide value or risk, pushes for the best on those, and accepts good enough on the rest.",
+      "nudge": "Sort the terms or features by how much each one matters to the outcome.",
+      "smaller_steps": [
+        "Which two or three terms here would you still care about if the deal went poorly a year from now?"
+      ],
+      "reasoning": "Most real choices mix both modes. Experienced counsel decide early which few points carry the risk, such as liability, data use or exit rights in a vendor deal, and spend their effort there. Settling the rest quickly also signals reasonableness and keeps leverage for the points that count."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who would bear the cost if the good-enough choice turned out poorly?"
+    ],
+    "what": [
+      "What would make an option good enough here?",
+      "What attributes must any acceptable option have?",
+      "What could looking at one more option reveal that would change where you land here?"
+    ],
+    "how": [
+      "How will you know when to stop looking?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Hours go into comparing options that differ little, on a decision that is easy to change.",
+      "remedy": "Set a good-enough bar and stop at the first option that meets it."
+    },
+    {
+      "sign": "The first workable option is taken on a choice that will be hard to undo.",
+      "remedy": "Widen the search on the attributes that will be locked in."
+    },
+    {
+      "sign": "Every point in the other side's draft is marked up with the same force.",
+      "remedy": "Rank the points, press the few that matter, and accept or lightly adjust the rest."
+    }
+  ],
+  "levels": {
+    "novice": "Uses one mode for every choice: either searches every option exhaustively or takes the first that comes along.",
+    "competent": "Recognizes the two modes and switches when prompted, but rarely sets a clear bar for what counts as good enough.",
+    "expert": "Picks the mode from stakes, reversibility, search cost and spread, sets a stated bar and stopping rule, and saves effort and leverage for the few points that decide the outcome."
+  },
+  "examples": [
+    "A product lawyer at Tidewell Health must pick a template for routine nondisclosure agreements and choose a vendor to host patient data in the same week. For the template she takes the first of three that covers her must-have terms; for the hosting vendor she compares data terms, security and exit rights across several bidders, because that contract will be hard to unwind."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-difficulty-estimation",
+      "u-diminishing-returns-detection",
+      "u-effort-allocation",
+      "u-strategic-priority-setting",
+      "u-time-estimation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-satisficing-vs-optimizing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,21 @@
+{
+  "note": "sha256 of the read prompts at 7c29d409, before the facts given were laid out apart (the design session's option (b)). userWithoutColleague: the user text with its colleague lines taken out.",
+  "plain": { "system": "e2b93ed3f88a2d4bbaf1cfb723043962df0d1fc1e99fa3d8eda796ed52e33f90", "user": "7099b451de06496f39589ddbc392177c3b49b12ab01e43d064bd3ea6c75a2ac6" },
+  "plainEarlier": { "system": "9057bcd95ea14caaaa9686049d9e7941e4051fc8dd2fde72b8b864b4658f555e", "user": "38fa3a0b9d161a90e807eb9c54a32e8528fba388a6a50454e42870b7a709dadf" },
+  "handed": {
+    "system": "e2b93ed3f88a2d4bbaf1cfb723043962df0d1fc1e99fa3d8eda796ed52e33f90",
+    "user": "0ed43eee4c3183e13245fcbd9aea2c57f3588beb1dc2c24099adf014c32c4a09",
+    "userWithoutColleague": "daadb62569e50d7e9909ae0cea46e69e4d9791d86b98fbea8d7a685de6eb937d"
+  },
+  "handedEarlier": {
+    "system": "9057bcd95ea14caaaa9686049d9e7941e4051fc8dd2fde72b8b864b4658f555e",
+    "user": "c9d1389315a4f9757f6ac20d169fc56b3e73364af6aee715f43c22a49c3867cb",
+    "userWithoutColleague": "386a1f00520374c6d392bb3f0245449763f7fc61690412cc38ad8e348a959336"
+  },
+  "pressPlain": { "system": "80f419e6bf197c96c5bb1f92c5c9f24041aa52a9091b74895e790262b662fdda", "user": "d311ae4917f59511facdcc485961b42753cce794614839ecbc4fd6b9d3224d46" },
+  "pressHanded": {
+    "system": "80f419e6bf197c96c5bb1f92c5c9f24041aa52a9091b74895e790262b662fdda",
+    "user": "d43b166893ccd31e1751b52849f94cba44d5818b9f685e2e58282738671af64f",
+    "userWithoutColleague": "616d7858ad67a11e0418dd23ea28b3d6f7e5403e768da224037e74125b6813f2"
+  }
+}

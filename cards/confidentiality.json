@@ -1,0 +1,132 @@
+{
+  "id": "confidentiality",
+  "kind": "topic",
+  "name": "Confidentiality and NDAs",
+  "what_it_is": "A confidentiality agreement, or NDA (non-disclosure agreement), is a contract in which a party that receives nonpublic information promises to use it only for an agreed purpose and not to pass it on. It may stand alone, signed early before any deal terms, or sit as a section inside a larger agreement such as a license, services or SaaS contract. It defines what counts as confidential, what is excluded, who may see it, how long the duty lasts, what happens to the materials at the end, and what remedies apply.",
+  "why_business_cares": "Without a contract or a special relationship of trust, a party that receives information generally has no duty to keep it secret. The NDA creates that duty, and it is also evidence that the owner took reasonable steps to keep its information secret, which trade secret protection requires. Information handed over without adequate protection can lose trade secret status for good. Two things experienced counsel keep in mind: the NDA is often the first paper in a relationship, signed in a hurry, and its terms tend to carry into the later deal; and a contract only helps after a leak, so the stronger control is deciding what to share, when, and with whom.",
+  "usual_positions": [
+    "Structure follows who is disclosing: one-way when only one side shares (a vendor pitch, an investor reviewing a company), mutual when both share (a partnership or joint development), and asymmetric terms when one side shares far more than the other.",
+    "Definition: the discloser wants everything shared, in any form; the recipient wants only information marked confidential. The common middle ground protects marked information, information a reasonable person would understand to be confidential, and oral disclosures confirmed in writing within a short window.",
+    "Exclusions: nearly every NDA excludes information that is or becomes public without the recipient's fault, was already known to the recipient, is independently developed without use of the confidential information, or is rightfully received from a third party; the discloser may ask for written proof of prior knowledge or independent development.",
+    "Duration: tiered protection is the usual compromise, with trade secrets protected for as long as they remain trade secrets and other information for a fixed period of a few years, often longer for technical or source-code material.",
+    "Residuals: the recipient asks to use what its people retain in unaided memory; the discloser excludes trade secrets, source code, customer data and use in directly competing products.",
+    "Return or destruction: the discloser wants prompt return or destruction with written certification; the usual compromise allows copies the law requires to be kept and routine backups, which stay confidential until overwritten.",
+    "Remedies: the discloser asks the recipient to acknowledge irreparable harm and a right to seek an injunction without a bond. Treat it as helpful, not decisive: a court judges harm for itself, and in federal court the judge may still require security (check the current procedural rules)."
+  ],
+  "what_to_ask": [
+    "Is this one-way, mutual or asymmetric, and does that match who will actually disclose what?",
+    "What will be shared, is any of it a trade secret, source code or personal data, and could the most sensitive part wait for a later stage or go only to a few named people?",
+    "How will information be shared (documents, demos, calls, a developer portal), and does the definition cover each channel without depending on marking?",
+    "Is the permitted purpose specific to this deal, and does it cover carrying the deal out if it goes ahead, not just evaluating it?",
+    "Who on the receiving side needs access (employees, contractors, advisors, affiliates), and is the recipient responsible for what they do?",
+    "How long does each kind of information stay sensitive, and does the survival period match?",
+    "Is there a residuals clause, and does it reach the very thing that makes the disclosure valuable?",
+    "Who needs this deal more, and whose form are we on? That decides whether to mark up the whole draft or ask only for the two or three changes that matter most."
+  ],
+  "pitfalls": [
+    {
+      "sign": "The definition makes everything confidential and lists no exclusions.",
+      "remedy": "Add the standard exclusions and tie unmarked information to what a reasonable person would understand to be confidential."
+    },
+    {
+      "sign": "The definition requires marking, but much of the information will come through demos, calls or a portal that nobody marks.",
+      "remedy": "Deem named categories confidential whether or not marked, and protect demos and oral disclosures confirmed in writing within a set number of days."
+    },
+    {
+      "sign": "Ordinary business information is protected forever.",
+      "remedy": "Tier it: trade secrets for as long as they qualify, everything else for a fixed term."
+    },
+    {
+      "sign": "There is no exception for disclosure compelled by a subpoena, court order or regulator, leaving the recipient caught between two duties.",
+      "remedy": "Allow compelled disclosure with prompt notice where lawful, cooperation in seeking a protective order, and disclosure of only what is required."
+    },
+    {
+      "sign": "A residuals clause lets the recipient use, for any purpose, what its people remember of the discloser's core know-how.",
+      "remedy": "Remove it or carve out trade secrets, source code, algorithms and use in competing products, and bar deliberate memorizing."
+    },
+    {
+      "sign": "Return or destruction is absolute, with no room for backups or retention the law requires.",
+      "remedy": "Allow legally required copies and routine backups, kept confidential until destroyed in the normal cycle."
+    },
+    {
+      "sign": "A request to see sensitive information is treated as a choice between handing over everything and refusing.",
+      "remedy": "Sort the information into layers and offer what meets the real need, such as a summary or a letter confirming the relationship exists, while keeping the core back."
+    },
+    {
+      "sign": "An employer's agreement with an employee, contractor or consultant that governs trade secrets or confidential information omits the federal whistleblower immunity notice.",
+      "remedy": "Include it, or cross-refer to a policy that sets it out. Under 18 U.S.C. § 1833(b) (checked November 2026), an employer that omits it in an agreement made or updated after May 11, 2016 cannot recover exemplary damages or attorney's fees under the Defend Trade Secrets Act against that individual. An NDA between two companies does not trigger the requirement."
+    }
+  ],
+  "check_questions": [
+    "An invented startup, Larkspur Analytics, will demo its forecasting model to a much larger prospective customer under a one-way NDA that protects only written, marked information and lets the customer use residuals for any purpose. Which of those two terms would you change first, and why?",
+    "Two software companies exploring an integration will exchange API documentation through a developer portal under a mutual NDA that requires marking. What gap does that leave?",
+    "A one-way NDA protects a startup's core algorithm for two years after termination. What risk does that create for the startup?",
+    "A prospective partner asks to see the full terms of your agreement with a third party. Short of yes or no, what could you offer?",
+    "You act for a small vendor, and a large customer sends its own NDA form with a broad residuals clause and says it rarely accepts changes. Which single change would you spend your leverage on?"
+  ],
+  "glossary": [
+    {
+      "term": "Confidential information",
+      "meaning": "The nonpublic information the agreement protects, as the agreement itself defines it."
+    },
+    {
+      "term": "Trade secret",
+      "meaning": "Information that has value because others do not generally know it, and that its owner takes reasonable steps to keep secret (the core of federal and state trade secret definitions; check the governing statute)."
+    },
+    {
+      "term": "One-way or mutual NDA",
+      "meaning": "In a one-way (unilateral) NDA only one party discloses and only the other takes on duties; in a mutual NDA both disclose and each takes on the same duties."
+    },
+    {
+      "term": "Clean team",
+      "meaning": "A small named group, often outside advisors or staff walled off from day-to-day competition, who alone may see the most sensitive information, such as a rival's pricing during deal review."
+    },
+    {
+      "term": "Standard exclusions",
+      "meaning": "The usual categories carved out of confidential information: public, already known, independently developed, or rightfully received from a third party."
+    },
+    {
+      "term": "Permitted purpose",
+      "meaning": "The one use the recipient may make of the information, such as evaluating a proposed license."
+    },
+    {
+      "term": "Residuals clause",
+      "meaning": "A term letting the recipient use ideas and know-how its people keep in unaided memory, without copying documents."
+    },
+    {
+      "term": "Survival period",
+      "meaning": "How long the duty of confidentiality lasts after the agreement ends or after each disclosure."
+    },
+    {
+      "term": "Compelled disclosure",
+      "meaning": "Disclosure the law forces, such as under a subpoena or court order, which the NDA permits on conditions."
+    },
+    {
+      "term": "Injunctive relief",
+      "meaning": "A court order to stop or require conduct, here usually to stop a use or disclosure before more harm is done."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "economic-incentive-design-practical-enforceability",
+      "ip-ownership",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay",
+      "termination"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "confidentiality",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

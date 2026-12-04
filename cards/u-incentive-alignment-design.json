@@ -1,0 +1,146 @@
+{
+  "id": "u-incentive-alignment-design",
+  "kind": "habit",
+  "name": "Making cooperation self-interested",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Structure a deal so each party gains more by performing than by cutting corners, leaving less to rest on enforcement.",
+  "tags": [
+    "incentive-alignment",
+    "mechanism-design",
+    "self-enforcing",
+    "solution-design",
+    "service-levels",
+    "outsourcing",
+    "earnout-milestones"
+  ],
+  "when_to_use": [
+    "Designing a deal where several parties must cooperate and each has its own economic and practical interests",
+    "The agreement as drafted relies mainly on enforcement to make a party perform",
+    "Drafting service levels, milestone payments, revenue shares or renewal terms in an outsourcing, reseller or development deal",
+    "A long-term vendor relationship keeps producing disputes about performance even though the contract's remedies are strong"
+  ],
+  "when_not": [
+    "A one-time exchange completed at signing, where nothing remains to perform",
+    "Low-probability, high-harm events such as a data breach or insolvency, where no incentive covers the loss: rely on caps, indemnities and insurance",
+    "A party with so much leverage that it will not accept outcome-based pay; focus instead on exit rights and the cost of switching"
+  ],
+  "key_ideas": [
+    "The strongest agreement is one where performing is in every party's own interest. Relying mainly on enforcement makes a structure fragile.",
+    "Start by mapping what each party actually gains and loses from each course of action under the deal as drafted.",
+    "Find where those incentives pull against the outcome the deal is meant to produce, then change the structure rather than adding more promises.",
+    "Test the design by asking whether a party acting in its own interest would behave as intended.",
+    "An agent acting for someone else, like a vendor running a service for a customer, has its own interests; the structure has to bring them in line with the principal's.",
+    "A metric invites people to hit the metric. If pay turns on a number, ask how the number could improve while the real outcome gets worse, and define it to close that gap."
+  ],
+  "misconceptions": [
+    "A strong remedy clause is enough to make a party perform.",
+    "Incentives are the business team's concern; the lawyer's job is the promises.",
+    "A well-aligned structure means remedies can be dropped. Alignment reduces how often enforcement is needed; it does not remove the need for a backstop."
+  ],
+  "criteria": [
+    {
+      "id": "maps-each-party-s-incentives",
+      "statement": "Sets out what each party gains or loses from performing, cutting corners, or walking away under the current structure.",
+      "nudge": "Look at the deal from each party's own wallet.",
+      "smaller_steps": [
+        "What does each party gain if it does the minimum?",
+        "What happens to each party if this deal ends a year early?"
+      ],
+      "reasoning": "Performance follows incentives more reliably than promises, and the map shows where the deal is likely to bend. The expert asks what they do not yet know about each party's economics: its margins on this deal, its other customers, and what happens to it if the deal ends early. Those facts often come from the business team or from asking the other side directly."
+    },
+    {
+      "id": "identifies-misalignments",
+      "statement": "Points out where a party's incentives conflict with the outcome the deal is meant to produce.",
+      "nudge": "Find where self-interest and the deal's goal part ways.",
+      "smaller_steps": [
+        "Where would a party profit from doing less than the deal intends?"
+      ],
+      "reasoning": "Each misalignment is a place where enforcement will be needed. Naming them shows what the design has to fix."
+    },
+    {
+      "id": "redesigns-the-structure",
+      "statement": "Changes the deal's structure so that cooperation becomes in each party's interest.",
+      "nudge": "Think about what payment, timing or sharing would change behavior.",
+      "smaller_steps": [
+        "What change to how or when a party is paid would make it want the intended outcome?",
+        "If any pre-set payment for missing a target is included, has someone checked how the governing law treats it?"
+      ],
+      "reasoning": "Structure changes behavior where promises do not, and tying payment, rights or renewal to the outcome makes performance the profitable choice. Common tools include service credits, holdbacks released on acceptance, milestone payments, shared savings and renewal rights earned by performance. How much the other side will accept depends on leverage, so the expert has a lighter fallback ready."
+    },
+    {
+      "id": "tests-the-design",
+      "statement": "Checks whether rational parties would behave as intended under the new structure, and whether less outside enforcement is needed.",
+      "nudge": "Play each party and look for the easiest way to win under the new terms.",
+      "smaller_steps": [
+        "If you were the other side, how would you get the most from this structure?"
+      ],
+      "reasoning": "A design a rational party can game will be gamed, and testing it before signing is cheaper than enforcing it after. The expert plays the other side looking for the easy win, asks whether the metric can be met while the real goal fails, and checks what the structure does in a bad year. What remains uncovered goes to remedies, caps and exit rights."
+    },
+    {
+      "id": "keeps-a-backstop",
+      "statement": "Identifies what the incentive structure cannot cover and keeps remedies, caps or exit rights for those gaps.",
+      "nudge": "Ask what happens when the incentive is not enough.",
+      "smaller_steps": [
+        "What loss could occur that no bonus or credit would prevent?"
+      ],
+      "reasoning": "Incentives shape ordinary performance but do little against rare, severe losses or a party in financial trouble. An experienced counsel pairs the incentive design with a short list of hard protections for those cases. The aim is less reliance on enforcement, not none."
+    }
+  ],
+  "question_stems": {
+    "what": [
+      "What do you not yet know about the other side's economics that would change this design?"
+    ],
+    "how": [
+      "How could this deal be structured so that cooperation is in everyone's own interest?",
+      "How could the other side meet the letter of what it promises while the outcome the client cares about gets worse?"
+    ],
+    "whether": [
+      "Would this deal's structure still hold if the other side had a bad year?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Adding stronger remedies each time a performance worry comes up.",
+      "remedy": "Ask what change to the structure would make the party want to perform."
+    },
+    {
+      "sign": "Assuming the other side will behave as promised.",
+      "remedy": "Test the structure against what a self-interested party would actually do."
+    },
+    {
+      "sign": "A service-level metric that can be met while users still suffer.",
+      "remedy": "Define the metric around the outcome that matters and test it against ways to game it."
+    },
+    {
+      "sign": "Credits so small that missing the target is cheaper than meeting it.",
+      "remedy": "Compare the credit to the vendor's cost of performing, and add exit rights for repeated misses."
+    }
+  ],
+  "levels": {
+    "novice": "Relies on promises and remedies for breach to secure performance, without asking whether each party actually gains by performing.",
+    "competent": "Maps each party's incentives, spots where they pull against the outcome wanted, and adjusts the structure to bring them closer.",
+    "expert": "Maps incentives, redesigns so performance pays, then games the design from each side, checks the metric measures what matters, and keeps remedies as a backstop for what incentives miss."
+  },
+  "examples": [
+    "Counsel for a retailer outsourcing its customer support to a vendor replaces a flat monthly fee with a smaller base fee plus a bonus tied to customer satisfaction scores, so the vendor earns more by serving customers well.",
+    "A software company licensing its platform to a reseller grants exclusivity in a region only while the reseller meets yearly sales minimums, so the reseller earns its exclusive position by selling rather than by holding the territory."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-multi-perspective-analysis",
+      "u-stakeholder-ecosystem-mapping"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-incentive-alignment-design",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,178 @@
+{
+  "id": "conditional-yes",
+  "kind": "habit",
+  "name": "Offer a conditional yes",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "Instead of a flat yes or no to a business request, say what would have to be true for you to agree, specific enough to act on today.",
+  "tags": [
+    "conditional-yes",
+    "yes-if",
+    "price-of-agreement",
+    "nonstandard-request",
+    "sales-escalation",
+    "counter-proposal",
+    "approval-conditions"
+  ],
+  "when_to_use": [
+    "Sales asks legal to approve a customer's nonstandard term, such as a higher cap, a new indemnity or a refund right, and a flat no would stall the deal.",
+    "You would refuse the request as asked, but a change in amount, scope, duration or proof would make it acceptable.",
+    "A customer has pushed back again on a term you refused once, and the salesperson needs something to take back to the customer.",
+    "The business asks whether it can launch a feature, use data or make a promise, and your answer turns on facts nobody has confirmed yet."
+  ],
+  "when_not": [
+    "The request is unlawful or breaks a rule the company will not bend: a condition would suggest a path to yes that does not exist.",
+    "The request is reasonable as asked and within your authority: grant it plainly; an invented condition spends goodwill for nothing.",
+    "You do not yet know what the request is for or who it affects: find that out first, or the condition may answer a worry nobody has."
+  ],
+  "key_ideas": [
+    "Between a flat yes and a flat no sits a third answer: the price of agreement. 'Yes, if' tells the business what would have to change for you to agree.",
+    "A usable condition names a number, a limit, an action or a fact to confirm. 'Subject to legal review' is not a condition; 'if the cap is twice the annual fees' is.",
+    "The person who asked must be able to take the condition to the customer today, in their own words, without coming back to you to interpret it.",
+    "Offer only a condition the company would in fact accept once it is met. A condition you later decline to honor costs more trust than a plain no.",
+    "Your first answer rests on a guess about why they want this. Ask what the request is for, and what you could find out before answering; the best condition often follows from the reply.",
+    "Leverage decides which conditions are achievable. Before sending one, think through each path: the customer accepts, refuses, or comes back with a condition of its own."
+  ],
+  "misconceptions": [
+    "The lawyer's only choices are to approve or to block.",
+    "A vague condition keeps options open and is safer than a specific one.",
+    "Attaching a condition to every approval shows care.",
+    "Once the condition is stated, legal's part is done."
+  ],
+  "criteria": [
+    {
+      "id": "learn-what-it-is-for",
+      "statement": "Before answering, finds out why the business and the customer want the term, and notes what it is assuming about that.",
+      "nudge": "Ask what problem the request solves before deciding what agreeing to it would cost.",
+      "smaller_steps": [
+        "What do you think the customer is worried about, and how could you check?",
+        "What one fact, if you learned it, would change your answer?"
+      ],
+      "reasoning": "A demand for unlimited liability may really be a worry about the cost of a data breach, and a demand for a refund right may come from the customer's budget rules. The condition that fits depends on which it is. An experienced counsel treats the first reading as a guess and asks the salesperson, or has the salesperson ask the customer, before naming a price. One short question now saves a condition that answers a worry the customer does not have."
+    },
+    {
+      "id": "name-the-price-of-agreement",
+      "statement": "Answers with a conditional yes that says what would have to be true for the company to agree, instead of a flat yes or a flat no.",
+      "nudge": "Between yes and no, what would have to change for you to agree?",
+      "smaller_steps": [
+        "What is the smallest change that would let you say yes?"
+      ],
+      "reasoning": "A flat no sends the salesperson back with nothing, and the deal either dies or finds a way around legal. A flat yes on a term you would not normally give can become the next customer's starting point. A conditional yes keeps the deal moving and keeps the risk in view, because it ties the concession to the change that makes it acceptable."
+    },
+    {
+      "id": "make-the-condition-usable",
+      "statement": "States the condition as a number, a limit, an action or a fact to confirm, which the person who asked can take to the customer today.",
+      "nudge": "Could the salesperson read your condition to the customer this afternoon and know exactly what to ask for?",
+      "smaller_steps": [
+        "Which number, limit, action or fact does your condition turn on?",
+        "How would you put the condition in one sentence with no legal terms?"
+      ],
+      "reasoning": "'Subject to a risk review' or 'if the risk is acceptable' helps nobody, because the business cannot act on it. A usable condition is concrete: a cap of twice the annual fees, a refund limited to unused months, a security questionnaire answered before signing. If the condition needs you in the room to explain it, it will be garbled on its way to the customer."
+    },
+    {
+      "id": "offer-conditions-you-would-honor",
+      "statement": "Offers only a condition the company would in fact accept once it is met, and confirms it with whoever owns the risk before offering it.",
+      "nudge": "If the customer agreed to your condition tomorrow, could the company sign?",
+      "smaller_steps": [
+        "Who else, such as finance or security, must agree before you offer this?"
+      ],
+      "reasoning": "A condition works as a promise: if the customer meets it, the business will expect a yes. Offering one that finance, security or a senior approver would then refuse costs the salesperson's credibility and yours. An experienced counsel confirms the fallback with the risk owner first, or says plainly that the condition still needs that approval."
+    },
+    {
+      "id": "weigh-leverage-and-the-reply",
+      "statement": "Weighs who has leverage and thinks through each likely response, acceptance, refusal or a counter, before choosing which condition to offer.",
+      "nudge": "Picture the customer's reply before you send yours.",
+      "smaller_steps": [
+        "How much does this customer need the deal, compared with how much your company needs it?",
+        "If they come back with a condition of their own, what would you accept?"
+      ],
+      "reasoning": "A large customer with other vendors will refuse a condition that asks much of it, so asking only delays the deal; a customer that needs the product can be asked for more. Thinking ahead to a refusal tells you whether you have a second condition or a real no. Thinking ahead to a counter tells you which of their likely conditions you could live with, so the reply does not land on legal cold."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who needs this deal more, and how does that change which condition the customer would accept?"
+    ],
+    "what": [
+      "What would have to be true for the company to say yes?",
+      "What are you assuming about why the customer wants this?"
+    ],
+    "when": [
+      "When would a plain yes serve the company better than a condition?"
+    ],
+    "how": [
+      "How would the salesperson repeat your condition to the customer in one sentence?"
+    ],
+    "whether": [
+      "Would the company honor this condition if the customer met it?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Your reply is a flat no with a clause number attached.",
+      "remedy": "Add one sentence that begins 'We could agree if' and names the change."
+    },
+    {
+      "sign": "The condition reads 'subject to review' or 'if acceptable to legal'.",
+      "remedy": "Replace it with the number, limit, action or fact you would need."
+    },
+    {
+      "sign": "Every approval carries a condition, even on routine requests.",
+      "remedy": "Grant reasonable requests plainly and keep conditions for terms that need them."
+    },
+    {
+      "sign": "The customer meets your condition and someone on your side then refuses to sign.",
+      "remedy": "Confirm the condition with the risk owner before offering it."
+    },
+    {
+      "sign": "The customer's counter arrives and you start the analysis over.",
+      "remedy": "Before sending the condition, decide what you would accept if they counter."
+    }
+  ],
+  "levels": {
+    "novice": "Answers yes or no, cites the policy or the template, and leaves the person who asked to work out what to tell the customer.",
+    "competent": "Offers a condition when refusing, but the condition is vague, such as 'subject to review', or one the company would not in fact accept.",
+    "expert": "Checks why the request is made and who has leverage, gives one specific condition the business can take out today, and knows its answer if the customer refuses or counters."
+  },
+  "examples": [
+    "A salesperson at Halverson Software asks legal to accept a hospital customer's demand for unlimited liability for data breaches. Counsel learns the worry is the cost of notifying patients after a breach and replies: yes to a separate, higher cap for breach costs, if the customer accepts the standard cap for everything else. The salesperson takes that sentence to the customer the same day.",
+    "A customer of Pellham Data asks for the right to end the contract at any time with a refund of prepaid fees. Counsel answers: yes, if the refund covers only unused full months and the right starts after the first year. Finance has confirmed beforehand that it can live with the deal on those terms.",
+    "Sales at Orrin Labs asks whether a pilot customer can load its own customer records to test a new feature. Counsel answers: yes, if the customer uses made-up test records, and confirms that in writing, until the data-processing terms are signed."
+  ],
+  "links": {
+    "comes_after": [
+      "situation-framing-stakeholder-identification"
+    ],
+    "works_with": [
+      "alternative-solution-generation",
+      "context-aware-risk-calibration",
+      "negotiation-capital-allocation-battle-selection"
+    ],
+    "general_moves": [
+      {
+        "card": "u-assumption-surfacing",
+        "adds": "Counsel treats the first reading of why the customer wants a term as a guess and has the salesperson check it before naming a price, since the right condition depends on the real worry behind the request.",
+        "reviewed": true
+      },
+      {
+        "card": "u-creative-option-generation",
+        "adds": "When sales brings a nonstandard term, counsel widens past yes and no to a priced yes tied to one concrete change in amount, scope, duration or proof that the salesperson can repeat to the customer the same day.",
+        "reviewed": true
+      },
+      {
+        "card": "u-relationship-leverage-analysis",
+        "adds": "Counsel weighs how much each side needs the deal before choosing a condition, and decides in advance what to do if the customer refuses or counters, so the reply never lands on legal cold.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "conditional-yes",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

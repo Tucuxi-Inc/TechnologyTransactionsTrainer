@@ -1,0 +1,133 @@
+{
+  "id": "ip-ownership",
+  "kind": "topic",
+  "name": "IP ownership and assignment",
+  "what_it_is": "The contract terms that decide who owns intellectual property (IP) made during a business relationship, such as deliverables, inventions and improvements, and what each side keeps in what it brought with it (its background IP). The tools are an assignment (a transfer of ownership), work made for hire, licenses, and carve-outs for pre-existing tools, residual know-how and moral rights.",
+  "why_business_cares": "Without clear assignment wording the developer can keep ownership even when the customer paid for the work. The split also sets incentives: it decides whether the parties later compete with the same technology, whether one side can raise prices on IP the other has built its product on, and whether jointly owned IP stalls because neither can act alone. These gaps rarely bite at signing: they surface later, when the customer switches vendors, raises money or is acquired and a buyer's diligence asks for an unbroken chain of title, when fixing them costs far more and the other side has the leverage.",
+  "usual_positions": [
+    "Custom development: the customer owns the deliverables through a present assignment; the vendor keeps its pre-existing tools and frameworks and licenses them to the extent they are built into the deliverables.",
+    "Software as a service (SaaS): the vendor owns the platform; the customer owns its data and content, and seeks ownership of, or at least an export of, its configurations and any reports built just for it.",
+    "Split ownership: the customer owns what is specific to its business; the vendor owns generic, reusable components and improvements to its platform; each grants the other the licenses it needs.",
+    "Vendor-owned with a license: common where the vendor reuses an existing platform or will resell the work, usually at a lower price; the customer's license scope (term, exclusivity, right to modify) carries the risk.",
+    "Joint development: allocate ownership by component or by field of use rather than undivided joint ownership; where joint ownership must stay, the contract sets who decides licensing, enforcement and improvements.",
+    "Background IP the customer will build on: the customer asks for a perpetual, irrevocable license that survives termination and allows changes for internal use; the vendor answers with internal use only and no resale of its IP as a standalone product.",
+    "Leverage decides the opening: a customer funding the work, with a large contract and real alternatives, can press for full ownership and patents; a vendor with unique technology or a standard product holds to a license; balanced leverage ends in a split. Before pressing, test what ownership buys that a broad perpetual license would not, since vendors usually price ownership higher."
+  ],
+  "what_to_ask": [
+    "Does the clause transfer ownership now (present assignment) or only promise a transfer later?",
+    "Does it name each kind of IP: copyrights, patents and patent applications, trade secrets, and moral rights?",
+    "What counts as the vendor's pre-existing IP, and is it listed in an exhibit or fixed by a date?",
+    "If the vendor keeps IP that is built into the deliverables, is the customer's license perpetual, irrevocable, free of further fees, open to modification, and does it survive termination?",
+    "Who owns improvements made during the term and after it ends, and is there a trailing period for wind-down work?",
+    "Can the vendor actually pass title: have its employees and subcontractors assigned their rights to it, and must it sign later papers (further assurances), including recording a patent assignment, which can be void against a later buyer without notice unless recorded in time (check the current deadline)?",
+    "In a SaaS deal, who owns customer data, configurations and custom reports, and what can be exported, in what format, on exit?",
+    "What does the client need to do with this IP in three to five years (resell it, switch vendors, block competitors, raise money on it), and does each party compete in that market? The answers decide whether ownership, an exclusive license or a field split fits."
+  ],
+  "pitfalls": [
+    {
+      "sign": "Custom software is called a work made for hire and nothing more.",
+      "remedy": "Keep the work-for-hire wording as a backup, but add a present assignment of all rights, since most software does not fit the commissioned-work categories."
+    },
+    {
+      "sign": "The vendor only agrees to assign later.",
+      "remedy": "Ask for a present assignment of rights as they come into being, with a further-assurances promise for the paperwork."
+    },
+    {
+      "sign": "Only copyright is assigned.",
+      "remedy": "Name patents and applications, trade secrets and moral rights expressly."
+    },
+    {
+      "sign": "Pre-existing IP is not identified, so the vendor could later call almost anything pre-existing.",
+      "remedy": "List it in a schedule, or define it by date and independent development, with a burden-of-proof rule."
+    },
+    {
+      "sign": "The customer's license to vendor IP embedded in its product is non-exclusive and ends with the contract.",
+      "remedy": "Ask for a perpetual, irrevocable, royalty-free license that survives termination, with rights to modify for internal use."
+    },
+    {
+      "sign": "The parties agree to own the results jointly with no rules on licensing, enforcement or improvements.",
+      "remedy": "Give sole ownership to the party best placed to commercialize, with field-of-use licenses to the other; if joint ownership stays, write the decision rules. Under U.S. patent law each co-owner may make, use and sell the invention without the other's consent or any accounting unless the contract says otherwise, so silence lets your co-owner compete; check current case law on who must join an infringement suit."
+    },
+    {
+      "sign": "A residuals clause lets the vendor reuse anything its people remember.",
+      "remedy": "Limit it to general skills in unaided memory, exclude the project's specific algorithms and designs, and reconcile it with confidentiality."
+    },
+    {
+      "sign": "Developers sit in several countries and the contract is silent on governing law, local employee-ownership rules and moral rights.",
+      "remedy": "Choose governing law, confirm each developer's assignment works where they sit, and get moral rights waivers to the extent local law allows; bring in local counsel where it does not."
+    }
+  ],
+  "check_questions": [
+    "A custom software agreement says only that the deliverables are works made for hire. What is missing, and why?",
+    "Your client will spend heavily building its product on a vendor's interface under a license that ends with the contract. What risk does that create, and what would you ask for?",
+    "Two companies plan to co-develop a technology and own the results fifty-fifty. Before proposing a structure, what would you want to know about how each means to use it?",
+    "A SaaS contract says all configurations and workflows the customer builds are part of the service and owned by the vendor. What do you ask for?",
+    "An engineer contributed code on personal time to an open source project in the employer's line of business and signed the project's contributor agreement personally. Who owns the code, and what would you check before deciding, including whether a state employee-invention statute limits the employment agreement?"
+  ],
+  "glossary": [
+    {
+      "term": "Background IP",
+      "meaning": "IP a party owned before the agreement or develops independently outside it; usually kept by its owner and licensed as needed."
+    },
+    {
+      "term": "Work product (foreground IP)",
+      "meaning": "The deliverables, inventions and other IP created during the engagement."
+    },
+    {
+      "term": "Present assignment",
+      "meaning": "Wording that transfers ownership now, including of rights as they come into being, rather than promising a transfer later. A copyright transfer must be in a writing signed by the owner."
+    },
+    {
+      "term": "Work made for hire",
+      "meaning": "A copyright rule that makes the hiring party the author: for employees acting within the scope of their job, and for commissioned works only in the statute's listed categories (such as a contribution to a collective work or a compilation) with a written agreement signed by both parties. It does not reach patents or trade secrets. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Moral rights",
+      "meaning": "An author's rights of attribution and integrity, waivable to differing degrees; narrow in the United States, stronger in many other countries. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Residuals clause",
+      "meaning": "A carve-out letting a party's people use general know-how kept in unaided memory after the project."
+    },
+    {
+      "term": "Field of use",
+      "meaning": "A limit on a license or ownership split by market or application, so each party has its own area."
+    },
+    {
+      "term": "Further assurances",
+      "meaning": "A promise to sign documents and take steps later to perfect, register and enforce the other party's rights."
+    },
+    {
+      "term": "License-back",
+      "meaning": "A license the new owner grants back to the creator, for example letting a vendor reuse generic work for other clients."
+    },
+    {
+      "term": "Source code escrow",
+      "meaning": "Deposit of source code with a third party, released to the customer if set events occur, such as the vendor failing."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "confidentiality",
+      "context-aware-risk-calibration",
+      "cross-jurisdictional-complexity-analysis",
+      "economic-incentive-design-practical-enforceability",
+      "indemnification",
+      "multi-domain-expertise-synthesis",
+      "negotiation-capital-allocation-battle-selection",
+      "situation-framing-stakeholder-identification",
+      "software-licensing",
+      "systemic-legal-impact-analysis"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "ip-ownership",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

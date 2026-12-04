@@ -1,0 +1,42 @@
+# Technology Transactions Trainer, the Mac app: Tauri 2 around the app's desktop build (../../app/dist-desktop, `npm run
+# build:desktop` in app/). Two plugins, used only by the app's own commands (src/main.rs), never by the page: opener, to hand the
+# releases page or the Mapper to the browser, and dialog, for the export's Save As (the window ignores a download link).
+# No updater. Shape copied from the owner's other Tauri apps.
+[package]
+name = "technology-transactions-trainer"
+version = "1.0.0"
+edition = "2021"
+publish = false
+
+# Pinned exactly: the opener to 2.7.3 (crates.io, 2026-11-10), the rest to the releases the owner's other Mac app builds with, and on the same minor as @tauri-apps/api (2.12) in app/, which
+# `tauri build` requires.
+[build-dependencies]
+tauri-build = { version = "=2.7.4", features = [] }
+
+[dependencies]
+tauri = { version = "=2.12.5", features = [] }
+tauri-plugin-dialog = "=2.8.4"
+tauri-plugin-opener = "=2.7.3"
+# Task 2: the key in the Keychain (keyring 4.2.0, crates.io 2026-08-29; its default `v1` feature is the macOS Keychain here) and
+# every provider call made natively (reqwest 0.13.5, crates.io 2026-09-08, the release already in this lock; native-tls is the
+# Mac's own TLS, and no redirect is ever followed). tokio is the runtime Tauri already brings, pinned to the lock's release (1.54.1,
+# crates.io 2026-10-21), and serde likewise (1.0.229, crates.io 2026-07-18).
+keyring = "=4.2.0"
+reqwest = { version = "=0.13.5", default-features = false, features = ["native-tls", "stream"] }
+tokio = { version = "=1.54.1", features = ["sync", "rt", "macros", "time", "net", "io-util"] }
+serde = { version = "=1.0.229", features = ["derive"] }
+
+# Under `cargo test`, the page is embedded as `tauri build` embeds it (custom-protocol: the bundled files, not the dev server), so
+# tests/privacy.rs reads what the release binary carries. A plain `cargo build` or `tauri build` is not changed by this.
+[dev-dependencies]
+tauri = { version = "=2.12.5", features = ["custom-protocol"] }
+
+# Test builds only (desktop/scripts/selftest-build.sh): the self-test drive's four commands and its deadline (src/selftest.rs). Never a default.
+[features]
+selftest = []
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true

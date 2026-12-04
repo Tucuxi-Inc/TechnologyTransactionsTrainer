@@ -1,0 +1,142 @@
+{
+  "id": "u-abstraction-level-selection",
+  "kind": "habit",
+  "name": "Choosing the right altitude",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Notice the level of detail you are working at, match it to your purpose and audience, and shift up or down when you stop making progress.",
+  "tags": [
+    "abstraction level",
+    "level of detail",
+    "big picture versus specifics",
+    "audience fit",
+    "executive summary",
+    "redline review",
+    "stalled negotiation"
+  ],
+  "when_to_use": [
+    "A negotiation is stuck clause by clause, or a deal review is drowning in redlines while the deal's structure is unsettled",
+    "The work needs both the big picture and the specifics, and you have to move between them",
+    "Writing for an executive, a business team and the other side's lawyer about the same deal, each needing a different depth",
+    "A problem surfaces after signing (a missed obligation, a dispute) and the level where it began is unknown: deal, clause or definition"
+  ],
+  "when_not": [
+    "The level you are working at is producing progress, so shifting would only cost time",
+    "The task is fixed in depth by its nature, such as proofreading defined terms or checking signature blocks"
+  ],
+  "key_ideas": [
+    "When stuck, the cause may be the altitude: too high and you miss the decisive detail, too low and you miss the pattern.",
+    "Purpose sets the level: strategy calls for the overview, carrying something out calls for the detail, and diagnosing a problem calls for the level where the symptoms show up.",
+    "The level is a choice to check as you go: what can you see from here, what is hidden, and is progress possible at this level?",
+    "Insight at one level should feed the others; the finished work joins the overview and the specifics.",
+    "In a deal, the levels are usually the business goal, the deal structure, the clause and the definition. A disagreement that will not move at one level often dissolves one level up, where interests show, or one level down, where a definition is doing the damage.",
+    "Leverage changes the useful level: with little leverage, arguing principles rarely moves a stronger party, while a narrow, specific ask may; with more leverage, the overview is where to reset the structure."
+  ],
+  "misconceptions": [
+    "One level of detail serves every purpose.",
+    "When stuck, the answer is to push harder at the same level.",
+    "You have to pick between being abstract and being concrete.",
+    "An executive summary is the analysis with the detail removed, rather than a separate choice of what the reader needs to decide."
+  ],
+  "criteria": [
+    {
+      "id": "match-level-to-purpose",
+      "statement": "Chooses the level of detail from the purpose: higher for strategy, lower for carrying it out, and the level where symptoms appear for diagnosis.",
+      "nudge": "Start from what this piece of work is for.",
+      "smaller_steps": [
+        "Is the goal here to decide a direction, to carry one out, or to find what went off?"
+      ],
+      "reasoning": "An experienced counsel names the purpose before choosing the depth. Each purpose has a level where the needed work can be done. They also ask whether the purpose has shifted: a review that began as a quick risk check can become a negotiation, and the level has to follow."
+    },
+    {
+      "id": "shift-when-progress-stalls",
+      "statement": "Stays at a level while it is productive, and moves in for detail or out for pattern when progress stops.",
+      "nudge": "Ask whether the level, not the effort, is what is stuck.",
+      "smaller_steps": [
+        "Would the problem look different one level up or one level down?",
+        "What does each side need this clause to achieve?"
+      ],
+      "reasoning": "Being stuck is a signal about altitude as much as effort. The expert tries another level before trying harder at the same one. In a negotiation that means asking what each side needs the clause to achieve, or finding the defined term the fight really turns on."
+    },
+    {
+      "id": "fit-the-audience",
+      "statement": "Pitches the explanation at the level the audience needs, and adjusts when there is a mismatch.",
+      "nudge": "Think about what this reader has to do with what you tell them.",
+      "smaller_steps": [
+        "Does this reader need the overview or the specifics to act?",
+        "What decision will this reader make with what you send?"
+      ],
+      "reasoning": "Communication works when the level matches the listener. The same analysis may need an overview for one reader and the detail for another. An experienced counsel asks what decision the reader faces, and what they do not yet know about that reader, before choosing; when unsure, they lead with the overview and keep the detail ready."
+    },
+    {
+      "id": "join-the-levels",
+      "statement": "Brings insights from different levels together when they bear on each other, and keeps to one level when that is enough.",
+      "nudge": "Look for how the detail and the overview change each other.",
+      "smaller_steps": [
+        "Does what you found in the detail change the overall picture?"
+      ],
+      "reasoning": "Many problems need understanding at more than one level, and each level has blind spots of its own. Where one level suffices, keep it simple. An expert checks that the overview they report still holds once the detail is known, since a summary that the clauses do not support misleads the reader."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who will read what you write on this matter, and what level of detail do they need to act?"
+    ],
+    "what": [
+      "What level of detail does this request call for, and why?",
+      "What could you miss if you looked at this deal only clause by clause, or only as a whole?",
+      "What business purpose sits behind this request, for each side?"
+    ],
+    "whether": [
+      "Is the level of detail this request is framed at the one that will move it forward?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Hours spent on wording while the overall structure of the deal is still unsettled.",
+      "remedy": "Step back to the structure first, then return to the wording."
+    },
+    {
+      "sign": "Talk stays at principles and nothing concrete gets decided.",
+      "remedy": "Drop to the specific clause or fact where the principle has to be applied."
+    },
+    {
+      "sign": "An email to an executive that walks through the redline clause by clause.",
+      "remedy": "Lead with the decision needed and the two or three risks that drive it; offer the detail separately."
+    },
+    {
+      "sign": "A summary says the deal is low risk, but a definition buried in the contract widens the obligations.",
+      "remedy": "Check the summary against the definitions and operative clauses before sending it."
+    }
+  ],
+  "levels": {
+    "novice": "Stays at whatever level of detail it started at and does not treat the level as something to choose.",
+    "competent": "Shifts between overview and detail when prompted, but does not do so on its own as the purpose changes.",
+    "expert": "Picks the level from the purpose and reader, checks whether the stall is a level problem, and says which detail would change the overview and how it was confirmed."
+  },
+  "examples": [
+    "Counsel at Marlowe Labs has argued for a week over the wording of a data-use clause with a customer. Stepping back, counsel asks what each side needs the clause to do, finds that both want aggregated usage data used only to improve the service, and drafts to that, which ends the stall.",
+    "A general counsel at Fennick Health asks for a one-paragraph view on a vendor deal. Counsel writes the decision needed and the one risk that matters (the vendor may use patient-related data to train its models) and keeps the clause-by-clause notes for the business team that will negotiate."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-analogy-selection",
+      "u-depth-calibration",
+      "u-goal-decomposition",
+      "u-progress-monitoring",
+      "u-representation-choice",
+      "u-strategy-selection"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-abstraction-level-selection",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,125 @@
+{
+  "id": "regulatory-risk-frameworks",
+  "kind": "topic",
+  "name": "Regulatory risk assessment",
+  "what_it_is": "Regulatory risk is the chance of sanctions, financial loss or reputational harm from failing to follow laws, regulations or a company's own policies. A regulatory risk framework is the structured way a company finds which rules apply to what it does, compares its practice to them, rates each gap by likelihood and impact, chooses how to treat it, and keeps watching as rules and the business change.",
+  "why_business_cares": "It decides where limited compliance money and attention go. A rule nobody listed can bring fines, lost contracts, a blocked product launch or a stalled entry into a new market, and executives and the board are accountable for how that risk is overseen. For product counsel the useful version is usually narrower than an enterprise program: a specific launch, market entry or deal, where the question is which rules this change triggers and what the business can do by the date it has.",
+  "usual_positions": [
+    "The assessment runs in steps: an inventory of applicable rules mapped to business activities and systems, a gap analysis against current practice, a risk rating, a mitigation plan with owners and dates, and ongoing monitoring and reporting.",
+    "Each risk is rated as likelihood times impact on a matrix with defined criteria; likelihood draws on how actively the regulator enforces, how visible the activity is, how mature the controls are, past incidents and enforcement against peers.",
+    "Impact is counted across financial, operational, reputational and strategic effects, with thresholds set to the organization's size and its risk appetite.",
+    "Each risk gets one of four treatments: avoid the activity, reduce the risk with controls, transfer it by insurance or contract, or accept it by a documented decision of someone with authority; transfer moves cost, not the compliance duty itself.",
+    "Responsibility is split into three lines: the business owns and manages its risks, a risk and compliance function sets policy and oversees, and internal audit gives independent assurance to the board.",
+    "Assessments are refreshed at least annually and also whenever a new product, market, regulation or incident arrives.",
+    "The assessment extends to vendors and subcontractors that handle regulated data or perform critical functions."
+  ],
+  "what_to_ask": [
+    "Which regulations apply, and how was that list built: federal, state, international and industry-specific?",
+    "When was the assessment last done, what events trigger an update, and how are new and changing rules picked up?",
+    "What criteria define each likelihood and impact rating?",
+    "Which control gaps are documented, and does each have an owner and a remediation date?",
+    "What decision is this assessment meant to support (a launch, a new market, a deal, a board report), and by when?",
+    "Who tests compliance independently of the people who run the controls?",
+    "How often, and in what form, is regulatory risk reported to executives and the board, and what triggers escalation?",
+    "Is the compliance of vendors and subcontractors assessed?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The inventory holds only the rules someone happened to raise.",
+      "remedy": "Review federal, state, international and industry rules systematically, including those on the way."
+    },
+    {
+      "sign": "The latest assessment is years old.",
+      "remedy": "Refresh at least yearly and whenever products, markets, rules or incidents change."
+    },
+    {
+      "sign": "Risks are labeled high, medium or low on instinct.",
+      "remedy": "Define the criteria for likelihood and impact, and put a dollar figure on impact where possible."
+    },
+    {
+      "sign": "Only the company's own compliance is assessed, not its vendors'.",
+      "remedy": "Extend the assessment to vendors handling regulated data or performing critical functions."
+    },
+    {
+      "sign": "Business units certify their own compliance and nobody checks.",
+      "remedy": "Add independent validation: control testing and audit sampling."
+    },
+    {
+      "sign": "Problems surface only when a regulator raises them.",
+      "remedy": "Monitor proactively, find issues internally, and consider voluntary disclosure where appropriate."
+    },
+    {
+      "sign": "A matrix score is treated as the answer, though its likelihood and impact inputs were guesses nobody wrote down.",
+      "remedy": "Record the assumptions behind each rating and what fact would move it, then test the rating against the regulator's recent enforcement record."
+    },
+    {
+      "sign": "Each department runs its own compliance with no one seeing the whole.",
+      "remedy": "Build an enterprise-wide program with central oversight and cross-functional coordination."
+    }
+  ],
+  "check_questions": [
+    "A US software company says a European data protection law cannot reach it because it is an American company. What facts would you gather before agreeing?",
+    "Business units certify every quarter that they are compliant. What would you ask for before relying on those certifications?",
+    "A SaaS company tells an investor it has assessed its regulatory risks and is low-risk overall. What would you look at first?",
+    "A health-technology startup says it complies with federal health-privacy law. What would you establish before looking at its safeguards?",
+    "A payments startup plans to launch in a new state next month and says its framework covers that. If a state licensing question is still open on launch day, what options would you lay out for the business?"
+  ],
+  "glossary": [
+    {
+      "term": "Regulatory inventory",
+      "meaning": "The list of laws, regulations and standards that apply to a company, mapped to the activities and systems they touch."
+    },
+    {
+      "term": "Gap analysis",
+      "meaning": "A comparison of what the company actually does against what each applicable rule requires."
+    },
+    {
+      "term": "Risk matrix",
+      "meaning": "A grid that combines a likelihood rating and an impact rating into an overall risk level that sets the response."
+    },
+    {
+      "term": "Risk appetite",
+      "meaning": "How much risk of a given kind the company's leadership has decided it is willing to carry."
+    },
+    {
+      "term": "Key risk indicator (KRI)",
+      "meaning": "A metric tracked over time to warn that a risk is rising."
+    },
+    {
+      "term": "Risk acceptance",
+      "meaning": "A documented decision, by someone with authority, to live with a risk because treating it costs more than it is worth."
+    },
+    {
+      "term": "Three lines model",
+      "meaning": "A way of dividing risk roles among the business, a risk and compliance function, and internal audit."
+    },
+    {
+      "term": "COSO ERM",
+      "meaning": "A widely used enterprise risk management framework that ties risk to governance, strategy, performance, review and reporting."
+    },
+    {
+      "term": "ISO 31000",
+      "meaning": "An international risk management standard setting principles and a process: set scope and criteria, assess, treat, monitor, and communicate throughout."
+    },
+    {
+      "term": "NIST Cybersecurity Framework",
+      "meaning": "A voluntary federal framework that groups cybersecurity activities into core functions; companies use it to map regulatory requirements to controls and find gaps. Check the current version and its functions."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "cross-border-data-transfers",
+      "multi-vector-crisis-recovery-and-portfolio-risk-management",
+      "regulatory-guidance-interpretation",
+      "systematic-risk-assessment-regulatory-overlay"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "regulatory-risk-frameworks",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "id": "u-time-estimation",
+  "kind": "habit",
+  "name": "Estimating how long work takes",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Predict how long a task will really take, in elapsed time with friction and a range, and give others a commitment you can keep.",
+  "tags": [
+    "time estimation",
+    "deadline commitments",
+    "calibration",
+    "scheduling",
+    "duration forecasting",
+    "negotiation timeline",
+    "deal closing",
+    "contract turnaround"
+  ],
+  "when_to_use": [
+    "Someone asks when you can have something done, and your answer will become a commitment others plan around.",
+    "You are planning a project or schedule and deciding what fits in the time available.",
+    "Others are waiting on a timeline, or several tasks compete for the same hours.",
+    "Sales or a product manager asks when a contract, redline or vendor review will be done, ahead of a quarter-end or launch date."
+  ],
+  "when_not": [
+    "The task is a quick one you do many times a week and the date carries no commitment; estimate by habit and move on.",
+    "The date is fixed and the real question is what to cut to meet it; decide scope and priority first, not duration."
+  ],
+  "key_ideas": [
+    "Estimate elapsed time, not work time: interruptions, coordination and rework fill the gap between hours of focus and the calendar.",
+    "How long similar tasks actually took is a better guide than how long this one feels; when the two differ, take the higher number and add a buffer.",
+    "Knowing that you tend to underestimate does not by itself correct it; the correction has to be applied on purpose, from your own record of estimates against actuals.",
+    "Give a range with a stated confidence rather than a single point: a likely date and a date you are nearly sure of.",
+    "In negotiated work the longest steps are usually other people's: the counterparty's review, internal approvers and signature. Their pace, and your leverage over it, set the range more than your own drafting speed."
+  ],
+  "misconceptions": [
+    "If nothing goes awry, the work will take exactly the hours it takes me to do it.",
+    "Now that I know I tend to run late, my estimates are accurate.",
+    "A single precise date sounds more professional than a range."
+  ],
+  "criteria": [
+    {
+      "id": "choose-the-estimating-method",
+      "statement": "Picks an estimating method suited to what is known: past data for familiar work, a careful breakdown for new work, and larger buffers for complex work.",
+      "nudge": "Ask what you have to go on for this kind of task.",
+      "smaller_steps": [
+        "Have you or a colleague done a task like this before, and how long did it actually take?"
+      ],
+      "reasoning": "The method follows the information available. Where similar tasks have a track record, that record beats intuition. Where the task is new, breaking it into steps gives each piece something to estimate against. Complexity widens the range, so the buffer grows with it."
+    },
+    {
+      "id": "size-buffer-to-deadline",
+      "statement": "Sizes the buffer by how hard the deadline is and how well the task is understood: larger for hard external deadlines, smaller for soft internal ones and familiar tasks.",
+      "nudge": "Consider what happens if this date slips.",
+      "smaller_steps": [
+        "Is this deadline set by someone outside, or one your own team could move?",
+        "Who outside your control has to act before this is done?"
+      ],
+      "reasoning": "Buffers exist because underestimating is the norm. A hard external deadline warrants roughly 30 to 50 percent; a soft internal one roughly 20 to 30 percent. Familiar, well-understood work can carry less."
+    },
+    {
+      "id": "protect-the-commitment",
+      "statement": "Gives a range or a cautious estimate when making a commitment to others, and keeps the expected estimate for internal planning.",
+      "nudge": "Think about who will rely on the date you give.",
+      "smaller_steps": [
+        "Who will plan around the date you give, and what do they do if it slips?"
+      ],
+      "reasoning": "A date given to someone else becomes their plan, so external commitments get the protected number and internal planning can use the expected one. Before committing, ask what the date is for: a quarter-end close, a product launch, a renewal notice date. A missed external date costs credibility and can cost leverage too, because the side visibly short of time tends to concede more near the end."
+    },
+    {
+      "id": "track-and-revise-early",
+      "statement": "Watches for early signs of overrun and revises and communicates promptly, without over-adjusting while on track.",
+      "nudge": "Look for the earliest point at which you would know the estimate is slipping.",
+      "smaller_steps": [
+        "What early sign would tell you this is running long?",
+        "Who needs to hear about a slip first, and by when, to still be able to act on it?"
+      ],
+      "reasoning": "Early warning leaves room to act: add help, cut scope, or move the date with notice. A late surprise leaves none. While on track, keep watching but do not keep re-planning."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Whose work must land before this can be finished, and how fast have they moved in the past?"
+    ],
+    "what": [
+      "What are the steps here, and which ones wait on someone else finishing first?",
+      "What would make this run far longer than you expect?",
+      "What are you assuming about how quickly other people will turn their part around that you have not checked?"
+    ],
+    "how": [
+      "How much do you have to go on from past work of this kind, and what does it suggest about elapsed time?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The estimate counts only the hours of drafting and leaves out waiting for review, comments and sign-off.",
+      "remedy": "Add the coordination and waiting time between steps."
+    },
+    {
+      "sign": "The overrun is discovered on the due date.",
+      "remedy": "Set a checkpoint partway through and revise the date there if needed."
+    },
+    {
+      "sign": "The timeline assumes the counterparty will accept the first draft or respond within a day.",
+      "remedy": "Ask the business how this counterparty has moved before, and build their review cycles into the range."
+    }
+  ],
+  "levels": {
+    "novice": "Gives a best-case single date from intuition, ignores friction and past overruns, and is surprised when the work runs late.",
+    "competent": "Adds some buffer and sometimes checks how long past tasks took, but still underestimates and gives a single date.",
+    "expert": "Builds the estimate from steps and past actuals, names whose turnaround drives the range, gives a likely and a protected date, and says what would move them."
+  },
+  "examples": [
+    "An associate at Brightwater Labs is asked when a customer agreement will be ready to sign. Drafting is two days of work, but she lists the steps (draft, internal security review, customer comments, two rounds of revisions, signature), recalls that the last similar deal took three weeks, and tells sales two to four weeks, with the customer's review time as the main swing."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-difficulty-estimation",
+      "u-effort-allocation",
+      "u-goal-decomposition",
+      "u-resource-pre-allocation",
+      "u-strategic-priority-setting"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-time-estimation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

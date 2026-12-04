@@ -1,0 +1,178 @@
+{
+  "id": "regulatory-guidance-interpretation",
+  "kind": "habit",
+  "name": "Interpret regulatory guidance",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Before acting on an FAQ, policy statement or staff letter, ask what kind of document it is, what it truly requires, and how the regulator will apply it.",
+  "tags": [
+    "regulatory interpretation",
+    "guidance analysis",
+    "compliance requirements",
+    "regulatory intent",
+    "enforcement priorities",
+    "rule application",
+    "gray area product",
+    "exam preparation"
+  ],
+  "when_to_use": [
+    "A regulator has just issued an FAQ, policy statement or interpretive rule that touches how the business operates.",
+    "A product sits in a gray area where guidance exists but the binding rule does not clearly answer the question.",
+    "The business wants a position that meets the rule's text but departs from what the regulator's guidance says.",
+    "The company is preparing for a regulatory exam or inquiry, or testing its compliance program against expectations."
+  ],
+  "when_not": [
+    "The governing text is a binding regulation with clear mandatory wording and no gray area left to interpret.",
+    "The reading is settled and the question is how or when to approach the regulator: that is strategy, which follows this."
+  ],
+  "key_ideas": [
+    "Guidance sits between binding law and complete discretion, and its weight depends on its type: a regulation binds, an interpretive rule is highly persuasive, a policy statement signals the agency's position, an FAQ is a rebuttable staff view, and an informal remark carries little weight. Interpretive rules lack the force of law (Perez v. Mortgage Bankers Ass'n, 2015; checked November 2026).",
+    "Check the source: whether it comes from the regulator with authority over this activity, whether that agency can make rules in this area, and whether the guidance has been tested. In court, check how much deference courts currently give an agency's reading of a statute, since that doctrine has shifted.",
+    "Check currency: when the guidance was issued, whether the rule or statute under it has changed, and whether later developments have overtaken it.",
+    "Words carry the weight: mandatory terms such as must and required differ from precatory terms such as should and recommended, bright-line rules differ from principles, and safe harbors differ from examples.",
+    "Read intent and enforcement together: what problem the guidance addresses, what behavior it aims to change, whether the area is an enforcement priority, and how severe the penalties are.",
+    "There are three positions to choose among: strict compliance with the guidance, technical compliance with the rule while distinguishing the guidance, or a contrary position with a documented rationale."
+  ],
+  "misconceptions": [
+    "Guidance is not law, so it can safely be ignored.",
+    "Every word in a guidance document carries the same weight.",
+    "Meeting the literal text of the rule ends the risk, whatever the guidance says."
+  ],
+  "criteria": [
+    {
+      "id": "classifies-the-guidance",
+      "statement": "Identifies what type of pronouncement the guidance is and gives it the weight that type carries.",
+      "nudge": "Start with what kind of document this is.",
+      "smaller_steps": [
+        "Is this a regulation, an interpretive rule, a policy statement, an FAQ or an informal remark?"
+      ],
+      "reasoning": "The same sentence means different things in a regulation and in a staff FAQ. Classifying first sets how much the rest of the analysis has to bend to the text. Counsel also separates weight in court from weight in an exam: a staff view a judge might discount can still drive what examiners expect."
+    },
+    {
+      "id": "checks-authority-and-currency",
+      "statement": "Confirms the guidance comes from the authoritative regulator with power in the area, notes whether it has been tested, and checks it is still current.",
+      "nudge": "Look at who issued it and when.",
+      "smaller_steps": [
+        "Has the rule underneath this guidance changed since it was issued?",
+        "Has the agency's leadership or stated priorities shifted since this was written?"
+      ],
+      "reasoning": "Guidance from a regulator without authority over the activity, or written before the rule changed, may steer you off target. Testing in court or enforcement shows how much it has held up. Guidance can also go quietly stale when agency leadership changes, so counsel looks for signs it is no longer followed before relying on it either way."
+    },
+    {
+      "id": "parses-the-language",
+      "statement": "Separates mandatory from precatory language, bright-line rules from principles, and safe harbors from examples.",
+      "nudge": "Read the verbs closely.",
+      "smaller_steps": [
+        "Does this passage say must, or does it say should?"
+      ],
+      "reasoning": "Regulators choose their words with care. The difference between required and recommended, or between a safe harbor and an illustration, decides how much room the business has."
+    },
+    {
+      "id": "reads-regulatory-intent",
+      "statement": "Explains what problem the guidance is trying to solve, what behavior it encourages or discourages, and what prompted it.",
+      "nudge": "Ask what happened that made the regulator write this.",
+      "smaller_steps": [
+        "What behavior is this guidance trying to stop?",
+        "Would the regulator see this product as the problem the guidance was written about?"
+      ],
+      "reasoning": "Intent predicts how the regulator will apply the guidance to facts it did not foresee. A position that defeats the purpose invites scrutiny even when it fits the text. Counsel tests a first reading by arguing the regulator's side against it before advising."
+    },
+    {
+      "id": "weighs-enforcement-signals",
+      "statement": "Assesses whether the area is an enforcement priority, whether enforcement actions have cited the guidance, and how severe the penalties are.",
+      "nudge": "Look at what the regulator has actually pursued.",
+      "smaller_steps": [
+        "Has any enforcement action relied on this guidance?"
+      ],
+      "reasoning": "Guidance signals where enforcement is heading. Enforcement history and penalty size turn an abstract reading into a measure of real risk. The company's own profile matters too: a market leader or a firm already under review is a likelier test case than a quiet newcomer."
+    },
+    {
+      "id": "chooses-and-documents-a-position",
+      "statement": "Maps the guidance to the business's activities, chooses strict compliance, technical compliance or a contrary position, and records the analysis and reasoning.",
+      "nudge": "Picture explaining this choice to an examiner.",
+      "smaller_steps": [
+        "Which of the business's activities fall within this guidance's scope?",
+        "What would full alignment with the guidance cost compared with the risk of departing from it?"
+      ],
+      "reasoning": "Interpretation matters only when tied to what the business does. A documented rationale shows good faith and prepares the company for an inquiry. Counsel decides with care who writes that record and how, since it may later be read by a regulator or an opposing party."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who issued this guidance: the agency itself, or its staff?"
+    ],
+    "what": [
+      "What problem was this guidance written to solve?"
+    ],
+    "when": [
+      "When was this guidance last brought in line with the rule beneath it?"
+    ],
+    "why": [
+      "Why might the regulator read this activity more strictly than the text suggests?"
+    ],
+    "how": [
+      "How is the regulator likely to apply this guidance to what the business actually does?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "A staff FAQ is treated as if it were as binding as a regulation.",
+      "remedy": "Classify the document first and weight it by its type."
+    },
+    {
+      "sign": "Advice relies on guidance issued before the rule underneath it changed.",
+      "remedy": "Check the issue date and any later developments before relying on it."
+    },
+    {
+      "sign": "A position departing from guidance is taken with nothing written down.",
+      "remedy": "Record the interpretation, the business decision and the reasoning behind it."
+    },
+    {
+      "sign": "An example in the guidance is treated as a safe harbor, a promise that conduct meeting it will not be challenged.",
+      "remedy": "Check whether the text actually promises protection or only illustrates the regulator's thinking."
+    },
+    {
+      "sign": "A friendly call with agency staff is treated as clearance to proceed.",
+      "remedy": "Write the call up, treat it as one person's view, and seek written confirmation if the business will rely on it."
+    }
+  ],
+  "levels": {
+    "novice": "Reads every guidance document as binding law, or dismisses it all as optional, without asking what kind of document it is.",
+    "competent": "Classifies the guidance by type and authority, checks it is current, and separates must from should before mapping it to operations.",
+    "expert": "Asks what the regulator is trying to stop, what would change its reading, and how a departure would look in an exam, then picks and documents a position the business can defend."
+  },
+  "examples": [
+    "Brambleton Lending reads a new agency FAQ saying lenders should give a plain-language notice. Counsel classifies it as a staff view, notes the regulator has cited similar FAQs in recent enforcement, and recommends adopting the notice.",
+    "Harrowgate Analytics' product meets the regulation's text but not a policy statement's broader reading. Counsel records why the business distinguishes the statement and drafts the explanation it would give in an exam.",
+    "Sallow Payments wants to rely on an old no-action letter the agency gave another company. Counsel compares the facts, checks whether the rule has changed, and asks whether the letter protects anyone but its recipient before advising a fresh request."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "cross-jurisdictional-coordination",
+      "regulatory-strategy-formulation",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-adversarial-perspective-taking",
+        "adds": "Counsel argues the regulator's side against a first reading of the guidance, asking what behavior it was written to stop and whether the product looks like that problem.",
+        "reviewed": true
+      },
+      {
+        "card": "u-evidence-weighing",
+        "adds": "Counsel weighs guidance first by its type, from regulation down to informal staff remark, then by who issued it and whether it is current, and keeps its weight in court apart from its weight in an exam.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "regulatory-guidance-interpretation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

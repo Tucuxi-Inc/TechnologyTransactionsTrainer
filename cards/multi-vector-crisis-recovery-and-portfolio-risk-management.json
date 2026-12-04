@@ -1,0 +1,178 @@
+{
+  "id": "multi-vector-crisis-recovery-and-portfolio-risk-management",
+  "kind": "habit",
+  "name": "Break a crisis into levers",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Turn an overwhelming loss into separate, owned improvement levers, and commit only to the gains the evidence supports.",
+  "tags": [
+    "crisis decomposition",
+    "confidence stratification",
+    "portfolio risk",
+    "cross-functional validation",
+    "accountability",
+    "unit economics",
+    "contract levers",
+    "loss-making product"
+  ],
+  "when_to_use": [
+    "A product is losing money across several areas at once, such as parts cost, operations and pricing, and the team cannot see where to start.",
+    "Leadership wants a recovery figure fast, and the team is tempted to promise gains it has not tested.",
+    "A recovery plan assumes a supplier will reprice or a customer will accept new terms, and nobody has checked the contract or the other side's leverage.",
+    "A fix that worked on one product may reveal the same weakness in other products across the portfolio."
+  ],
+  "when_not": [
+    "A problem with a single cause, one owner and an obvious fix, where breaking it into levers adds ceremony but no insight.",
+    "Early warning signs that are not yet a crisis; a routine risk review fits better than a full recovery program.",
+    "A crisis whose first need is containment, such as a safety recall or data breach, where any legal notice duties must be checked first."
+  ],
+  "key_ideas": [
+    "Put the crisis in numbers first: one measurable figure everyone can track becomes the recovery target.",
+    "Break the total into separate levers, each owned by one team with its own target, and note where levers depend on each other.",
+    "Separate committed gains, backed by evidence and within the organization's control, from aspirational gains still to be won, and promise only the first.",
+    "An assumption outside the team's expertise is not a gain until the team that owns that expertise has confirmed it.",
+    "Every lever and every confirmation needs a named owner, a deliverable and a date, or it gets lost.",
+    "A crisis is also a signal: ask whether the same weakness sits in other products, and turn the fix into a repeatable method."
+  ],
+  "misconceptions": [
+    "Announcing an aggressive recovery figure builds confidence.",
+    "A crisis is an isolated incident to be patched and then forgotten.",
+    "If a gain looks feasible to the team, it is feasible.",
+    "A gain that needs a supplier or customer to agree is within the organization's control."
+  ],
+  "criteria": [
+    {
+      "id": "sorts-gains-by-confidence",
+      "statement": "Classifies each improvement as a committed gain or an aspirational one, using its record of past success and whether it is within the organization's direct control.",
+      "nudge": "Look at which gains you would stake your credibility on.",
+      "smaller_steps": [
+        "How often have similar improvements actually been delivered before?",
+        "Which of these gains depends on someone outside the organization?"
+      ],
+      "reasoning": "A gain with a strong record, roughly four in five similar efforts delivered, and within direct control can be committed. A gain that needs outside confirmation, or whose record is below about three in five, stays aspirational. Experienced counsel test what within control really means: a supplier price cut is in hand only if the contract allows it or the buyer has the leverage to get it. Committing only to secure gains keeps credibility, while naming the rest keeps the recovery ambitious."
+    },
+    {
+      "id": "gets-assumptions-confirmed",
+      "statement": "Identifies the assumptions that rest on expertise outside the team, requires the owning team to confirm them before implementation, and plans around any confirmation on the critical path.",
+      "nudge": "Find the assumption nobody on this team is qualified to sign off.",
+      "smaller_steps": [
+        "Which assumption in this plan could only engineering or finance confirm?",
+        "If that confirmation came back negative, what would the plan do?"
+      ],
+      "reasoning": "Unconfirmed assumptions are a common reason recovery plans fail. Contract terms are assumptions too: whether prices can be changed, what volume minimums or exclusivity apply, and what notice or termination rights each side has. Where a confirmation sits on the critical path, the chain of steps that sets the earliest finish date, it goes first. It also gets a fallback plan for a negative answer."
+    },
+    {
+      "id": "sequences-the-levers",
+      "statement": "Moves levers with high impact per unit and short lead times into immediate action, and runs slow or dependency-heavy levers as separate, managed workstreams.",
+      "nudge": "Sort the levers by how much they move the number and how soon.",
+      "smaller_steps": [
+        "Which lever could land within about a month?",
+        "Which lever needs several teams to move together?"
+      ],
+      "reasoning": "A lever with large per-unit impact that can land within about a month goes now. One that needs more than about three months, or depends on several teams, becomes its own workstream with a dedicated manager. That keeps quick gains from waiting on slow ones."
+    },
+    {
+      "id": "decides-whether-to-scale",
+      "statement": "Once the method has delivered most of its target and exposed a systemic weakness, assesses applying it across the portfolio, and plans dedicated scaling where it transfers well.",
+      "nudge": "Ask whether this problem is really about one product.",
+      "smaller_steps": [
+        "Which other products share the cost structure or contract terms that caused this?",
+        "Which parts of the method would carry over unchanged?"
+      ],
+      "reasoning": "When the method reaches roughly seven in ten of its targets and points to a systemic weakness, it is worth testing across the portfolio. When most of it carries over to similar products, scaling deserves its own resources. Recovery then becomes a capability rather than a one-time rescue."
+    },
+    {
+      "id": "communicates-uncertainty-plainly",
+      "statement": "Presents lower-confidence gains as under evaluation, with what must be confirmed and by when, and where the method's record is mixed, shows both its successes and its failures.",
+      "nudge": "Think about how this update will read if the aspirational gains never arrive.",
+      "smaller_steps": [
+        "Which figures in this update are commitments and which are hopes?",
+        "What would the audience need to see to judge the method's record?"
+      ],
+      "reasoning": "Below roughly seven in ten confidence, a gain is reported as under evaluation, with its confirmation steps and dates. Where the method has a mixed record, showing both successes and failures sets realistic expectations. A missed commitment costs more trust than a modest promise kept, and figures sent to customers, lenders or investors are hard to walk back. Experienced counsel ask who will rely on each figure before it goes out."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has to confirm the assumption behind the largest lever?"
+    ],
+    "what": [
+      "What single figure tells everyone how large this problem is?",
+      "What would someone outside the organization have to agree to for each lever to work?"
+    ],
+    "when": [
+      "When would you know whether the largest gain not yet tested is real?"
+    ],
+    "how": [
+      "How sure is anyone that each gain being counted on will actually arrive?"
+    ],
+    "whether": [
+      "Does the same weakness exist in other products?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The team patches the immediate loss and moves on without asking what caused it.",
+      "remedy": "Break the loss into levers and ask what the cause says about the rest of the organization."
+    },
+    {
+      "sign": "A recovery figure is announced that counts speculative gains as certain.",
+      "remedy": "Separate committed gains from aspirational ones and promise only the first."
+    },
+    {
+      "sign": "The plan assumes a change another team has not agreed is feasible.",
+      "remedy": "Map which team must confirm each assumption, and by when."
+    },
+    {
+      "sign": "The fix stays with one product while similar products carry the same risk.",
+      "remedy": "Check the portfolio for the same warning signs and decide whether to scale the method."
+    },
+    {
+      "sign": "Action items have no owner and drift between teams.",
+      "remedy": "Give each lever and each confirmation a named owner, a deliverable and a date."
+    }
+  ],
+  "levels": {
+    "novice": "Reaches for quick fixes to the whole loss at once and promises a recovery figure without separating sure gains from hopes.",
+    "competent": "Splits the loss into areas with owners and targets, but commits to aspirational gains and leaves untested assumptions unmarked.",
+    "expert": "Splits the loss into owned levers, commits only to evidence-backed gains, checks which levers need a counterparty to agree and who holds leverage, and asks whether the cause recurs."
+  },
+  "examples": [
+    "Vantor Devices finds each unit of its new sensor sells at a loss. The team splits the gap into parts cost, manufacturing cost, one-time engineering cost and expected customer lifetime value, assigns each to an owner, and tells the board that only parts savings already quoted by suppliers are committed.",
+    "Orrin Health's scheduling product loses money on every small-clinic account. Counsel reviews the clinic contracts and finds prices fixed for two more years, so the repricing lever moves from committed to aspirational, and the plan leans on hosting costs instead."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-assumption-surfacing",
+        "adds": "Before counting a supplier repricing or a customer price change as a gain, read the contract and gauge the other side's leverage; a fixed price term moves that lever to aspirational.",
+        "reviewed": true
+      },
+      {
+        "card": "u-confidence-calibration",
+        "adds": "Promise only gains backed by evidence and within the organization's control, and report the rest as under evaluation with what must be confirmed and by when.",
+        "reviewed": true
+      },
+      {
+        "card": "u-goal-decomposition",
+        "adds": "Put the loss in one tracked figure first, then split it into levers such as parts, operations and pricing, each with one owning team, a target, a date and noted dependencies.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "multi-vector-crisis-recovery-and-portfolio-risk-management",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

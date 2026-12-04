@@ -1,0 +1,162 @@
+{
+  "id": "u-strategy-to-execution-translation",
+  "kind": "habit",
+  "name": "Turn strategy into executable plans",
+  "layer": "universal",
+  "tier": 1,
+  "one_line": "Convert a decided goal into a plan people can act on: workstreams, owners, a realistic timeline and resources, and measures of progress.",
+  "tags": [
+    "execution-planning",
+    "implementation",
+    "operationalization",
+    "accountability",
+    "success-metrics",
+    "post-signing-obligations",
+    "contract-remediation-program"
+  ],
+  "when_to_use": [
+    "Leadership approves a legal initiative, such as new contract templates or a vendor-terms cleanup, and asks counsel how it will actually get done.",
+    "Resources, owners or governance for carrying out a decision have not yet been set.",
+    "Someone has to decide how progress and success of an initiative will be measured.",
+    "A deal has just signed and its commitments, such as audits, notice dates, service credits or data deletion, need owners and dates."
+  ],
+  "when_not": [
+    "The strategy itself is still undecided or disputed; settle the choice before planning how to carry it out.",
+    "A one-off task with one obvious owner and a short deadline, where a written plan would cost more than the work.",
+    "The goal itself has not yet been broken into parts; break it down first, then plan owners, resources and measures."
+  ],
+  "key_ideas": [
+    "Strategies more often fail in the carrying out than in the conception, so the bridge from decision to action has to be designed, not assumed.",
+    "A plan is judged by whether the people who must carry it out can understand it and act on it, not by how elegant it looks.",
+    "Start by clarifying intent: what success looks like concretely, what is in and out of scope, and what constraints govern the work.",
+    "Match the plan to the resources actually available; when it exceeds capacity, rescope or extend the timeline openly.",
+    "Track progress through leading indicators and milestones along the way, not only the end result.",
+    "For counsel, the plan often runs through other parties: a rollout that needs counterparties to accept new terms moves at the pace of their leverage, not yours."
+  ],
+  "misconceptions": [
+    "Once a strategy is decided, action follows on its own.",
+    "Saying the team will handle it is the same as assigning ownership.",
+    "A detailed plan is a feasible plan.",
+    "Legal's part ends once the contract or policy is approved."
+  ],
+  "criteria": [
+    {
+      "id": "clear-to-implementers",
+      "statement": "Checks that the people who must carry out the plan understand what to do, and refines the plan wherever confusion remains.",
+      "nudge": "Read the plan as the person who has to do the first task.",
+      "smaller_steps": [
+        "Could someone who missed the planning meeting say what their first step is?",
+        "What would an implementer have to ask you before starting?"
+      ],
+      "reasoning": "Execution depends on clarity. An experienced counsel reads the plan from the implementer's seat and asks what it silently assumes they know, such as which template to use or who approves a deviation. A quick read-back from one implementer surfaces confusion more cheaply than a missed deadline does."
+    },
+    {
+      "id": "feasible-within-capacity",
+      "statement": "Checks that resources and timeline are realistic, and rescopes or extends when the plan exceeds capacity.",
+      "nudge": "Set what the plan needs beside what is actually available.",
+      "smaller_steps": [
+        "What people, money and time does each workstream need?",
+        "Which step on the critical path depends on someone outside your team?"
+      ],
+      "reasoning": "Plans that exceed capacity fail. An experienced counsel finds the critical path, the chain of tasks that sets the end date, and asks which of those steps depend on people outside the team, such as a counterparty or a vendor's security review. Where someone else holds the leverage, they add buffer there or change the order, and adjust scope or timeline openly."
+    },
+    {
+      "id": "every-element-owned",
+      "statement": "Gives each workstream and decision a specific owner, and fills ownership gaps before work starts.",
+      "nudge": "Look for work that belongs to everyone and so to no one.",
+      "smaller_steps": [
+        "Who, by name or role, owns each workstream?",
+        "Who decides when two workstreams need the same people at once?"
+      ],
+      "reasoning": "Unowned work does not happen. An experienced counsel names an owner for every element and separates who does the work from who can approve a change, because a plan stalls fastest where no one can say yes."
+    },
+    {
+      "id": "progress-is-measurable",
+      "statement": "Defines how progress will be measured, with milestones and leading indicators, so the team can tell early whether it is on track.",
+      "nudge": "Think about what you would see a month in if this were going off track.",
+      "smaller_steps": [
+        "What milestone would mark the first real advance?"
+      ],
+      "reasoning": "What cannot be measured cannot be managed. An experienced counsel picks indicators that move before the final outcome does, and asks whether a measure can be satisfied without real progress, such as counting amendments sent rather than signed."
+    },
+    {
+      "id": "legal-steps-sequenced",
+      "statement": "Identifies the approvals, notices, consents and contract terms the plan depends on and places them in the sequence.",
+      "nudge": "Look for steps that need someone else's signature or run on a notice period.",
+      "smaller_steps": [
+        "Which existing contracts must change, or receive notice, before this can go live?",
+        "Which of those counterparties has a reason to resist?"
+      ],
+      "reasoning": "Counsel's distinct contribution is spotting the steps that run on legal clocks: notice periods, consent rights, renewal windows and approval chains. An experienced counsel reads the actual contracts rather than assuming terms can change at will, because one required consent can set the whole timeline. Where a counterparty has leverage, they plan for a slower or partial result and decide in advance what happens if it says no."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who should own each piece of work this needs, by name or role?"
+    ],
+    "what": [
+      "What does success look like concretely for this initiative?",
+      "What should be left out of scope as this gets carried out?",
+      "What are you assuming about whether the people needed to carry this out will go along with it?"
+    ],
+    "when": [
+      "When would a missed milestone mean rescoping rather than pushing harder?"
+    ],
+    "how": [
+      "How will anyone know early whether the work to carry this out is on track?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The plan restates the goal but names no workstreams or deliverables.",
+      "remedy": "Break the goal into workstreams, deliverables, dependencies and a sequence."
+    },
+    {
+      "sign": "Ownership is given to a group, such as legal and sales together.",
+      "remedy": "Name one owner for each element and say who makes which decision."
+    },
+    {
+      "sign": "Only the final outcome is tracked.",
+      "remedy": "Add milestones and leading indicators along the way."
+    },
+    {
+      "sign": "The timeline was fixed before anyone checked capacity.",
+      "remedy": "Match the plan to available people, money and time, then rescope or extend."
+    },
+    {
+      "sign": "The plan assumes every counterparty will accept new terms by the planned date.",
+      "remedy": "Check the contracts for notice, consent and renewal terms, and plan for holdouts."
+    }
+  ],
+  "levels": {
+    "novice": "Restates the goal and assumes it will happen; the plan is vague and no one in particular is accountable.",
+    "competent": "Breaks the goal into some steps with a rough timeline, but leaves gaps in ownership or in how progress is measured.",
+    "expert": "Sets owners, a timeline matched to real resources and leading indicators, and names the assumption most likely to break the plan, such as a counterparty refusing, and its early signal."
+  },
+  "examples": [
+    "A software company decides every vendor that handles customer data must sign a data processing addendum, a contract setting out how the vendor may use that data. Carrying it out means a vendor list ranked by risk, a standard addendum, an outreach owner, a date for each tier, and a weekly count of addenda signed.",
+    "After a cloud hosting agreement signs, counsel turns its commitments into a tracker: who runs the yearly security audit, who watches the renewal notice date, who confirms data deletion at exit, and how each is checked."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-adaptive-strategy-design",
+      "u-cross-functional-decision-coordination",
+      "u-outcome-assessment",
+      "u-portfolio-resource-optimization",
+      "u-progress-monitoring",
+      "u-quality-efficiency-tradeoff-navigation",
+      "u-scenario-construction-contingency-planning"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-strategy-to-execution-translation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

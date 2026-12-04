@@ -1,0 +1,189 @@
+{
+  "id": "multi-stakeholder-authority-clarification-framework",
+  "kind": "habit",
+  "name": "Settle who decides first",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "When several teams claim a decision, settle who decides and who answers for the result before investing in the analysis.",
+  "tags": [
+    "multi-stakeholder decision",
+    "authority hierarchy",
+    "functional boundaries",
+    "precedent-based risk",
+    "leadership alignment",
+    "information sensitivity",
+    "who decides",
+    "cross-functional escalation"
+  ],
+  "when_to_use": [
+    "Legal, sales, policy and operations each claim a say in one decision, and nobody has said who has the final call.",
+    "A decision with real impact on the organization must be made fast, and its ownership is unclear.",
+    "The answer could set a precedent for similar requests, or reaches outside parties who are connected to each other.",
+    "The options on the table look like a binary choice, and neither side of it is acceptable."
+  ],
+  "when_not": [
+    "The owner of the decision is already clear and agreed, so asking again would only slow things down.",
+    "The call plainly sits within counsel's own remit, such as whether to impose a legal hold, so asking others who decides would blur it.",
+    "Waiting for an answer on authority would itself cause the harm; act on the most senior available person's call and record it."
+  ],
+  "key_ideas": [
+    "Expertise, accountability for the outcome, control of resources and ownership of a relationship can sit in different teams, and each is a basis for claiming the decision.",
+    "Settling who decides is a prerequisite, not a parallel task: work done for an unclear decision-maker is often wasted or contradicted.",
+    "The organization's past decisions work like case law: they constrain the current choice and show which feared risks actually happened.",
+    "Verified leadership priorities and risk tolerance are limits on the options, not preferences to be weighed against others.",
+    "Outside parties who are connected talk to each other, so an answer given to one becomes the expected answer for the rest.",
+    "A choice presented as binary usually rests on constraints nobody has tested, and the parties' underlying interests can often be met another way."
+  ],
+  "misconceptions": [
+    "The team with the most relevant expertise owns the decision.",
+    "The best outcome is one that satisfies every team at once.",
+    "Each request can be decided on its own merits, without regard to what was decided before.",
+    "Disclosing information is a yes-or-no choice."
+  ],
+  "criteria": [
+    {
+      "id": "settles-authority-before-analysis",
+      "statement": "Identifies every team with a claim to the decision and the basis of each claim, and gets the decision-maker named before investing in substantive analysis.",
+      "nudge": "Before working the merits, look at whose call this is.",
+      "smaller_steps": [
+        "Which team will answer for the outcome if this goes badly?",
+        "Who breaks the tie if legal and the business disagree?"
+      ],
+      "reasoning": "Proceeding under unclear authority wastes effort and spreads accountability so thin that nobody owns the result, and time pressure makes that waste costlier. Experienced counsel make the clarifying ask the first piece of work, often one short note to the executive the competing teams report to. They check that whoever decides will bear the consequences and controls what is needed to carry it out. They also ask whether they have assumed the most insistent requester is the one who decides."
+    },
+    {
+      "id": "tests-against-precedent",
+      "statement": "Compares the options with how the organization has handled similar requests, and asks for an explicit reason and senior approval for any departure.",
+      "nudge": "Look back before looking forward.",
+      "smaller_steps": [
+        "What did the organization do the last time a similar request came in?",
+        "Which of the risks feared last time actually came true?"
+      ],
+      "reasoning": "Past decisions are the organization's case law: they make outcomes predictable, treat like requests alike, and show which feared harms actually happened. Experienced counsel then test the analogy: a different counterparty, more leverage on its side, higher stakes or a change in the law can make an old answer a poor guide. A departure may be right, but it becomes the new precedent. So it needs a stated reason and someone senior to own it."
+    },
+    {
+      "id": "checks-leadership-alignment",
+      "statement": "Where leadership has stated priorities in the area, or an option could surprise senior leaders, confirms alignment before proceeding and treats verified preferences as limits.",
+      "nudge": "Ask which option would surprise the people above the decision-maker.",
+      "smaller_steps": [
+        "What has leadership said recently and specifically about this area?",
+        "Which option would a senior leader be unhappy to learn about afterward?"
+      ],
+      "reasoning": "A decision that leadership later reverses damages the relationships it was meant to protect and wastes the work done. Verified leadership risk tolerance bounds the options rather than competing with them. Where a leadership limit conflicts with another requirement, the move is to escalate, not to choose quietly."
+    },
+    {
+      "id": "maps-ripple-effects",
+      "statement": "Where the affected outside parties are connected to each other, traces how the decision will travel among them and become the expected answer for future requests.",
+      "nudge": "Think about who else will hear about this answer.",
+      "smaller_steps": [
+        "Which of the affected parties talk to each other?",
+        "What will the next party with a similar request expect after this one?"
+      ],
+      "reasoning": "Network effects carry a decision well beyond the party who asked, and one concession, once known, becomes the starting point for every similar party. Leverage shifts too: parties who compare notes can act as a group. Experienced counsel decide which relationships matter most and plan the message so the decision lands as intended. They also ask what they would say if the answer were repeated to the party they most want to keep."
+    },
+    {
+      "id": "widens-a-binary-choice",
+      "statement": "When both offered options carry unacceptable trade-offs, challenges whether each constraint is fixed and designs alternatives around the parties' underlying interests.",
+      "nudge": "Look at which constraints were stated and which were assumed.",
+      "smaller_steps": [
+        "Which constraint here is structural, and which is someone's preference?",
+        "What does each party actually need, behind what it asked for?"
+      ],
+      "reasoning": "Apparent constraints often reflect untested assumptions rather than real limits, and shifting from stated positions to underlying interests usually reveals a third path. Experienced counsel ask who imposed each constraint and whether that person would relax it for a better result. They play each path forward to its likely outcome, including saying no. Good alternatives also keep later options open, with a way to adjust if the first response is poor."
+    },
+    {
+      "id": "stratifies-requested-information",
+      "statement": "When information is requested, sorts it by sensitivity and shares what meets the requester's need while protecting what carries competitive value.",
+      "nudge": "Separate what they need from what they asked for.",
+      "smaller_steps": [
+        "Which parts of this information would help a competitor?",
+        "What is the least the requester needs to meet its purpose?"
+      ],
+      "reasoning": "Treating disclosure as all or nothing gives away advantage when partial sharing would satisfy the need. Generic information can usually go, while sensitive elements can be summarized, aggregated or held back. The way it is shared also sets a precedent for the next request."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who will bear the consequences if this decision goes badly?"
+    ],
+    "what": [
+      "What has the organization done with requests like this one before, if any have come in?",
+      "What fact, if you learned it, would change who should decide?"
+    ],
+    "when": [
+      "When does the decision have to be made, and is that deadline real or assumed?"
+    ],
+    "how": [
+      "How would any outside parties who hear of this answer read it, and what would they expect next?"
+    ],
+    "whether": [
+      "Is each constraint that narrows the options here truly fixed?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Analysis begins for the team with the expertise before anyone has said who decides.",
+      "remedy": "Map each team's claim and its basis, and get the decision-maker named first."
+    },
+    {
+      "sign": "The proposed answer tries to keep every team fully satisfied.",
+      "remedy": "Set an order of priority among the teams and meet core interests first."
+    },
+    {
+      "sign": "The request is handled as a one-off.",
+      "remedy": "Compare it with past decisions and ask how this one will be cited later."
+    },
+    {
+      "sign": "The two options offered are accepted as the only ones.",
+      "remedy": "Test each constraint and design around what the parties actually need."
+    },
+    {
+      "sign": "Only the requester's reaction is considered.",
+      "remedy": "Trace who else will hear of the answer and plan the message for them."
+    }
+  ],
+  "levels": {
+    "novice": "Starts the analysis for whichever team asked first, assuming the team with the expertise also has the final say.",
+    "competent": "Lists the teams with a claim and asks who decides, but treats precedent, leadership views and outside relationships as afterthoughts.",
+    "expert": "Names who decides and who answers for the outcome before analyzing, tests options against precedent and leadership limits, weighs who holds leverage, and asks what fact would change the answer."
+  },
+  "examples": [
+    "A large customer asks Halvern Systems, a software vendor, for its internal security-testing reports by Friday. Security owns the reports, sales owns the customer and legal owns the contract. Counsel first asks the executive both teams report to who decides, then checks what Halvern gave the last customer that asked.",
+    "A partner wants to publish a joint case study within days. Marketing wants to say yes and product policy is wary. Counsel learns leadership recently limited naming customers in public, treats that as a limit, and proposes an anonymized version.",
+    "A reseller asks Pell Analytics for a price cut it has refused other resellers. Sales wants yes, finance says no. Counsel asks the chief revenue officer to decide, notes the resellers share a trade group, and frames a time-limited volume rebate instead."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-creative-option-generation",
+        "adds": "When both offered answers carry unacceptable costs, test whether each constraint is really fixed, then build an option around the interests, such as an anonymized case study or a time-limited rebate.",
+        "reviewed": true
+      },
+      {
+        "card": "u-decision-authority-mapping",
+        "adds": "List each team's basis for claiming the call (expertise, accountability, budget, relationship ownership) and get one decider named by a shared senior leader before doing the substantive work.",
+        "reviewed": true
+      },
+      {
+        "card": "u-systemic-impact-tracing",
+        "adds": "Ask whether the outside parties talk to each other, such as resellers in one trade group, since the answer given to one becomes the expected answer for all the rest.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "multi-stakeholder-authority-clarification-framework",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

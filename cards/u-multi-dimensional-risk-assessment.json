@@ -1,0 +1,145 @@
+{
+  "id": "u-multi-dimensional-risk-assessment",
+  "kind": "habit",
+  "name": "Weigh risks across dimensions",
+  "layer": "universal",
+  "tier": 1,
+  "one_line": "Scan for risk across every dimension, map how risks interact, and rank and mitigate them by more than probability alone.",
+  "tags": [
+    "risk-analysis",
+    "risk-prioritization",
+    "multi-dimensional",
+    "strategic-assessment",
+    "vendor-risk",
+    "liability-caps",
+    "risk-allocation",
+    "cascading-risk"
+  ],
+  "when_to_use": [
+    "A business team brings a new vendor, platform or data-sharing deal whose failure could hurt the client financially, operationally and with regulators at once.",
+    "Many possible risks compete for attention and have to be ranked.",
+    "Risks could interact, so one going badly could trigger or worsen another.",
+    "A risk memo, issues list or approval request must say which risks to negotiate hard, which to cover with insurance, and which the business should accept."
+  ],
+  "when_not": [
+    "The cost of mitigating a risk exceeds the value of the reduction, so the right move is to accept it rather than analyze it further.",
+    "A routine renewal on unchanged terms with a vendor that has performed well; check what changed instead of rescanning every risk.",
+    "The question is a single legal point, such as whether a clause is enforceable, rather than a decision with exposure across several kinds of harm."
+  ],
+  "key_ideas": [
+    "The biggest risks are often the ones that interact: two manageable risks occurring together can become an unmanageable one, so map the interactions, not just the list.",
+    "Scan deliberately across dimensions: financial, operational, technical, reputational, regulatory and strategic.",
+    "Characterize each risk by probability, impact, detectability (how much warning there will be) and controllability (whether you can influence it).",
+    "Probability times impact is a starting rank, not the answer: a rare but catastrophic risk needs special attention that an expected-value score hides.",
+    "Each risk gets a matched response: avoid, reduce probability, reduce impact, transfer, or accept. A transfer by contract moves only as much as the cap, the exclusions and the other side's ability to pay allow.",
+    "The client's leverage decides which responses are within reach. Where the other side will not move, operational controls, insurance or walking away may be the only real mitigations."
+  ],
+  "misconceptions": [
+    "Focusing on the most obvious risks covers the ones that matter.",
+    "Risks can be assessed one at a time, as if independent.",
+    "Ranking by probability alone, or impact alone, is enough.",
+    "Every identified risk should be mitigated."
+  ],
+  "criteria": [
+    {
+      "id": "rank-beyond-expected-value",
+      "statement": "The answer gives immediate priority to risks that are both likely and severe, special attention to rare but catastrophic risks, and monitors or accepts likely risks of small impact.",
+      "nudge": "Look again at the risks you ranked low because they seem unlikely.",
+      "smaller_steps": [
+        "Which of these risks would be catastrophic if it happened, however unlikely?"
+      ],
+      "reasoning": "Expected value alone does not capture every dimension of risk. An experienced counsel gives tail risks their own attention, asking whether the client could survive the worst case, not just how likely it is. The counsel also doubts the probability estimates themselves, since they often come from the party who wants the deal done."
+    },
+    {
+      "id": "mitigation-fits-the-risk",
+      "statement": "The answer matches the response to the risk: avoid it if that is affordable, reduce probability or impact where either can be controlled, and otherwise transfer or accept it.",
+      "nudge": "Ask what you can actually influence about this risk: whether it happens, or how much it hurts.",
+      "smaller_steps": [
+        "Can the client control whether this happens, or only how bad it is?",
+        "Would the other side agree to this mitigation, and if not, what is the fallback?"
+      ],
+      "reasoning": "Different risks call for different tools. An experienced counsel reads each risk before reaching for a mitigation, and checks what each tool really delivers: an indemnity is limited by the cap and the payer's means, insurance by its exclusions, an operational control by whether anyone will run it. Which tools are available at all depends on the client's leverage."
+    },
+    {
+      "id": "interactions-change-the-profile",
+      "statement": "The answer does not assume risks are independent: it addresses the root of a cascade, notes correlated risks, and reduces concentrations.",
+      "nudge": "Trace what else would go badly if your top risk occurred.",
+      "smaller_steps": [
+        "If this risk happens, which other risk does it set off?"
+      ],
+      "reasoning": "Interactions change the risk profile beyond the sum of its parts. An experienced counsel looks for the root risk that triggers the others and treats it first. In a technology deal the common chain runs from a security failure to breach notice duties to customer claims, so a carve-out from the cap for data breaches may matter more than any single clause."
+    },
+    {
+      "id": "mitigation-must-pay",
+      "statement": "The answer invests in mitigation where the reduction is worth the cost and accepts risks whose mitigation costs more than it saves.",
+      "nudge": "Set what a mitigation costs beside how much risk it removes.",
+      "smaller_steps": [
+        "What would this mitigation cost the client, and what would it save?",
+        "Who at the client should decide to accept this risk?"
+      ],
+      "reasoning": "Risk mitigation should be economically rational. An experienced counsel accepts some risks on purpose rather than trying to eliminate all of them, counting negotiation time and goodwill as part of a mitigation's cost. The decision to accept a material risk belongs to the business, so the counsel states it plainly and gets the owner's agreement."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who would actually bear the cost if the main risk in this deal occurred, and what in the deal, if anything, shifts it to someone else?"
+    ],
+    "what": [
+      "What harm could this deal cause the client that is not financial?",
+      "What other risks would follow if the most serious risk in this deal occurred?"
+    ],
+    "how": [
+      "How much warning would the client get before the most serious risk in this deal hit?"
+    ],
+    "whether": [
+      "Would the client survive the worst case of the most serious risk in this deal?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Lists risks under a single heading, usually financial, and stops.",
+      "remedy": "Walk each dimension in turn before ranking anything."
+    },
+    {
+      "sign": "Applies a probability-and-impact grid mechanically.",
+      "remedy": "Use the grid to start, then adjust for tail risk, warning time, control and interactions."
+    },
+    {
+      "sign": "Counts a risk as transferred because the contract has an indemnity.",
+      "remedy": "Check the cap, the exclusions, the insurance behind it and whether the other side could pay."
+    },
+    {
+      "sign": "Proposes mitigations the other side has no reason to accept.",
+      "remedy": "Rank mitigations by what the client's leverage can get, and keep an operational fallback for each."
+    }
+  ],
+  "levels": {
+    "novice": "Lists the obvious legal risks, misses operational and reputational ones, and treats each risk as separate from the others.",
+    "competent": "Covers more dimensions and ranks them, but assumes an indemnity moves a risk fully, without checking the cap, the other side's means, or insurance.",
+    "expert": "Traces how risks set each other off, ranks with tail risk in view, matches each to a response the client's leverage can get, and says which risks the business owns."
+  },
+  "examples": [
+    "Reviewing a plan to move payroll to a new cloud provider, a counsel notes that a service outage and a missed payroll tax filing are linked: the outage would cause the filing failure, so the outage risk is treated as the root.",
+    "A counsel reviewing a customer-support software deal sees that the vendor's breach indemnity sits under a cap of one year's fees; because a breach would also trigger notice duties and customer claims, the counsel asks for a separate, higher cap for data breaches."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-adaptive-strategy-design",
+      "u-contextual-risk-calibration",
+      "u-crisis-resource-triage",
+      "u-precedent-based-assessment",
+      "u-scenario-construction-contingency-planning"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-multi-dimensional-risk-assessment",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

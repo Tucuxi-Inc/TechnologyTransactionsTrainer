@@ -1,0 +1,186 @@
+{
+  "id": "crisis-intelligence-synthesis-coordination",
+  "kind": "habit",
+  "name": "Synthesize crisis intelligence",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "In a fast-moving crisis, filter, rank and package incoming information so each decision maker gets what they need to act.",
+  "tags": [
+    "crisis-intelligence-synthesis",
+    "multi-channel-integration",
+    "stakeholder-cascade",
+    "signal-detection",
+    "severity-triage",
+    "trend-analysis",
+    "security-incident-response",
+    "notice-obligations"
+  ],
+  "when_to_use": [
+    "A security incident, outage or failed launch is unfolding and engineering, support, comms and executives all need one shared picture fast.",
+    "Information is arriving faster than one person can process, and late or fragmented intelligence could set off cascading harm.",
+    "Many groups need different levels of detail, and social media, support tickets, technical logs and market data must be read together.",
+    "Counsel must judge whether facts arriving from several teams start a notice duty to customers, regulators or insurers."
+  ],
+  "when_not": [
+    "Routine operational reporting, where the usual status updates already serve.",
+    "An incident lead is already synthesizing the facts; counsel adds the legal read on that picture rather than building a rival one.",
+    "The problem fits within standard escalation procedures and no coordinated cross-team response is needed."
+  ],
+  "key_ideas": [
+    "Read several channels together, weighted by reliability and timeliness, and label each fact as confirmed, reported or inferred, because later decisions and statements will rest on it.",
+    "Every filter trades false alarms (Type I errors, which burn response effort) against missed signals (Type II errors, which let a crisis grow); set the bar by response capacity and by how bad a miss would be.",
+    "Triage: rank issues by impact, technical complexity and the resources they need, so scarce people go where they do the most good.",
+    "Package information by role: each group gets the detail its decision authority and job require, through a cascade (a planned order of who hears what, and when).",
+    "Track direction over time: whether conditions are improving, stable or getting worse matters as much as today's count.",
+    "Combine numbers with first-hand accounts: metrics show scale, qualitative reports show cause and impact, and each checks the other."
+  ],
+  "misconceptions": [
+    "More information always improves decisions, so forwarding everything to everyone is the safe course.",
+    "All sources are about equally reliable and can simply be added up or averaged.",
+    "One communication template and distribution list can serve the whole crisis.",
+    "Legal questions can wait until the facts have settled."
+  ],
+  "criteria": [
+    {
+      "id": "weigh-channel-reliability",
+      "statement": "Weighs each information channel by how reliable it is, filters or replaces noisy ones, and keeps watching a weak channel that gives unique early warning.",
+      "nudge": "Consider which of your sources tells you first and which tells you true.",
+      "smaller_steps": [
+        "Which channel would show a problem before it shows up anywhere else?",
+        "Which channel has been mostly noise so far in this crisis?"
+      ],
+      "reasoning": "An experienced counsel treats a very noisy channel as needing extra filtering or a better source, rather than discarding it or trusting it outright. A channel that gives unique leading indicators earns continued monitoring even when it is unreliable, because nothing else would warn of the turn. The aim is completeness without letting poor information degrade the whole picture."
+    },
+    {
+      "id": "escalate-by-stated-rules",
+      "statement": "Escalates on stated rules that combine how many users are affected, how long a fix will take and how fast reports are growing.",
+      "nudge": "Think about what combination of reach, fix time and growth should move this up a level.",
+      "smaller_steps": [
+        "What share of users is affected right now?",
+        "Has the daily count of reports been rising for more than one day?"
+      ],
+      "reasoning": "One working rule: start emergency response when an issue reaches more than about 5% of users and will take more than 48 hours to fix, and move up a level when reports grow more than 50% a day for two or more days. Stated rules keep escalation from depending on who is loudest. An experienced counsel still asks whether the company's own incident plan sets different triggers, and whether a few affected customers with strong contract rights matter more than the percentage."
+    },
+    {
+      "id": "tie-updates-to-severity",
+      "statement": "Ties the timing and frequency of stakeholder communication to the crisis's severity and to which way it is trending.",
+      "nudge": "Ask what level of severity should put every stakeholder group on notice, and how quickly.",
+      "smaller_steps": [
+        "Who has not yet heard about this who would need to act if it worsens?",
+        "Are conditions better or worse than at the last update?"
+      ],
+      "reasoning": "One working rule: at the higher severity levels, bring in the full stakeholder cascade within about two hours, and when trends show conditions worsening, move updates to roughly every four hours. Tying cadence to conditions keeps the response coordinated without flooding people during stable stretches."
+    },
+    {
+      "id": "adapt-the-detection-threshold",
+      "statement": "Raises or lowers the bar for treating a report as a real signal according to response capacity and the severity of the consequences.",
+      "nudge": "Weigh what a false alarm costs your team against what a miss would cost.",
+      "smaller_steps": [
+        "How much spare capacity does the response team have today?",
+        "What happens if this report proves real and nobody acted on it?"
+      ],
+      "reasoning": "When the team is stretched, a higher threshold cuts false alarms that would pull people off real work. When a miss would be severe, a lower threshold accepts more false alarms to avoid missing the signal. The threshold is a choice about costs, not a fixed property of the data."
+    },
+    {
+      "id": "fit-method-to-decision",
+      "statement": "Chooses between fast first-hand reports and statistical trend analysis according to whether the decision is urgent and tactical or strategic.",
+      "nudge": "Ask what kind of decision this information has to support, and how soon.",
+      "smaller_steps": [
+        "Does this decision have to be made in the next few hours?",
+        "Is this about where to put resources over the coming weeks?"
+      ],
+      "reasoning": "For a rapid tactical response, real-time first-hand reports matter more than waiting for statistical confirmation. For allocating resources strategically, trend analysis across many reports matters more than any single vivid incident. Matching the method to the decision avoids both paralysis and overreaction."
+    },
+    {
+      "id": "flag-legal-triggers-early",
+      "statement": "Separates confirmed facts from reports and guesses, and flags which facts may start a legal or contractual duty before the picture is shared widely.",
+      "nudge": "Consider which facts in this picture an outsider might later ask when the company first knew.",
+      "smaller_steps": [
+        "Which of these facts is confirmed, and which is still only reported?",
+        "Which customer contract or rule names an event that one of these facts might match?"
+      ],
+      "reasoning": "Notice duties in statutes, regulator rules, customer contracts and insurance policies often run from when the company knew or should have known, so a loose internal update can later be read as knowledge. An experienced counsel reads each trigger and deadline in the actual text rather than from memory, since these vary and change. They decide early whether investigation updates go through counsel and ask who holds leverage: a key customer's notice right may shape the outcome more than a statute."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who needs to hear about this crisis in order to make a decision, and how soon?",
+      "Who outside the company, such as a key customer or a regulator, has a right to hear about this?"
+    ],
+    "what": [
+      "Which channels give early warning, and which only confirm what is already known?",
+      "What would a missed signal cost here compared with a false alarm?",
+      "What are you assuming about the cause that one new fact could overturn?"
+    ],
+    "when": [
+      "When does the trend in reports justify moving up a severity level?"
+    ],
+    "how": [
+      "How would you decide whether this decision calls for fast first-hand accounts or for a slower look at how things are trending?"
+    ],
+    "whether": [
+      "Does any confirmed fact match an event that starts a notice deadline in a contract you would need to check?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Raw data from every source goes to every stakeholder.",
+      "remedy": "Filter, rank by severity and package each update to the group's needs, and keep guesses about cause out of wide-distribution updates."
+    },
+    {
+      "sign": "All sources are treated as equally reliable and simply combined.",
+      "remedy": "Weight sources by reliability and timeliness, and adjust the mix as the crisis phase changes."
+    },
+    {
+      "sign": "The same template and distribution list are used whatever the severity.",
+      "remedy": "Adjust detail, frequency and who hears what as conditions change."
+    },
+    {
+      "sign": "Only metrics, or only anecdotes, drive the assessment.",
+      "remedy": "Combine trend numbers with first-hand evidence and test each against the other."
+    },
+    {
+      "sign": "Each new incident report gets an immediate reaction.",
+      "remedy": "Triage by severity and resources needed, and track whether conditions are improving, stable or worsening."
+    }
+  ],
+  "levels": {
+    "novice": "Forwards raw reports from every channel to everyone and reacts to each new incident as it arrives.",
+    "competent": "Weighs sources by reliability, ranks issues by severity and sizes updates to each audience, but on a fixed template.",
+    "expert": "Filters and ranks signals, tracks their direction, adapts cadence to each group, and keeps asking which missing fact would change the picture and which notice clock it may start."
+  },
+  "examples": [
+    "A new release of an invented budgeting app, Pennywise Lane, starts crashing; support tickets, store reviews and error logs all spike. The error logs are weighted most heavily, social posts are treated as mostly noise, executives get a one-page severity summary and engineers get the log detail.",
+    "Reports of a billing error at an invented software vendor, Corvane Systems, grow by more than half each day for two days running, so the issue moves up a severity level and updates shift to a four-hour cycle.",
+    "During a suspected data exposure at an invented health app, Larkspur Labs, counsel marks each fact as confirmed or reported, checks which customer contracts require notice of a security incident and on what clock, and routes forensic updates through counsel before the wider cascade."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-crisis-communication-sequencing",
+        "adds": "Tie the cadence to severity and trend: bring in the full cascade fast at high severity, shorten the update cycle when things worsen, and give each group only the detail its decisions need.",
+        "reviewed": true
+      },
+      {
+        "card": "u-crisis-intelligence-synthesis",
+        "adds": "Weigh each channel by reliability and timeliness, keep watching a noisy one that warns first, and before sharing, mark which confirmed facts may start a notice clock in a contract, rule or policy.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "crisis-intelligence-synthesis-coordination",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

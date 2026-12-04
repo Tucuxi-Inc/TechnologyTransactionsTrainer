@@ -1,0 +1,159 @@
+{
+  "id": "u-cognitive-load-sensing",
+  "kind": "habit",
+  "name": "Notice when you're overloaded",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Monitor how much your working memory is carrying, and cut, offload or pause before overload starts producing errors.",
+  "tags": [
+    "cognitive-load",
+    "working-memory",
+    "mental-effort",
+    "monitoring",
+    "meta-cognitive",
+    "long-contract-review",
+    "issues-list",
+    "live-negotiation"
+  ],
+  "when_to_use": [
+    "Marking up a long agreement or reviewing a data room late in the day, when attention starts to slip",
+    "Tracking a dozen open issues, cross-references and fallback positions at once, often against a signing deadline",
+    "Learning an unfamiliar product, regulation or industry while you are expected to advise on it the same week",
+    "On a live negotiation call where listening, tracking concessions and responding all happen at once, without notes prepared"
+  ],
+  "when_not": [
+    "A short, familiar review, such as a standard confidentiality agreement on your own template, well within capacity",
+    "When the trouble is not load but a missing fact or decision: no amount of pacing helps until someone supplies it"
+  ],
+  "key_ideas": [
+    "Working memory holds only a few chunks at once; past that limit, things are forgotten and errors appear.",
+    "Load comes in kinds: intrinsic (the task's own complexity), extraneous (avoidable demands from how the work is set up) and germane (productive effort spent learning); each calls for a different response.",
+    "Rereading the same sentence or losing your place is a signal of overload, not laziness: reduce load or restore capacity before going on.",
+    "Working memory is for processing, not storage: write down what you are only holding for later.",
+    "Serialize demanding tasks; running them in parallel works only well below capacity.",
+    "Overload is also a risk signal for the advice itself: work done past capacity deserves a second look before it goes out."
+  ],
+  "misconceptions": [
+    "Pushing through confusion is a virtue; effort is what counts.",
+    "Relying on notes is a sign of weakness.",
+    "Multitasking when demand is high gets more done."
+  ],
+  "criteria": [
+    {
+      "id": "load-threshold-response",
+      "statement": "Reduces complexity or pauses when load feels unsustainable, and reassesses the approach when load is comfortable but the task is not moving.",
+      "nudge": "Check how hard you are working, and whether it is getting you anywhere.",
+      "smaller_steps": [
+        "How close to your limit does this task feel right now?",
+        "Has the work moved forward in the last stretch of effort?"
+      ],
+      "reasoning": "Sustained overload degrades performance more than a pause does. Comfortable load with no progress is a different signal: the approach, not the capacity, is the problem. Ask whether a deadline is truly fixed or whether a short delay costs less than a tired markup; often the business would rather have the draft a few hours later than with an error in it."
+    },
+    {
+      "id": "load-type-response",
+      "statement": "Matches the response to the kind of load: simplifies the setup when extraneous load is high, chunks material or builds structure when intrinsic load is high, and continues when the effort is productive.",
+      "nudge": "Ask where the effort is going before deciding what to cut.",
+      "smaller_steps": [
+        "Which part of this effort comes from the task itself, and which from how it is set up?",
+        "Is this effort building understanding you will reuse?"
+      ],
+      "reasoning": "Different loads need different fixes. Avoidable demands, such as toggling between three versions or an unclear redline, can simply be removed; the task's own complexity has to be broken into pieces or given structure; productive effort is worth keeping. In a document review, a defined-terms sheet and one pass per issue type often turn intrinsic load into manageable chunks."
+    },
+    {
+      "id": "external-offloading",
+      "statement": "Writes down information held only for later use, and externalizes any procedure being repeated in the head.",
+      "nudge": "Look at what you are holding in your head that a page could hold instead.",
+      "smaller_steps": [
+        "What are you keeping in mind only so you do not forget it?",
+        "Which steps are you running through in your head each time?"
+      ],
+      "reasoning": "Working memory is scarce and better spent on processing than storage. Moving storage onto paper or a tool frees capacity for the thinking only you can do. A running issues list with each point's status and fallback also protects you on a call, where memory under pressure is least reliable."
+    },
+    {
+      "id": "scheduling-around-capacity",
+      "statement": "Rests before a demanding task when already fatigued, and interleaves several demanding tasks with lighter ones.",
+      "nudge": "Think about when, not just how, to do the hardest part.",
+      "smaller_steps": [
+        "Which part of today's work needs your sharpest attention?",
+        "What lighter task could sit between two demanding ones?"
+      ],
+      "reasoning": "Capacity regenerates, so timing matters. Protecting peak attention for the hardest part gets more from the same hours."
+    },
+    {
+      "id": "sequence-instead-of-parallel",
+      "statement": "When several demanding tasks compete, does them one after another and parks the rest with a note on where each stands.",
+      "nudge": "Look at how many demanding things you are trying to do at once.",
+      "smaller_steps": [
+        "Which of these tasks has the nearest real deadline?",
+        "What note would let you pick up a parked task without starting over?"
+      ],
+      "reasoning": "Running demanding tasks in parallel works only below capacity limits. Parking a task with a short status note makes switching back cheap, so sequencing costs little. Ask whether the competing demands are truly simultaneous or only feel that way because nobody has set the order."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who could take a routine part of this so you can focus on the judgment calls?"
+    ],
+    "what": [
+      "What is consuming most of your attention right now?",
+      "What could you write down so you no longer have to hold it?"
+    ],
+    "when": [
+      "When in the day should you take on the hardest part of this work?"
+    ],
+    "how": [
+      "How long can you keep working at this level before errors creep in?"
+    ],
+    "whether": [
+      "Could the demanding parts of this work be done one after another rather than all at once?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Rereading the same passage without taking it in",
+      "remedy": "Stop, note where you are, and reduce load or take a short break before going on."
+    },
+    {
+      "sign": "Tackling a long, complex task in one unbroken session",
+      "remedy": "Break it into sustainable segments and put the hardest part where your attention is freshest."
+    },
+    {
+      "sign": "Juggling several demanding tasks at once to save time",
+      "remedy": "Serialize them, finishing or parking one before starting the next."
+    },
+    {
+      "sign": "Agreeing to a point on a call without checking it against the issues list",
+      "remedy": "Say you will confirm after the call, then check it against your list before accepting."
+    }
+  ],
+  "levels": {
+    "novice": "Works through a long markup in one push, holding open points in their head; late-page comments miss cross-references and contradict earlier ones.",
+    "competent": "Keeps an issues list and takes breaks once tired, but does not ask which part of the load is avoidable or plan the hardest part for fresh hours.",
+    "expert": "Sets up the work so the head is free for judgment: issues list, defined-terms sheet, clause-by-clause passes, and the hardest calls placed where attention is best."
+  },
+  "examples": [
+    "Three hours into reviewing a supply agreement, an associate notices she has read the indemnity clause twice without taking it in. She stops, writes the open points on her issues list, and returns to the clause the next morning.",
+    "Before a negotiation call, counsel prepares a one-page sheet listing each open issue, the client's position and the fallback. On the call he reads from it instead of holding twelve positions in his head.",
+    "A junior lawyer asked to learn a new payments product and mark up its partner agreement in the same week splits the work: first a short session with the product team to build a picture, then the markup in separate passes for each issue type."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-attention-allocation",
+      "u-effort-allocation",
+      "u-progress-monitoring",
+      "u-strategic-priority-setting",
+      "u-strategy-adjustment"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-cognitive-load-sensing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,157 @@
+{
+  "id": "u-decision-authority-mapping",
+  "kind": "habit",
+  "name": "Find who decides first",
+  "layer": "universal",
+  "tier": 1,
+  "one_line": "Before investing in the substance, map who has authority over each decision and confirm it, so the answer reaches someone who can decide.",
+  "tags": [
+    "decision-rights",
+    "authority",
+    "governance",
+    "strategic-execution",
+    "approval-matrix",
+    "signature-authority",
+    "risk-acceptance",
+    "escalation-path"
+  ],
+  "when_to_use": [
+    "A business owner asks legal to accept a nonstandard term and it is unclear who may approve the deviation from the template.",
+    "Security, privacy, finance and the business each have a view on a vendor deal, and no one has said whose call the risk is.",
+    "The counterparty's negotiator keeps conceding points but it is unclear whether anyone on that side can sign.",
+    "Counsel is about to draft a long memo or redline before knowing who will act on it."
+  ],
+  "when_not": [
+    "A routine contract on approved templates where the approval policy already names who signs and who may accept each deviation.",
+    "An emergency, such as an active breach or an injunction deadline, where acting now under a crisis authority beats mapping first."
+  ],
+  "key_ideas": [
+    "Before investing heavily in solving a problem, confirm you are solving it for the person who can decide; a good answer presented to someone who cannot decide is wasted effort.",
+    "Map the decisions first: which decisions must be made, how they depend on each other, and in what order.",
+    "For each decision, separate formal authority, such as an approval policy or a board resolution, from claimed authority, and note where claims conflict or overlap.",
+    "Tell apart those who decide, those who influence, and those who are consulted; they are not equal decision-makers.",
+    "Match investment to how certain authority is: invest fully once it is confirmed, and limit effort while it is provisional.",
+    "Map authority on both sides of a deal: a concession from a negotiator who cannot commit the other party is not yet a concession."
+  ],
+  "misconceptions": [
+    "Getting the right answer is enough; the decision will follow.",
+    "Everyone with a stake is an equal decision-maker.",
+    "Ambiguity about who decides will sort itself out if the work goes ahead."
+  ],
+  "criteria": [
+    {
+      "id": "authority-clarity",
+      "statement": "Checks whether authority over the decision is clear and, where it is not, clarifies it before investing in substance.",
+      "nudge": "Consider who can actually say yes to this.",
+      "smaller_steps": [
+        "Who has formal authority to make this decision?",
+        "Who could block this even after the business owner agrees?"
+      ],
+      "reasoning": "Substantive work done without clear authority is high-risk. An experienced counsel asks who can say yes and also who can say no, since a security or finance veto can stop a deal the business owner has approved. She checks the written approval policy rather than relying on someone's title. Where the answer is unclear, she asks before drafting rather than after."
+    },
+    {
+      "id": "conflict-resolution",
+      "statement": "Resolves conflicting claims of authority before proceeding and escalates early when escalation is needed.",
+      "nudge": "Look for places where two groups both think the call is theirs.",
+      "smaller_steps": [
+        "Where do two claims of authority over this decision overlap?"
+      ],
+      "reasoning": "An unresolved authority conflict tends to resurface, usually at signature, when it is most costly. An experienced counsel names the conflict to both groups, frames the decision each would need to make, and escalates early to the person both report to. She brings a short summary of the trade-off rather than the whole dispute, so the escalation is quick to decide."
+    },
+    {
+      "id": "process-fit",
+      "statement": "Designs the decision process so that it respects the authority structure rather than bypassing it.",
+      "nudge": "Compare how the decision will be made with who holds the authority.",
+      "smaller_steps": [
+        "Who gives input here, and who holds the decision right?"
+      ],
+      "reasoning": "When the process matches authority, governance is aligned; when it bypasses authority, problems should be expected. In a deal this means the person who reviews is not always the person who approves, and approvers need the information they require in time. An experienced counsel asks what each approver needs to see and builds that into the timeline. A process that skips an approver tends to produce a signed deal that is later challenged."
+    },
+    {
+      "id": "investment-calibration",
+      "statement": "Matches the effort invested to how certain the authority is, limiting work while authority is provisional.",
+      "nudge": "Ask how much effort is safe before authority is confirmed.",
+      "smaller_steps": [
+        "Has the person with authority confirmed they will make this call?",
+        "Can the person across the table commit their side to what is being agreed?"
+      ],
+      "reasoning": "Full investment is justified once authority is confirmed; while it is provisional, effort should be limited. An experienced counsel may send a short issues list before a full redline until the decision-maker is confirmed. She also asks whether the other side's negotiator can commit, and holds back her best concessions until she knows the person across the table can accept them."
+    },
+    {
+      "id": "authority-confirmation",
+      "statement": "Gets the parties to agree on the authority map and records it, with a plan for what happens if authority is later challenged.",
+      "nudge": "Think about how everyone will know the map is settled.",
+      "smaller_steps": [
+        "Where is the agreed map of who decides written down?"
+      ],
+      "reasoning": "An authority map no one has agreed to is only a guess. An experienced counsel confirms it with the people named, records it in an email or approval record, and checks it again if the people or the deal change. In a contract the same idea appears as a governance clause naming who on each side can approve changes."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has formal authority for this decision, and who only claims it?"
+    ],
+    "what": [
+      "What decisions need to be made, and in what order?",
+      "What information does the approver need, and by when?"
+    ],
+    "how": [
+      "How would a dispute over who owns this decision be settled here?"
+    ],
+    "whether": [
+      "Does the person you are dealing with have the power to bind the side they speak for?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The work is presented to someone who turns out not to have authority to decide.",
+      "remedy": "Map and confirm authority before major investment."
+    },
+    {
+      "sign": "All stakeholders are treated as equal decision-makers.",
+      "remedy": "Separate decision-makers from influencers and from those to be consulted."
+    },
+    {
+      "sign": "Work continues inside ambiguity in the hope that it resolves.",
+      "remedy": "Surface the authority question and resolve it explicitly."
+    },
+    {
+      "sign": "A concession is traded with a negotiator who later says their management will not accept it.",
+      "remedy": "Confirm early who on the other side can commit, and hold key concessions until you know."
+    },
+    {
+      "sign": "A senior title is treated as proof of authority to approve the term or sign.",
+      "remedy": "Check the written approval policy, delegation or resolution that actually grants it."
+    }
+  ],
+  "levels": {
+    "novice": "Starts drafting or negotiating at once and only learns at the end that the person reviewing it cannot approve the term or sign the deal.",
+    "competent": "Asks who approves, but takes the first answer at face value and does not check claimed authority on either side or what happens if it is disputed.",
+    "expert": "Maps who decides, who influences and who is consulted on both sides, tests claimed authority, and scales effort to how settled that authority is."
+  },
+  "examples": [
+    "A project team spends a month building a plan for a new office, then learns the regional head, not the project sponsor, approves all real estate. Mapping authority at the start would have put the plan in front of the regional head first.",
+    "A product manager at Tidewell asks counsel to accept unlimited liability for a data breach to close a cloud deal. Before redlining, counsel checks the approval policy, finds that the finance chief must approve uncapped liability, and sends a two-line summary of the risk to the finance chief.",
+    "In a licensing negotiation, the other side's sales lead agrees to a lower price. Counsel asks who must sign off on discounts at that company before conceding anything in return."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-authority-boundary-navigation",
+      "u-crisis-decision-authority",
+      "u-cross-functional-decision-coordination",
+      "u-stakeholder-ecosystem-mapping",
+      "u-strategy-to-execution-translation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-decision-authority-mapping",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,163 @@
+{
+  "id": "u-multi-source-data-reconciliation",
+  "kind": "habit",
+  "name": "Reconciling conflicting sources",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "When sources disagree, weigh each one's reliability and ask why they conflict before settling on one integrated account.",
+  "tags": [
+    "data-reconciliation",
+    "source-evaluation",
+    "conflict-resolution",
+    "intelligence-synthesis",
+    "triangulation",
+    "due-diligence",
+    "contract-vs-practice"
+  ],
+  "when_to_use": [
+    "Several sources give information on the same question and they do not agree",
+    "An account must be pieced together from messy, partial or conflicting records",
+    "Diligence turns up a data room record, a disclosure schedule and a management answer that tell different stories",
+    "The signed contract, the order form and what the sales or engineering team says happened do not line up"
+  ],
+  "when_not": [
+    "A single authoritative source settles the question and nothing contradicts it",
+    "The conflict is between contract terms whose priority the agreement itself sets, such as an order-of-precedence clause",
+    "The point is too minor to change any decision, so the cost of reconciling exceeds what it could reveal"
+  ],
+  "key_ideas": [
+    "Each source has a reliability and a bias; both have to be judged before its content is weighed.",
+    "A conflict between sources is information: why they disagree often reveals more than either source alone.",
+    "Independent sources that agree strengthen a conclusion; sources that share an origin do not count twice.",
+    "The goal is the best integrated understanding, updated as each new source arrives, not a winner among sources.",
+    "Common reasons sources diverge in deals: one is older, one is a draft, a side agreement exists, or practice has drifted from the paper.",
+    "How much to reconcile depends on what turns on it: a point that drives price, liability or a disclosure deserves the extra call."
+  ],
+  "misconceptions": [
+    "That resolving a conflict means picking one side.",
+    "That more sources saying the same thing always means more certainty.",
+    "That the signed document always reflects what the parties are actually doing."
+  ],
+  "criteria": [
+    {
+      "id": "inventories-the-sources",
+      "statement": "Identifies every source that bears on the question, not only the one at hand.",
+      "nudge": "Ask where else this information lives.",
+      "smaller_steps": [
+        "What other records or people could speak to this point?",
+        "Which source have you not yet asked for that would exist if the story were true?"
+      ],
+      "reasoning": "A conflict cannot be seen until the sources are side by side. Listing them first also shows which questions have only one source behind them. An experienced counsel also asks what is missing, such as an amendment, a side letter or an email confirming a change, since an absent record is often the source of the gap."
+    },
+    {
+      "id": "evaluates-each-source",
+      "statement": "Judges how reliable each source is and what bias or interest may shape it.",
+      "nudge": "Consider who made each source and why.",
+      "smaller_steps": [
+        "What reason might this source have to state things this way?",
+        "Was this source made close to the events, or later and from memory?"
+      ],
+      "reasoning": "Every source was made by someone for a purpose. Knowing the purpose tells you which parts to lean on and which to discount. A seller's summary prepared for a sale, a sales rep's account of a promise, and a signed amendment each carry different incentives, and the other side's leverage shapes what they choose to put in writing."
+    },
+    {
+      "id": "pinpoints-the-conflicts",
+      "statement": "States precisely where the sources disagree.",
+      "nudge": "Narrow the disagreement to specific points.",
+      "smaller_steps": [
+        "On which exact fact do these sources part ways?"
+      ],
+      "reasoning": "Sources that seem to disagree broadly often conflict on one or two specific points. Naming them keeps the rest of the picture from being thrown out."
+    },
+    {
+      "id": "explains-why-they-conflict",
+      "statement": "Asks why the sources conflict and uses the answer, rather than simply choosing a side.",
+      "nudge": "Treat the disagreement itself as a clue.",
+      "smaller_steps": [
+        "What would have to be true for both sources to be honest?"
+      ],
+      "reasoning": "Picking a side discards whatever the losing source knew. The reason for the conflict often reveals more than either source alone."
+    },
+    {
+      "id": "synthesizes-one-account",
+      "statement": "Produces an integrated understanding that weights sources by reliability and accounts for the conflicts.",
+      "nudge": "Aim for one account that fits all the evidence.",
+      "smaller_steps": [
+        "Which version of events best explains every source you have?"
+      ],
+      "reasoning": "The output is a working understanding, not a ruling on which source wins. It should be open to revision as new evidence arrives."
+    },
+    {
+      "id": "states-confidence-and-next-step",
+      "statement": "Says how confident the account is, what would change it, and what step would close the remaining gap.",
+      "nudge": "Say how sure you are, and why.",
+      "smaller_steps": [
+        "Whose answer, or which document, would settle the open point?"
+      ],
+      "reasoning": "A reconciled account still rests on judgment, and the business acts on it. An experienced counsel flags what remains uncertain, names who can resolve it, and protects against the downside in the meantime, for example through a representation, a specific indemnity or a closing condition, scaled to how much turns on the point."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who could settle this conflict with one answer or one document?"
+    ],
+    "what": [
+      "What single account would explain every source you have?",
+      "What record is missing that would exist if one version were true?"
+    ],
+    "why": [
+      "Why do these sources disagree?"
+    ],
+    "how": [
+      "How reliable is each source, and what might bias it?"
+    ],
+    "whether": [
+      "Does the point of disagreement matter enough to price, liability or disclosure to justify the effort of reconciling it?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "One source is adopted and the others are ignored.",
+      "remedy": "Ask why the others differ before setting them aside."
+    },
+    {
+      "sign": "Several sources are counted as confirmation though they copy one another.",
+      "remedy": "Trace each back to its origin and count independent sources only."
+    },
+    {
+      "sign": "The signed paper is assumed to describe current practice without checking.",
+      "remedy": "Ask the people doing the work what actually happens, and compare."
+    },
+    {
+      "sign": "The reconciled account is reported as certain.",
+      "remedy": "State the confidence, the open point and how it could be closed or protected against."
+    }
+  ],
+  "levels": {
+    "novice": "Picks the source that came first or sounds most confident and treats the conflict as settled.",
+    "competent": "Lists the sources, rates their reliability and sides with the strongest one where they disagree.",
+    "expert": "Asks why the sources conflict and uses that as evidence, goes to whoever can resolve it, and states the account with how sure it is and what would change it."
+  },
+  "examples": [
+    "During diligence on a target named Orrin Analytics, the customer list in the data room shows a top account renewing, while the account's own correspondence shows notice of non-renewal. Rather than pick one, counsel asks why they differ, learns the list predates the notice, and reports the account as at risk.",
+    "A product manager at Kestrel Pay says no customer data goes to a vendor; the vendor's order form lists data processing services. Counsel asks why both might be honest, learns a new feature began sending usage logs last month, and updates the privacy review before the vendor renewal is signed."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-evidence-weighing",
+      "u-information-gap-analysis",
+      "u-risk-prioritized-investigation",
+      "u-source-monitoring"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-multi-source-data-reconciliation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

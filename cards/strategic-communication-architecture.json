@@ -1,0 +1,187 @@
+{
+  "id": "strategic-communication-architecture",
+  "kind": "habit",
+  "name": "Plan multi-audience communications",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "When one matter must reach several audiences, keep one source of truth and shape each version's framing, depth, channel and timing to its reader.",
+  "tags": [
+    "communication-strategy",
+    "stakeholder-management",
+    "crisis-communication",
+    "change-management",
+    "incident-response",
+    "customer-notice",
+    "single-source-of-truth"
+  ],
+  "when_to_use": [
+    "One matter must reach several audiences, such as executives, engineers, sales and customers, through different channels and at different depths.",
+    "Several threads on the same matter are running at once with different stakeholders and could start to contradict each other.",
+    "A new policy or contract change must be turned into concrete operating steps for teams who did not negotiate it.",
+    "An outage, data exposure or vendor failure needs statements to customers, staff and perhaps regulators before every fact is settled."
+  ],
+  "when_not": [
+    "One stakeholder asks one question that a single well-framed reply answers; frame that one message instead of building a plan.",
+    "Privileged legal advice meant for the decision-maker: keep it in one narrow channel rather than versioning it for wider audiences.",
+    "The core facts or the decision itself are still open; settle them with the decision-maker first, since versions built on moving facts drift apart."
+  ],
+  "key_ideas": [
+    "The same facts framed differently produce different outcomes, so framing is a choice to make on purpose for each audience.",
+    "Keep one source of truth for the core facts; every version expresses it and none becomes a separate account.",
+    "How much detail to share is a strategic choice: too much buries the point, too little invites suspicion.",
+    "Uncontrolled document versions breed confusion about which one governs; name the authoritative version and retire the rest.",
+    "Abstract policy does not turn itself into operating steps; someone has to build that bridge explicitly, often over several drafts.",
+    "Assume every version may one day be read side by side by a regulator, a court or the other side: a difference in framing is a choice, a difference in facts becomes evidence."
+  ],
+  "misconceptions": [
+    "Consistency means sending everyone the identical message.",
+    "Once the message is sent, the communication work is done.",
+    "Sharing more detail always builds more trust.",
+    "A simplified version for customers or sales is only a summary, so it carries no legal weight of its own."
+  ],
+  "criteria": [
+    {
+      "id": "audiences-segmented",
+      "statement": "Identifies the distinct audiences and what each already knows, needs and is concerned about.",
+      "nudge": "Look past the person who asked to everyone who will hear of this.",
+      "smaller_steps": [
+        "Who besides the requester will act on or react to this message?",
+        "Which audience could do the most harm by misreading this?"
+      ],
+      "reasoning": "An experienced counsel lists audiences by what each will do with the message, not by the org chart. The audience easiest to miss is the one that will forward the message on. Counsel then asks which audience holds leverage over the outcome, such as a key customer or a regulator, and words the core facts with that reader in mind first."
+    },
+    {
+      "id": "channels-matched",
+      "statement": "Matches each audience and kind of message to a channel suited to it.",
+      "nudge": "Consider what the medium itself signals and how far it travels.",
+      "smaller_steps": [
+        "Which channel will this audience actually read?",
+        "Should any part of this be said live rather than written down?"
+      ],
+      "reasoning": "A channel carries meaning of its own: a call signals sensitivity, a broadcast email signals routine. Counsel asks how far each channel reaches, since a message in a wide channel reaches audiences it was not shaped for. Legal advice stays in a channel limited to those who need it, because passing it to a wide group can weaken the attorney-client privilege that protects it from disclosure."
+    },
+    {
+      "id": "versions-tailored",
+      "statement": "Tailors the framing and depth of each version to its audience's context and concerns.",
+      "nudge": "Ask what this reader needs in order to act, and stop there.",
+      "smaller_steps": [
+        "What decision or action does this audience need to take after reading?"
+      ],
+      "reasoning": "Detail is strategic: too much buries the point and too little invites suspicion. The expert writes each version from its reader's question backward rather than trimming one master draft. Technical or legal language is reworked with a reader from that domain until they can restate it."
+    },
+    {
+      "id": "core-facts-consistent",
+      "statement": "Keeps the core facts identical across every version while the framing varies.",
+      "nudge": "Separate what is fact from what is framing before writing any version.",
+      "smaller_steps": [
+        "Which statements must read the same in every version?",
+        "If all the versions were laid side by side, would any fact differ?"
+      ],
+      "reasoning": "The expert keeps one fact sheet and draws every version from it, so a change to a fact changes everywhere at once. They also mark which facts are confirmed and which are still assumptions, and keep the assumptions out of outward versions. Any version that states a fact differently, or promises more than the fact sheet supports, is a defect to fix before it is sent."
+    },
+    {
+      "id": "timing-sequenced",
+      "statement": "Sequences communications so each audience hears at the right moment and in a deliberate order.",
+      "nudge": "Think about who would be hurt or surprised to hear this second.",
+      "smaller_steps": [
+        "Who must hear before anyone else does?",
+        "Does any contract or law set when, how or to whom notice must be given?"
+      ],
+      "reasoning": "Order matters as much as content: a team that learns of a change from a customer loses trust and cannot answer questions. Counsel sequences so that those who must act or answer hear first. Where a contract's notice clause or a statute sets who must be told and by when, that duty fixes part of the order, so counsel reads the clause and checks the current law rather than assuming."
+    },
+    {
+      "id": "feedback-loop-built",
+      "statement": "Builds in ways to detect and correct misunderstandings after messages go out.",
+      "nudge": "Plan how you would learn that a message landed differently than intended.",
+      "smaller_steps": [
+        "What signal would tell you an audience misread this?"
+      ],
+      "reasoning": "The expert expects some audience to misread and plans for it: a named contact for questions, a check-in with team leads, a look at what customers ask. Corrections go through the same source of truth so the fix does not create a new inconsistency."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who should hear this first?"
+    ],
+    "what": [
+      "What does each audience already know, and what does it need in order to act?",
+      "What facts must every audience hear the same way, and what changes for all of them if one shifts tomorrow?"
+    ],
+    "how": [
+      "How will you know if one audience misunderstood the message?",
+      "How would a skeptical outsider who heard from every audience at once judge whether they were told the same story?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Different versions state different numbers, dates or commitments.",
+      "remedy": "Draw every version from one fact sheet and check each against it before sending."
+    },
+    {
+      "sign": "People ask which version of the document is current.",
+      "remedy": "Name one authoritative version, mark or withdraw the others, and point everyone to it."
+    },
+    {
+      "sign": "Operating teams accept the new policy but keep working the old way.",
+      "remedy": "Write the concrete steps, owners and examples that turn the policy into practice."
+    },
+    {
+      "sign": "A technical or legal point is explained again and again without landing.",
+      "remedy": "Rework it with a reader from that domain until they can restate it in their own words."
+    },
+    {
+      "sign": "A customer-facing version reassures beyond what the facts support, with words like \"no data was affected\" before that is known.",
+      "remedy": "Cut promises and absolute words the fact sheet cannot back; say what is known, what is being checked and when the next update comes."
+    }
+  ],
+  "levels": {
+    "novice": "Sends everyone the same message, or writes separate versions with no shared fact base, so details drift between them.",
+    "competent": "Tailors versions by audience and channel and keeps core facts aligned, but sequences sends by convenience and has no way to learn who misread.",
+    "expert": "Draws every version from one fact sheet, decides who hears first and who holds leverage, reads the set as an adversary would side by side, and plans how to catch misreadings."
+  },
+  "examples": [
+    "A software vendor, Brightmoor Systems, is shortening how long it keeps customer logs. Counsel writes one fact sheet of what changes and when, then a short notice for customers, a detailed FAQ for sales and a step-by-step runbook for engineering, and sends the internal versions first so staff can answer questions on day one.",
+    "Counsel negotiating a reseller deal is copied on three threads: procurement, the product lead and the reseller. Counsel keeps a running summary of agreed points so every reply matches it, giving the product lead the reasoning and the reseller only the position.",
+    "After a misconfigured storage setting at Larkfield Analytics exposed some customer records, counsel kept one fact sheet marking each fact as confirmed or still under review. Customer statements used only confirmed facts and promised a dated update; the legal analysis went only to the response team; and counsel checked customer contracts and current notice laws before fixing who heard first."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "cross-functional-constraint-synthesis",
+      "document-lifecycle-intelligence",
+      "information-architecture-flow",
+      "information-revelation-strategy",
+      "post-task-reflection-process-improvement",
+      "stakeholder-mental-model-construction",
+      "strategic-communication-framing",
+      "strategic-timing-window-recognition-enhanced",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-contradiction-detection",
+        "adds": "Counsel draws every version from one fact sheet, marks unconfirmed facts and keeps them out of outward versions, and reads the set side by side as a regulator or the other side would.",
+        "reviewed": true
+      },
+      {
+        "card": "u-crisis-communication-sequencing",
+        "adds": "Counsel lets those who must act or answer hear first, and reads the contract's notice clause and current notice law before fixing the order, since those duties set part of it.",
+        "reviewed": true
+      },
+      {
+        "card": "u-strategic-communication-architecture",
+        "adds": "Counsel lists audiences by what each will do with the message, notes which one will forward it, and keeps privileged advice in a narrow channel rather than versioning it for wider readers.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "strategic-communication-architecture",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

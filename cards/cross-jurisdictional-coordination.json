@@ -1,0 +1,174 @@
+{
+  "id": "cross-jurisdictional-coordination",
+  "kind": "habit",
+  "name": "Coordinate across jurisdictions",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When a matter spans several countries, map each one's demands, rank the conflicts, and sequence the work so one country's delay does not sink the rest.",
+  "tags": [
+    "cross-jurisdictional coordination",
+    "multi-country compliance",
+    "regulatory harmonization",
+    "international transactions",
+    "jurisdiction conflicts",
+    "global product launch",
+    "local counsel management",
+    "critical path sequencing"
+  ],
+  "when_to_use": [
+    "A deal needs approvals or filings in more than one country, and one country's sign-off may hold up another's.",
+    "Personal data or customer records will move across borders under differing privacy regimes.",
+    "A product launch, hiring plan or reorganization spans entities in several countries whose rules on the same step differ.",
+    "A dispute or enforcement risk could surface before courts or regulators in more than one country."
+  ],
+  "when_not": [
+    "The matter touches one jurisdiction only, or a second country is named but has no activity, assets or enforcement reach.",
+    "The open question is what one country's rule means: interpret that rule first, then coordinate across countries.",
+    "A routine low-value cross-border contract where a standard governing-law and venue clause settles the issue."
+  ],
+  "key_ideas": [
+    "Start by finding every jurisdiction in play: where the parties are, where the activity happens, where assets sit, and where someone could enforce.",
+    "Sort the requirements into three kinds: direct conflicts that cannot both be met, tensions that are hard but possible to meet together, and overlaps where meeting one helps meet another.",
+    "When rules clash, mandatory law usually outranks the parties' contractual choice of law, which outranks default rules. US courts generally honor a chosen law unless it offends a fundamental policy of a state with a materially greater interest (Restatement (Second) of Conflict of Laws section 187, checked November 2026). Weigh how likely and how severe enforcement would be.",
+    "Where possible, meet the strictest standard once for everyone; where that is not possible, run a separate track for that jurisdiction and write down why.",
+    "Multi-country work is a project: map which approvals depend on others, run independent tracks in parallel, and watch the critical path, the chain of steps where any delay delays the whole matter.",
+    "Regulators may learn what the others are doing, so coordinate what is said to each and how informal guidance from one is squared with the rest."
+  ],
+  "misconceptions": [
+    "Once each country's requirements are understood, the multi-country matter will take care of itself.",
+    "Applying the strictest rule everywhere always resolves a conflict between jurisdictions.",
+    "The contract's governing-law clause decides which country's rules apply to every part of the deal."
+  ],
+  "criteria": [
+    {
+      "id": "maps-every-jurisdiction",
+      "statement": "Identifies all jurisdictions in play by asking where the parties are, where the activity occurs, where assets sit and where enforcement could happen.",
+      "nudge": "Look past where the parties are incorporated.",
+      "smaller_steps": [
+        "Where could someone actually bring an enforcement action over this activity?",
+        "Which country's users, servers or employees would the business not think to mention?"
+      ],
+      "reasoning": "An experienced counsel lists jurisdictions from four angles: parties, activity, assets and enforcement. The business usually names where it sells, not where its servers, contractors or data subjects are, so counsel asks rather than assumes. A jurisdiction missed at this stage is a requirement missed everywhere downstream."
+    },
+    {
+      "id": "sorts-conflicts-by-kind",
+      "statement": "Separates requirements that directly conflict from those in tension and those that align, before choosing an approach.",
+      "nudge": "Ask whether each clash is truly impossible or only awkward.",
+      "smaller_steps": [
+        "Which pair of requirements here cannot both be met at the same time?"
+      ],
+      "reasoning": "Direct conflicts force a choice, tensions call for careful design, and overlaps are savings. Sorting them first keeps the effort on the few true conflicts. Before calling a clash impossible, counsel asks local counsel whether a structure, a consent or a timing change dissolves it, since many apparent conflicts are only tensions."
+    },
+    {
+      "id": "ranks-competing-requirements",
+      "statement": "States which jurisdiction's requirement prevails when they clash, weighing mandatory law, the parties' contractual choice, default rules, and the likelihood and severity of enforcement.",
+      "nudge": "Consider which rules the parties cannot contract around.",
+      "smaller_steps": [
+        "Which of these requirements applies no matter what the contract says?",
+        "Which regulator has real reach over the company's people, money or market access?"
+      ],
+      "reasoning": "Mandatory law generally beats a contractual choice, and a contractual choice beats default rules. When two mandatory laws collide, the order runs out, and enforcement reach decides: the regulator that can block revenue or reach local staff tends to set the design. The ranking is written down so the business sees why one country's rule drives the plan."
+    },
+    {
+      "id": "chooses-unified-or-separate-tracks",
+      "statement": "Meets the most stringent standard across the board where feasible, uses jurisdiction-specific tracks where not, and records the rationale.",
+      "nudge": "Test whether one standard can serve every country here.",
+      "smaller_steps": [
+        "Does meeting the strictest country's rule break any other country's rule?",
+        "What would the strictest standard cost the business in markets that do not require it?"
+      ],
+      "reasoning": "One unified approach is simpler to run and to explain. It fails where the strictest rule in one place collides with a rule elsewhere, and it can also cost more than it saves where most markets ask far less. Counsel weighs that cost with the business, then documents the choice so the next lawyer sees why the tracks differ."
+    },
+    {
+      "id": "sequences-on-a-critical-path",
+      "statement": "Maps dependencies between approvals and filings, separates parallel from sequential work, and builds a critical path across all jurisdictions.",
+      "nudge": "Find the approval that everything else is waiting on.",
+      "smaller_steps": [
+        "Which filing cannot start until another country has approved?",
+        "What happens to the signing date if the slowest regulator takes its full review period?"
+      ],
+      "reasoning": "Multi-country matters slip at the dependencies, not the individual tasks. Running independent tracks in parallel saves time, while sequential steps set the true schedule. Counsel plans for the slowest plausible review, not the typical one, and tells the business early which country controls the date."
+    },
+    {
+      "id": "coordinates-counsel-and-regulators",
+      "statement": "Sets roles, a shared timeline and an escalation path for local counsel, and manages what each regulator knows about the other processes.",
+      "nudge": "Picture what each regulator will see of the others.",
+      "smaller_steps": [
+        "Who decides when two local counsel give conflicting advice?"
+      ],
+      "reasoning": "Local counsel know their own country, but no one of them sees the whole. A shared timeline and a named escalation path keep conflicts from being settled by default. Counsel assumes regulators may compare notes, so the facts told to each stay identical even when the emphasis differs."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who can actually stop or penalize this activity?"
+    ],
+    "what": [
+      "What does each jurisdiction require, by when, and what follows if it is missed?",
+      "What could an authority in one country learn about the company's steps elsewhere from whatever it is shown?"
+    ],
+    "when": [
+      "When does the first step in any country need to be done for the rest of the timeline to hold?"
+    ],
+    "how": [
+      "How would a delay on one country's step hold up the work in the others?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Local counsel in each country work to their own schedules with no shared timeline.",
+      "remedy": "Set one shared timeline with country milestones, clear roles and an escalation path for conflicts between countries."
+    },
+    {
+      "sign": "Informal guidance from one regulator is acted on without checking it against what other regulators have said.",
+      "remedy": "Log informal guidance centrally and check it against the other jurisdictions before acting on it."
+    },
+    {
+      "sign": "The plan assumes the contract's choice of law settles which rules apply everywhere.",
+      "remedy": "Check which local rules are mandatory and apply regardless of the contract."
+    },
+    {
+      "sign": "Submissions to different regulators describe the same deal in different terms.",
+      "remedy": "Keep one agreed factual account of the deal and vary only the emphasis for each regulator."
+    }
+  ],
+  "levels": {
+    "novice": "Treats each country as a separate checklist handled one at a time, and misses where one country's demand blocks or contradicts another's.",
+    "competent": "Maps each jurisdiction's requirements, timing and penalties, flags the conflicts, and builds one timeline with local counsel.",
+    "expert": "Ranks conflicts by mandatory law and enforcement reach, asks which regulator can actually stop the matter, and sequences filings so a slip in one country is absorbed, not spread."
+  },
+  "examples": [
+    "Larkspur Software is buying a smaller rival with staff in three countries. One country's merger review must clear before another country will accept a filing, so counsel builds the closing timeline around that dependency instead of filing everywhere at once.",
+    "Tidewell Cloud is launching in two new countries. It adopts the stricter privacy notice for both, but runs a separate data-storage track for the one country that requires certain records to stay on local servers.",
+    "Northgate, a small vendor, is selling to a large bank that insists its home-country rules govern. Counsel finds which of those rules already bind Northgate, concedes them, and pushes back only where the bank's demand would collide with Northgate's own regulator."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "cross-jurisdictional-complexity-analysis",
+      "regulatory-guidance-interpretation",
+      "regulatory-strategy-formulation"
+    ],
+    "general_moves": [
+      {
+        "card": "u-multi-system-complexity-navigation",
+        "adds": "Rank clashes first by what the parties cannot contract around, then by which regulator can block revenue or reach local staff, and ask local counsel whether a consent or timing change turns a conflict into a tension.",
+        "reviewed": true
+      },
+      {
+        "card": "u-temporal-strategic-analysis",
+        "adds": "Plan around the slowest plausible regulator review rather than the typical one, run independent filings in parallel, and tell the business early which country controls the signing date.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "cross-jurisdictional-coordination",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

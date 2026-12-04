@@ -1,0 +1,8 @@
+{
+  "about": "The POINT part of the user text of point 0 of a plan whose point 2 of 3 does less (the same plan, situation and earlier questions as point-before-less-question.json), at each level, as it is once a point shown before the 'do less' point is told nothing of it (Task 60, second commit): the angle alone, which is the point part of the same point in a plan with no 'do less' point (point-before-depth.json, guided|0). LIVE for point 0. point-less-plan-lines.json (Task 54's boundary line) and point-less-plan-lines-task-60.json (Task 60's first line) are kept as they were and read for point 0 by no test; point 2's part is still point-less-plan-lines.json's.",
+  "points": {
+    "guided|0": "Angle for the question: what is at risk here, for whom, and how hard it would be to undo.",
+    "supported|0": "Angle for the question: what is at risk here, for whom, and how hard it would be to undo.",
+    "independent|0": "Angle for the question: what is at risk here, for whom, and how hard it would be to undo."
+  }
+}

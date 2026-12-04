@@ -1,0 +1,138 @@
+[
+  {
+    "purpose": "generate_scenario",
+    "gate": "situation-2",
+    "reply": {
+      "company": "Ashgrove Ledger",
+      "counterparty": "Pellmont Dairy",
+      "sizing": { "stakes": 2, "complexity": 1, "reversibility": 1, "time": 2 },
+      "ask": {
+        "text": "Pellmont Dairy will renew for five years if we promise the price never goes up. Their buyer wants an answer by tomorrow. Can I tell them yes?"
+      },
+      "brief": "You are product counsel at Ashgrove Ledger, which sells inventory software to food producers. Pellmont Dairy, a regional milk producer, has used the software for two years and is ready to renew. Its buyer has asked Ashgrove to fix the price for the whole five-year term.",
+      "facts": {
+        "who": {
+          "question": "Who pays for the hosting behind this account?",
+          "text": "Ashgrove pays a cloud host by usage, and the host raised its rates twice in the last two years.",
+          "matters": true,
+          "why": "A fixed price would leave Ashgrove carrying every rise in its own costs.",
+          "who_knows": "The operations lead"
+        },
+        "what": {
+          "question": "What does the current agreement say about price changes?",
+          "text": "The current agreement allows one increase a year, capped at the rate of inflation.",
+          "matters": true,
+          "why": "A fixed price gives up a right Ashgrove already has.",
+          "who_knows": "The deal desk"
+        },
+        "when": {
+          "question": "When does the current term end?",
+          "text": "The current term ends in four months, and the renewal would start the day after.",
+          "matters": true,
+          "why": "There is time before the renewal starts, so the deadline is softer than it looks.",
+          "who_knows": "The account manager"
+        },
+        "where": {
+          "question": "Where is the dairy's data kept?",
+          "text": "Its records sit in the same hosted region as every other customer's.",
+          "matters": false,
+          "why": "Where the data sits does not change the pricing question.",
+          "who_knows": "The operations lead"
+        },
+        "why": {
+          "question": "Why does the buyer want an answer by tomorrow?",
+          "text": "The buyer presents a budget to the dairy's board this week and wants a fixed figure in it.",
+          "matters": true,
+          "why": "The buyer needs a number for a budget, which a cap could give as well as a freeze.",
+          "who_knows": "The account manager"
+        },
+        "how": {
+          "question": "How much is the renewal worth?",
+          "text": "The renewal is worth about sixty thousand dollars a year.",
+          "matters": true,
+          "why": "Five years of frozen fees against rising costs could turn the account unprofitable.",
+          "who_knows": "Finance"
+        }
+      },
+      "most": "who",
+      "deciding": "why",
+      "advise": {
+        "audience": "The colleague who asked, who is not a lawyer",
+        "good_points": [
+          "Say who carries the cost if prices are frozen.",
+          "Offer a cap the buyer can put in a budget instead of a freeze."
+        ]
+      },
+      "variant": {
+        "changed_fact": "The cloud host has agreed to hold its own rates for five years.",
+        "still_holds": false,
+        "why": "If Ashgrove's own costs are held, a fixed price carries far less risk, and agreeing becomes reasonable."
+      }
+    }
+  },
+  {
+    "purpose": "generate_point",
+    "gate": "questions-2",
+    "reply": {
+      "question": "Who at our company would carry the cost if the price could never rise?",
+      "key": { "label": "Looked at who carries the cost", "text": "A promise on price is kept by whoever pays the costs behind it, and they need a say first." },
+      "second": { "label": "Named the cloud host and its rates", "text": "Here the costs come from a cloud host paid by usage, whose rates have risen before." },
+      "third": { "label": "Saw the right being given up", "text": "A freeze gives up a yearly increase that the current terms already allow." },
+      "reveal": "A frozen price would be carried by Ashgrove's own budget, since its cloud host is paid by usage and has raised rates before. The current terms already allow a capped yearly increase, so a freeze gives up something real."
+    }
+  },
+  {
+    "purpose": "generate_point",
+    "gate": "questions-2",
+    "reply": {
+      "question": "What is tomorrow really tied to for the buyer?",
+      "key": { "label": "Asked what the date is for", "text": "A deadline set for a reason can be met in more than one way once the reason is known." },
+      "second": { "label": "Tied the date to a budget meeting", "text": "The buyer needs a figure for a budget meeting, not a signed contract." },
+      "third": { "label": "Saw the term has months to run", "text": "The current term runs for months yet, so nothing lapses tomorrow." },
+      "reveal": "Tomorrow is tied to the buyer's budget meeting. A figure the buyer can rely on meets that need, and the current term has months to run, so there is room to offer something other than a freeze."
+    }
+  },
+  {
+    "purpose": "generate_point",
+    "gate": "questions-2",
+    "reply": {
+      "question": "How could we give the buyer a figure to rely on without freezing the price?",
+      "key": { "label": "Offered a yes with a condition", "text": "Between a freeze and a refusal there is a yes that holds within a stated limit." },
+      "second": { "label": "Proposed a cap on yearly increases", "text": "A cap on each yearly increase gives the buyer a worst case to budget for." },
+      "third": { "label": "Tied the cap to our own costs", "text": "The cap can follow the host's own rates, so the promise matches the costs behind it." },
+      "reveal": "Offer a yes with a condition: a five-year renewal with a stated cap on each yearly increase. The buyer has a worst case to put in the budget, and the promise stays within what Ashgrove's own costs allow."
+    }
+  },
+  {
+    "purpose": "match_fact",
+    "reply": { "fact": "f-how" }
+  },
+  {
+    "purpose": "read_answer",
+    "reply": {
+      "specifics": [
+        { "shown": true, "quote": "pays the cloud host by usage" },
+        { "shown": false, "quote": "" }
+      ],
+      "gap": "none",
+      "touched": [],
+      "placement": "competent"
+    }
+  },
+  {
+    "purpose": "acknowledge",
+    "reply": "Scripted written acknowledgement: you looked past the people at the table to who carries the cost.\n\nScripted written reason: this answer reads as Competent because it found who carries the promise; naming what it gives up would move it up."
+  },
+  {
+    "purpose": "draft_note",
+    "reply": { "note": "Scripted written margin note: your reply names who carries the cost and offers a cap instead of a freeze." }
+  },
+  {
+    "purpose": "reflect_narrative",
+    "reply": "Scripted written narrative: your answers were strongest on who carries the cost of a frozen price."
+  },
+  {
+    "purpose": "variant",
+    "reply": { "note": "Scripted written variant note: with the host's rates held, a fixed price carries far less risk." }
+  }
+]

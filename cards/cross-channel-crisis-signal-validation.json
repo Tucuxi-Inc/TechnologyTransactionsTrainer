@@ -1,0 +1,174 @@
+{
+  "id": "cross-channel-crisis-signal-validation",
+  "kind": "habit",
+  "name": "Reading a crisis across channels",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "In a product launch crisis, pull complaints from every channel together, confirm a real defect before escalating, and give each stakeholder what they need.",
+  "tags": [
+    "product launch crisis",
+    "defect triangulation",
+    "sentiment monitoring",
+    "crisis escalation",
+    "executive crisis reporting",
+    "stakeholder communication",
+    "safety reporting",
+    "privilege"
+  ],
+  "when_to_use": [
+    "Weeks after a launch, complaints arrive through support tickets, reviews, forums and social media and no one has put them side by side.",
+    "Leadership wants a daily read on a launch problem, and it is unclear whether it is a real defect, user error or a few isolated cases.",
+    "A negative post or thread about the product is spreading fast and the team must decide whether and when to respond.",
+    "Dozens of people across regions and functions need crisis updates, but each needs different detail at a different pace."
+  ],
+  "when_not": [
+    "A single customer complaint or one contract dispute, where there is no pattern across channels to find.",
+    "The facts are settled and the task is now the legal response itself, such as a recall notice or an answer to a regulator."
+  ],
+  "key_ideas": [
+    "Confirm a suspected defect across at least three independent channels with consistent descriptions, and against normal levels, before treating it as real.",
+    "Read the same signals for legal duties too: a possible safety defect can start a short reporting clock with a regulator, so ask early whether one applies, measured against normal complaint levels.",
+    "Watch the speed of spread, not only the volume: how fast a negative story is moving decides whether intervening can still help.",
+    "Look for what customers praise as well as what they complain about; genuine strengths support recovery and a counter-message.",
+    "Package intelligence for the decision: a short summary for executives, detail for operating teams, each matched to that group's authority and timeline.",
+    "Set escalation triggers and reporting pace in advance: real time when a story is spreading or new defects appear, daily once patterns are stable."
+  ],
+  "misconceptions": [
+    "The loudest complaints show where the real problem is.",
+    "Waiting for clear confirmation before coordinating a response is the safe course.",
+    "Everyone on the crisis list should get the same update.",
+    "A crisis update sent to a large internal list is just an internal note and carries no legal weight."
+  ],
+  "criteria": [
+    {
+      "id": "signal-validated-before-escalating",
+      "statement": "Confirms a suspected defect across several independent channels and against a baseline before escalating it, and treats fast-spreading negative sentiment as its own trigger for a reputation response.",
+      "nudge": "Ask how you know this is more than noise.",
+      "smaller_steps": [
+        "How many separate channels describe the same problem in the same way?",
+        "What does a normal week of complaints look like for this product?"
+      ],
+      "reasoning": "Cross-checking sources prevents false alarms, and watching how fast sentiment spreads allows action before damage sets in. A launch always draws complaints, so the question is whether the current rate stands well clear of normal variation. Consistent technical detail across unrelated channels is stronger evidence than many posts on one thread."
+    },
+    {
+      "id": "escalation-matched-to-severity",
+      "statement": "Brings in executive leadership at once when severity is high or a recall is possible, and puts international teams first when complaints cluster in one region.",
+      "nudge": "Consider what in the reports would change who needs to know today.",
+      "smaller_steps": [
+        "Does anything in the reports suggest a safety issue or a possible recall?",
+        "Are the complaints clustered in one region or one production run?"
+      ],
+      "reasoning": "Clear escalation rules bring in the right decision-makers without burying executives in every update. A possible recall changes the stakes, and counsel asks at once whether the facts could trigger a duty to report to a product-safety regulator, checking the current rule and deadline, since some run from when the company first had the information. A regional cluster points to a cause the local team is best placed to check."
+    },
+    {
+      "id": "response-fits-the-cause",
+      "statement": "Leans on amplifying genuine positive feedback when it is a large share of the total, and puts the operational fix ahead of messaging when a defect is confirmed across production batches.",
+      "nudge": "Look at whether the problem lies in the product or in how it is seen.",
+      "smaller_steps": [
+        "Is the defect confirmed in more than one batch?",
+        "How much of the feedback is positive, and about what?"
+      ],
+      "reasoning": "The response has to match the cause and what the company can actually do. Messaging cannot fix a real defect and tends to make it worse if it seems to deny one. Where most feedback is good, amplifying genuine customer voices can carry recovery, but counsel checks the advertising rules on endorsements first, since reposting praise from paid or connected posters may need a disclosure."
+    },
+    {
+      "id": "reporting-pace-set-by-events",
+      "statement": "Moves to real-time reporting when a story is spreading or new defects appear, and returns to a daily cycle once patterns are stable.",
+      "nudge": "Think about what decisions are due before the next report.",
+      "smaller_steps": [
+        "Has anything new appeared since the last report?",
+        "Who would act differently if they heard this today rather than tomorrow?"
+      ],
+      "reasoning": "Reporting frequency should match how urgent the decisions are without overwhelming the people receiving it. Real-time updates during a stable period wear out attention that will be needed later. Switching modes on stated triggers keeps everyone clear about why the pace changed."
+    },
+    {
+      "id": "words-chosen-for-the-record",
+      "statement": "Writes crisis intelligence so that confidence and source are plain, keeps speculation out of wide distribution, and routes legal assessments through counsel to a narrower group.",
+      "nudge": "Think about who else might read this update one day.",
+      "smaller_steps": [
+        "Would this sentence read fairly if quoted back in a lawsuit?",
+        "Does this conclusion need to reach the whole list, or only those deciding?"
+      ],
+      "reasoning": "Wide crisis updates are business records that can surface in litigation or a regulator's inquiry. Counsel separates what is confirmed from what is suspected, so a working guess does not read later as an admission. Legal analysis goes to a small group with counsel, because spreading it across a large list tends to weaken any claim of privilege."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who needs to hear about this problem in real time, and who only daily?",
+      "Who outside the company could later ask to see what is written about this problem now?"
+    ],
+    "what": [
+      "What baseline of complaints would this product draw in a quiet week, and how far above it is this?",
+      "What fact would settle, one way or the other, whether this is a real defect?"
+    ],
+    "when": [
+      "When did the company first have information pointing to a real defect, and who held it?"
+    ],
+    "how": [
+      "How fast are the complaints spreading, and through which channels?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Watching each channel on its own and reacting to the loudest complaint.",
+      "remedy": "Bring the channels together and cross-check before deciding what is real."
+    },
+    {
+      "sign": "Sending the same update to every stakeholder.",
+      "remedy": "Tailor each update to the recipient's role, authority and decision timeline."
+    },
+    {
+      "sign": "Reading only the negative feedback.",
+      "remedy": "Track what customers praise as well, for recovery and counter-messaging."
+    },
+    {
+      "sign": "Waiting for clear confirmation before coordinating any response.",
+      "remedy": "Set triggers early and act on patterns as they form, stating the confidence level."
+    },
+    {
+      "sign": "Treating every report as equally reliable.",
+      "remedy": "Weigh technical detail, whether the customer is verified, and consistency across sources."
+    }
+  ],
+  "levels": {
+    "novice": "Reacts to the loudest complaint, sends everyone the same update, and reads only the negative feedback.",
+    "competent": "Checks a problem across several channels before calling it a defect and tailors updates by role, but treats every report as equally reliable.",
+    "expert": "Triangulates against a baseline, presets triggers, asks early whether a safety-reporting duty applies, writes updates fit to be read later, and names the fact that would change its call."
+  },
+  "examples": [
+    "Three weeks after Halden Audio launches a wireless speaker, forum posts, support tickets and app-store reviews describe the same charging fault, mostly in units from one plant. The team compares the rate with the usual return level, briefs executives that day, alerts the overseas operations team to the cluster, and holds any counter-message until the cause is known."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-crisis-communication-sequencing",
+        "adds": "Set escalation triggers and reporting pace before they are needed, bring executives in at once on any sign of a recall or safety issue, and send a regional cluster to the local team first.",
+        "reviewed": true
+      },
+      {
+        "card": "u-inference-marking",
+        "adds": "Treat each wide crisis update as a record that may be read later in a lawsuit, so mark what is confirmed and what is suspected, and send legal assessments only to the small group deciding with counsel.",
+        "reviewed": true
+      },
+      {
+        "card": "u-multi-source-data-reconciliation",
+        "adds": "Before calling a launch complaint a defect, look for the same technical description in three or more unrelated channels and compare the rate with a normal week, since many posts on one thread count as one source.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "cross-channel-crisis-signal-validation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

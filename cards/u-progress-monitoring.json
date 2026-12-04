@@ -1,0 +1,140 @@
+{
+  "id": "u-progress-monitoring",
+  "kind": "habit",
+  "name": "Track real progress",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Check at intervals whether the work is actually getting closer to its goal, and change course when it stalls, drifts or burns too much.",
+  "tags": [
+    "progress-tracking",
+    "monitoring",
+    "goal-orientation",
+    "self-regulation",
+    "negotiation-stall",
+    "issues-list",
+    "deal-timeline",
+    "strategy-change"
+  ],
+  "when_to_use": [
+    "A contract negotiation has gone through several rounds of markup and the open-issues list is not getting shorter.",
+    "A diligence review or contract migration project is under way with a budget and a deadline, and it is unclear whether pace matches plan.",
+    "A signing date, quarter end or launch is fixed, and a stalled point could make the deal miss it.",
+    "Effort is being spent but it is unclear whether the goal is any closer."
+  ],
+  "when_not": [
+    "A short, single-step task where checking progress would take longer than finishing it.",
+    "A slow, deliberate pause is itself the strategy, such as waiting out the other side; the lack of motion is not a stall.",
+    "The goal itself is unsettled because the business has not decided what it wants; settle the goal before measuring progress toward it."
+  ],
+  "key_ideas": [
+    "Activity is not progress. Measure distance to the goal and the quality of intermediate work, not hours spent.",
+    "If you cannot say what progress the last stretch of focused effort produced, you are probably stuck and should change something: the strategy, how you frame the problem, or take a break.",
+    "Set progress markers at the start: what done looks like, what intermediate states show advancement, and what would show you are stuck.",
+    "Watch the rate, not just the direction: at this pace, will the goal be reached in the time available, or are returns diminishing?",
+    "Check for drift: are you on a tangent, is the approach still aligned with the goal, and have conditions changed enough to revise the goal itself?",
+    "In a negotiation, ask whom the delay costs more. A stall that costs the other side is leverage; one that costs your client calls for a change of approach, such as a call between principals or a package trade."
+  ],
+  "misconceptions": [
+    "Effort expended equals advancement made.",
+    "Progress only needs assessing when the task is finished.",
+    "Time spent is a fair measure of progress.",
+    "As long as some progress is visible, the current approach is worth continuing."
+  ],
+  "criteria": [
+    {
+      "id": "flag-the-stall-early",
+      "statement": "The answer flags a possible impasse when no progress has been made over a set interval, and considers a change of strategy when the rate falls too low to sustain.",
+      "nudge": "Look back over the last stretch of work and name what actually moved.",
+      "smaller_steps": [
+        "What has changed since the last checkpoint?",
+        "What might the other side need that your markups have not offered?"
+      ],
+      "reasoning": "Early detection prevents staying with a failing approach because of what has already been spent on it. An experienced counsel sets the interval in advance so the check happens. When a point has gone two rounds without movement, the counsel asks what is really behind the other side's position before sending a third markup on it."
+    },
+    {
+      "id": "speed-against-quality",
+      "statement": "The answer slows down and verifies when progress is fast but quality is slipping, and judges whether a slow but high-quality pace is acceptable.",
+      "nudge": "Ask whether a burst of speed came from cutting a step.",
+      "smaller_steps": [
+        "What did you skip to go this fast?"
+      ],
+      "reasoning": "Speed without quality is only apparent progress. An experienced counsel treats unexpectedly fast progress as a reason to check the work. When the other side suddenly concedes many points at once, the counsel looks for what moved elsewhere, such as a new definition or a changed cross-reference."
+    },
+    {
+      "id": "progress-against-cost",
+      "statement": "The answer reassesses the approach when resources are being used faster than progress justifies, and invests spare resources in verification when ahead of schedule.",
+      "nudge": "Compare the share of the budget used with the share of the work done.",
+      "smaller_steps": [
+        "How much of the time or budget is gone, and how much of the work is done?"
+      ],
+      "reasoning": "Progress has to be measured against cost. An experienced counsel compares the two shares and uses any surplus to verify rather than to coast. When the work is over budget, the counsel tells the client early and offers a choice, such as narrowing scope or accepting more risk, rather than delivering the overrun as a surprise."
+    },
+    {
+      "id": "movement-toward-the-goal",
+      "statement": "The answer stops and realigns when progress is sideways rather than toward the goal, and rethinks how the goal was broken down when subgoals are met while the main goal recedes.",
+      "nudge": "Check whether the pieces you have finished add up to the outcome you need.",
+      "smaller_steps": [
+        "Is the main goal closer now than when the subgoals were set?",
+        "Which open point matters enough to the business to risk the date?"
+      ],
+      "reasoning": "Activity is not progress; only movement toward the goal counts. Subgoals met while the main goal slips mean the breakdown itself needs another look. A counsel winning clause after clause while the signing date slides should ask whether the business would rather close now on the points that remain."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who bears the cost if this work keeps stalling, and do they know it is stalling?"
+    ],
+    "what": [
+      "What would tell you that this approach is stuck rather than slow?",
+      "What has the last round of work actually moved?",
+      "What different approach would move this work toward its goal faster than the one now in use?"
+    ],
+    "whether": [
+      "At this rate, will you reach the goal in the time available?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Reports hours worked as the measure of how far along the matter is.",
+      "remedy": "Report what is done and what remains against the markers set at the start."
+    },
+    {
+      "sign": "Keeps going with an approach because it shows a little progress.",
+      "remedy": "Ask whether the rate justifies continuing, or whether a different approach would be faster."
+    },
+    {
+      "sign": "Sends another markup on a point that has not moved in two rounds.",
+      "remedy": "Change the channel or the offer: a call, a trade across issues, or escalation to the decision makers."
+    }
+  ],
+  "levels": {
+    "novice": "Counts rounds of markup or hours billed as progress and learns the deal is behind only when the date arrives.",
+    "competent": "Tracks the issues list at milestones and notices an obvious stall, but does not ask whether points are truly closing or just being traded back and forth.",
+    "expert": "Measures the open issues and the rate they close against the deadline, spots points that keep reopening, asks who the delay costs more, and changes approach early."
+  },
+  "examples": [
+    "Halfway through a review with most of the budget spent, a counsel sees that only a third of the agreements have been checked and raises a change of approach, such as sampling, before the money runs out.",
+    "With the signing date a week away, a counsel sees that the same three liability points have been traded back and forth in each markup and proposes a call between the business leads to settle them as a package."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-comprehension-monitoring",
+      "u-effort-allocation",
+      "u-error-detection",
+      "u-help-seeking-judgment",
+      "u-outcome-assessment",
+      "u-strategy-adjustment"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-progress-monitoring",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

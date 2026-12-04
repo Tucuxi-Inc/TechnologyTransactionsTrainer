@@ -1,0 +1,16 @@
+{
+  "name": "technology-transactions-trainer-desktop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build --bundles app",
+    "check:release-app": "scripts/release-app.sh",
+    "icons": "tauri icon icon-src/icon.svg --output src-tauri/icons --png 32,128,256,512"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.12.2"
+  }
+}

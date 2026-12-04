@@ -1,0 +1,31 @@
+{
+  "id": "liability-caps",
+  "kind": "topic",
+  "name": "Liability caps",
+  "what_it_is": "A liability cap is a clause that limits how much one side can be made to pay the other if something goes wrong under the contract. It is usually set as a multiple of the fees, or as a fixed sum.",
+  "why_business_cares": "Without a cap, one bad incident could cost more than the whole customer relationship earns. With one, the company can price the risk and tell its insurer and its board what the worst case looks like.",
+  "usual_positions": [
+    "The vendor offers a cap at twelve months of fees.",
+    "The customer asks for a higher cap, or for no cap, on data breaches and confidentiality.",
+    "A middle position is a separate, higher 'super cap' for data breaches."
+  ],
+  "what_to_ask": [
+    "What is the cap today, and what is it a multiple of?",
+    "Which kinds of loss does the customer want outside the cap?",
+    "What would a breach of this kind realistically cost us?"
+  ],
+  "pitfalls": [
+    { "sign": "A carve-out for data breaches is agreed without a number attached.", "remedy": "Ask for a stated sum or multiple, so the exposure is something finance can plan for." }
+  ],
+  "check_questions": [
+    "If this term were removed, what is the largest amount we could be asked to pay?"
+  ],
+  "glossary": [
+    { "term": "Cap", "meaning": "The most one side can be made to pay under the contract." },
+    { "term": "Carve-out", "meaning": "A kind of loss that sits outside the cap." },
+    { "term": "Super cap", "meaning": "A second, higher cap that applies to named kinds of loss." }
+  ],
+  "links": { "works_with": [] },
+  "provenance": { "origin": "model_drafted", "reviewed": true, "reviewer": "Kevin Keller", "reviewed_on": "2026-11-26", "source_skill": "draft" },
+  "sample_only": true
+}

@@ -1,0 +1,67 @@
+{
+  "id": "who-else-is-affected",
+  "kind": "habit",
+  "name": "Who else is affected",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Before you answer a deal question, list everyone who will live with the answer after the signing.",
+  "tags": ["stakeholders", "consequences", "after the signature"],
+  "when_to_use": [
+    "A colleague asks you to agree to a term that shifts risk or cost",
+    "The request comes from the person who is paid for closing, not the person who handles problems later"
+  ],
+  "when_not": [
+    "A pure formatting or housekeeping change that moves no risk or cost"
+  ],
+  "key_ideas": [
+    "The people in the negotiation are rarely the only people who carry the result.",
+    "A promise made at signing is kept, or broken, by teams who were not in the room.",
+    "Follow a problem from the first phone call to the person who pays for it."
+  ],
+  "misconceptions": [
+    "Thinking the person asking is the only stakeholder, because they are the one in front of you."
+  ],
+  "criteria": [
+    {
+      "id": "after-the-sale",
+      "statement": "Names the teams who deal with the consequences after the deal closes, not only the people who negotiated it.",
+      "nudge": "Think about the day something goes badly a year from now. Who is in the room that day?",
+      "smaller_steps": [
+        "If there is a breach next year, who gets the first phone call, and who writes the check?"
+      ],
+      "reasoning": "An experienced counsel pictures the term being used, not just agreed. Sales is paid for the signature; support, finance and engineering are paid for the aftermath. Asking who is on the receiving end of the first bad day finds the people whose view the deal team has not heard."
+    },
+    {
+      "id": "who-says-yes",
+      "statement": "Works out who has the authority to accept the risk, which may not be the person asking.",
+      "nudge": "Is the person asking the same person who is allowed to accept this kind of risk for the company?",
+      "smaller_steps": [
+        "Whose budget or sign-off does this risk really sit on?"
+      ],
+      "reasoning": "Legal advises; the business decides. A salesperson can want a deal without having the authority to take on uncapped exposure. Counsel who finds the right decision-maker early turns a private favor into a proper decision."
+    }
+  ],
+  "question_stems": {
+    "who": ["Who gets the first call when this fails?", "Who pays if it does?"],
+    "what": ["What will that team be asked to do that they do not do today?"],
+    "whether": ["Whether the people who live with this have been asked."]
+  },
+  "pitfalls": [
+    { "sign": "You answer only to the person who sent the request.", "remedy": "Write down two other people who will touch this term after signing, before you reply." }
+  ],
+  "levels": {
+    "novice": "Answers the person asking, and checks the contract text.",
+    "competent": "Lists the other teams affected when prompted.",
+    "expert": "Maps the first call, the cost and the decision-maker before anyone asks, and says so in plain words."
+  },
+  "examples": [
+    "A sales lead asks for a promise that support will answer within an hour. Support was never told."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": ["why-now", "offer-a-yes-if"],
+    "general_moves": []
+  },
+  "provenance": { "origin": "model_drafted", "reviewed": false, "source_skill": "draft" },
+  "depth": "teaching"
+}

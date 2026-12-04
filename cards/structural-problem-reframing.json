@@ -1,0 +1,174 @@
+{
+  "id": "structural-problem-reframing",
+  "kind": "habit",
+  "name": "Change the structure instead",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "When a direct fix is blocked or costly, ask whether a different entity, agreement layout or process would make the problem easier to solve.",
+  "tags": [
+    "structural-thinking",
+    "problem-reframing",
+    "complexity-management",
+    "contracting-entity",
+    "affiliate-agreements",
+    "master-agreement-structure"
+  ],
+  "when_to_use": [
+    "A compliance requirement or contract term is hard to meet directly, and a different contracting entity might meet it more easily.",
+    "Deciding between one agreement covering several affiliates and separate simpler agreements for each.",
+    "A deal or process has grown unwieldy, and the current structure seems to be the source of the friction.",
+    "A customer or regulator needs a license, certification or local presence that only one of your client's entities holds."
+  ],
+  "when_not": [
+    "Restructuring would cost more to set up than it saves over time; work within the current structure.",
+    "The new structure would exist only to dodge a rule or obligation, and the regulator, court or counterparty is likely to look through it.",
+    "A crisis or hard deadline leaves no time to set up a new entity or agreement; solve it within the existing structure and revisit later."
+  ],
+  "key_ideas": [
+    "When a problem will not yield within the current structure, ask whether changing the structure would make it easier.",
+    "Entities, agreement layouts and processes are design choices, not fixed constraints.",
+    "Sometimes two simple agreements beat one complex one; combining everything can hide complexity rather than remove it.",
+    "A structural change is an investment: weigh the cost of the transition against the ongoing benefit.",
+    "After handling an extremely complex matter, check whether your sense of what is simple has been distorted.",
+    "Changing which entity signs changes who is liable, whose assets back the promises, who may perform and which affiliates may use the deliverables; check each before proposing it."
+  ],
+  "misconceptions": [
+    "Putting everything in one agreement is always the simplest option.",
+    "The existing corporate and process structure is a given you must work within.",
+    "Your sense of how complex a matter is stays reliable from one matter to the next.",
+    "If a new structure technically meets the requirement, regulators and counterparties will treat it as meeting it."
+  ],
+  "criteria": [
+    {
+      "id": "explores-structural-alternatives",
+      "statement": "When the direct approach is blocked, the answer looks for a structural alternative and restructures where that is easier than meeting the requirement directly.",
+      "nudge": "Look at who is signing and how the deal is laid out, not just at the clause in front of you.",
+      "smaller_steps": [
+        "Which entity or process is creating the constraint here?",
+        "Would the new structure reflect how the work is actually done?"
+      ],
+      "reasoning": "Work around obstacles rather than through them when that is more efficient, and ask whether you are solving the right problem at the right level. Then doubt the workaround: does the new structure match what actually happens, or only change the paperwork? Ask also whether the counterparty will accept a different or smaller entity, since a customer may then demand a parent guarantee."
+    },
+    {
+      "id": "weighs-total-complexity",
+      "statement": "The answer compares a combined structure with parallel simpler ones by their total burden, and splits them where the combined version hides complexity.",
+      "nudge": "Count the work each option creates over the life of the deal, not just on signing day.",
+      "smaller_steps": [
+        "What extra work does the single combined agreement create later?"
+      ],
+      "reasoning": "Apparent simplicity can mask actual complexity, so measure the true total cost of each layout. Splitting one agreement into two also changes risk terms: each may carry its own liability cap, which can double the exposure, and a default under one may no longer reach the other. Check those effects alongside the administrative ones."
+    },
+    {
+      "id": "rechecks-complexity-calibration",
+      "statement": "The answer checks whether a recent experience with an unusually complex matter is distorting its judgment of how complex this one is.",
+      "nudge": "Ask what you are comparing this matter against.",
+      "smaller_steps": [
+        "Would this matter look simple to someone who has not just handled a much harder one?"
+      ],
+      "reasoning": "Experience with extremes distorts normal perception. If the problem now seems trivial, or you have just come off an exceptionally complex matter, explicitly verify your calibration before deciding how much review it needs."
+    },
+    {
+      "id": "assesses-transition-cost",
+      "statement": "The answer weighs the one-time cost of a structural change, including approvals and transitions, against its ongoing benefit before recommending it.",
+      "nudge": "Price the change itself, not only the world after it.",
+      "smaller_steps": [
+        "What approvals and transitions would the change require?"
+      ],
+      "reasoning": "Structure changes are investments, not just costs. If the change costs more than its ongoing benefit, work within the current structure; if it enables lasting efficiency, invest in the transition and consider its second-order effects."
+    },
+    {
+      "id": "tests-the-structure-holds",
+      "statement": "Before recommending a structural fix, the answer checks that it has a real business purpose, matches how the work is done, and will be accepted by the regulator and the counterparty.",
+      "nudge": "Picture the regulator or the other side's counsel reading the new structure.",
+      "smaller_steps": [
+        "Who must approve or accept the new structure?",
+        "What would happen if a regulator or court looked through it?"
+      ],
+      "reasoning": "A structure built only to avoid a rule invites the regulator or a court to look through it, and a counterparty asked to deal with a thinly funded subsidiary will push back. Experienced counsel name the purpose, check that people, assets and performance sit in the entity on paper, and get tax or regulatory specialists in early where the change touches their field."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who would be liable, and whose assets would stand behind the promises, if the deal were moved to a different structure?"
+    ],
+    "what": [
+      "What would this problem look like if a different entity were the party to the contract?",
+      "What is the true total complexity cost of each way of laying out this deal?"
+    ],
+    "how": [
+      "How is the other side likely to react to dealing with a different entity?"
+    ],
+    "whether": [
+      "Would a different contracting entity or agreement layout make the problem in this request easier to solve?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Pushing harder against a requirement within the current structure.",
+      "remedy": "Step back and ask whether a different entity, agreement layout or process removes the obstacle."
+    },
+    {
+      "sign": "Folding every party and service into one agreement for the sake of simplicity.",
+      "remedy": "Compare the total burden of separate, simpler agreements."
+    },
+    {
+      "sign": "Recommending a restructure without pricing the approvals and transition it needs.",
+      "remedy": "Weigh the transition cost and second-order effects against the ongoing benefit."
+    },
+    {
+      "sign": "Proposing a contracting entity that has no staff, assets or role in the work.",
+      "remedy": "Match the contracting entity to who actually performs, or expect the counterparty or a regulator to look through it."
+    }
+  ],
+  "levels": {
+    "novice": "Works within the existing structure and does not see structural options.",
+    "competent": "Recognizes obvious structural alternatives, but may overcomplicate the result.",
+    "expert": "Sees structural options, tests each for where liability, credit risk and obligations end up and whether it will hold up on substance, and works within the structure when change does not pay."
+  },
+  "examples": [
+    "A government buyer requires a security accreditation that only one subsidiary of a cloud provider holds, so counsel proposes that the subsidiary sign, rather than trying to qualify the parent.",
+    "A customer with two affiliates wants services for both. Counsel compares one master agreement with both affiliates as parties against two separate agreements, each with its own work orders and purchase orders, and picks the separate agreements as cleaner to run.",
+    "A software vendor agrees to separate agreements for a customer's two subsidiaries to simplify billing. Its counsel notices each agreement has its own liability cap, doubling the vendor's exposure, and adds a combined cap across both."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "document-lifecycle-intelligence",
+      "epistemic-validation-reconciliation",
+      "expertise-authority-boundary-recognition-enhanced",
+      "information-architecture-flow",
+      "post-task-reflection-process-improvement",
+      "precedent-based-reasoning",
+      "strategic-multi-objective-optimization",
+      "strategic-timing-window-recognition-enhanced",
+      "systems-architecture-reasoning",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-difficulty-estimation",
+        "adds": "Right after an unusually complex matter, ask what you are comparing the new one against, and verify your sense of how simple it is before deciding how much review it gets.",
+        "reviewed": true
+      },
+      {
+        "card": "u-strategy-adjustment",
+        "adds": "When pushing harder on a clause or requirement stalls, look at who signs and how the deal is laid out; a different contracting entity or separate agreements may remove the obstacle.",
+        "reviewed": true
+      },
+      {
+        "card": "u-systemic-impact-tracing",
+        "adds": "Before proposing a new signing entity or split agreements, check who becomes liable, whose assets back the promises, and whether each agreement now carries its own cap, doubling the exposure.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "structural-problem-reframing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

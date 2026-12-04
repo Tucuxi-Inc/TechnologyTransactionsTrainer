@@ -1,0 +1,173 @@
+{
+  "id": "crisis-driven-financial-engineering-with-portfolio-coherence",
+  "kind": "habit",
+  "name": "Rescue a money-losing product",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When a product loses money on every unit, work several cost levers at once while tracking how each cut ripples across related products.",
+  "tags": [
+    "crisis triage",
+    "negative unit economics",
+    "portfolio interdependency",
+    "constraint decomposition",
+    "real options preservation",
+    "resource constraint validation",
+    "supplier renegotiation",
+    "feature removal"
+  ],
+  "when_to_use": [
+    "A product loses money on each unit sold and its survival is in question, while related products share its features or parts.",
+    "One round of line-item cost cutting will not close the gap, so parts, freight, engineering and promotion costs must move at once.",
+    "Cutting a feature from one product would break feature parity or customer expectations across the rest of the line.",
+    "Counsel is pulled into a cost push: reopening supplier pricing, changing freight terms or dropping a feature customers were sold."
+  ],
+  "when_not": [
+    "The product's economics are healthy and the ask is a routine savings target handled through normal procurement.",
+    "The product stands alone, sharing no features, parts or customer promises with others; plain cost cutting will do.",
+    "The decision to discontinue the product is already made; the work is an orderly exit plan, not a rescue."
+  ],
+  "key_ideas": [
+    "Break the crisis into separate cost levers (parts, freight, one-time engineering, promotion, support), give each an owner, a target and a check of what current contracts allow, and work them in parallel.",
+    "A cut that helps one product can break feature parity or customer expectations across the line; map those ripples before committing.",
+    "Make cross-product feature decisions conditional, with stated conditions for going ahead, until costs are confirmed; this keeps options open.",
+    "Look for another way to deliver the same customer value, such as letting customers manage a feature themselves instead of the company's support team.",
+    "Test recovery plans against what the team has actually delivered before; a plan that outruns capacity sets up the next crisis.",
+    "Keep confirmed savings separate from probable and hoped-for savings, and review progress on a fixed schedule."
+  ],
+  "misconceptions": [
+    "Cutting the biggest line items one at a time is the fastest route to recovery.",
+    "A feature decision on one product affects only that product.",
+    "A bold recovery roadmap shows commitment, whatever the team's track record.",
+    "A savings target written into the plan is a saving in hand."
+  ],
+  "criteria": [
+    {
+      "id": "classify-the-crisis-severity",
+      "statement": "Decides whether the product's losses threaten its survival and whether related products will be affected, and escalates to a coordinated rescue only when they do.",
+      "nudge": "Measure the gap between where the product is and where it breaks even.",
+      "smaller_steps": [
+        "How large is the per-unit loss compared with an ordinary savings target?",
+        "By when does the product's fate become irreversible?"
+      ],
+      "reasoning": "When the per-unit loss is material or the product's survival is in doubt, ordinary cost optimization is too slow and too narrow, and a coordinated rescue is warranted. When the analysis finds ripple effects on related products, the rescue also needs a map of those dependencies. Counsel adds a doubt the finance team may skip: how much of the loss is locked in by contract, through committed volumes, fixed prices or promised features, and how soon each commitment can change."
+    },
+    {
+      "id": "rank-the-cost-levers",
+      "statement": "Ranks cost levers by likely savings against the effort to capture them, and works the largest in parallel.",
+      "nudge": "Compare what each lever could save with what it would take to pull it.",
+      "smaller_steps": [
+        "Which lever offers the largest per-unit saving?",
+        "Which levers depend on each other and need coordination?"
+      ],
+      "reasoning": "Large per-unit savings in parts point to supplier negotiation and should-cost modeling (an estimate of what a part ought to cost from its materials and labor). Freight that is a large share of cost points to the shipping mix, and avoidable one-time engineering points to reusing tooling. A lever's yield depends on leverage: a supplier facing the loss of the program may trade price for a longer term or more volume, while one with other buyers will give little."
+    },
+    {
+      "id": "sequence-portfolio-decisions",
+      "statement": "Makes feature decisions that bind other products conditional on validated costs, and weighs alternative ways of delivering the feature before committing.",
+      "nudge": "Ask which products inherit this decision.",
+      "smaller_steps": [
+        "Which other products must keep parity with this one?",
+        "Is there another way to deliver this feature that costs less to run?"
+      ],
+      "reasoning": "When a feature decision creates parity requirements across products, an experienced counsel treats it as a conditional commitment pending cost validation. Where alternative ways to deliver the feature exist, they compare the full cost of each, including the cost of managing it, before committing. Premature commitments compound the cost problem and give away flexibility. Counsel also checks what customers and resellers were promised, since dropping a sold feature can start a dispute."
+    },
+    {
+      "id": "test-plans-against-capacity",
+      "statement": "Compares the recovery plan and wider roadmap with the team's past delivery record, and forces prioritization when they do not match.",
+      "nudge": "Look at what the team has actually shipped, not what it plans.",
+      "smaller_steps": [
+        "How does the planned scope compare with what the team delivered in a similar period?",
+        "Which commitment would you drop first?"
+      ],
+      "reasoning": "If roadmap scope exceeds the team's historical delivery by more than about a quarter, an experienced counsel forces an explicit prioritization discussion. If the crisis exposes a wider problem in how resources are allocated, broader strategic commitments are adjusted too. Plans grounded in market opportunity alone tend to outrun the team."
+    },
+    {
+      "id": "separate-confirmed-from-hoped-for",
+      "statement": "Distinguishes confirmed savings from probable and aspirational ones, and sets up regular validation when much of the target is unproven.",
+      "nudge": "Ask how much of the target is secured and how much is hoped for.",
+      "smaller_steps": [
+        "Which savings are already secured by a signed agreement or a completed change?",
+        "What would the plan look like if the aspirational savings never arrived?"
+      ],
+      "reasoning": "When more than half of the target rests on aspirational savings, an experienced counsel sets up a validation process with explicit probabilities and regular reviews. When several programs show the same cost trouble, the review becomes a standing process. That keeps commitments tied to what is known. For counsel, a saving is confirmed only when the amendment is signed, any notice period has run and nothing lets the supplier take it back."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who holds the leverage with the suppliers and customers whose terms would have to change, and how does that shape what you can ask for?"
+    ],
+    "what": [
+      "What does a cut to this product do to the other products in the line?",
+      "What share of the savings this product needs is already locked in rather than merely expected?",
+      "What do the current supplier and customer contracts let you change, and how soon?"
+    ],
+    "how": [
+      "How does the work now being asked of the team compare with its past delivery record?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Cutting line items one by one without checking related products or delivery capacity.",
+      "remedy": "Run coordinated workstreams and map cross-product effects before committing."
+    },
+    {
+      "sign": "Deciding a feature's fate on one product's costs alone.",
+      "remedy": "Make the decision conditional and look for other ways to deliver the same value."
+    },
+    {
+      "sign": "Building the roadmap from market opportunity without checking capacity.",
+      "remedy": "Ground commitments in the team's delivery record and use the crisis to reset scope."
+    },
+    {
+      "sign": "Reporting hoped-for savings as if they were secured.",
+      "remedy": "Keep confirmed, probable and aspirational savings in separate columns."
+    },
+    {
+      "sign": "Announcing a feature removal or supplier switch before checking the contracts.",
+      "remedy": "Review customer promises, supplier commitments and notice periods first; the cheapest lever may be one the contract forbids."
+    }
+  ],
+  "levels": {
+    "novice": "Cuts the largest line item first, one at a time, without checking what the cut does to related products or whether the team can deliver it.",
+    "competent": "Runs parallel cost workstreams with owners and targets, and flags where a cut affects other products in the line.",
+    "expert": "Separates secured from hoped-for savings, makes cross-product feature calls conditional, tests targets against delivery record, and asks which levers the contracts allow."
+  },
+  "examples": [
+    "A maker of home security cameras finds its newest model loses money on every unit. Instead of only pressing the parts supplier, the team runs parallel work on parts, freight mix and promotion, and holds off removing a cloud feature until it knows whether the sister model would have to drop it too.",
+    "Asked to cut the cost of a setup service, product counsel checks the retail listings and reseller agreements first and finds the service was promised in writing. The team offers self-service setup to new buyers while honoring the promise to existing ones."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-dependency-cascade-mapping",
+        "adds": "Before cutting a feature or part, list which sister products must keep parity and what customers and resellers were promised, and make the cut conditional until those costs are confirmed.",
+        "reviewed": true
+      },
+      {
+        "card": "u-goal-decomposition",
+        "adds": "Split the loss into cost levers such as parts, freight, engineering and promotion, give each an owner and a target, and check what current contracts let each lever change and how soon.",
+        "reviewed": true
+      },
+      {
+        "card": "u-uncertainty-tracking",
+        "adds": "Count a saving as confirmed only once the amendment is signed, any notice period has run and nothing lets the supplier take it back; keep probable and hoped-for savings in their own columns.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "crisis-driven-financial-engineering-with-portfolio-coherence",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

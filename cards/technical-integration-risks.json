@@ -1,0 +1,124 @@
+{
+  "id": "technical-integration-risks",
+  "kind": "topic",
+  "name": "Technical integration risk",
+  "what_it_is": "The risk that two systems, or a new system and an old one, will not connect properly, perform as needed or meet requirements once joined. It comes in five kinds: compatibility (protocols, data formats, versions), performance (speed, volume, scale), data (quality, migration, transformation), security (new weak points or compliance gaps) and operational (more complexity than the team can run and support).",
+  "why_business_cares": "An integration that fails or runs slowly hits the business where it is most critical: users cannot work, transactions stall, and launches slip, with financial consequences that grow with how central the connected systems are. Counsel's part is to find which technical promises the deal depends on and make sure the contract holds the vendor to them, with a remedy if they fail.",
+  "usual_positions": [
+    "Compatibility risk is low when both sides use standard web interfaces, common data formats and standard sign-in methods, and high with legacy systems, proprietary protocols or complex data transformations that need extensive custom work.",
+    "Performance risk rises with transaction volume, tight response-time targets and real-time, synchronous calls, where each step waits on the last.",
+    "Data migration risk rises with data volume, poor data quality, complex mapping between systems and a demand for zero downtime; high-risk migrations are phased, with data profiling and a parallel run.",
+    "High-risk integrations get a proof of concept or pilot, a phased rollout, tested rollback procedures and load testing before going live.",
+    "True zero-downtime migration needs sophisticated replication, so most organizations accept a brief maintenance window instead.",
+    "Vendor claims such as seamless integration, zero downtime or a short timeline are treated as claims to validate against documentation, test results and plans, not as facts.",
+    "Claims the deal depends on become contract terms: specifications as an exhibit, service levels with credits, acceptance testing tied to payment, and notice before breaking changes. A buyer with little leverage often gets only the last two."
+  ],
+  "what_to_ask": [
+    "What integration pattern is used, and have the integration points, dependencies and data flows been mapped?",
+    "What are the performance requirements: volume, response time and availability?",
+    "Has compatibility of protocols, data formats and authentication been verified against the customer's own versions?",
+    "What is the data migration strategy: how much data, how complex the transformation, and how much downtime is tolerable?",
+    "Has load testing been done at realistic volumes, and are recent results available?",
+    "What is the rollback plan if the integration fails, and who provides support and escalation when something breaks?",
+    "Which of the vendor's technical claims appear in the contract as commitments, and which live only in a proposal or sales presentation?",
+    "If the integration slips or underperforms, who bears the cost: is there acceptance testing, a remedy, or a right to exit?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The interface's real usage limit turns out to be far lower than its documentation says.",
+      "remedy": "Test under realistic load, ask for explicit usage-limit commitments, and build in retry handling."
+    },
+    {
+      "sign": "The vendor releases a new interface version that breaks the existing integration on short notice.",
+      "remedy": "Negotiate versioning commitments with a long deprecation notice, such as twelve months, and watch for deprecation announcements."
+    },
+    {
+      "sign": "Everyone assumed the source data was clean, and a large share of records fail validation.",
+      "remedy": "Profile the source data early, set data quality rules, and plan for cleansing."
+    },
+    {
+      "sign": "The initial data transfer takes weeks instead of days.",
+      "remedy": "Calculate transfer times realistically, allow for bandwidth limits, and use parallel and incremental syncs."
+    },
+    {
+      "sign": "The integration works in testing but fails under production load.",
+      "remedy": "Load test at simulated peak volumes with production-sized data."
+    },
+    {
+      "sign": "The integration account has administrator access to the whole database, or its keys sit in source code.",
+      "remedy": "Grant only the permissions the integration needs, keep credentials in a secrets manager and rotate them."
+    },
+    {
+      "sign": "Data travels between systems without encryption.",
+      "remedy": "Require encryption in transit for every connection under current standards, with certificate checks."
+    },
+    {
+      "sign": "The integration promises sit in a proposal that the agreement's entire-agreement clause (the term saying the contract is the whole deal) shuts out.",
+      "remedy": "Move the promises that matter into the contract as specifications, service levels, acceptance criteria or warranties, each with a remedy."
+    }
+  ],
+  "check_questions": [
+    "A vendor says its platform integrates seamlessly with every major enterprise resource planning (ERP) system. What would you ask before relying on that?",
+    "A vendor promises to migrate a large database with zero downtime. What evidence would make that promise credible?",
+    "A vendor quotes fast response times for nearly all requests at high volume. Why do the slowest responses under load matter more than the average?",
+    "Why does connecting every system directly to every other system get harder to maintain as the number of systems grows?",
+    "Your client's business team has already announced a launch date that depends on a vendor integration. Which contract term would you push for first?"
+  ],
+  "glossary": [
+    {
+      "term": "API (application programming interface)",
+      "meaning": "The defined way one software system requests data or actions from another."
+    },
+    {
+      "term": "Rate limit",
+      "meaning": "A cap on how many requests a system will accept in a period of time."
+    },
+    {
+      "term": "Deprecation notice",
+      "meaning": "Advance warning that a version or feature of an interface will stop being supported."
+    },
+    {
+      "term": "Proof of concept",
+      "meaning": "A small trial build that shows whether an integration can work before full commitment."
+    },
+    {
+      "term": "Load testing",
+      "meaning": "Simulating expected production volume to see whether a system holds up."
+    },
+    {
+      "term": "Percentile latency",
+      "meaning": "Response time measured at a share of requests, such as the slowest one percent, rather than as an average."
+    },
+    {
+      "term": "Point-to-point integration",
+      "meaning": "Connecting two systems directly; simple and fast, but hard to maintain as more systems are added."
+    },
+    {
+      "term": "Hub-and-spoke integration",
+      "meaning": "Routing connections through a central integration platform; easier to manage, but the hub can fail or slow everything."
+    },
+    {
+      "term": "Event-driven integration",
+      "meaning": "Systems publish and receive event messages through a broker; loosely coupled, but data may be briefly out of step."
+    },
+    {
+      "term": "Acceptance testing",
+      "meaning": "Agreed tests the delivered integration must pass before the customer accepts it, often tied to payment or to a right to reject."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "cascading-dependency-analysis",
+      "dynamic-legal-framework-construction",
+      "systemic-legal-impact-analysis"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "technical-integration-risks",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

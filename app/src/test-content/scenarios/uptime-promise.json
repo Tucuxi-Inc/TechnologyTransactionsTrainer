@@ -1,0 +1,75 @@
+{
+  "id": "uptime-promise",
+  "title": "The uptime promise",
+  "kind": "routine",
+  "level": "guided",
+  "sizing": { "stakes": 1, "complexity": 1, "reversibility": 2, "time": 1 },
+  "ask": {
+    "name": "Marcus",
+    "role": "Account Executive",
+    "text": "Quillon Analytics wants us to promise 99.99% uptime in the contract. Can I tell them we agree?"
+  },
+  "brief": "Marcus, an account executive at a software company, wants to promise a customer 99.99% uptime. You are the company's product counsel. This is the guided sample that shows how a session works.",
+  "suggestions": [
+    { "id": "sg-who", "word": "who", "text": "Who runs the service if it goes down?", "fact": "f-who" },
+    { "id": "sg-what", "word": "what", "text": "What do we promise today?", "fact": "f-what" },
+    { "id": "sg-when", "word": "when", "text": "When does the customer need an answer?", "fact": "f-when" },
+    { "id": "sg-where", "word": "where", "text": "Where is the service hosted?", "fact": "f-where" },
+    { "id": "sg-why", "word": "why", "text": "Why do they want 99.99%?", "fact": "f-why" },
+    { "id": "sg-how", "word": "how", "text": "How would we pay if we miss it?", "fact": "f-how" }
+  ],
+  "facts": [
+    { "id": "f-who", "text": "The platform team is on call, and support answers customers. Neither was asked about this number.", "word": "who", "matters": "most", "why": "It shows who will deal with a missed promise.", "who_knows": "Platform lead" },
+    { "id": "f-what", "text": "We promise 99.9% today, with a small service credit.", "word": "what", "matters": "yes", "why": "It shows how far the new number is from the usual one.", "who_knows": "Marcus" },
+    { "id": "f-when", "text": "They want an answer by the end of next week.", "word": "when", "matters": "no", "why": "The timing is ordinary.", "who_knows": "Marcus" },
+    { "id": "f-where", "text": "We host in one US cloud region.", "word": "where", "matters": "yes", "why": "One region makes a very high promise harder to keep.", "who_knows": "Engineering" },
+    { "id": "f-why", "text": "Their own customers have asked them for the same number.", "word": "why", "matters": "yes", "why": "It shows the number is being passed down a chain.", "who_knows": "Marcus" },
+    { "id": "f-how", "text": "Finance would owe service credits out of this quarter's budget.", "word": "how", "matters": "yes", "why": "It shows who pays when the promise is missed.", "who_knows": "Finance lead" }
+  ],
+  "points": [
+    {
+      "habit": "who-else-is-affected",
+      "target": "after-the-sale",
+      "question": "Marcus wants to tell the customer yes. Who besides Marcus will have to keep that promise once it is in the contract?",
+      "notices": [
+        { "label": "Named the platform team, who were never asked", "text": "The platform team keeps the service running, and nobody has asked them about 99.99%." },
+        { "label": "Named finance, who pay the credits", "text": "Finance pays the service credits if the promise is missed." },
+        { "label": "Named support, who take the calls", "text": "Support takes the calls when it goes down." }
+      ],
+      "reveal": "The platform team has to keep the service up, support takes the calls when it falls over, and finance pays the credits. None of them was asked about 99.99%, which is ten times stricter than the 99.9% the company promises today."
+    }
+  ],
+  "topics": [],
+  "advise": {
+    "audience": "Marcus, who is not a lawyer",
+    "good_points": [
+      "Name the teams who keep and pay for the promise.",
+      "Compare the new number with the current one."
+    ]
+  },
+  "variant": {
+    "changed_fact": "The service runs across three regions",
+    "still_holds": false,
+    "why": "Spreading the service across regions makes a higher promise easier to keep, so the worry about the platform team would shrink, though finance and support would still need to be asked."
+  },
+  "source": "seed",
+  "reviewed": false,
+  "sample": {
+    "point": 0,
+    "answers": [
+      { "label": "The platform team, support and finance", "kind": "hit", "shows": [0, 1, 2], "placement": "expert", "why": "This answer named all three teams who keep the promise before any further question.", "mentor": "You named the three teams who keep, answer for and pay for the promise. That is the whole chain after signing, and none of the three has been asked yet." },
+      { "label": "The customer", "kind": "partial", "shows": [], "mentor": "The customer is affected, yes, and you are right to count them. Who inside our own company has to keep the promise?" },
+      { "label": "I'm not sure", "kind": "unsure", "shows": [], "mentor": "That is a fair place to start. Picture the day the service goes down. Who at our company is awake?" }
+    ],
+    "nudge": "Think about the day the service goes down next year. Who is in the room that day?",
+    "smaller": {
+      "question": "If the service goes down for an hour next year, who gets the first phone call, and who writes the check?",
+      "answers": [
+        { "label": "Support takes the call and finance pays the credits", "kind": "hit", "shows": [1, 2], "mentor": "That finds two of the teams the signature never reached. Who keeps the service running?" },
+        { "label": "I'm not sure", "kind": "unsure", "shows": [], "mentor": "Start with the call. When a customer's service is down, who do they call?" }
+      ]
+    },
+    "reveal": "The platform team has to keep the service up, support takes the calls when it falls over, and finance pays the credits. None of them was asked about 99.99%, which is ten times stricter than the 99.9% the company promises today.",
+    "closing": "You now have a habit to carry into the next one: before you answer, picture the first bad day and list who is in the room."
+  }
+}

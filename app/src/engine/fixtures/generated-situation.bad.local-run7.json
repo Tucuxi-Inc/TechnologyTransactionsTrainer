@@ -1,0 +1,71 @@
+{
+  "title": "Executive Engagement for Cyber-Advisory Services",
+  "sizing": {
+    "stakes": 3,
+    "complexity": 2,
+    "reversibility": 2,
+    "time": 3
+  },
+  "ask": {
+    "text": "Hey, I'm trying to get the signature on the consulting services agreement with SentinelShield. They are insisting on an executive-level engagement for their Lead Security Architect to advise us on our core infrastructure. They want us to sign the draft they sent over by EOD Friday. Can we get this cleared so I can get it signed before the weekend?"
+  },
+  "brief": "You are product counsel for AegisFlow, a cybersecurity vendor that provides threat detection software. Leila, the VP of Partnerships, has reached out regarding a consulting services agreement with SentinelShield, a major infrastructure provider. SentinelShield wants to embed a key executive to provide strategic advisory services. The current draft of the agreement includes an employment-style clause for the SentinelShield executive, including a termination provision for 'cause.'",
+  "facts": {
+    "who": {
+      "question": "Who is the primary stakeholder on the SentinelShield side?",
+      "text": "The executive being embedded is the Chief Technology Officer of SentinelShield.",
+      "matters": true,
+      "why": "CTO involvement suggests a high-level strategic partnership rather than a simple tactical service.",
+      "who_knows": "Leila"
+    },
+    "what": {
+      "question": "What are the specific termination grounds defined in the current draft?",
+      "text": "The agreement uses the word 'cause' but does not provide a definition.",
+      "matters": true,
+      "why": "Undefined 'cause' allows for arbitrary termination which could trigger litigation.",
+      "who_knows": "Legal team"
+    },
+    "when": {
+      "question": "Why is there a hard deadline of Friday EOD?",
+      "text": "AegisFlow is launching a new product module on Monday that requires SentinelShield's technical validation.",
+      "matters": true,
+      "why": "The urgency explains why Leila might overlook aggressive legal protections.",
+      "who_knows": "Leila"
+    },
+    "where": {
+      "question": "Where does the consulting service actually take place?",
+      "text": "The executive will be working primarily on AegisFlow's internal production environments.",
+      "matters": false,
+      "why": "Geographic location is less relevant than the access level here.",
+      "who_knows": "Engineering team"
+    },
+    "why": {
+      "question": "Why does SentinelShield want this specific agreement structure?",
+      "text": "They want to ensure the executive is not poached by AegisFlow while they are advising.",
+      "matters": true,
+      "why": "This reveals their leverage and their primary concern (non-solicitous/non-compete).",
+      "who_knows": "Leila"
+    },
+    "how": {
+      "question": "How much influence does AegisFlow have over this specific partnership?",
+      "text": "AegisFlow is currently seeking a major contract from SentinelShield for their own software.",
+      "matters": true,
+      "why": "This determines the leverage available to AegisFlow during negotiations.",
+      "who_knows": "Leila"
+    }
+  },
+  "most": "who",
+  "advise": {
+    "audience": "Leila",
+    "good_points": [
+      "Identifies the specific risks of the undefined 'cause' termination.",
+      "Offers a conditional 'yes' based on adding a notice-and-cure period.",
+      "Connects the agreement terms to the Monday launch objective."
+    ]
+  },
+  "variant": {
+    "changed_fact": "AegisFlow already has a signed long-term exclusivity contract with SentinelShield.",
+    "still_holds": false,
+    "why": "The leverage shifts entirely to AegisFlow, allowing for a much stricter stance on the 'cause' definition and notice periods."
+  }
+}

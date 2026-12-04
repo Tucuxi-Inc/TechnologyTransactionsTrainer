@@ -1,0 +1,172 @@
+{
+  "id": "temporal-sequencing-window-management",
+  "kind": "habit",
+  "name": "Sequence the moves deliberately",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "When order and timing change the outcome, map what depends on what, catch closing windows, and make reversible moves before permanent ones.",
+  "tags": [
+    "temporal-reasoning",
+    "sequencing",
+    "reversible commitments",
+    "deal momentum",
+    "deadlines",
+    "compliance rollout",
+    "consent before closing",
+    "negotiation leverage"
+  ],
+  "when_to_use": [
+    "Steps in a deal or rollout depend on one another, and doing them in a different order would change the result.",
+    "A window is open, such as a counterparty's quarter-end or a budget cycle, and it will close.",
+    "It is open whether to seek approval before acting or to act first and inform afterward.",
+    "A negotiation is stalling, or moving faster than the client can safely follow."
+  ],
+  "when_not": [
+    "The steps are independent and their order changes nothing; just do them.",
+    "A contract or rule already fixes the order, such as a required consent or filing before closing; follow it rather than optimize it.",
+    "A dispute is expected or a hold notice is out; preservation duties, not keeping options open, decide what gets recorded."
+  ],
+  "key_ideas": [
+    "Sequence is strategy: seeking permission before acting creates different dynamics than acting and then asking forgiveness, so choose the order that best serves the goal, once you have checked that no contract or rule already requires consent first.",
+    "Make reversible moves first and hold permanent commitments until the uncertainty they depend on resolves.",
+    "Momentum is something to budget: push too hard and the other side feels pressured, push too little and the deal fades.",
+    "Friction is a design choice: the right amount of process slows poor decisions without stalling good ones.",
+    "What you write down, and when, affects which options remain open; but accurate records and any duty to preserve them come first.",
+    "Long compliance rollouts lose energy; ordering the work to show early progress keeps the organization moving."
+  ],
+  "misconceptions": [
+    "The order of steps does not matter as long as all of them get done.",
+    "More momentum is always better for a deal.",
+    "Committing early is a free way to show good faith."
+  ],
+  "criteria": [
+    {
+      "id": "maps-the-dependencies",
+      "statement": "Identifies which actions depend on others and what must happen first.",
+      "nudge": "Look at which steps cannot start until another one finishes.",
+      "smaller_steps": [
+        "Which step, if delayed, holds up everything else?"
+      ],
+      "reasoning": "An experienced counsel draws the chain before setting a timetable: a consent needed before signing, a security review before data flows, a board approval before a commitment. The longest chain, not the loudest request, sets the pace. Counsel also marks the links outside the client's control, such as the other side's internal approvals or a third party's consent, because that is where timetables slip."
+    },
+    {
+      "id": "spots-the-windows",
+      "statement": "Finds time-sensitive opportunities, what opens them and what will close them.",
+      "nudge": "Ask what is possible now that may not be possible later.",
+      "smaller_steps": [
+        "What event would close this opportunity?",
+        "Does this deadline press harder on your side or on theirs?"
+      ],
+      "reasoning": "Windows open and close with budget cycles, quarter-ends, leadership changes and product launches. Counsel names the trigger for each so the client can act while the opportunity is there. A window usually favors one side: the other side's quarter-end gives the client leverage, while the client's own launch date hands leverage to them, so counsel is careful about revealing the client's deadlines."
+    },
+    {
+      "id": "puts-reversible-steps-first",
+      "statement": "Orders actions so reversible steps come before permanent commitments, keeping options open until uncertainty resolves.",
+      "nudge": "Sort the steps by whether they can be undone.",
+      "smaller_steps": [
+        "Which of these steps could not be taken back once done?",
+        "What must you learn before that step, and could a reversible step teach it?"
+      ],
+      "reasoning": "A permanent commitment made too early gives up options that might have proved valuable. Counsel holds signatures, public statements and irreversible technical changes until the facts they rest on are known, and uses reversible steps, such as a pilot or a nonbinding letter, to learn first. Counsel also checks which parts of a so-called nonbinding letter, such as exclusivity or confidentiality, do bind, since those are commitments already made."
+    },
+    {
+      "id": "manages-momentum",
+      "statement": "Keeps the process moving at a pace that sustains progress without creating unwanted pressure.",
+      "nudge": "Gauge whether the process needs a push or room to breathe.",
+      "smaller_steps": [
+        "Is this process losing energy, or being rushed?"
+      ],
+      "reasoning": "Momentum is a resource. Too little and deals and rollouts stall; too much and parties feel pushed and dig in. Counsel adds friction where a decision needs care and removes it where delay only costs."
+    },
+    {
+      "id": "builds-useful-deadlines",
+      "statement": "Structures deadlines that put useful pressure on the process.",
+      "nudge": "Consider how a deadline could help move the decision.",
+      "smaller_steps": [
+        "What deadline would move this decision without forcing a poor one?"
+      ],
+      "reasoning": "A well-placed deadline tied to a real event focuses attention and brings open issues to the surface. An artificial one that the other side can see through spends credibility."
+    },
+    {
+      "id": "checks-the-fixed-order-first",
+      "statement": "Before choosing a sequence, identifies the steps whose order a contract, rule or notice requirement already fixes, and what acting out of order would cost.",
+      "nudge": "Look for any step that someone else's rules already put in order.",
+      "smaller_steps": [
+        "Does any contract or rule require consent, notice or a filing before this step?"
+      ],
+      "reasoning": "Acting first and asking forgiveness is a real choice only where nothing requires permission. Assignment and change-of-control clauses, notice periods and regulatory filings can make the order a legal requirement, and acting early can be a breach or a violation. Counsel separates the fixed steps from the free ones, then applies sequence strategy only to the free ones."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who gains leverage at each step of this sequence?"
+    ],
+    "what": [
+      "What would change if the steps in this deal were taken in a different order?",
+      "What is the last moment the client could still back out before a step becomes permanent?"
+    ],
+    "how": [
+      "How would the other side react if you acted first and told them afterward?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Signing or announcing before the facts the commitment depends on are known.",
+      "remedy": "Use a reversible step to learn first, and hold the permanent one until the uncertainty resolves."
+    },
+    {
+      "sign": "Letting a compliance rollout drift after an energetic start.",
+      "remedy": "Order the work so visible early milestones keep the organization engaged."
+    },
+    {
+      "sign": "Acting first and planning to ask forgiveness where a contract or rule requires consent in advance.",
+      "remedy": "Check consent, notice and filing requirements before choosing the order."
+    },
+    {
+      "sign": "Choosing what to write down so as to keep options open after a dispute has become foreseeable.",
+      "remedy": "Record facts accurately and follow any preservation duty; keep options open through the steps taken, not through the record."
+    }
+  ],
+  "levels": {
+    "novice": "Takes steps in the order they come up and commits early to whatever is asked.",
+    "competent": "Maps which steps depend on others, notices deadlines, and puts reversible steps ahead of permanent ones.",
+    "expert": "Treats sequence as strategy: tests each ordering against who gains leverage at each step, what cannot be undone, and which consents or notices the contract or law already fixes."
+  },
+  "examples": [
+    "A client wants to announce a partnership at an industry conference next month, but nothing is signed. Counsel sequences a short signed agreement covering the announcement and confidentiality first, leaves the commercial terms for the full agreement, and keeps the public statement general until both are done.",
+    "A vendor's sales team needs to book a deal before its quarter ends. Counsel for the customer keeps the client's own launch date to itself, uses the vendor's window to press for the remaining open terms, and sets signing just before the quarter closes."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "cross-functional-constraint-synthesis",
+      "document-lifecycle-intelligence",
+      "post-task-reflection-process-improvement",
+      "resource-allocation-under-uncertainty",
+      "strategic-multi-objective-optimization",
+      "strategic-timing-window-recognition-enhanced",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-adaptive-strategy-design",
+        "adds": "Counsel sorts each step by whether it can be undone, uses a pilot or short nonbinding letter to learn first, and checks which parts of that letter, such as exclusivity or confidentiality, already bind.",
+        "reviewed": true
+      },
+      {
+        "card": "u-temporal-strategic-analysis",
+        "adds": "Before optimizing the order, counsel checks which steps a consent, notice or filing requirement already fixes, then uses the other side's window, such as its quarter-end, while keeping the client's own deadlines quiet.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "temporal-sequencing-window-management",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

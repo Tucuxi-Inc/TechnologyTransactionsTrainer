@@ -1,0 +1,141 @@
+{
+  "id": "u-precedent-based-assessment",
+  "kind": "habit",
+  "name": "Checking what happened before",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Test your assessment against how similar situations actually turned out, adjust for real differences, and justify any sharp departure.",
+  "tags": [
+    "precedent-analysis",
+    "base-rates",
+    "historical-patterns",
+    "analogical-reasoning",
+    "market-terms",
+    "risk-estimation",
+    "negotiation-history"
+  ],
+  "when_to_use": [
+    "Estimating how likely a risk is, or how a negotiation or dispute will go, where similar situations have happened before",
+    "Your own assessment feels confident but has not been checked against how comparable past matters actually turned out",
+    "A new request looks like ones you have handled, and how far the earlier outcomes apply is unclear",
+    "Someone says a term is \"market\" or that the other side \"always\" or \"never\" does something, and the claim is driving a concession"
+  ],
+  "when_not": [
+    "A truly new kind of product or deal with no comparable history, where you must reason from first principles and say so",
+    "A pure question of law the client needs answered; read the controlling statute and cases rather than tallying how past deals went"
+  ],
+  "key_ideas": [
+    "How similar situations actually turned out is often a better starting estimate than theory or intuition. This is a base rate: how often something happens across comparable cases.",
+    "A precedent is only as useful as it is similar: name the differences and ask which of them would change the outcome.",
+    "When your assessment departs sharply from the record, the burden is on your assessment to justify the difference.",
+    "Where comparable cases are few, the estimate is less certain, and the answer should say so.",
+    "Ask how the record was assembled. Deals you remember, disputes that reached a decision and terms that get published are not a fair sample of what usually happens.",
+    "Here precedent means how comparable situations turned out in practice. A pattern of past deals informs judgment; it does not bind anyone the way legal authority can."
+  ],
+  "misconceptions": [
+    "Every deal is unique, so past deals tell me little about this one."
+  ],
+  "criteria": [
+    {
+      "id": "clear-precedent-weighted-heavily",
+      "statement": "The answer, where clear comparable precedent exists, gives it heavy weight in the assessment.",
+      "nudge": "Look for situations like this one that have already played out.",
+      "smaller_steps": [
+        "What happened the last few times a situation like this came up?"
+      ],
+      "reasoning": "Experienced counsel start from the record before reasoning from scratch. If similar customers have rarely invoked a clause, or similar disputes have mostly settled, that pattern is the first anchor for the estimate. They also ask where the record came from, since a pattern drawn from memory or from the few cases that became public may not be the real one."
+    },
+    {
+      "id": "adjusted-for-material-differences",
+      "statement": "The answer identifies how the current situation differs materially from the precedents and adjusts the assessment for those differences.",
+      "nudge": "Line the current situation up against the earlier ones, point by point.",
+      "smaller_steps": [
+        "Which difference between this matter and the earlier ones would most likely change the outcome?"
+      ],
+      "reasoning": "Precedents rarely match exactly. Experienced counsel ask which differences matter to the outcome, such as the size of the deal, the type of data or the counterparty, and move the estimate for those, ignoring differences that do not bear on it."
+    },
+    {
+      "id": "departure-strongly-justified",
+      "statement": "The answer, where its assessment differs significantly from what precedent suggests, gives a strong reason for the difference.",
+      "nudge": "Notice where your view and the record part ways.",
+      "smaller_steps": [
+        "What do you know about this matter that the earlier cases did not have?"
+      ],
+      "reasoning": "A confident view that contradicts the record is often the inside view at work: the story of this case feels special. Experienced counsel treat the gap as a reason to recheck their own reasoning before advising against the pattern."
+    },
+    {
+      "id": "sparse-precedent-flagged",
+      "statement": "The answer, where precedents are few, says that the uncertainty of the assessment is higher.",
+      "nudge": "Count how much history actually stands behind the estimate.",
+      "smaller_steps": [
+        "How many comparable matters is this estimate really based on?"
+      ],
+      "reasoning": "One or two earlier cases are a story, not a pattern. Experienced counsel widen the range of the estimate and say plainly that it rests on little history."
+    },
+    {
+      "id": "leverage-matched-to-precedent",
+      "statement": "The answer checks whether the parties' bargaining positions and circumstances match those behind the precedents before expecting the same result.",
+      "nudge": "Consider why the earlier deals landed where they did.",
+      "smaller_steps": [
+        "Did the parties in the earlier deals have the bargaining position your client has now?"
+      ],
+      "reasoning": "A term that is \"market\" for large buyers with alternatives may be out of reach for a small buyer of a must-have product, and the reverse. Experienced counsel ask what produced the earlier outcomes, including who needed the deal more, and expect the pattern to hold only where those forces are similar."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who could tell you how matters like this one actually turned out, and what might their account leave out?"
+    ],
+    "what": [
+      "What similar situations have occurred, and how did they actually turn out?",
+      "What has changed since the earlier matters like this one played out that could make them a poor guide now?"
+    ],
+    "where": [
+      "Where does the history stop being a guide here?"
+    ],
+    "how": [
+      "How does this situation differ from the earlier matters it resembles, and would those differences matter to how it turns out?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "A term is called \"market\" on the strength of one or two deals someone remembers.",
+      "remedy": "Ask how many comparable deals support the claim and how similar they were."
+    },
+    {
+      "sign": "The team predicts a customer will never enforce a clause because it never has, although the customer has since been acquired.",
+      "remedy": "Check whether what drove the past behavior still holds."
+    },
+    {
+      "sign": "The one dispute that went to a court decision is treated as typical of how such disputes end.",
+      "remedy": "Remember that most disputes end without a decision; the decided ones are often the unusual ones."
+    }
+  ],
+  "levels": {
+    "novice": "Assesses the risk from theory or instinct alone, without asking how similar situations actually turned out.",
+    "competent": "Finds similar past situations and uses their outcomes, but treats them as matching without testing the differences.",
+    "expert": "Starts from how comparable matters turned out, asks how that record was assembled and whether its conditions still hold, adjusts for differences that matter, and justifies any departure."
+  },
+  "examples": [
+    "Counsel at Orchard Lane Software is asked how likely a large customer is to claim service credits under a new uptime commitment. Instead of guessing, she looks at how often customers on similar commitments claimed credits over the past two years, then adjusts upward because this customer runs its own uptime monitoring and will notice every outage."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-analogy-selection",
+      "u-multi-dimensional-risk-assessment",
+      "u-risk-prioritized-investigation",
+      "u-transfer-evaluation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-precedent-based-assessment",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

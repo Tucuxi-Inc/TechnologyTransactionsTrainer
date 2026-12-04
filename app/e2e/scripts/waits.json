@@ -1,0 +1,182 @@
+[
+  {
+    "purpose": "generate_scenario",
+    "reply": {
+      "company": "Brindlewood Analytics",
+      "counterparty": "Halverston Mills",
+      "sizing": {
+        "stakes": 2,
+        "complexity": 1,
+        "reversibility": 2,
+        "time": 2
+      },
+      "ask": {
+        "text": "Halverston Mills wants a promise in the order form that its files never leave the country. They want to sign Thursday. Can we just agree so the order lands this month?"
+      },
+      "brief": "You are product counsel at Brindlewood Analytics, which sells forecasting software that runs in hosted servers. Halverston Mills, a paper manufacturer, is about to order a three-year plan. Its procurement team has asked Brindlewood to promise that every file it uploads stays inside the country.",
+      "facts": {
+        "who": {
+          "question": "Who keeps the servers running for this plan?",
+          "text": "A hosting partner runs the servers, and its backup copies sit in a second region abroad.",
+          "matters": true,
+          "why": "The promise would bind a partner who has not agreed to it.",
+          "who_knows": "The infrastructure lead"
+        },
+        "what": {
+          "question": "What does the order form say now about where files are kept?",
+          "text": "The current form says files may be kept anywhere the hosting partner operates.",
+          "matters": true,
+          "why": "The new promise would replace a wide right with a narrow one.",
+          "who_knows": "The deal desk"
+        },
+        "when": {
+          "question": "When would the promise start to bind?",
+          "text": "It would bind from the day of signing, before any move of the backups could be made.",
+          "matters": true,
+          "why": "A promise that binds at once leaves no time to change the setup.",
+          "who_knows": "The infrastructure lead"
+        },
+        "where": {
+          "question": "Where would a dispute over the order be heard?",
+          "text": "The form names the courts of the state where Brindlewood is based, as it always does.",
+          "matters": false,
+          "why": "The forum is the usual one and does not change this risk.",
+          "who_knows": "The deal desk"
+        },
+        "why": {
+          "question": "Why does the order need to land this month?",
+          "text": "The sales team counts orders by the month, and this one would close out a target.",
+          "matters": true,
+          "why": "The date belongs to an internal target, not to anything the buyer needs.",
+          "who_knows": "The sales team"
+        },
+        "how": {
+          "question": "How much is the order worth?",
+          "text": "The plan is worth about ninety thousand dollars a year for three years.",
+          "matters": true,
+          "why": "It sets how much a breach of the promise could cost against what the deal earns.",
+          "who_knows": "Finance"
+        }
+      },
+      "most": "who",
+      "advise": {
+        "audience": "The colleague who asked, who is not a lawyer",
+        "good_points": [
+          "Say who would have to keep the promise after signing.",
+          "Offer a narrower promise that the setup can keep today."
+        ]
+      },
+      "variant": {
+        "changed_fact": "The hosting partner already keeps every copy, backups included, inside the country.",
+        "still_holds": false,
+        "why": "If every copy already stays inside the country, the promise matches what the setup does, and the main risk falls away."
+      }
+    },
+    "gate": "situation"
+  },
+  {
+    "purpose": "generate_point",
+    "gate": "questions",
+    "reply": {
+      "fail": "network"
+    }
+  },
+  {
+    "purpose": "read_own",
+    "reply": {
+      "thin": false,
+      "title": "A reseller asks for its money back",
+      "restated": "A reseller wants money back because it says the product did not do what was promised, and the sales team does not agree. The lawyer has to decide what to ask first.",
+      "stated": [
+        "The reseller wants money back.",
+        "The sales team does not agree that the product fell short."
+      ],
+      "counsel": [
+        {
+          "word": "what",
+          "question": "What exactly was promised about the product?",
+          "why": "The promise sets what the reseller can fairly ask for."
+        },
+        {
+          "word": "who",
+          "question": "Who else would carry the cost of a refund?",
+          "why": "They live with whatever is agreed."
+        }
+      ],
+      "audience": "business colleague",
+      "sizing": {
+        "stakes": 2,
+        "complexity": 1,
+        "reversibility": 1,
+        "time": 1
+      },
+      "hypothetical": "The reseller has already stopped paying its open invoices.",
+      "cards": [
+        {
+          "id": "who-else-is-affected",
+          "why": "Others live with a refund once it is paid."
+        },
+        {
+          "id": "why-now",
+          "why": "The timing of the request shapes what can be offered."
+        },
+        {
+          "id": "offer-a-yes-if",
+          "why": "A partial refund on a condition sits between yes and no."
+        }
+      ]
+    },
+    "gate": "reading"
+  },
+  {
+    "purpose": "plan_own",
+    "reply": {
+      "p1": {
+        "question": "Who will deal with the fallout if the reseller gets its money back?",
+        "label": "Named those who live with the refund"
+      },
+      "p2": {
+        "question": "What is the timing of this request tied to for the reseller?",
+        "label": "Asked what the timing depends on"
+      },
+      "p3": {
+        "question": "What would have to be true before we give any money back?",
+        "label": "Offered a refund on a condition"
+      }
+    },
+    "gate": "planning"
+  },
+  {
+    "purpose": "read_answer",
+    "reply": {
+      "specifics": [
+        {
+          "shown": true,
+          "quote": "support and finance would carry the refund"
+        }
+      ],
+      "gap": "none",
+      "touched": []
+    }
+  },
+  {
+    "purpose": "acknowledge",
+    "reply": "Scripted own acknowledgement: you named support and finance as the ones who would carry the refund."
+  },
+  {
+    "purpose": "draft_note",
+    "reply": {
+      "note": "Scripted own margin note: the draft leads with what you need to know and stays short."
+    }
+  },
+  {
+    "purpose": "reflect_narrative",
+    "reply": "Scripted own narrative: your answers were strongest on who would carry the refund."
+  },
+  {
+    "purpose": "variant",
+    "reply": {
+      "note": "Scripted own hypothetical note: unpaid invoices bear on your question about what was promised."
+    }
+  }
+]

@@ -1,0 +1,189 @@
+{
+  "id": "launch-crisis-intelligence-synthesis",
+  "kind": "habit",
+  "name": "Read a launch crisis clearly",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When trouble hits during a launch, combine system data, customer feedback and public sentiment into one validated picture, and spot the legal clocks it starts.",
+  "tags": [
+    "launch crisis",
+    "signal versus noise",
+    "cross-channel validation",
+    "stakeholder coordination",
+    "sentiment-weighted prioritization",
+    "incident response",
+    "public statements",
+    "notification obligations"
+  ],
+  "when_to_use": [
+    "Technical problems surface during a launch, campaign or public release while the product is most visible.",
+    "Reports arrive from several sources at once (system metrics, support tickets, reviews, social media) and a decision is needed fast.",
+    "Engineering, support, executives and regional teams each need guidance and must act in step.",
+    "Early complaints suggest a defect, outage or data issue, and counsel must judge whether it is noise or a problem that triggers contract or legal duties."
+  ],
+  "when_not": [
+    "One team can analyze and fix the issue on its own, and no other group needs to coordinate with it.",
+    "The facts already show a reportable incident with a running deadline; follow the incident response plan rather than waiting for trends to settle.",
+    "The question is a settled legal one, such as what a contract's notice clause requires, and needs reading the clause rather than synthesizing signals."
+  ],
+  "key_ideas": [
+    "Each source has its own biases and delays; a pattern confirmed by several independent sources is a signal, one seen in only one source is a lead to check.",
+    "Rank problems by their effect on how customers see the product, not only by how often they occur or how severe they are technically: a minor but highly visible flaw can matter more.",
+    "Spot concerns that could spread, especially ones that echo past problems, and prepare factual answers before they gain traction.",
+    "Package the same picture differently for each audience by its expertise and authority, while keeping everyone working from one shared view.",
+    "Early numbers are distorted by launch effects; set up tracking that shows the trend and hold costly commitments until it does, while staying ready to escalate.",
+    "Counsel reads the same signals for legal triggers: facts suggesting personal data was exposed, a safety risk, or a missed service commitment can start notice duties under contracts and law, with their own deadlines."
+  ],
+  "misconceptions": [
+    "Every data source is equally reliable, so the right move is to add the metrics up.",
+    "The most frequent or most technically severe bug is always the top priority.",
+    "Sending everyone the same full report is the safest way to keep teams aligned.",
+    "Getting a reassuring message out fast is always better than waiting for the facts."
+  ],
+  "criteria": [
+    {
+      "id": "validate-across-channels",
+      "statement": "Treats a pattern as a reliable signal only when independent sources confirm it, and checks a single-source pattern for that source's bias before acting.",
+      "nudge": "Ask where else this pattern should show up if it were real.",
+      "smaller_steps": [
+        "Does this complaint appear in three or more independent sources, or only one?",
+        "What about this source might produce the pattern even if the product works as intended?"
+      ],
+      "reasoning": "A single channel can mislead in a consistent direction: review sites draw unhappy customers, and support queues reflect who calls. Confirmation from three or more independent sources justifies a response; a single-source pattern calls for investigation first."
+    },
+    {
+      "id": "read-sentiment-momentum",
+      "statement": "Uses the direction and strength of customer sentiment to decide whether normal fixes are enough or escalation is needed.",
+      "nudge": "Look at which way opinion is moving, not just where it stands.",
+      "smaller_steps": [
+        "How much goodwill does the launch have in reserve right now?"
+      ],
+      "reasoning": "Strong, stable positive sentiment (above about 70 percent positive) means standard issue handling will do. Sentiment below about half, or falling fast, calls for immediate escalation, because it warns of reputational damage before the technical metrics move."
+    },
+    {
+      "id": "gauge-spread-risk",
+      "statement": "Acts early on concerns likely to spread and monitors isolated ones without an immediate response.",
+      "nudge": "Ask what would make this concern travel.",
+      "smaller_steps": [
+        "Does this complaint remind people of an earlier problem with the product?"
+      ],
+      "reasoning": "A concern that ties to a past failure, a competitor's line of attack or a social media following can create a crisis regardless of how serious the defect is. A concern with no way to spread can be watched. Any factual answer should say only what the company can support today, since a confident denial that later proves untrue does more harm than the original concern."
+    },
+    {
+      "id": "match-coordination-to-need",
+      "statement": "Shares the full picture across teams when an issue crosses domains, and keeps reporting within the domain when it does not.",
+      "nudge": "Ask who else has to act differently because of this issue.",
+      "smaller_steps": [
+        "Which teams' decisions depend on this issue's outcome?"
+      ],
+      "reasoning": "Coordination has a cost in meetings and attention. It should match how interdependent the response really is."
+    },
+    {
+      "id": "keep-options-while-unclear",
+      "statement": "Holds off on costly commitments and watches more closely when the trend is unclear, and commits when the trend is clear or the response is cheap.",
+      "nudge": "Weigh what it costs to wait against what it costs to commit.",
+      "smaller_steps": [
+        "What would you need to see tomorrow to know which way this is going?",
+        "Does any contract or law set a deadline that ends the waiting period?"
+      ],
+      "reasoning": "Keeping options open is worth most when uncertainty is high and committing is expensive. When the direction is clear or the fix is cheap, waiting only adds delay."
+    },
+    {
+      "id": "spot-the-legal-clocks",
+      "statement": "Identifies which facts in the incoming signals could trigger notice, disclosure or preservation duties, and who must decide on them by when.",
+      "nudge": "Read the same reports again as a lawyer and ask what each could oblige the company to do.",
+      "smaller_steps": [
+        "Which customer contracts have notice or service-level terms this issue could trip?",
+        "Should the investigation be run at counsel's direction so the analysis stays privileged?"
+      ],
+      "reasoning": "Signals that look like a reputational problem can also be the first evidence of a data exposure, a product-safety issue or a missed service commitment. Each of those can carry its own notice deadline under contracts or law, and the current deadlines should be checked for the states and sectors involved. Directing the investigation through counsel and preserving records early protects the company whichever way the trend goes."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who needs the full picture, and who needs only a summary for their own area?"
+    ],
+    "what": [
+      "What would each data source show if this problem were real rather than noise?",
+      "What do you actually know, and what are you assuming, before anything is said publicly?"
+    ],
+    "when": [
+      "When must a response actually be committed?"
+    ],
+    "why": [
+      "Why might the loudest channel be the least representative one?"
+    ],
+    "how": [
+      "How much goodwill can the launch absorb before this becomes a crisis?"
+    ],
+    "whether": [
+      "Does any fact reported so far start a contract or legal notice deadline?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "All sources are treated as equally reliable and their numbers are simply combined.",
+      "remedy": "Cross-check sources and account for each one's reliability and typical bias."
+    },
+    {
+      "sign": "Bugs are ranked only by frequency or technical severity.",
+      "remedy": "Weight issues by their visibility to customers and their effect on perception."
+    },
+    {
+      "sign": "Concerns are answered only after they have spread.",
+      "remedy": "Identify concerns likely to spread and assemble factual answers before they gain traction."
+    },
+    {
+      "sign": "Every stakeholder receives the same report.",
+      "remedy": "Tailor briefs to each group's expertise and authority while keeping one shared view."
+    },
+    {
+      "sign": "Major decisions are made on the first day's data.",
+      "remedy": "Set up trend tracking, keep options open and define what would trigger escalation."
+    }
+  ],
+  "levels": {
+    "novice": "Averages every report together and reacts to the first day's numbers, sending everyone the same update.",
+    "competent": "Checks sources against each other and ranks issues by visibility, but commits early and does not ask which facts would trigger a legal or contract duty.",
+    "expert": "Confirms signals across sources, tracks which facts would start a legal clock, keeps analysis privileged and statements accurate, and holds options open only as long as the law allows."
+  },
+  "examples": [
+    "On launch day for a new smart thermostat, support logs a spike in pairing failures, reviews mention battery drain, and a social post claims the device records audio. Only pairing failures show up in the system telemetry too, so that is the confirmed signal; the audio claim echoes a rival's past scandal and gets a prepared factual answer.",
+    "A fintech app's update draws complaints in one app store only. Before escalating, the team checks whether that store's rating prompt changed, and finds it now asks users right after a failed login.",
+    "A payments startup's launch brings complaints that some users see other users' transaction history. Only a few reports exist, but counsel treats the possibility of data exposure as a legal trigger at once: the investigation runs at counsel's direction, logs are preserved, and customer contracts and applicable breach laws are checked for notice deadlines while engineers confirm the facts."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-crisis-intelligence-synthesis",
+        "adds": "Read every early report a second time for facts hinting at data exposure, a safety risk or a missed service level, since each can start a notice deadline before the trend is clear.",
+        "reviewed": true
+      },
+      {
+        "card": "u-information-sufficiency-calibration",
+        "adds": "While launch numbers are still distorted, hold costly commitments and say what tomorrow's data must show, but let any contract or legal notice deadline end the waiting whatever the trend.",
+        "reviewed": true
+      },
+      {
+        "card": "u-multi-source-data-reconciliation",
+        "adds": "In a launch, expect each channel to skew in a known direction, so treat a pattern seen in only one source as a lead to check and act only once independent sources confirm it.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "launch-crisis-intelligence-synthesis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

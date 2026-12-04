@@ -1,0 +1,183 @@
+{
+  "id": "conflicting-crisis-signal-synthesis",
+  "kind": "habit",
+  "name": "Synthesizing conflicting crisis signals",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When a launch goes badly, weigh independent signals together before deciding whether it is a real crisis and when to speak.",
+  "tags": [
+    "launch crisis",
+    "signal detection",
+    "reputation damage velocity",
+    "defect normalization",
+    "issue clustering",
+    "disclosure timing",
+    "product safety reporting"
+  ],
+  "when_to_use": [
+    "A product launch draws complaints, support tickets and social posts that disagree about how bad a defect is.",
+    "Engineering cannot yet name the root cause of a defect in core functionality while public discussion is speeding up.",
+    "Support staff have begun telling customers a defect is normal while engineering still treats it as a bug.",
+    "Leadership wants to hold off acknowledging a launch problem to protect a competitive window and asks how long it can wait."
+  ],
+  "when_not": [
+    "A routine customer complaint or a well-understood technical problem with a clear fix: ordinary support handling is enough.",
+    "A defect that may be a safety hazard: whether to report is a legal question with its own clock, so start with the reporting analysis, not timing strategy.",
+    "The facts are hours old and only one source has spoken: there is nothing yet to synthesize, so gather before analyzing."
+  ],
+  "key_ideas": [
+    "A crisis is real where independent stakeholder streams agree, not where a single metric spikes.",
+    "Group complaints by underlying theme rather than surface symptom to separate systemic defects from isolated incidents.",
+    "Speed matters as much as size: track how fast damaging discussion is accelerating and whether the story in circulation stays consistent.",
+    "The timing of acknowledgment works like an option: waiting keeps flexibility, but the option expires once reputation damage becomes hard to reverse.",
+    "Front-line staff calling a defect normal is an early warning that the organization is learning the wrong lesson.",
+    "Before weighing timing, ask whether a law already sets it: a product-safety reporting duty, limits on misleading public statements, or securities disclosure for a listed company can take the choice away."
+  ],
+  "misconceptions": [
+    "Complaint volume or a satisfaction score on its own tells you how severe a crisis is.",
+    "Acknowledging a defect is a single yes-or-no choice made once.",
+    "Good crisis communication means full transparency at once, whatever the engineering timeline or market position.",
+    "Internal crisis analysis is privileged simply because a lawyer is on the call."
+  ],
+  "criteria": [
+    {
+      "id": "escalate-on-signal-convergence",
+      "statement": "Checks whether several independent stakeholder streams point the same way before escalating, and gathers more information when they diverge.",
+      "nudge": "Look at where each piece of your information comes from before deciding how bad things are.",
+      "smaller_steps": [
+        "Which of your sources are independent of one another?",
+        "Do those sources tell the same story or different ones?"
+      ],
+      "reasoning": "An experienced counsel treats a crisis as real when customers, engineering and the market each show it on their own. Before counting agreement, check the streams are truly independent: support calls and social posts often echo one news story, so three echoes are one signal. Where independent streams converge, move to strategic response planning; where they diverge, gather more first."
+    },
+    {
+      "id": "track-reputation-damage-velocity",
+      "statement": "Measures how fast damaging discussion is growing and whether accounts of the problem stay consistent, and moves to transparency when both turn.",
+      "nudge": "Think about the speed and coherence of the conversation, not only its size.",
+      "smaller_steps": [
+        "How does current discussion volume compare with a normal launch baseline?",
+        "Are the accounts circulating consistent with one another and with what engineering knows?"
+      ],
+      "reasoning": "Reputation damage tends to follow an acceleration curve that becomes hard to reverse past a point. A working marker is discussion running at about twice baseline while the accounts in circulation agree less than about 70% of the time; that calls for transparency now. Engagement by influential voices and intense emotion are signs the curve is steepening."
+    },
+    {
+      "id": "catch-defect-normalization",
+      "statement": "Compares what front-line staff tell customers with engineering's assessment and intervenes when staff begin treating a defect as acceptable.",
+      "nudge": "Listen to how the people answering customers describe the problem.",
+      "smaller_steps": [
+        "What are support staff telling customers this defect is?",
+        "How far does that description sit from engineering's view?"
+      ],
+      "reasoning": "Staff measured on resolution speed settle on whatever explanation closes tickets fastest. When their account drifts well away from engineering's, roughly 30% apart, or they start calling the defect normal, the fix is to question the assumption behind the script rather than coach individuals. Left alone, the normalized explanation becomes the organization's quality standard."
+    },
+    {
+      "id": "time-the-disclosure-option",
+      "statement": "Weighs what keeping the response open protects against how fast damage is building, and commits once further delay risks harm that cannot be undone.",
+      "nudge": "Ask what waiting buys, what it costs, and when that balance flips.",
+      "smaller_steps": [
+        "What does the client gain by not acknowledging the issue yet?",
+        "What sign would tell you the window for a measured response is closing?"
+      ],
+      "reasoning": "Treat the timing of acknowledgment as an option: holding it keeps flexibility, while acting early can give up a competitive edge. Hold while what waiting protects is worth more than the damage building, and disclose once damage nears the point of no return. First ask whether a reporting duty, a regulator's inquiry or a statement already made has fixed the timing, because then there is no option left to hold."
+    },
+    {
+      "id": "classify-systemic-versus-isolated",
+      "statement": "Sorts issue themes into systemic problems for engineering and isolated incidents for support by checking how each moves with replacement requests and sentiment.",
+      "nudge": "Look for the themes that rise and fall together with returns and frustration.",
+      "smaller_steps": [
+        "Which complaint themes track replacement requests most closely?",
+        "Which themes show no pattern across the other measures?"
+      ],
+      "reasoning": "A theme that moves closely with replacement requests and drags sentiment well below baseline is systemic and needs engineering. A theme with little correlation across measures is isolated and belongs with support. As rough markers, a correlation above about 0.7 with a sentiment drop of one standard deviation suggests systemic; below about 0.3 suggests isolated."
+    },
+    {
+      "id": "keep-the-record-defensible",
+      "statement": "Treats public statements and internal assessments as future evidence: keeps statements within confirmed facts, preserves relevant records, and structures legal analysis so privilege can attach.",
+      "nudge": "Think about who will read these words later, and in what setting.",
+      "smaller_steps": [
+        "Which of these statements could a regulator or plaintiff later quote back?",
+        "Has anyone told the teams to keep the records about this defect?"
+      ],
+      "reasoning": "Early statements and internal chats become the record a later lawsuit or regulator works from. An assurance that outruns what engineering has confirmed can look misleading, and a loose admission can be used against the client. Once a dispute or inquiry looks likely, ask whether records must be preserved and set a hold. Analysis meant to be privileged should be requested by counsel to give legal advice."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has leverage over the timing here: a regulator, a large customer, or a competitor about to launch?"
+    ],
+    "what": [
+      "What would each stakeholder group's data show if this were a genuine crisis rather than launch noise?",
+      "What fact, if you learned it tomorrow, would change your read of how serious this is?"
+    ],
+    "when": [
+      "When would waiting to acknowledge the problem cost more than it protects?"
+    ],
+    "why": [
+      "Why might the way support staff describe this defect to customers drift from engineering's view?"
+    ],
+    "how": [
+      "How fast is the damaging discussion growing compared with a normal launch?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Treating each complaint as an isolated incident and judging severity by one metric.",
+      "remedy": "Build parallel streams across customers, engineering, market and social channels and look for where they converge."
+    },
+    {
+      "sign": "Measuring the response by ticket-closure speed while staff quietly normalize the defect.",
+      "remedy": "Compare the support script with engineering's view and question the assumption behind it."
+    },
+    {
+      "sign": "Issuing a stock crisis statement without checking the engineering fix timeline or market timing.",
+      "remedy": "Coordinate the message with the technical fix and competitive position before it goes out."
+    },
+    {
+      "sign": "A public assurance that gets ahead of what engineering has confirmed.",
+      "remedy": "Keep public statements to verified facts and say plainly what is still under investigation."
+    }
+  ],
+  "levels": {
+    "novice": "Reacts to single complaints or one metric and reaches for a stock crisis statement without asking what the other data streams show.",
+    "competent": "Pulls support, engineering, social and competitive data together and sorts issues by theme, but treats timing as a business call without asking whether a legal duty already sets it.",
+    "expert": "Tests whether the streams are truly independent, asks what fact would change the read, checks for any legal duty that fixes timing, then times disclosure against how fast damage spreads."
+  },
+  "examples": [
+    "Two weeks after launch, a fitness-app maker, Larchmont Labs, sees support contacts double, reviews complaining of lost workout data, and staff telling users the sync delay is expected. Counsel asks support, engineering and the social team for their separate data, finds all three point to one sync fault, and advises moving to a transparency plan before discussion accelerates further.",
+    "Same pressure, different answer: a scooter maker, Fenwick Mobility, gets reports that a new folding latch gives way during rides. Before weighing launch timing against reputation, counsel asks whether these reports trigger a federal product-safety reporting duty, because if they do the deadline is set by law and must be checked at once, not chosen."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-contradiction-detection",
+        "adds": "Compare what front-line staff tell customers with engineering's view, and when the support script calls a defect normal, question the assumption behind the script rather than coaching individuals.",
+        "reviewed": true
+      },
+      {
+        "card": "u-multi-source-data-reconciliation",
+        "adds": "Before counting agreement, check that the streams are truly independent, since support calls and social posts often echo one news story, and gather more when independent streams diverge.",
+        "reviewed": true
+      },
+      {
+        "card": "u-temporal-strategic-analysis",
+        "adds": "Treat the timing of acknowledgment as an option that expires as damage accelerates, and first ask whether a safety reporting duty, a regulator's inquiry or a statement already made has fixed the date.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "conflicting-crisis-signal-synthesis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

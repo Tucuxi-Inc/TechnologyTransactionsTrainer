@@ -1,0 +1,161 @@
+{
+  "id": "u-error-detection",
+  "kind": "habit",
+  "name": "Catch your own errors",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Treat your own analysis or draft as possibly flawed and scan it for slips, contradictions and surprises before it travels further.",
+  "tags": [
+    "error-detection",
+    "self-correction",
+    "quality-control",
+    "monitoring",
+    "meta-cognitive",
+    "contract-markup",
+    "defined-terms",
+    "pre-send-check"
+  ],
+  "when_to_use": [
+    "Before sending a markup or memo where an early misreading of a clause or defined term would carry into every later comment",
+    "A high-stakes output where a mistake would be costly once it leaves your hands",
+    "Reconciling an order form, master agreement, data addendum and amendments, where defined terms, caps or dates may not line up",
+    "A result that surprises you, such as a liability cap far below the fees at stake or a notice date that has already passed"
+  ],
+  "when_not": [
+    "A quick hallway steer the asker has said is rough and that no one will sign, send or rely on",
+    "Reviewing the other side's draft for unfavorable terms: that is issue-spotting their choices, not checking your own work"
+  ],
+  "key_ideas": [
+    "Treat every output as possibly flawed until it has been checked, however carefully the procedure was followed.",
+    "Catching an error depends on expectations: an anomaly stands out only if you know what a sound result should look like.",
+    "Check by an independent method, not by repeating the same process, so that a different kind of error can show itself.",
+    "Tell a slip (a sound plan carried out badly) from a mistake (a flawed plan carried out faithfully): each is found and fixed differently.",
+    "A sense that something is slightly off is a signal worth investigating, not proof either way.",
+    "Start with an error profile for the task in front of you: which errors this kind of document invites, and which ones you yourself have made before."
+  ],
+  "misconceptions": [
+    "If I followed the procedure, the result must be sound.",
+    "Rereading my own work the way I wrote it is a real check.",
+    "I only need to look for errors when something has obviously gone off."
+  ],
+  "criteria": [
+    {
+      "id": "expectation-violation",
+      "statement": "Investigates a result that departs from what was expected, and still verifies an expected result when the stakes are high.",
+      "nudge": "Before checking anything, pin down what you expected to find.",
+      "smaller_steps": [
+        "What did you expect this result to be before you produced it?",
+        "How costly would it be if this result were off?"
+      ],
+      "reasoning": "Unexpected results are the likeliest place for an error to hide. An expected result is not proof, because the expectation may share the error. When the output is going into a signature version, a board summary or advice a client will act on, an experienced counsel checks even the answer that looks right. Ask what you are assuming made the result look expected."
+    },
+    {
+      "id": "internal-consistency",
+      "statement": "Treats any contradiction within the work as proof that some part of it is off, and rechecks a complex derivation even when it hangs together.",
+      "nudge": "Look for two parts of the work that cannot both be true.",
+      "smaller_steps": [
+        "Which two statements in this work would you compare first?",
+        "Which step in your reasoning was the hardest to get through?"
+      ],
+      "reasoning": "A contradiction guarantees that at least one element is off; the only question is which. In a contract stack, the usual suspects are a defined term used two ways, a cap stated differently in two documents, or an order-of-precedence clause that points the other way. Perfect consistency after a long chain is weaker comfort, since one early error can make everything after it agree with it."
+    },
+    {
+      "id": "cross-check-agreement",
+      "statement": "Checks the result by a different route and investigates any gap between routes before relying on either.",
+      "nudge": "Think of a second, independent way to reach the same answer.",
+      "smaller_steps": [
+        "What independent method could reach this same conclusion?",
+        "If the two routes disagree, which one would you trust less?"
+      ],
+      "reasoning": "Two methods that fail in different ways rarely fail the same way at once. Agreement raises confidence; disagreement shows where to look. For a figure, recompute it from the source document; for a legal conclusion, ask whether a colleague starting from the facts alone would reach it."
+    },
+    {
+      "id": "intuition-mismatch",
+      "statement": "When a formal result and a gut sense disagree, checks both rather than letting either win by default, and treats agreement as higher confidence but not certainty.",
+      "nudge": "Notice whether the answer feels right, and ask what is producing that feeling.",
+      "smaller_steps": [
+        "Does your sense of the answer match where the analysis landed?",
+        "What earlier experience is your gut reacting to?"
+      ],
+      "reasoning": "Intuition compresses patterns learned from experience, so a mismatch is information. Either the analysis missed something the gut has seen before, or the gut is applying a pattern that does not fit this case."
+    },
+    {
+      "id": "classify-before-fixing",
+      "statement": "Once an error is found, decides whether it is a slip or a planning flaw, one-off or recurring, local or structural, and checks where else it has spread before fixing it.",
+      "nudge": "Before you correct it, ask what kind of error this is.",
+      "smaller_steps": [
+        "Could the same error appear anywhere else in this document set?",
+        "Who has already received or relied on the version with the error in it?"
+      ],
+      "reasoning": "A slip is fixed in place; a planning flaw means the approach itself needs rework. A recurring error, such as a renamed defined term, usually has other copies, and fixing one leaves the rest. Downstream impact decides urgency: an error in a draft still on your desk is cheap, one already sent to the other side may need a candid correction."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who will rely on what you send on this matter, and what would they do with an error in it?"
+    ],
+    "what": [
+      "What kinds of errors are you prone to on this type of task?",
+      "Before you dig in, what would you expect to find in this deal if everything in it were sound?"
+    ],
+    "where": [
+      "Where in this deal would an error do the most damage if it got through?"
+    ],
+    "how": [
+      "How could you check your first reading of this deal by a second, independent route?"
+    ],
+    "whether": [
+      "If an error turned up in how you read this matter, would it more likely be a flaw in your approach than a slip in carrying it out?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Checking a draft by rereading it the same way it was written",
+      "remedy": "Use an independent check: work backward, compare against the source, or recompute a figure another way."
+    },
+    {
+      "sign": "Fixing one instance of an error without asking whether it recurs",
+      "remedy": "Classify it as one-off or recurring, local or structural, and search for its other instances."
+    },
+    {
+      "sign": "Setting aside an uneasy feeling because the procedure was followed",
+      "remedy": "Treat the unease as a lead and look for what set it off."
+    },
+    {
+      "sign": "Checking only the clause you edited in this round",
+      "remedy": "Check what the edit touches: a renumbered section or renamed term can break references elsewhere in the document."
+    }
+  ],
+  "levels": {
+    "novice": "Sends a markup after one read-through; a misused defined term or mismatched figure carries into every later comment.",
+    "competent": "Runs a standard check of defined terms, cross-references, dates and figures, but does not ask which errors this particular deal invites.",
+    "expert": "Predicts where this draft is likely to fail, checks those points by an independent route, and traces any error found to its other copies."
+  },
+  "examples": [
+    "Summarizing a vendor agreement for a client, an associate writes that the liability cap is twelve months of fees. The figure seems low for a three-year prepaid deal, so she rereads the cap against the order form and finds she had read 'payable' as 'paid'.",
+    "After renaming a defined term in a data addendum, counsel searches the whole document for the old term instead of rereading only the edited section, and finds three references that now point to nothing.",
+    "Counsel computes a non-renewal notice deadline and gets a date that has already passed. Instead of defending it, she recomputes from the order form's start date rather than the master agreement's effective date; the two disagree, which shows which anchor she had misused."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-comprehension-monitoring",
+      "u-confidence-calibration",
+      "u-error-correction",
+      "u-feeling-of-knowing",
+      "u-outcome-assessment",
+      "u-post-task-reflection",
+      "u-progress-monitoring"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-error-detection",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

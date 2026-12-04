@@ -1,0 +1,139 @@
+{
+  "id": "u-information-sufficiency-calibration",
+  "kind": "habit",
+  "name": "Knowing when you know enough",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Set how much information a decision needs from its stakes and reversibility, and stop gathering once more would not change what you do.",
+  "tags": [
+    "information-sufficiency",
+    "decision-readiness",
+    "stopping-rules",
+    "reversibility",
+    "deal-timing",
+    "diligence-scoping",
+    "open-questions"
+  ],
+  "when_to_use": [
+    "A decision is pending, some facts are still missing, and someone asks whether to wait for them or decide now",
+    "A contract review or fact-finding could go on indefinitely and the business needs an answer by a date",
+    "A small, easily reversed choice is getting the same scrutiny as a large one that cannot be undone",
+    "A signing date, quarter-end or launch forces a call before security review, diligence or the other side's answers are complete"
+  ],
+  "when_not": [
+    "The facts the decision needs are already in hand and the only open question is the judgment call itself",
+    "A regulator, court rule or company policy already fixes what must be confirmed before acting; follow that standard instead"
+  ],
+  "key_ideas": [
+    "The question is not whether you know everything, but whether more information would change what you do.",
+    "How much information is enough depends on the decision: high-stakes, irreversible decisions need more; low-stakes or reversible ones need less.",
+    "Information has a cost, including time. When gathering it costs more than it is worth, you have enough.",
+    "Sufficiency is a declaration you make on purpose: characterize the decision, set the standard, assess the gaps, then say proceed or gather more.",
+    "A sufficiency call comes with its assumptions written down: what you decided without knowing, and what news would make you revisit the decision."
+  ],
+  "misconceptions": [
+    "Good advice requires complete information.",
+    "Once I declare the information sufficient, the decision is settled for good."
+  ],
+  "criteria": [
+    {
+      "id": "would-it-change-the-decision",
+      "statement": "The answer asks of each open gap whether filling it would likely change the decision, and treats the information as sufficient when it would not.",
+      "nudge": "Picture the missing answer arriving either way.",
+      "smaller_steps": [
+        "If the missing fact came back the worse way, would your advice be different?"
+      ],
+      "reasoning": "Experienced counsel sort open questions by whether they move the decision. Gaps that would not change the advice are noted and left; gaps that would are where the time goes."
+    },
+    {
+      "id": "higher-bar-when-irreversible",
+      "statement": "The answer sets a higher standard of information for decisions that are high-stakes and hard to undo.",
+      "nudge": "Think about what happens after this decision if it turns out badly.",
+      "smaller_steps": [
+        "How hard would it be to unwind this decision once it is made?"
+      ],
+      "reasoning": "When a mistake cannot be undone or would be costly, the price of deciding on thin facts rises. In technology deals the hard-to-undo terms are usually exclusivity, perpetual or irrevocable licenses, assignments of intellectual property and disclosure of data that cannot be recalled. Experienced counsel ask for more before committing to those, and less elsewhere."
+    },
+    {
+      "id": "lower-bar-when-reversible",
+      "statement": "The answer accepts a lower standard of information for decisions that are low-stakes or easy to reverse, rather than holding them up.",
+      "nudge": "Consider what it would take to change course later.",
+      "smaller_steps": [
+        "If this choice turns out badly, how would you undo it, and at what cost?"
+      ],
+      "reasoning": "A decision that can be reversed cheaply is its own source of information: you learn by acting. Experienced counsel let such decisions go ahead and watch the results."
+    },
+    {
+      "id": "cost-of-gathering-weighed",
+      "statement": "The answer weighs the time and cost of gathering more information against what that information is worth, and stops when gathering costs more.",
+      "nudge": "Put a price on the next piece of information.",
+      "smaller_steps": [
+        "What does waiting another week to find out cost the business?"
+      ],
+      "reasoning": "Delay is a cost: a missed launch, a lost deal, a frustrated client. Experienced counsel compare that cost with how much the information could improve the decision."
+    },
+    {
+      "id": "protection-instead-of-investigation",
+      "statement": "The answer, where a fact cannot be confirmed in time, considers whether a contract term can carry the risk of that gap instead of more investigation.",
+      "nudge": "Consider whether investigation is the only way to cover what you do not know.",
+      "smaller_steps": [
+        "Could the party who knows the fact be asked to promise it in the contract?"
+      ],
+      "reasoning": "Experienced counsel often trade information for protection: when a fact cannot be confirmed before signing, they ask the party who knows it to stand behind it with a promise, a condition or a right to walk away. Whether that works depends on leverage. A party that needs the deal will usually give the promise; a dominant vendor on standard terms may not, which pushes back toward investigating or accepting the risk knowingly."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who knows the missing fact, and how quickly could they tell you?"
+    ],
+    "what": [
+      "What kind of decision is this, and how easily could it be reversed?",
+      "What do you know now, and where are the gaps?",
+      "What are you assuming if you advise today, and what news would reopen the decision?"
+    ],
+    "whether": [
+      "Would more information change what you advise?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The client gets a list of twenty open questions before any view.",
+      "remedy": "Give a view on what is known, and ask only the questions whose answers would change it."
+    },
+    {
+      "sign": "A perpetual, exclusive license is approved on a one-page summary because the business is in a hurry.",
+      "remedy": "Raise the bar for terms that cannot be undone, and say what must be known before signing."
+    },
+    {
+      "sign": "The business's deadline is treated as fixed without asking what slipping it would cost.",
+      "remedy": "Ask what actually happens if the date moves; stated deadlines are often softer than they sound."
+    }
+  ],
+  "levels": {
+    "novice": "Either waits for every fact before advising or advises on whatever is at hand, without asking what the decision actually needs.",
+    "competent": "Sets a higher bar for high-stakes, irreversible decisions, but keeps gathering facts that would not change the answer.",
+    "expert": "Sets the bar from stakes and reversibility, stops gathering what would not change the decision, and states the assumptions made and the news that would reopen it."
+  },
+  "examples": [
+    "A product manager at Fernhill Robotics asks whether she can start a free thirty-day pilot with a hospital under the hospital's standard evaluation terms. Counsel checks the two points that would change the answer, whether patient data will be shared and whether the terms give the hospital rights in the product, finds that neither applies, and approves without reviewing the rest, noting that a paid deal would get a full review."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-diminishing-returns-detection",
+      "u-information-gap-analysis",
+      "u-risk-prioritized-investigation",
+      "u-satisficing-vs-optimizing"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-information-sufficiency-calibration",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

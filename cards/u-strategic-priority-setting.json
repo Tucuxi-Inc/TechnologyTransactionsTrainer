@@ -1,0 +1,167 @@
+{
+  "id": "u-strategic-priority-setting",
+  "kind": "habit",
+  "name": "Setting priorities under pressure",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "When demands outrun your time, judge importance and urgency separately, weigh what each choice gives up, and openly drop what does not earn a place.",
+  "tags": [
+    "prioritization",
+    "resource-allocation",
+    "importance-assessment",
+    "urgent-vs-important",
+    "legal-request-triage",
+    "quarter-end-deal-crunch",
+    "deadline-testing"
+  ],
+  "when_to_use": [
+    "Sales, procurement and product all send contract reviews in the same week and you cannot finish all of them well.",
+    "Two business leaders each tell you their deal or launch review must come first, and both cannot.",
+    "Time pressure forces a quick call on what gets your attention today and what waits.",
+    "A requester says a contract must sign today, and you have not yet checked what happens if it signs next week."
+  ],
+  "when_not": [
+    "There is one matter with one clear deadline and nothing else competing for the time.",
+    "A fixed legal deadline, such as a court filing date or a statutory notice period, already sets the order; meet it first.",
+    "The ranking is a business call for the person who owns the budget; your job is to show the cost of each order, not choose."
+  ],
+  "key_ideas": [
+    "Importance and urgency are two separate questions: a request can be loud without mattering, and matter a great deal without being loud.",
+    "Every yes is a no to something else, so a priority is judged against what it pushes out.",
+    "Priority comes from value, impact and fit with long-term goals, not from the order requests arrived or the rank of the person asking.",
+    "Dropping or deferring low-value work on purpose is what protects the important work.",
+    "An order set on Monday goes stale; it needs rechecking when the facts behind it change.",
+    "Many deadlines in a deal are someone's target, not a consequence; asking what really happens if the date slips often shows more room than the requester claims."
+  ],
+  "misconceptions": [
+    "The most urgent request is the most important one.",
+    "A good lawyer accepts every request and tries to do all of them.",
+    "Once the list is in order, the order holds until the work is done.",
+    "The seniority of the person asking settles which request goes first."
+  ],
+  "criteria": [
+    {
+      "id": "sort-on-two-factors",
+      "statement": "Places each demand on importance and on urgency separately and acts by the combination: do now, schedule and protect, minimize or hand off, or drop.",
+      "nudge": "Ask two questions of each item, not one.",
+      "smaller_steps": [
+        "What would the business lose if this item were never done?",
+        "What actually happens if this item slips by a week?"
+      ],
+      "reasoning": "An experienced counsel scores importance and urgency apart, because a single ranked list lets deadlines pass for value. Items that matter and press get done now; items that matter but can wait get a protected slot so they are not crowded out. Pressing items of small value get a quick handling or go to someone else, and items that are neither get dropped."
+    },
+    {
+      "id": "compare-value-first",
+      "statement": "Ranks by value where the difference is clear, and reaches for tie-breakers such as urgency only when the values are close.",
+      "nudge": "Look at what each item is worth before you look at its date.",
+      "smaller_steps": [
+        "Which of these two items would the business miss more if it were never done?"
+      ],
+      "reasoning": "Value drives the order whenever it can be assessed, but counsel should doubt their own estimate: the business may value a relationship, a launch date or a renewal differently than legal does. When values are close, other factors such as timing or fit with the time available decide. When counsel is unsure of the value, one question to the business owner usually settles it faster than more analysis."
+    },
+    {
+      "id": "weigh-what-is-given-up",
+      "statement": "Checks whether taking on one item shuts out a more valuable one, and gives credit to items that open future options.",
+      "nudge": "Look at the work that will not happen if you say yes.",
+      "smaller_steps": [
+        "If you spend this afternoon on this, what does not get done?"
+      ],
+      "reasoning": "Every priority has a cost in what it pushes aside. An item that blocks something more valuable deserves a second look, and an item that makes later work possible is worth more than its face value."
+    },
+    {
+      "id": "favor-long-term-goals",
+      "statement": "Gives more weight to work tied to long-term goals, and less to purely tactical work unless it is pressing.",
+      "nudge": "Ask where each item leads beyond this week.",
+      "smaller_steps": [
+        "Which of these items moves a goal the business will still care about next year?"
+      ],
+      "reasoning": "Strategic work should lead whenever there is room for it, and tactical items earn priority mainly when they are also pressing. The exception is a legal obligation with real consequences, which stays near the top however tactical it looks. An experienced counsel asks whether a strategic item truly needs them now, or only needs a protected slot later."
+    },
+    {
+      "id": "test-the-deadline",
+      "statement": "Checks whether each claimed deadline is real, who set it, and what a slip would cost before letting it set the order.",
+      "nudge": "Look behind the date to whatever is driving it.",
+      "smaller_steps": [
+        "Who set this date, and what happens to them if it moves?",
+        "Would the other side still sign if the contract arrived Monday?"
+      ],
+      "reasoning": "Urgency is easy to manufacture, so an experienced counsel asks what happens if the date slips before accepting it. A sales target, a board meeting or a counterparty's quarter close can each be real, but they carry different costs and different room to move. Leverage matters too: a counterparty that needs the deal more than your client usually waits."
+    },
+    {
+      "id": "re-rank-and-tell",
+      "statement": "Rechecks the order when facts change and tells the people whose requests are deferred, with the reason and an expected date.",
+      "nudge": "Think about who learns of the new order, and when.",
+      "smaller_steps": [
+        "What has changed since you last set this order?",
+        "Who is waiting on an item you have just moved down?"
+      ],
+      "reasoning": "Priorities go stale as deals move, launches slip and new requests land. An experienced counsel reviews the order at set points and whenever a big fact changes. A deferral that is explained early keeps trust; one discovered at the deadline costs more than the time it saved."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has the authority to decide which of the competing requests comes first?"
+    ],
+    "what": [
+      "What would it cost the business if this request were never done?",
+      "What work would be pushed aside if this request takes the next block of your time?"
+    ],
+    "why": [
+      "Why does this request need to be done by the date you were given rather than later?"
+    ],
+    "how": [
+      "How would you find out whether the date attached to this request can move?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Your week goes to whatever arrived most recently.",
+      "remedy": "List every demand, including unspoken obligations and open opportunities, before choosing."
+    },
+    {
+      "sign": "An important item with no deadline keeps sliding.",
+      "remedy": "Put it on the calendar and protect that time."
+    },
+    {
+      "sign": "You say yes to every request and finish none of them well.",
+      "remedy": "Name the items you are dropping or deferring."
+    },
+    {
+      "sign": "You rank commercial requests yourself when the business owner should choose between them.",
+      "remedy": "Lay out the cost of each order and ask the person with authority to pick."
+    },
+    {
+      "sign": "Requesters learn their item was deferred only when they chase it at the deadline.",
+      "remedy": "Tell them early what moved, why, and when to expect it."
+    }
+  ],
+  "levels": {
+    "novice": "Works on whatever arrived last or whoever is loudest; urgency sets the order and nothing is ranked on purpose.",
+    "competent": "Separates important from merely urgent items in the obvious cases, but takes stated deadlines at face value and rarely says out loud what is being dropped.",
+    "expert": "Rates importance and urgency apart, tests each deadline, weighs what each choice gives up, lets the right owner rank business calls, and tells requesters what is deferred."
+  },
+  "examples": [
+    "On the last Thursday of the quarter, counsel at Brightwell Software has four requests: a large customer's order form due Friday, a routine nondisclosure agreement, a privacy review for a feature launching in two months, and an internal policy refresh. She handles the order form now, routes the nondisclosure agreement to the standard template process, books two protected mornings for the privacy review, and defers the policy refresh with a note to its owner.",
+    "A sales lead at Corvane Systems says a reseller agreement must sign today. Counsel asks what happens if it signs Monday, learns the date is the rep's own target with no customer consequence, and keeps the morning for a regulator's information request already due, telling the rep the new time."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-cognitive-load-sensing",
+      "u-effort-allocation",
+      "u-goal-decomposition",
+      "u-resource-pre-allocation",
+      "u-time-estimation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-strategic-priority-setting",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

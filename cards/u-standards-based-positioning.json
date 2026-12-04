@@ -1,0 +1,154 @@
+{
+  "id": "u-standards-based-positioning",
+  "kind": "habit",
+  "name": "Anchor positions in standards",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "In a negotiation, security review or policy decision, test which standards truly apply, then use them to support, adjust or justify your position.",
+  "tags": [
+    "process governance",
+    "standards",
+    "benchmarking",
+    "legitimacy",
+    "market standard terms",
+    "security questionnaires",
+    "negotiation leverage",
+    "deviation justification"
+  ],
+  "when_to_use": [
+    "The other side rejects a clause and you want to show your position is what the market or a recognized framework expects.",
+    "A customer's security or privacy questionnaire asks whether the product meets a recognized framework or industry practice.",
+    "The other side says a term is market standard, and whether that is true and whether it matters is unclear.",
+    "The business wants to adopt a policy or process that departs from common practice and needs a defensible rationale on record."
+  ],
+  "when_not": [
+    "The question is novel enough that no standard or common practice fits; argue from the parties' actual risks instead of stretching one.",
+    "Your client's edge is deliberately doing something differently, such as a new pricing or data model; anchoring to the standard undercuts the product.",
+    "Citing a standard would turn a voluntary practice into a contract promise or a public claim the client cannot reliably keep."
+  ],
+  "key_ideas": [
+    "Standards provide air cover: a position aligned with a recognized standard is easier to defend.",
+    "A position that departs from the standard is not ruled out, but it needs a stronger justification.",
+    "Start by finding which standards, benchmarks or best practices actually apply before measuring your position against them.",
+    "How a position is framed matters: stating it in the terms of a standard makes it easier for others to accept.",
+    "A claim that something is market standard is a negotiating move until shown otherwise: ask for the source, the market segment and how recent it is.",
+    "Air cover cuts both ways: once a contract, policy or marketing page says the client meets a standard, that standard becomes the measure it is held to."
+  ],
+  "misconceptions": [
+    "A sound position will be accepted on its merits, so there is no need to tie it to any outside standard.",
+    "A position that departs from the standard cannot be defended.",
+    "Whatever the other side calls market standard is the benchmark to meet."
+  ],
+  "criteria": [
+    {
+      "id": "applicable-standards-identified",
+      "statement": "Names the standards, benchmarks or common practices that bear on the position.",
+      "nudge": "Look for what others in the same situation are measured against.",
+      "smaller_steps": [
+        "What standard or benchmark would the other side expect you to meet here?",
+        "Who set this standard, and for what kind of company or deal?"
+      ],
+      "reasoning": "A position can only borrow legitimacy from a standard that actually applies. Counsel asks who set the standard, for which kind of company or deal, and how current it is. A benchmark from a different market segment or an older version can be turned against the position that cites it."
+    },
+    {
+      "id": "position-compared-to-standards",
+      "statement": "Says plainly where the position matches the standards and where it departs from them.",
+      "nudge": "Set your position side by side with the standard.",
+      "smaller_steps": [
+        "Where does your position go further than the standard, or fall short of it?"
+      ],
+      "reasoning": "Knowing exactly where a position sits against the benchmark shows which parts are easy to defend and which need more work. Counsel checks the facts behind each claimed match with the people who run the process, since a stated match the business does not actually meet is worse than an admitted gap."
+    },
+    {
+      "id": "standards-used-for-support",
+      "statement": "Uses the standards to support the position where they align with it.",
+      "nudge": "Think about which parts of your position a standard could carry for you.",
+      "smaller_steps": [
+        "Which part of your position would be easiest to defend by pointing to the standard?"
+      ],
+      "reasoning": "Where the position matches the standard, the standard can do the persuading. Counsel weighs leverage: a large buyer may accept a recognized benchmark readily, while a party with little leverage may need it to stand in for concessions it cannot win. Counsel lets the standard carry those points without promising more than the position delivers."
+    },
+    {
+      "id": "gaps-addressed",
+      "statement": "Identifies where the position should move toward the standard and where a departure needs justification.",
+      "nudge": "Look at each gap and decide what it needs.",
+      "smaller_steps": [
+        "For this gap, is it better to move toward the standard or to explain the difference?",
+        "What would it cost the business to close this gap, and who would bear that cost?"
+      ],
+      "reasoning": "A gap left unexplained invites challenge. Counsel either closes it or prepares the stronger justification a departure requires, and asks what closing it would cost and who would pay. The likely outcome of each choice, a concession now or a recurring question at every renewal, decides which is worth it."
+    },
+    {
+      "id": "framed-in-standards-terms",
+      "statement": "Presents the position in the language of the standards the audience recognizes.",
+      "nudge": "Think about how the audience will hear the position.",
+      "smaller_steps": [
+        "How would you describe this position using the standard's own terms?"
+      ],
+      "reasoning": "The same position is easier to accept when it is described as meeting a recognized benchmark. Counsel chooses the framing deliberately and checks that each word, such as complies with, aligned with or informed by, says no more than the client can stand behind."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who set this standard, and does it fit a company like your client?"
+    ],
+    "what": [
+      "What standards or benchmarks apply to this position?",
+      "What would the other side need to see before accepting that a term is market standard?"
+    ],
+    "where": [
+      "Where, if anywhere, does the client's position depart from the standard, and what would justify each departure?"
+    ],
+    "how": [
+      "How does your position compare with the standard?",
+      "How would the other side's leverage change which departures from the standard the client can realistically hold?"
+    ],
+    "whether": [
+      "Would citing a standard here commit the client to something it cannot keep?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The position is defended only by saying it is reasonable.",
+      "remedy": "Find a recognized standard or practice that supports it."
+    },
+    {
+      "sign": "A departure from the standard is left unexplained.",
+      "remedy": "Prepare the stronger justification the departure needs, or move toward the standard."
+    },
+    {
+      "sign": "A term is accepted because the other side said it is market standard.",
+      "remedy": "Ask for the basis, and compare it with deals of a similar size and type."
+    },
+    {
+      "sign": "A questionnaire answer or marketing page says the product complies with a framework the team only partly follows.",
+      "remedy": "Describe the actual practice and the gaps, with the people who run it."
+    }
+  ],
+  "levels": {
+    "novice": "Defends a position on its own say-so, without looking for any standard or common practice that would support it.",
+    "competent": "Cites a standard where the position matches it, but takes claims of market standard at face value and has no answer where the position departs.",
+    "expert": "Tests which standards really apply and who set them, uses them where they help, justifies each departure, and avoids promising compliance the client cannot sustain."
+  },
+  "examples": [
+    "An invented software vendor asked for unusual security terms shows the customer which recognized security practices it already follows, and explains the one point where it does things differently.",
+    "An invented customer insists that unlimited liability for data breaches is market standard. Counsel for the invented vendor asks what deals it is based on and offers a separate higher cap, a common middle ground."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-competitive-position-assessment",
+      "u-precedent-based-assessment"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-standards-based-positioning",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

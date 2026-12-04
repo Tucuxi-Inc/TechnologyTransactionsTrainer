@@ -1,0 +1,169 @@
+{
+  "id": "regulatory-path-optimization",
+  "kind": "habit",
+  "name": "Choose the lightest compliant path",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "When rules offer several ways to comply or span jurisdictions, map the routes and thresholds and pick the legitimate path with the least burden.",
+  "tags": [
+    "compliance-reasoning",
+    "multi-jurisdiction compliance",
+    "regulatory thresholds",
+    "service classification",
+    "product launch",
+    "compliance path",
+    "anti-avoidance rules",
+    "past noncompliance"
+  ],
+  "when_to_use": [
+    "A product launch or new service falls under rules that offer more than one way to comply.",
+    "One product must meet overlapping rules in several states or countries, and counsel wants one program that satisfies them all.",
+    "The business is near a size, revenue or data-volume threshold that would bring in heavier obligations.",
+    "The business has already launched or acted and now needs a path to bring that activity into compliance."
+  ],
+  "when_not": [
+    "A single regime gives one compulsory route and there is no choice to make.",
+    "The risk is commercial only, with no statute, regulator or regime named in the facts.",
+    "The regulatory burden is fixed and nothing about it is open to adjust."
+  ],
+  "key_ideas": [
+    "Rules are constraints and also design parameters: seek the route that meets them with the least burden, through options the rules legitimately offer, not evasion.",
+    "How an activity is categorized can decide which rules apply to it, but the label must match the substance: regulators look at what the activity actually does.",
+    "Thresholds create cliffs: crossing one can switch on a whole set of new duties at once, so check how the regime counts and when growth will cross the line anyway.",
+    "Requirements translate imperfectly across jurisdictions; look for functional equivalents and for steps that satisfy several rules at once.",
+    "How a rule has been enforced in the past helps predict how it will be enforced next.",
+    "Compliance timing is sometimes flexible: there may be a route to validate something already done."
+  ],
+  "misconceptions": [
+    "Reducing compliance burden means hunting for loopholes.",
+    "Each jurisdiction's requirements need their own separate compliance program.",
+    "Once an activity is labeled so that it falls outside a rule, the rule no longer applies to it."
+  ],
+  "criteria": [
+    {
+      "id": "maps-the-requirements",
+      "statement": "Catalogs every rule that applies to the activity, in each jurisdiction where the activity happens.",
+      "nudge": "Start by listing every rule that could reach this activity.",
+      "smaller_steps": [
+        "Which regimes could apply, and which facts decide whether each one does?"
+      ],
+      "reasoning": "An experienced counsel first lists the regimes in play and the facts that trigger each, such as where users are, what data is handled and what the product does. Missing one regime makes every later choice unreliable."
+    },
+    {
+      "id": "lists-the-routes",
+      "statement": "Identifies the alternative ways the requirements can be satisfied.",
+      "nudge": "Ask whether there is more than one way to meet this requirement.",
+      "smaller_steps": [
+        "What other routes does the rule itself, or the regulator's guidance, recognize?"
+      ],
+      "reasoning": "Rules often offer choices: an exemption, a registration instead of a license, a contract mechanism instead of a change in structure. Counsel lists them before picking, because the first route that comes to mind is rarely the only one."
+    },
+    {
+      "id": "finds-overlaps-across-borders",
+      "statement": "Maps how requirements in different jurisdictions interact and where meeting one satisfies another.",
+      "nudge": "Look for one control that would satisfy several regimes at once.",
+      "smaller_steps": [
+        "Which single step would satisfy two or more of these requirements?"
+      ],
+      "reasoning": "Requirements translate imperfectly, so counsel looks for functional equivalents rather than identical wording. Building to the strictest common requirement can be cheaper than running separate programs, though not always."
+    },
+    {
+      "id": "locates-the-thresholds",
+      "statement": "Identifies the thresholds that change the requirements and where the business sits relative to each.",
+      "nudge": "Check where the lines are and how close the business is to them.",
+      "smaller_steps": [
+        "Which threshold is the business nearest to crossing?",
+        "How does the regime count toward this threshold, and does it add related companies together?"
+      ],
+      "reasoning": "Thresholds create cliffs: one more customer or one more category of data can bring a whole new set of duties. Knowing where the lines sit lets the business plan rather than discover them. Counsel then doubts the comfort of staying under: some regimes count affiliates together or treat arranging activity to stay below a line as avoidance, so the regime's own counting rules must be checked. A plan that depends on staying small is also tested against the growth forecast."
+    },
+    {
+      "id": "chooses-the-balanced-path",
+      "statement": "Selects the route that balances compliance burden against business needs, using options the rules legitimately offer.",
+      "nudge": "Weigh each route's burden against what the business is trying to do.",
+      "smaller_steps": [
+        "Which route meets the rules while keeping what the business most needs?",
+        "If the regulator described this route in its own words, how would it sound?"
+      ],
+      "reasoning": "Counsel compares routes on cost, speed, flexibility and fit with the business plan, using options the rules actually offer. Before choosing, counsel asks how the route would read to the regulator if described plainly, and what happens if the regulator disagrees. A cheap route that invites scrutiny can cost more than the heavier one, and the regime's enforcement history and the client's visibility shift that balance."
+    },
+    {
+      "id": "plans-the-catch-up-path",
+      "statement": "Where activity has already happened outside the rules, weighs the ways to bring it into compliance, such as correcting going forward, seeking approval after the fact, or disclosing to the regulator.",
+      "nudge": "Consider what options remain for what has already been done.",
+      "smaller_steps": [
+        "Does this regime offer any after-the-fact approval, cure period or self-reporting route?"
+      ],
+      "reasoning": "Some regimes allow late registration, a cure period or self-reporting that reduces penalties; others offer none, and a past breach stays a breach. Counsel checks the regime's own terms before promising the business anything. The choice also turns on how likely discovery is and what the client's other filings already show, and counsel avoids any step that would hide what happened."
+    }
+  ],
+  "question_stems": {
+    "what": [
+      "What alternative routes does this rule recognize?",
+      "What would change for the business if it grew past a line that brings heavier obligations?"
+    ],
+    "where": [
+      "Where would one control satisfy more than one jurisdiction's rule?"
+    ],
+    "how": [
+      "How close is the business to any line that would bring heavier obligations, and how is that line counted?",
+      "How would the route that asks least of the business sound if the regulator described it in its own words?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Building a separate compliance program for each jurisdiction without looking for overlap.",
+      "remedy": "Map functional equivalents and build once where one control satisfies several rules."
+    },
+    {
+      "sign": "Discovering a threshold only after the business has crossed it.",
+      "remedy": "Track where the business sits against each relevant line and review it as the business grows."
+    },
+    {
+      "sign": "Relabeling an activity so it falls outside a rule while what the activity does stays the same.",
+      "remedy": "Test the label against what the activity actually does; if the substance fits the rule, plan for the rule."
+    }
+  ],
+  "levels": {
+    "novice": "Applies every rule that might reach the activity in full, or takes the first route without asking whether another is available.",
+    "competent": "Maps the requirements and the available routes, and notes thresholds and overlaps between jurisdictions.",
+    "expert": "Picks the legitimate route that balances burden and business needs, then asks how a regulator would describe the choice and what happens when the business outgrows it."
+  },
+  "examples": [
+    "A startup sells a workplace app in several countries, each with its own data rules. Counsel maps the requirements, finds that one set of access and deletion controls satisfies most of them, and adds local steps only where a country asks for something different.",
+    "A payments feature would need a license if the company held customer funds itself. Counsel works with the product team to route funds through a licensed partner, so the company's role fits a lighter category, and records why the structure reflects how the money actually moves."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "cross-functional-constraint-synthesis",
+      "document-lifecycle-intelligence",
+      "multi-dimensional-risk-architecture",
+      "post-task-reflection-process-improvement",
+      "precedent-based-reasoning",
+      "systems-architecture-reasoning",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-creative-option-generation",
+        "adds": "Counsel lists the routes a rule legitimately offers, such as an exemption, a registration instead of a license, or a contract mechanism, then asks how the chosen route would read to the regulator if described plainly.",
+        "reviewed": true
+      },
+      {
+        "card": "u-multi-system-complexity-navigation",
+        "adds": "Counsel looks for functional equivalents across jurisdictions rather than identical wording, and checks whether building to the strictest common requirement is cheaper than separate programs.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "regulatory-path-optimization",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

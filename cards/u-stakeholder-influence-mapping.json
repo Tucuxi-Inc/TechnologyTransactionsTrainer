@@ -1,0 +1,160 @@
+{
+  "id": "u-stakeholder-influence-mapping",
+  "kind": "habit",
+  "name": "Map who influences the decision",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Before trying to move a decision, map who shapes the decider's view, how that influence flows, and which route reaches them.",
+  "tags": [
+    "influence-mapping",
+    "stakeholder-influence",
+    "decision-influence",
+    "communication-influence",
+    "internal-sign-off",
+    "stalled-negotiation",
+    "security-review"
+  ],
+  "when_to_use": [
+    "You need a decision from someone you cannot persuade by argument alone, because other people shape what they decide.",
+    "A counterparty keeps citing its security team, finance or an executive as the reason it cannot accept a clause you never discuss with them directly.",
+    "A deal stalls after your contact seemed to agree, and someone who is not on the email thread may be objecting.",
+    "Product, sales and security leaders disagree on a launch or deal exception and an executive must sign off."
+  ],
+  "when_not": [
+    "The decider decides alone, you already have direct access, and the case can be made to them in one conversation.",
+    "A court, arbitrator or agency is deciding a contested matter, where contact outside the formal process may be restricted.",
+    "The matter is urgent and a direct ask to the decider is faster than mapping who sits around them."
+  ],
+  "key_ideas": [
+    "A decision is often shaped by people other than the one who formally makes it, so the person to persuade may not be the decider.",
+    "Influence travels by different means: formal authority, personal trust, and recognized expertise. Each needs a different approach.",
+    "Some people are key points in the network: the decider relies on them, or many others take their lead.",
+    "Plan a route: whom to reach first so that their view carries to the decider.",
+    "A map is a guess until tested. Titles and org charts mislead, so ask who weighed in last time and who has raised objections before.",
+    "Every route has a cost. Going around your own contact, or around the other side's lawyer, can cost trust and may not be permitted."
+  ],
+  "misconceptions": [
+    "The person with the authority to decide weighs the arguments alone, so making the case to them is enough.",
+    "The org chart shows where the influence lies.",
+    "Any route that reaches the decider is fine if it gets the deal done."
+  ],
+  "criteria": [
+    {
+      "id": "maps-the-network",
+      "statement": "The answer identifies who influences the decision and who in turn influences them.",
+      "nudge": "Look past the person who signs to the people they listen to.",
+      "smaller_steps": [
+        "Who will the decider ask before saying yes?",
+        "Who raised objections the last time a decision like this was made?"
+      ],
+      "reasoning": "An experienced counsel lists everyone whose view reaches the decider, not just the person with the title, then asks how they know. Who weighed in on the last similar decision, and who has objected before? Anyone the counterparty keeps citing but never brings to the table belongs on the map."
+    },
+    {
+      "id": "names-how-influence-flows",
+      "statement": "The answer says by what means each person shapes the decision, such as authority, trust or expertise.",
+      "nudge": "Ask why the decider listens to each person.",
+      "smaller_steps": [
+        "Does this person's weight come from their role, from a relationship, or from what they know?"
+      ],
+      "reasoning": "The means of influence decides the approach. Someone trusted for expertise is moved by evidence in their field; someone with authority by risk and business case; someone trusted personally by a relationship you may not have."
+    },
+    {
+      "id": "finds-the-key-people",
+      "statement": "The answer picks out the few people whose views carry most weight with the decider.",
+      "nudge": "Narrow the list to the people who could change the outcome.",
+      "smaller_steps": [
+        "If this person objected, would the decision change?",
+        "What does this person want from the decision, and what are they worried about?"
+      ],
+      "reasoning": "Not everyone on the map matters equally. Effort goes to the people whose objection would stop the decision or whose support would carry it."
+    },
+    {
+      "id": "designs-a-route",
+      "statement": "The answer chooses a route through those key people that reaches the decision.",
+      "nudge": "Work backward from the decider to someone you can reach.",
+      "smaller_steps": [
+        "Who on the map can you reach now, and who do they reach?"
+      ],
+      "reasoning": "A route links the people you can reach to the people who matter. Often the first step is someone on your own side with a relationship or shared expertise, such as security lead to security lead. Before choosing, ask what it costs: will your contact feel bypassed, and if the other side has a lawyer, does your state's conduct rule require that lawyer's consent before you talk to their people?"
+    },
+    {
+      "id": "engages-deliberately",
+      "statement": "The answer plans how and in what order to engage the people on the route.",
+      "nudge": "Decide who hears from whom, and in what order.",
+      "smaller_steps": [
+        "Who should speak to this person: you, or someone they already trust?",
+        "How will you tell your own contact what you are doing, so they are not surprised?"
+      ],
+      "reasoning": "Engaging the network is planned, not scattered. The order matters because each person's view, once formed, carries to the next."
+    },
+    {
+      "id": "weighs-leverage-and-unknowns",
+      "statement": "The answer names what it does not yet know about the network, how it would find out, and how each side's leverage limits which routes are realistic.",
+      "nudge": "Ask which parts of your map you are guessing, and how much pull your client really has here.",
+      "smaller_steps": [
+        "Which part of your map would you bet least on, and who could confirm it?",
+        "If the key person never takes your call, what is your next route?"
+      ],
+      "reasoning": "A small vendor may never reach a large customer's chief security officer, but it can reach the account team that wants the deal closed. An expert matches the route to the client's leverage and keeps a fallback. They also name the guess in the map that, if mistaken, would change the plan, and check it first."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who does the decider rely on before making this kind of decision?"
+    ],
+    "what": [
+      "What does the person you most need to reach want from this decision?",
+      "What fact about who the decider listens to would change your view of how to reach them, if it turned out to be true?"
+    ],
+    "why": [
+      "Why would the people you usually deal with welcome a route around them to the decider rather than feel bypassed?"
+    ],
+    "how": [
+      "How does the view of each person who shapes this decision actually reach the decider?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "All the effort goes into persuading the formal decider.",
+      "remedy": "Ask who the decider will consult, and reach those people as well."
+    },
+    {
+      "sign": "The map rests on job titles alone.",
+      "remedy": "Ask your contact who signed off on a similar decision last time and who raised concerns."
+    },
+    {
+      "sign": "You reach past your contact, or past the other side's lawyer, without saying so.",
+      "remedy": "Offer the call openly as help to your contact, and check your state's rule on contacting a represented party before talking to the other side's people about the deal."
+    },
+    {
+      "sign": "You plan to influence someone who has no reason to care.",
+      "remedy": "Find what that person wants from the decision and lead with it."
+    }
+  ],
+  "levels": {
+    "novice": "Argues only to the person with formal authority and is surprised when people around that person shape the outcome.",
+    "competent": "Names others who affect the decision but does not ask how their influence travels or choose a route through them.",
+    "expert": "Maps who influences whom and how, tests the map against what people have done rather than their titles, notes what is unknown, and picks a route the client's leverage can travel."
+  },
+  "examples": [
+    "Counsel for a software vendor needs a customer to accept a revised data-protection addendum. The customer's procurement lead signs, but she will not sign until the customer's security architect is satisfied. Counsel arranges a call between the vendor's own security lead and the architect before sending the next draft.",
+    "A product counsel needs the chief operating officer to approve shipping a feature before a privacy review is finished. The officer always asks the head of customer support what customers will say, so counsel first walks the support head through the risks and the proposed safeguards, then asks for the meeting."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-decision-authority-mapping",
+      "u-stakeholder-ecosystem-mapping"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-stakeholder-influence-mapping",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

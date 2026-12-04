@@ -1,0 +1,154 @@
+{
+  "id": "u-process-optimization-competing-interests",
+  "kind": "habit",
+  "name": "Design processes others will accept",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "When people want different things from a process, map their interests and conflicts, weigh the tradeoffs, design for overall value, then win buy-in.",
+  "tags": [
+    "process optimization",
+    "stakeholder interests",
+    "tradeoff management",
+    "process governance",
+    "contract approval workflow",
+    "deal desk",
+    "legal intake",
+    "review thresholds"
+  ],
+  "when_to_use": [
+    "Sales says legal review slows deals, while finance or security insists on more approvals in the same contract workflow.",
+    "You are asked to set who may sign, which deals need legal review, or the thresholds that trigger escalation.",
+    "A legal intake or ticketing process is being rolled out and other teams will have to change how they ask for help.",
+    "An existing approval process is routinely bypassed and someone asks legal to tighten it."
+  ],
+  "when_not": [
+    "Only one group uses the process and no one else is affected by how it runs.",
+    "A law, regulator or audit requirement fixes the control, so the only open question is how to carry it out.",
+    "A single urgent deal needs a decision today; fix the deal first and redesign the process later."
+  ],
+  "key_ideas": [
+    "Process design is political: when groups have different interests, the process that results reflects a negotiation, not only a search for efficiency.",
+    "Work in order: what each group wants, where those wants conflict, which tradeoffs cannot be avoided, a design for overall value, and then buy-in.",
+    "Some tradeoffs are built into the situation; the task is to choose among them openly, not to pretend they are absent.",
+    "Get facts before you take sides: how long each step takes, where requests wait, and which risks have actually caused harm. Data often shows that the loudest complaint is not the real bottleneck.",
+    "Leverage shapes the result: a group with an executive sponsor or a revenue target will shape the design, so find out who decides and what they care about before proposing anything.",
+    "Tiered processes resolve many conflicts: low-risk, standard requests move fast on templates and self-service, and review is saved for the requests that are unusual or high in value."
+  ],
+  "misconceptions": [
+    "The most efficient design will be adopted because it is the most efficient.",
+    "A well-designed process does not need anyone's agreement to work.",
+    "Legal's role in process design is to add review steps until the risk is covered."
+  ],
+  "criteria": [
+    {
+      "id": "identifies-each-group-s-interests",
+      "statement": "Identifies what each group wants from the process, both in how it runs and in what it produces.",
+      "nudge": "List everyone who touches the process, then ask what each needs from it.",
+      "smaller_steps": [
+        "What does each group most want this process to deliver?"
+      ],
+      "reasoning": "An experienced counsel starts with the people, not the flowchart. Each group's stated interest is checked against what it does, since what a team says it needs and what it measures itself on can differ. That interest explains how the group will behave once the process is live."
+    },
+    {
+      "id": "maps-where-interests-conflict",
+      "statement": "Pinpoints where those interests pull against one another.",
+      "nudge": "Look for the step where one group's gain is another's cost.",
+      "smaller_steps": [
+        "At which step do two groups want opposite things?",
+        "What do the numbers show about where requests actually wait?"
+      ],
+      "reasoning": "Conflicts are usually concentrated in a few steps. Counsel checks cycle times and stalled requests rather than relying on complaints, since the loudest grievance can point away from the real bottleneck. Finding the real conflict shows where the design decisions lie."
+    },
+    {
+      "id": "names-the-inherent-tradeoffs",
+      "statement": "States the tradeoffs the design cannot avoid.",
+      "nudge": "Ask what you give up each time you gain something.",
+      "smaller_steps": [
+        "What does making this step faster cost someone else?"
+      ],
+      "reasoning": "Every design gives something up. Naming the tradeoff lets the groups argue about the real choice instead of the symptoms."
+    },
+    {
+      "id": "designs-for-overall-value",
+      "statement": "Designs the process to produce the most value overall rather than to satisfy one group fully.",
+      "nudge": "Judge the design by what the whole organization gets from it.",
+      "smaller_steps": [
+        "Which design gives the most value across all the groups together?",
+        "Which requests could move faster with no real loss of control?"
+      ],
+      "reasoning": "A process that fully serves one group usually fails another. Counsel aims for the design with the highest total value, often by sorting requests by risk so most move fast and a few get full review. Counsel also asks what will happen in a year if the design is followed exactly, and what if it is bypassed."
+    },
+    {
+      "id": "secures-buy-in",
+      "statement": "Plans how to win agreement from each group to the chosen design.",
+      "nudge": "Think about what each group needs to hear to accept the design.",
+      "smaller_steps": [
+        "What would make the group that gives up most willing to accept this?"
+      ],
+      "reasoning": "A process people do not accept gets worked around. Counsel finds who decides and which group has the leverage to block the design, then shapes the case for each group in its own terms. A pilot with a set review date makes it easier for a reluctant group to agree."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who decides whether this process changes, and what do they care about?"
+    ],
+    "what": [
+      "What does each group want from this process?",
+      "What evidence would show where requests in this process slow down, and who holds that evidence?"
+    ],
+    "where": [
+      "Where do the interests of the groups who use this process pull against each other?"
+    ],
+    "how": [
+      "How could the group likely to lose the most from any change here be brought to accept it?"
+    ],
+    "whether": [
+      "Is each approval or check in this process actually required, or is it kept only out of habit?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The new process is announced as finished and the groups who must use it first see it at launch.",
+      "remedy": "Bring each group's interests into the design and test the draft with them before rollout."
+    },
+    {
+      "sign": "Every request gets the same full legal review regardless of value or risk.",
+      "remedy": "Sort requests by risk and value, give standard ones a fast path, and keep full review for the rest."
+    },
+    {
+      "sign": "The design follows the loudest complaint.",
+      "remedy": "Gather cycle times and outcomes before deciding where the real bottleneck is."
+    },
+    {
+      "sign": "A new process launches with no date to check whether it works.",
+      "remedy": "Set a review date and a few measures, such as turnaround time and escalations, so the design can be adjusted."
+    }
+  ],
+  "levels": {
+    "novice": "Designs the most efficient process on paper and is surprised when the people who must use it resist.",
+    "competent": "Identifies what each group wants, where those wants conflict, and the tradeoffs, using facts about where the current process actually stalls.",
+    "expert": "Tests its assumptions with data, sees who has leverage, designs for overall value with a pilot and review date, and secures buy-in from the group that gives up most."
+  },
+  "examples": [
+    "Sales wants contracts signed fast, finance wants every discount approved, and legal wants risky clauses reviewed. Counsel maps each interest, finds that the conflict is at the approval step, names the speed-versus-control tradeoff, and proposes a design that each group can accept.",
+    "At a software company, sales leadership wants every contract under a set value signed without legal review. Counsel pulls a quarter's data, finds most small deals use the standard terms unchanged, and proposes a fast path for unedited templates with full review only when the customer changes the liability or data terms, piloted for one quarter."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-adaptive-framework-construction",
+      "u-constraint-reconciliation",
+      "u-multi-perspective-analysis"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-process-optimization-competing-interests",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

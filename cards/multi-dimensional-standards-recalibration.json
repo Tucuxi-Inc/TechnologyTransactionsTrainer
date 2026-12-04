@@ -1,0 +1,172 @@
+{
+  "id": "multi-dimensional-standards-recalibration",
+  "kind": "habit",
+  "name": "Separate the standard from the filter",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When pressed to change an established standard, check what the practice really is, separate outcome standards from entry filters, and pilot before adopting.",
+  "tags": [
+    "standards recalibration",
+    "precedent clarification",
+    "empirical skepticism",
+    "standards vs filters",
+    "capability preservation",
+    "contract review policy",
+    "approval authority"
+  ],
+  "when_to_use": [
+    "Pressure to loosen or change an established standard for hiring, promotion or quality review, where the change could have lasting effects",
+    "Stakeholders give competing accounts of what current practice is, or a proposed change rests on claimed gains with no data behind them",
+    "An efficiency push would cut a step juniors learn from, or groups with different risk tolerances disagree about a change",
+    "Sales or the business asks legal to drop a review step, widen who may approve contracts, or relax a playbook position to speed deals"
+  ],
+  "when_not": [
+    "The standard is fixed by law, regulation or a signed contract that the team cannot change; the question there is compliance, not recalibration",
+    "A one-time exception for a single deal: weigh that deal on its own terms rather than reopening the standard"
+  ],
+  "key_ideas": [
+    "Establish what current practice actually is, including past exceptions, before judging a proposed change; how people describe a rule often differs from how it has been applied.",
+    "Separate the outcome standard (what must be achieved) from the entry filter (who gets to attempt it); a filter can often be widened while the standard stays fixed.",
+    "Test the needed competence directly rather than relying on credentials or background as stand-ins for it.",
+    "Weigh a change on several dimensions at once: quality, resources, the development of junior people, and which groups carry more burden.",
+    "Ask for evidence behind claimed gains, and pilot the change with stated measures and a way to roll it back.",
+    "Where an efficiency gain would remove a learning opportunity, look for a hybrid that keeps it under senior supervision."
+  ],
+  "misconceptions": [
+    "Quality and efficiency are always a zero-sum choice.",
+    "What stakeholders say the standard is matches how it has actually been applied.",
+    "A change that saves time on paper will save time in practice.",
+    "A pilot that runs without visible trouble has shown the change works."
+  ],
+  "criteria": [
+    {
+      "id": "is-it-a-real-departure",
+      "statement": "Establishes whether the proposed change departs from actual past practice and scales the justification and care to the answer.",
+      "nudge": "Compare the change with how the rule has actually been applied, not how it is described.",
+      "smaller_steps": [
+        "When has this standard been bent before, and why?",
+        "Who benefits from describing the current rule as stricter, or looser, than it has been?"
+      ],
+      "reasoning": "A change that departs from real precedent carries more risk and needs stronger justification and more preparation of those affected. A change that matches past flexibility is mostly a matter of communication and correcting perceptions."
+    },
+    {
+      "id": "standard-or-filter",
+      "statement": "Distinguishes whether the change touches the outcome standard or only the entry filter, and requires validation before changing an outcome standard.",
+      "nudge": "Ask what must be achieved, as distinct from who is allowed to attempt it.",
+      "smaller_steps": [
+        "Which part of this rule describes the result, and which describes who may try?"
+      ],
+      "reasoning": "Outcome quality is held fixed, while entry criteria can be adjusted for broader access. When only the filter moves, the work is designing a direct test of competence; when the standard moves, evidence comes first."
+    },
+    {
+      "id": "protect-development",
+      "statement": "Checks whether the change removes or redistributes learning opportunities and, where it does, designs supervised participation or fair access.",
+      "nudge": "Consider who learns from the step being cut.",
+      "smaller_steps": [
+        "Who gains experience from this step today?"
+      ],
+      "reasoning": "Long-term capability depends on people at every level continuing to build skill. Supervised participation usually keeps the learning while answering the efficiency concern."
+    },
+    {
+      "id": "demand-evidence",
+      "statement": "Asks for data behind efficiency claims, pilots before full adoption, and keeps the current approach when added complexity has no shown benefit.",
+      "nudge": "Look at what supports the promised gain.",
+      "smaller_steps": [
+        "What would show, after a few months, that the change delivered what it promised?"
+      ],
+      "reasoning": "Changes without evidence often fail to deliver and bring side effects nobody predicted. A pilot turns a debate into a test only if the measures, the review date and the result that would end it are agreed before it starts; otherwise a pilot tends to become permanent by default. Counsel also asks who carries the risk while it runs and keeps it to lower-stakes matters first."
+    },
+    {
+      "id": "spread-the-burden",
+      "statement": "Maps which groups take on more work under the change and plans mitigation or reallocation where the increase is significant.",
+      "nudge": "Follow where the saved time turns up as work for someone else.",
+      "smaller_steps": [
+        "Which group does more work if this change goes through?"
+      ],
+      "reasoning": "Changes last only when the burden falls acceptably across those affected. A change that evens out the burden can be prioritized, with care over the transition."
+    },
+    {
+      "id": "read-the-pressure",
+      "statement": "Identifies who is pressing for the change, what problem they need solved and how much leverage they hold, and lets that shape the response and its framing.",
+      "nudge": "Look behind the request at who is making it and what prompted it.",
+      "smaller_steps": [
+        "What event or deadline is driving this request now?"
+      ],
+      "reasoning": "The same request means something different from a revenue leader at quarter end than from a team with a steady complaint. The stated change may not be the only fix: a narrower exception or a faster review lane often meets the need without moving the standard. Where the requester holds strong leverage, offering a measured pilot keeps legal shaping the change rather than being overruled."
+    }
+  ],
+  "question_stems": {
+    "what": [
+      "What does the standard say on paper, and what has it actually been in past decisions?",
+      "What result from a pilot would convince you to keep the current standard?"
+    ],
+    "when": [
+      "When have exceptions been made to this standard, and under what circumstances?"
+    ],
+    "why": [
+      "Why is this change being requested now rather than earlier, and what is driving the timing?"
+    ],
+    "how": [
+      "How could what the standard is meant to secure be tested directly rather than assumed from who qualifies to take part?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "A fix is proposed based on what stakeholders say the rule is.",
+      "remedy": "Review past decisions and exceptions to establish the real baseline first."
+    },
+    {
+      "sign": "The change is judged only by time or cost saved.",
+      "remedy": "Assess quality, resources, development and burden together."
+    },
+    {
+      "sign": "The change is adopted on its promised benefits.",
+      "remedy": "Run a pilot with measures and a rollback plan."
+    },
+    {
+      "sign": "A developmental step is cut entirely to save time.",
+      "remedy": "Keep the step with senior oversight in a lighter form."
+    },
+    {
+      "sign": "The pilot has no end date or stop condition.",
+      "remedy": "Agree the measures, the review date and the result that would end it before starting."
+    }
+  ],
+  "levels": {
+    "novice": "Takes stakeholders' accounts of the current standard at face value and judges the proposed change on one measure, such as time saved.",
+    "competent": "Checks how the standard has actually been applied and weighs several effects, but still treats quality and efficiency as a straight trade-off.",
+    "expert": "Audits real practice, keeps the outcome standard fixed while testing the filter, asks who is pushing and why now, and sets before any pilot the result that would end it."
+  },
+  "examples": [
+    "The legal team at Fernway Health requires a senior attorney to approve every customer data processing agreement. Sales asks to let junior attorneys approve alone to speed deals. Counsel first checks past practice and finds seniors already waved through low-risk renewals, separates the standard (terms inside the playbook) from the filter (who may approve), and proposes a three-month pilot: juniors approve deals inside the playbook, seniors spot-check a sample, and the old rule returns if the spot-checks find problems."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-assumption-surfacing",
+        "adds": "When a change to a standard rests on a promised time saving, ask for the data behind it and test it in a lower-stakes pilot whose measures, review date and stop result are agreed before it starts.",
+        "reviewed": true
+      },
+      {
+        "card": "u-creative-option-generation",
+        "adds": "Ask what event or deadline is driving a request to relax a standard, since a narrower exception, a faster review lane or a measured pilot often meets the need without moving the standard.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "multi-dimensional-standards-recalibration",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

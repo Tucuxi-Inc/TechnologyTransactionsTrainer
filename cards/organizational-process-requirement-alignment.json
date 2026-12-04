@@ -1,0 +1,177 @@
+{
+  "id": "organizational-process-requirement-alignment",
+  "kind": "habit",
+  "name": "Diagnosing a process misfit",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Before seeking an exception, test whether a standard process fails your need by design or only in execution, then adapt, blend or deviate.",
+  "tags": [
+    "process-requirement misalignment",
+    "exception justification",
+    "precedent analysis",
+    "escalation strategy",
+    "process signaling",
+    "hybrid approach",
+    "structural versus execution failure"
+  ],
+  "when_to_use": [
+    "A standard organizational process cannot, by its design, deliver what a specialized role or resource requires, however well it is run.",
+    "Teams disagree over following the standard process versus getting the outcome, and a similar exception exists but needs formal justification.",
+    "Legal must recruit or retain a specialist through a generic pipeline, such as a shared job posting or fixed-fee firm intake, that top specialists ignore."
+  ],
+  "when_not": [
+    "The process's design fits the requirement and only its execution lags; work within it and propose modifications.",
+    "The process carries out a legal or regulatory duty, such as required hiring steps or mandatory vendor screening, not an internal preference.",
+    "The need is small or one-off, so the cost in goodwill of an exception fight would outweigh what the exception gains."
+  ],
+  "key_ideas": [
+    "A structural misfit differs from an execution failure: when a process's core design assumptions conflict with the requirement, running it better will not fix it.",
+    "Specify the requirement in three dimensions, breadth of capability, depth of expertise and quality of judgment, and how they interact, rather than as a skill checklist.",
+    "A process sends a signal: a generic process tells specialists the role is poorly understood, which deters the strongest and leaves weaker ones, a problem called adverse selection.",
+    "Count the whole cost of a route, search, screening, integration and the cost of a poor fit, since a specialized route can be cheaper overall than a generic one.",
+    "Build the case by analogy to approved precedents, and be ready to distinguish your situation if someone argues a precedent does not apply.",
+    "The choice is not binary between complying and deviating: a hybrid approach can meet the need while keeping the process owner's goodwill."
+  ],
+  "misconceptions": [
+    "A slow process is, for that reason alone, unfit for a specialized need.",
+    "The only choices are full compliance or a full exception.",
+    "The team's operational needs are the whole case, and relationships and institutional legitimacy are side issues.",
+    "A precedent that looks similar will carry the request without showing that the circumstances really match."
+  ],
+  "criteria": [
+    {
+      "id": "structural-compatibility-tested",
+      "statement": "Distinguishes a process whose design assumptions fit the need, and can be adjusted, from one whose design makes the needed outcome unreachable.",
+      "nudge": "Look at what the process was built to deliver before judging how well it is being run.",
+      "smaller_steps": [
+        "What core assumption does the existing process make about the people or vendors it serves?",
+        "What would need to change in the process's design for it to work here?"
+      ],
+      "reasoning": "If the process's design assumptions fit the requirement, an experienced counsel works within the system and proposes modifications. If its design assumptions are fundamentally incompatible, they pursue an exception, since better execution alone cannot resolve a structural misfit. Before settling on that diagnosis, they ask the process owner what it would take to adjust the process, because an owner who can change it may solve the problem sooner than any exception."
+    },
+    {
+      "id": "signals-to-target-stakeholders",
+      "statement": "Considers how the process looks to the specialists or partners being sought, and whether it attracts or deters the strongest of them.",
+      "nudge": "See the process from the side of the person you most want to attract.",
+      "smaller_steps": [
+        "What does a generic posting or intake form tell a seasoned specialist about the role?",
+        "How do the strongest people in this field decide whether to engage?"
+      ],
+      "reasoning": "If the people sought respond well to the standard process, an experienced counsel uses it. If high-quality candidates or partners are put off by a generic process, they pursue a specialized approach, since process design shapes who engages. They look for evidence of that deterrence, such as declined approaches or what candidates say about the process, rather than relying on their own impression."
+    },
+    {
+      "id": "precedent-strength-weighed",
+      "statement": "Judges how closely existing exceptions match the present need, and strengthens the case or reconsiders when they do not.",
+      "nudge": "Line up the precedent's facts against this need, one by one.",
+      "smaller_steps": [
+        "Which similar exception has the organization granted, and on what justification?",
+        "Where do this need's circumstances differ materially from that one?"
+      ],
+      "reasoning": "When a strong precedent with parallel circumstances exists, an experienced counsel proceeds with confidence. When precedents are weak or the circumstances differ materially, they strengthen the justification or reconsider the approach. Institutional legitimacy depends on showing consistency with established practice."
+    },
+    {
+      "id": "ready-to-defend-higher-up",
+      "statement": "Proceeds only with a case that will stand up at higher levels, and otherwise strengthens it or looks for a compromise.",
+      "nudge": "Imagine presenting this to the person who can overrule the objector.",
+      "smaller_steps": [
+        "Who might object to this exception, and on what ground?",
+        "Who has authority to override that objection?"
+      ],
+      "reasoning": "If an experienced counsel can defend the position confidently at higher levels, they make the exception request. If the justification looks uncertain for escalation, they strengthen the case or seek a compromise. Exception requests often meet resistance that only a higher-level decision resolves."
+    },
+    {
+      "id": "path-fitted-to-stakes",
+      "statement": "Chooses among adjusting the process, a hybrid and a full exception by weighing the stakes, who controls the process, and where each path is likely to lead.",
+      "nudge": "Set the three paths side by side and ask what each is likely to cost and produce.",
+      "smaller_steps": [
+        "What happens to the work if the exception is refused after a long fight?",
+        "Which small change to the process would the process owner be most likely to accept?"
+      ],
+      "reasoning": "An experienced counsel matches the effort to the stakes: a critical, hard-to-fill role can justify a full exception, while a modest need is often better served by a hybrid the process owner can agree to quickly. They weigh who holds the leverage, since a process owner with the final say and other priorities tends to grant narrow requests and resist broad ones. A refused exception can leave the team worse off than a modest adjustment would have."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who stands to lose something if this exception is granted, and how strong is their case against it?",
+      "Who owns the process, and could they change it faster than an exception could be granted?"
+    ],
+    "what": [
+      "What are the core design assumptions of the existing process?",
+      "What outcomes is the process built to deliver, and where do they diverge from this need?",
+      "What evidence, beyond your own impression, shows whether the people you most want to reach are deterred by the process?"
+    ],
+    "why": [
+      "Why was the process designed this way, and does that reason apply to this need?"
+    ],
+    "how": [
+      "How does this need differ from any earlier exception someone might cite, and would that difference hold up if challenged?",
+      "How does the process look to the specialists you want to attract?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The request says the process is too slow or does not understand the team.",
+      "remedy": "Show the structural incompatibility, the signal the process sends and the precedent, with an escalation path prepared."
+    },
+    {
+      "sign": "The case covers only the team's own operational needs.",
+      "remedy": "Address the organization's politics, the market's view of the process and institutional precedent alongside the technical requirement."
+    },
+    {
+      "sign": "The choice is framed as comply or deviate.",
+      "remedy": "Look for a hybrid, and build in steps that keep the relationship with the process owner sound."
+    },
+    {
+      "sign": "The diagnosis of a structural misfit was never tested with the process owner.",
+      "remedy": "Walk the process owner through the gap first; a fix inside the process avoids spending credibility on an exception."
+    },
+    {
+      "sign": "The exception is won and nothing is recorded about how or why.",
+      "remedy": "After the outcome, note what worked and what the process owner needed, so the next request can build on it."
+    }
+  ],
+  "levels": {
+    "novice": "Asks to skip the process because it is slow or does not understand the team, without showing why the process cannot work.",
+    "competent": "Shows where the process's design assumptions diverge from the requirement and cites a similar exception granted before.",
+    "expert": "Tests whether the misfit is by design or a fixable gap, specifies breadth, depth and judgment, checks precedent from both sides, and prefers a hybrid where it would serve."
+  },
+  "examples": [
+    "A product counsel team at a cloud company needs a lawyer with deep open-source licensing knowledge and the judgment to advise engineers in real time. Central recruiting runs one generic posting for all legal roles and rotates hires among teams after onboarding. Counsel shows that the rotation assumption is the obstacle, since specialists read it as a sign they may not do the work they were hired for, and proposes a dedicated posting for this one role, pointing to a similar arrangement the security team already has.",
+    "A company's outside-counsel intake requires fixed-fee bids from three firms for every matter. For a novel AI data-licensing negotiation, the specialist firms counsel wants will not bid a fixed fee on an undefined scope. Counsel proposes a hybrid: keep the competitive comparison, but allow a capped hourly arrangement for this matter.",
+    "A sales leader asks legal to let urgent deals skip the standard contract-review queue. Counsel first checks whether the queue's design or its staffing causes the delay. Finding it is staffing, counsel asks the queue's owner for a temporary priority lane for deals above a set size instead of seeking an exception."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-assumption-surfacing",
+        "adds": "Name the process's built-in assumptions about the people it serves and test them against the need; if better execution would fix it, ask the process owner for a change before seeking an exception.",
+        "reviewed": true
+      },
+      {
+        "card": "u-strategy-selection",
+        "adds": "Set adjusting the process, a hybrid and a full exception side by side; a process owner with the final say tends to grant narrow requests, so a hybrid often lands faster than a fight.",
+        "reviewed": true
+      },
+      {
+        "card": "u-transfer-evaluation",
+        "adds": "Line up a granted exception's facts against your need one by one and be ready to distinguish your case if challenged, since consistency with past practice gives an exception its legitimacy.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "organizational-process-requirement-alignment",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

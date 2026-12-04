@@ -1,0 +1,185 @@
+{
+  "id": "enterprise-governance-design-multi-stakeholder-alignment",
+  "kind": "habit",
+  "name": "Company-wide standards with exceptions",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Design a company-wide policy as a firm baseline plus a governed exception path, with approval levels matched to real risk.",
+  "tags": [
+    "enterprise policy design",
+    "stakeholder conflict mapping",
+    "exception process",
+    "approval thresholds",
+    "executive recommendation",
+    "contract playbook",
+    "exception approval matrix",
+    "leverage"
+  ],
+  "when_to_use": [
+    "A policy or contract standard must apply across business units whose operations, risk appetite and deals genuinely differ.",
+    "One rule for everyone would choke some units, but letting each unit set its own terms would give up company-wide control.",
+    "Expert stakeholders with legitimate, conflicting requirements must reach one position that executives will approve on a tight timeline.",
+    "A change to internal standards could shift the company's negotiating position with major partners or invite pushback."
+  ],
+  "when_not": [
+    "The decision touches one team or one deal, with no need for a standard that holds across units.",
+    "The rule is fixed by law or regulation, so the work is compliance with it, not designing a standard and its exceptions.",
+    "Units rarely face the issue and errors are cheap to fix; a short guideline and case-by-case calls cost less than a governed framework."
+  ],
+  "key_ideas": [
+    "Neither a rigid universal rule nor full decentralization is the default: a universal baseline with structured exceptions keeps control and leaves room for real operational differences.",
+    "The same risk can matter very differently in different business contexts, so the standard needs a deliberate way to handle that variation.",
+    "Stakeholder conflicts come in two kinds: some disappear with better information, others are genuine tradeoffs that someone with authority has to decide.",
+    "Approval levels should follow risk exposure and the expertise a decision needs, not the org chart: routine matters move fast, unusual high-exposure ones go up.",
+    "Internal standards are visible from outside; a tighter position can change how major partners negotiate with you, so look at peer practice before you lock it in.",
+    "Before drafting, look at what the business actually signs and how often it deviates today: past deals show where the real exceptions are and what the market will bear."
+  ],
+  "misconceptions": [
+    "Good consultation means asking each group what it wants and then trying to give everyone their request.",
+    "Executives want to see every stakeholder position and every conflict laid out in full.",
+    "An exception process is a loophole; a firm standard should allow none.",
+    "If the company is large, partners will accept whatever standard it adopts."
+  ],
+  "criteria": [
+    {
+      "id": "diagnose-the-conflict-type",
+      "statement": "Distinguishes conflicts that rest on different information from conflicts that rest on different values, and handles each accordingly.",
+      "nudge": "Before trying to resolve the disagreement, ask what it is actually about.",
+      "smaller_steps": [
+        "If each side knew what the other knows, would they still disagree?",
+        "Who has the authority to settle a true tradeoff here?"
+      ],
+      "reasoning": "An information gap is fixed by sharing facts and explaining; sending it to executives wastes their time. A real difference in values or business models will not yield to more explanation, so it belongs with whoever can make the call. Matching the response to the type saves time and frustration."
+    },
+    {
+      "id": "weigh-the-outside-effect",
+      "statement": "Checks whether the policy change could alter negotiating leverage with major partners and, if so, looks at peer practice and likely partner reactions before deciding.",
+      "nudge": "Look outward: who outside the company will feel this change?",
+      "smaller_steps": [
+        "Which major partner will notice this standard first?",
+        "Are peers asking for more protection than we are, or less?"
+      ],
+      "reasoning": "If the change is internal and invisible, the work is about efficiency. If partners will meet the standard at the table, it is a negotiating position, so ask who needs whom more and what each partner can do in reply. Gather peer practice from public filings, published terms and outside benchmarks rather than by trading terms with competitors."
+    },
+    {
+      "id": "match-approval-to-exposure",
+      "statement": "Sets approval levels by financial exposure and qualitative risk, with streamlined paths for routine, well-understood matters.",
+      "nudge": "Think about what makes one request riskier than another, apart from who is asking.",
+      "smaller_steps": [
+        "Which qualitative risks should send a request up even when the dollar figure is small?"
+      ],
+      "reasoning": "Too little control lets large exposures through unnoticed; too much buries routine work and teaches people to route around the process. Calibrating to real risk avoids both."
+    },
+    {
+      "id": "fit-design-to-frequency",
+      "statement": "Designs for speed where the decision recurs often and for decision quality where it is rare but high-impact.",
+      "nudge": "Ask how often this decision will actually come up.",
+      "smaller_steps": [
+        "How many of these decisions will the business make in a typical month?"
+      ],
+      "reasoning": "A process run hundreds of times must be quick or it becomes a bottleneck; a once-a-year decision with large stakes can afford deliberation."
+    },
+    {
+      "id": "test-exception-requests",
+      "statement": "Grants structured exceptions where a business context truly changes the risk, and holds the baseline where an exception would only be convenient.",
+      "nudge": "Ask what is different about this unit's risk, not just its preference.",
+      "smaller_steps": [
+        "What would go badly for this unit if it had to follow the baseline?",
+        "If this exception is granted, which other units will ask for the same thing?"
+      ],
+      "reasoning": "Exceptions accommodate real differences, but granted for convenience they erode the standard until the exception becomes the rule. Clear triggers, a named approver and a record of each exception keep the baseline meaningful."
+    },
+    {
+      "id": "plan-for-drift-and-review",
+      "statement": "Builds in a way to see how the standard is used after rollout, such as tracking exceptions, and a point at which the baseline is revisited.",
+      "nudge": "Picture the policy a year from now and ask how you would know whether it is working.",
+      "smaller_steps": [
+        "What share of deals would need an exception before the baseline itself should change?",
+        "Who will own the exception log once the project team moves on?"
+      ],
+      "reasoning": "A design is a hypothesis about how the business will behave. If most deals in a segment need the same exception, the baseline does not fit that segment. Tracking exceptions and setting a review date turn the framework from a one-time decision into one that can be corrected."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who should decide the tradeoffs that remain after the facts are shared?"
+    ],
+    "what": [
+      "What is truly universal across every business unit this policy will reach?",
+      "What would those outside the company who deal with it under this standard do if they were handed it tomorrow?"
+    ],
+    "when": [
+      "When should the baseline itself be revisited rather than another exception granted?"
+    ],
+    "why": [
+      "Why might a business unit want to depart from the baseline, and is that a difference in its risk or only in its preference?"
+    ],
+    "how": [
+      "How would you keep exceptions to a company-wide standard here from becoming the default route?"
+    ],
+    "whether": [
+      "Would the people who disagree here still disagree if each knew what the others know?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "One rule is imposed identically on every business unit.",
+      "remedy": "Set a universal baseline and add a structured exception path for contexts whose risk genuinely differs."
+    },
+    {
+      "sign": "Each stakeholder is consulted separately and every request is accommodated.",
+      "remedy": "Map the conflicts together and separate information gaps from real value tradeoffs that need an executive decision."
+    },
+    {
+      "sign": "The analysis covers internal risk only.",
+      "remedy": "Check how peers handle the issue and how major partners will react before fixing the standard."
+    },
+    {
+      "sign": "Approval routing follows seniority rather than risk.",
+      "remedy": "Tie approval levels to exposure and to the expertise the decision requires."
+    },
+    {
+      "sign": "The executive memo lays out every position and conflict in detail.",
+      "remedy": "Synthesize into a clear recommendation, the explicit tradeoffs and an implementation plan."
+    }
+  ],
+  "levels": {
+    "novice": "Drafts one rule for every unit, or collects each group's requests and tries to satisfy them all.",
+    "competent": "Sets a baseline with exceptions and tiers approvals by exposure, but treats all conflicts alike and assumes the business will follow the policy as written.",
+    "expert": "Separates fact from value conflicts, tests the standard against leverage and real deal flow, and gives executives one choice with tradeoffs, a rollout plan and a date to review exceptions."
+  },
+  "examples": [
+    "A software company wants one limitation-of-liability standard for customer contracts. Its cloud unit sells small self-serve plans; its services unit signs large bespoke deals. Counsel proposes a baseline cap, an exception path for large bespoke deals approved by the general counsel, and a routine path for standard plans.",
+    "Sales and security disagree over a data-handling clause. Once security shares the incident history behind its position, sales accepts a narrower version; the remaining dispute over deal speed goes to the executive sponsor as a stated tradeoff.",
+    "A retailer's counsel wants every vendor to accept uncapped data-breach liability. Its two main cloud providers will not. Rather than a rule half the vendors will refuse, counsel sets a high separate cap as the baseline and reserves uncapped terms for vendors handling payment data."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-adaptive-framework-construction",
+        "adds": "Grant exceptions only where a business context truly changes the risk, with set triggers and a named approver, and track them after rollout, since many deals needing the same exception means the baseline needs revisiting.",
+        "reviewed": true
+      },
+      {
+        "card": "u-process-optimization-competing-interests",
+        "adds": "Sort each stakeholder clash first: one resting on missing facts is settled by sharing them, while a real difference in values goes to whoever can decide; then set approval levels by exposure, not the org chart.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "enterprise-governance-design-multi-stakeholder-alignment",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

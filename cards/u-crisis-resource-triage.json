@@ -1,0 +1,147 @@
+{
+  "id": "u-crisis-resource-triage",
+  "kind": "habit",
+  "name": "Triage scarce resources in crisis",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "In a crisis, sort every demand by urgency and impact, put scarce people and time where they matter most, and keep re-sorting as things change.",
+  "tags": [
+    "crisis-operations",
+    "triage",
+    "resource-allocation",
+    "prioritization",
+    "incident-response",
+    "legal-deadlines",
+    "outside-counsel"
+  ],
+  "when_to_use": [
+    "A crisis has produced more urgent demands than the available people, time and budget can cover.",
+    "During a breach, outage or recall, a small legal team faces notice questions, customer demands, regulator inquiries and press at once.",
+    "A deal closing, a lawsuit and an incident land in the same week, and the general counsel must decide what the team sets aside."
+  ],
+  "when_not": [
+    "Normal workload where everything can be done in turn; formal triage there drops work that did not need dropping.",
+    "Help can be added quickly, such as outside counsel on retainer or a forensic firm under the insurance policy; add it before choosing what to drop.",
+    "The open question is who has authority to decide, not where effort goes; settle authority first, then triage."
+  ],
+  "key_ideas": [
+    "In a crisis not everything can be saved, so resources go where they will have the most impact.",
+    "Triage sorts every demand into now, later or never, by urgency, impact and strategic importance.",
+    "Triage is continuous: priorities are revisited as the situation changes.",
+    "Some demands carry legal or contractual clocks (a customer notice clause, a regulator's reporting rule, a litigation hold, meaning a duty to preserve records) and cannot go to never; find them first and check each deadline in its source.",
+    "The resource inventory includes what can be added: outside counsel, a forensic firm, firms offered through an insurer, and colleagues from other teams."
+  ],
+  "misconceptions": [
+    "Working harder can cover every demand, so nothing has to be left undone."
+  ],
+  "criteria": [
+    {
+      "id": "demand-assessment",
+      "statement": "Lists what needs attention and how urgent each item is.",
+      "nudge": "Get every demand onto one list before choosing among them.",
+      "smaller_steps": [
+        "What needs attention right now, and how urgent is each item?",
+        "Which of these demands has a deadline set by a contract, a regulator or a court?"
+      ],
+      "reasoning": "An expert starts with the whole list and separates what is truly urgent from what only feels urgent because someone is loud. For each demand they ask what happens if it waits a day, and what they are assuming in that answer. Demands with fixed legal or contractual deadlines get found first, since missing one adds a new problem to the crisis."
+    },
+    {
+      "id": "resource-inventory",
+      "statement": "Takes stock of the resources actually available.",
+      "nudge": "Count what you have before deciding how to spend it.",
+      "smaller_steps": [
+        "What people, time and budget are actually available?"
+      ],
+      "reasoning": "Triage only makes sense against real capacity, counted by the skills the crisis needs rather than by headcount. The expert asks what can be added quickly, such as outside counsel, a forensic firm or other teams. They check whether insurance covers outside help and whether the insurer must approve the firm first, since an unapproved hire can cost coverage."
+    },
+    {
+      "id": "triage-decision",
+      "statement": "Decides what gets resources now, what waits, and what gets none.",
+      "nudge": "Sort each demand into one of three groups.",
+      "smaller_steps": [
+        "Which of these demands gets nothing at all?"
+      ],
+      "reasoning": "Resources go where they will have the most impact, and the expert says plainly what will get none. They ask who is hurt by each never, since a key customer, a regulator or a court reacts differently to silence. They weigh what each choice likely leads to and record why an item was deferred, so the call can be explained later."
+    },
+    {
+      "id": "allocation-execution",
+      "statement": "Assigns resources to the prioritized needs.",
+      "nudge": "Turn the ranking into named assignments.",
+      "smaller_steps": [
+        "Who is working on each top-priority item?"
+      ],
+      "reasoning": "A ranking that is not turned into assignments changes nothing. The expert puts a name against each priority."
+    },
+    {
+      "id": "continuous-reprioritization",
+      "statement": "Adjusts priorities as the situation evolves.",
+      "nudge": "Treat the first ranking as provisional.",
+      "smaller_steps": [
+        "What has changed since the last time priorities were set?"
+      ],
+      "reasoning": "A ranking made in the first hour is a hypothesis, because facts arrive fast in a crisis. The expert sets a time to revisit it and names the new fact that would move an item up or down, such as confirmation that personal data was taken."
+    },
+    {
+      "id": "tell-who-is-deferred",
+      "statement": "Tells the people whose demands are deferred or dropped what they can expect, and tells leadership what risk is being accepted.",
+      "nudge": "Think about who is waiting on an answer they will not get today.",
+      "smaller_steps": [
+        "Who should hear that their request is on hold, and when they will hear back?"
+      ],
+      "reasoning": "Silence turns a deferred demand into an escalation that pulls resources back. A short message setting expectations protects the relationship. Telling leadership what is left undone makes the accepted risk a shared decision."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who would be hurt most if a demand here got no attention at all?"
+    ],
+    "what": [
+      "What gets attention first, given limited resources and urgent needs?",
+      "What resources are actually available?",
+      "What happens if each demand in front of the team waits until tomorrow?"
+    ],
+    "when": [
+      "When should priorities be revisited?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Spreading resources across every demand so none gets enough.",
+      "remedy": "Choose the demands with the most impact and resource them fully."
+    },
+    {
+      "sign": "Treating every request from a senior executive as the most urgent.",
+      "remedy": "Rank by impact and deadline, then explain the ranking to the executive."
+    },
+    {
+      "sign": "Deferring an item without checking whether a contract or regulator sets a deadline for it.",
+      "remedy": "Check each deferred item for a notice or response clock before moving it."
+    }
+  ],
+  "levels": {
+    "novice": "Works on demands in the order they arrive, or tries to cover everything at once.",
+    "competent": "Lists the demands and the resources, sorts the work into now, later and never, and assigns people to match.",
+    "expert": "Triages by urgency, impact and strategic importance, finds hard deadlines first, questions its own urgency labels, adds help where it can, and reprioritizes as facts arrive."
+  },
+  "examples": [
+    "Brightwell Health's two-person legal team learns of a ransomware attack on a Monday. By noon they face customer contract questions, a possible regulator notice, a press inquiry, a vendor's push to renegotiate, and a Thursday closing. Counsel puts possible notice duties first and engages breach counsel through the insurer, routes press to communications, defers the vendor with a short note, and asks the closing partner whether Thursday can move."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-multi-dimensional-risk-assessment",
+      "u-scenario-construction-contingency-planning",
+      "u-strategic-priority-setting"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-crisis-resource-triage",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

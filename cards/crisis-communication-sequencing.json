@@ -1,0 +1,179 @@
+{
+  "id": "crisis-communication-sequencing",
+  "kind": "habit",
+  "name": "Sequencing crisis disclosures",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Decide who learns of a crisis in what order, set hold periods against leak risk, and keep the core facts identical for every audience.",
+  "tags": [
+    "crisis communication",
+    "disclosure sequencing",
+    "notification timing",
+    "leak risk",
+    "message consistency",
+    "stakeholder prioritization",
+    "selective disclosure"
+  ],
+  "when_to_use": [
+    "A data incident, recall or similar setback must be disclosed to regulators, staff, customers and the press, and someone asks who hears first.",
+    "A regulator's notice deadline is running while leadership wants to brief the board and major customers before anything goes public.",
+    "News of an incident is likely to leak before the planned announcement and the disclosure order needs a fallback.",
+    "Groups want different timing: sales wants key customers told early while communications wants one public moment."
+  ],
+  "when_not": [
+    "The event is already fully public and widely reported: there is no order left to control, so focus on consistent facts and the response.",
+    "Whether anything must be disclosed at all is still open: settle the legal duty to disclose first, then sequence."
+  ],
+  "key_ideas": [
+    "The order in which audiences learn of a crisis shapes its course and which relationships survive it.",
+    "Legal, fiduciary and contractual notice requirements set the outer frame; relationship preferences are arranged inside it.",
+    "Every group told before the public is a possible leak, so the hold period is limited by the group least able to keep quiet.",
+    "Plan the acceleration before you need it: if news leaks mid-sequence, the remaining waves compress.",
+    "Core facts stay the same for every audience; only the framing changes.",
+    "Telling one audience early can itself create legal risk: at a listed company, briefing investors or partners before the public raises selective-disclosure and trading questions to check with securities counsel."
+  ],
+  "misconceptions": [
+    "Fairness means telling every audience at the same moment.",
+    "A planned sequence will hold as long as everyone is asked to keep quiet.",
+    "Tailoring the message to each audience means changing the facts each one hears.",
+    "Customers can wait for the press release because it will reach them anyway."
+  ],
+  "criteria": [
+    {
+      "id": "start-from-required-notices",
+      "statement": "Identifies every affected audience and which ones are owed notice by law, fiduciary duty or contract before designing the order.",
+      "nudge": "List everyone affected, then ask which of them you have no choice about telling.",
+      "smaller_steps": [
+        "Which audiences are owed notice by a law, a duty or a contract?",
+        "Which of those notices comes with its own deadline?"
+      ],
+      "reasoning": "An experienced counsel sorts audiences into primary, secondary and tertiary groups and marks which carry a legal, fiduciary or contractual requirement. Those requirements fix the first wave and its timing. Everything else is arranged around them."
+    },
+    {
+      "id": "sequence-in-waves",
+      "statement": "Orders communications in waves, from mandatory notices through internal and key external audiences to the public, with a reason for each placement.",
+      "nudge": "Think about who would be hurt, or would hurt you, by hearing second-hand.",
+      "smaller_steps": [
+        "Who would be damaged by learning this from the press?",
+        "Which internal group needs to know before it starts getting outside questions?"
+      ],
+      "reasoning": "The usual order runs from mandatory notices and the board, to executives and then staff, to major customers and critical partners, and finally to the public. Internal audiences hear before external ones so they are not caught out, and key customers hear before the media. Each placement should have a reason that can be stated."
+    },
+    {
+      "id": "plan-around-leak-paths",
+      "statement": "Maps which audiences might pass the news to others and how long each can realistically hold it, and sets hold periods inside that window.",
+      "nudge": "Picture the news moving between groups without your help.",
+      "smaller_steps": [
+        "Which group is most likely to pass this on, and to whom?",
+        "Which leak would do the most damage?"
+      ],
+      "reasoning": "Each wave adds people who might talk. Hold periods need a minimum, to prepare the next audience, and a maximum, beyond which leak risk is unacceptable, plus a buffer for escalated questions. Test the hold times you assume against who actually has reason to talk: a partner with its own customers to reassure will not hold as long as a board member."
+    },
+    {
+      "id": "pre-position-the-acceleration",
+      "statement": "Prepares statements in advance and names who can authorize compressing the schedule if news leaks mid-sequence.",
+      "nudge": "Ask what you would do in the first hour after a leak.",
+      "smaller_steps": [
+        "Which statements are ready if the next wave has to go out now?",
+        "Who can authorize compressing the remaining waves?"
+      ],
+      "reasoning": "A leak during sequencing means the remaining waves go out faster. Statements drafted in advance and a named decision-maker for compression keep the accelerated version from being improvised. Clear triggers and confirmation that each wave is complete make the switch possible."
+    },
+    {
+      "id": "same-facts-tailored-framing",
+      "statement": "Keeps the core facts identical across audiences while tailoring the framing to each, and gives each communicating team question-and-answer guidance.",
+      "nudge": "Compare what each audience will be told, fact by fact.",
+      "smaller_steps": [
+        "Is any fact stated differently in two of the drafts?",
+        "What questions will each team field that the drafts do not answer?"
+      ],
+      "reasoning": "Audiences compare notes, so any difference in facts becomes its own story. Framing can and should vary with each audience's concerns. Shared question-and-answer guidance keeps teams from improvising facts under pressure."
+    },
+    {
+      "id": "test-against-outside-clocks",
+      "statement": "Checks whether contracts, regulators or investigators impose timing that overrides the preferred order, and whether early notice to any one audience creates its own exposure.",
+      "nudge": "Ask who outside the company can set or change your schedule.",
+      "smaller_steps": [
+        "What do the notice clauses in the key customer contracts require, and by when?",
+        "Would telling this audience before the public create a disclosure or trading problem?"
+      ],
+      "reasoning": "A preferred sequence is only a draft until it is checked against the clocks others hold. Customer contracts may require direct notice within a set time, notice laws set their own deadlines, and an investigator may ask for a delay that some laws allow. Those with the power to set timing have leverage over the plan, so their requirements are confirmed first."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who must be told first because a law, a fiduciary duty or a contract requires it?"
+    ],
+    "what": [
+      "What happens to the order of disclosure if the news leaks before everyone who should hear first has been told?",
+      "What deadline in a customer contract or a notice rule might already set part of this order?"
+    ],
+    "why": [
+      "Why might telling one group early create a problem you would later have to explain?"
+    ],
+    "how": [
+      "How long can each group realistically keep this to themselves?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Briefing key customers before employees, who then hear about it from outside.",
+      "remedy": "Brief internal audiences before external ones unless a legal duty dictates otherwise."
+    },
+    {
+      "sign": "No plan for a leak, so the public hears an unprepared version.",
+      "remedy": "Draft statements in advance and name who can authorize compressing the waves."
+    },
+    {
+      "sign": "Different teams giving different facts to different audiences.",
+      "remedy": "Fix a core fact sheet and question-and-answer guidance shared by every communicating team."
+    },
+    {
+      "sign": "Setting the order by relationship preference before checking contract and regulatory notice clocks.",
+      "remedy": "Pull the notice provisions from key contracts and the applicable notice rules before fixing the waves."
+    }
+  ],
+  "levels": {
+    "novice": "Announces to everyone at once, or in whatever order people ask, without checking who must be told first or who might leak.",
+    "competent": "Maps audiences and legal notices and sets an order in waves, but has no plan for a leak or for keeping facts identical across audiences.",
+    "expert": "Orders waves around mandatory notices and real hold times, readies statements for a leak, keeps core facts identical, and asks whether telling anyone early creates its own legal risk."
+  },
+  "examples": [
+    "A payroll software company, Thistle Works, finds a configuration error exposed some customers' employee records. Counsel maps the order: the board at once and regulators where required, then staff, then the largest affected customers, then the public. Because a reseller partner is likely to talk, counsel keeps the hold before the public wave short and drafts the public statement in advance in case the news breaks early.",
+    "Variation: an investigator asks a software company, Marlow Analytics, to hold off public notice of a breach while it pursues the intruder. Counsel checks whether the applicable notice laws allow a delay at such a request and what customer contracts require regardless, records the request in writing, and then adjusts the waves."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "crisis-intelligence-synthesis-coordination",
+      "crisis-intelligence-synthesis-stakeholder-coordination",
+      "cross-functional-crisis-decision-authority-framework"
+    ],
+    "general_moves": [
+      {
+        "card": "u-contingency-planning",
+        "adds": "In a disclosure sequence the failure to plan for is a leak mid-sequence, so draft the next statements now and name who may compress the remaining waves.",
+        "reviewed": true
+      },
+      {
+        "card": "u-crisis-communication-sequencing",
+        "adds": "Fix the first wave from notices owed by law, duty or contract, then set each hold period by the group least able to keep quiet, and keep the core facts identical while only the framing changes.",
+        "reviewed": true
+      },
+      {
+        "card": "u-temporal-strategic-analysis",
+        "adds": "Pull the notice clauses in key customer contracts and the applicable notice deadlines before fixing the order, and record any investigator request to delay, since those clocks override preference.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "crisis-communication-sequencing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

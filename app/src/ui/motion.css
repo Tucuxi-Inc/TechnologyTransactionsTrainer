@@ -1,0 +1,9 @@
+/* Motion answers the learner's actions only, and none of it runs under reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .arrive { animation: arrive 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .pop { animation: pop 0.5s cubic-bezier(0.3, 1.6, 0.5, 1) both; }
+  .tick-in { animation: tick-in 0.4s cubic-bezier(0.3, 1.6, 0.5, 1) both; }
+}
+@keyframes arrive { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes pop { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: scale(1); } }
+@keyframes tick-in { from { opacity: 0; transform: scale(0.3); } to { opacity: 1; transform: scale(1); } }

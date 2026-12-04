@@ -1,0 +1,149 @@
+{
+  "id": "u-competitive-position-assessment",
+  "kind": "habit",
+  "name": "Assessing competitive position",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Work out where you stand against competitors and alternatives, which advantages will last, and fight where you hold the edge.",
+  "tags": [
+    "competitive-analysis",
+    "position-assessment",
+    "strategic-advantage",
+    "sustainable-advantage",
+    "gap-analysis",
+    "negotiation-leverage",
+    "vendor-selection"
+  ],
+  "when_to_use": [
+    "A decision depends on how the client stands against competitors or other alternatives",
+    "Choosing where to compete or which contest to take on",
+    "Before redlining a large customer's paper, when counsel does not yet know whether rival vendors are still in the running",
+    "The business asks how hard to push on a term and the answer turns on who needs the deal more"
+  ],
+  "when_not": [
+    "No one is competing for the same outcome and relative position does not affect the decision",
+    "The term is legally required or is company policy that holds whatever the client's leverage",
+    "Learning the position would mean obtaining a rival's nonpublic pricing or plans, which needs antitrust counsel first"
+  ],
+  "key_ideas": [
+    "Know where you stand before deciding where to compete.",
+    "Position is relative: a strength only counts against what competitors or alternatives offer.",
+    "Some advantages last and some are temporary; strategy should rest on the lasting ones.",
+    "Fight battles where you have the advantage and avoid those where you do not.",
+    "In a negotiation, position is mostly about alternatives: whoever can walk away more easily holds the leverage.",
+    "The client's own team tends to overrate its edge; an expert looks for evidence from the other side's conduct."
+  ],
+  "misconceptions": [
+    "That any current advantage will hold over time.",
+    "That a strength in the abstract is an advantage against every competitor.",
+    "That the sales team's account of the client's position is a neutral reading of it."
+  ],
+  "criteria": [
+    {
+      "id": "maps-relative-position",
+      "statement": "Places the client relative to the competitors or alternatives that bear on the decision.",
+      "nudge": "Name who or what the client is up against.",
+      "smaller_steps": [
+        "What alternatives does the other party have to dealing with your client?",
+        "What has the other side done, such as its timeline or questions, that hints at how many options it has?"
+      ],
+      "reasoning": "Position only means something against a comparison. Naming the alternatives first keeps the rest of the analysis grounded. An experienced counsel does not take the deal team's word for the position; they look at the other side's conduct, such as urgency, the questions it asks and whether it mentions rivals, for evidence."
+    },
+    {
+      "id": "weighs-strengths-and-weaknesses",
+      "statement": "Identifies the client's relative advantages and disadvantages.",
+      "nudge": "Compare, rather than list.",
+      "smaller_steps": [
+        "Where is the client clearly better or worse than the main alternative?"
+      ],
+      "reasoning": "A strength that every competitor shares is not an advantage. The comparison is what makes it one."
+    },
+    {
+      "id": "tests-sustainability",
+      "statement": "Distinguishes advantages likely to last from those that are temporary.",
+      "nudge": "Ask how long each advantage will hold.",
+      "smaller_steps": [
+        "Which advantage could a competitor copy within a year?",
+        "Which advantage depends on timing, such as a quarter-end or a launch date?"
+      ],
+      "reasoning": "Temporary advantages fade, and strategy built on them fades too. Lasting advantages are the ones worth building on. In deals, lasting edges tend to come from integration, switching costs, exclusive rights or data, while a buyer's deadline or a seller's quarter-end can vanish within weeks."
+    },
+    {
+      "id": "finds-critical-gaps",
+      "statement": "Identifies the gaps in position that most need addressing.",
+      "nudge": "Look for the weakness that matters most.",
+      "smaller_steps": [
+        "Which weakness, if left alone, would cost the most?"
+      ],
+      "reasoning": "Not every gap is critical. Ranking them points effort at the few that change the outcome."
+    },
+    {
+      "id": "lets-position-shape-strategy",
+      "statement": "Uses the assessment to choose where to compete and where to stand aside.",
+      "nudge": "Choose the contests the position favors.",
+      "smaller_steps": [
+        "Which contest does this position favor, and which should be avoided?",
+        "What is the likely outcome if you push on this point and the other side calls your bluff?"
+      ],
+      "reasoning": "An assessment that does not change the plan has done no work, so position should decide which battles to fight. The expert also asks what each push is likely to produce, since overplaying a weak position can lose the deal or the relationship, while underplaying a strong one leaves value on the table."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who needs this deal more, and how do you know?"
+    ],
+    "what": [
+      "What fact would show that your read of the client's leverage is too optimistic?"
+    ],
+    "where": [
+      "Where does the client stand against its strongest alternative?"
+    ],
+    "how": [
+      "How long is the client's strongest advantage in this deal likely to last?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Strategy rests on an advantage that competitors can soon match.",
+      "remedy": "Test each advantage for how long it will last before building on it."
+    },
+    {
+      "sign": "The client takes on every contest regardless of position.",
+      "remedy": "Pick the contests where the client holds the edge and avoid the rest."
+    },
+    {
+      "sign": "The position is taken from the client's own optimism without outside evidence.",
+      "remedy": "Look for signs in the other side's conduct and ask what would prove the read too rosy."
+    },
+    {
+      "sign": "A strong position is pressed so hard that the relationship or renewal suffers.",
+      "remedy": "Weigh the long-term relationship before spending all the leverage on one deal."
+    }
+  ],
+  "levels": {
+    "novice": "Decides where to compete without first mapping where the client stands against the alternatives.",
+    "competent": "Lists the client's strengths and weaknesses against competitors but treats every advantage as lasting.",
+    "expert": "Maps position from facts rather than the team's hopes, separates lasting from temporary edges, sees the other side's view, and picks contests the client can win."
+  },
+  "examples": [
+    "A software vendor named Larkspur Data is asked to accept a large customer's paper. Counsel first asks how many other vendors the customer is weighing and learns Larkspur is the only one that integrates with the customer's core system. She uses that lasting edge to hold firm on liability while conceding on payment terms.",
+    "Counsel at a buyer, Harlow Retail, is told by procurement that the incumbent vendor will accept any terms to keep the account. Before pressing, she checks: the vendor's product is built into three store systems and switching would take a year. She narrows the asks to the two that matter most."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-environmental-intelligence-synthesis",
+      "u-multi-perspective-analysis"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-competitive-position-assessment",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

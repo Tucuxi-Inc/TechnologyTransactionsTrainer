@@ -1,0 +1,156 @@
+{
+  "id": "u-effort-allocation",
+  "kind": "habit",
+  "name": "Deciding how hard to work",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Spend your best effort where it changes the outcome, do the rest adequately, and keep capacity in reserve for the demands that matter most.",
+  "tags": [
+    "effort-management",
+    "resource-allocation",
+    "thoroughness-vs-coverage",
+    "capacity-planning",
+    "contract-review-depth",
+    "playbook-deviations",
+    "negotiation-preparation"
+  ],
+  "when_to_use": [
+    "A long agreement lands, and which sections get a close read and which a quick check against your standard terms is undecided.",
+    "You have to choose between going deep on one thing and covering many things adequately.",
+    "A heavy week ends in a key negotiation call, and the routine work before it threatens to use up your best hours.",
+    "A routine-looking request, such as a nondisclosure agreement, arrives on paper you have not seen before."
+  ],
+  "when_not": [
+    "There is a single task of clearly high value and nothing else needs your capacity; give it full effort.",
+    "You have not yet decided what matters most this week; settle priorities before deciding how hard to work on each item.",
+    "The task is already underway and the question is whether to stop, not how much to invest at the start."
+  ],
+  "key_ideas": [
+    "Effort is limited and renewable: working hard at everything means working too little on what matters most.",
+    "Effort should follow value: invest where extra work changes the result, and conserve where it does not.",
+    "Some tasks must be done but do not deserve excellence; for them, aim for the least effort that does the job.",
+    "Holding back capacity for a known high-value demand is planning, not laziness.",
+    "When you are worn out, either recover first or accept that the work will be of lower quality, and choose which on purpose.",
+    "Effort follows deviation and severity: terms that match your standard need a check, terms that depart from it or carry severe risk need a close read."
+  ],
+  "misconceptions": [
+    "A good lawyer gives one hundred percent to every task.",
+    "Deciding to spend less effort on something is just managing laziness.",
+    "Effort is free, so there is no cost in spending it freely."
+  ],
+  "criteria": [
+    {
+      "id": "follow-the-value",
+      "statement": "Invests more effort where additional work would produce high value and conserves it where additional work would add little.",
+      "nudge": "Ask where extra effort would change the result.",
+      "smaller_steps": [
+        "Which part of this task would come out differently if you worked twice as hard on it?"
+      ],
+      "reasoning": "An experienced counsel matches effort to the return it can produce. Where more work changes the outcome, they invest; where it would only add polish, they hold back. They also ask what they are assuming about value: the business may care about a term that looks minor to legal, so a quick question can redirect the effort."
+    },
+    {
+      "id": "protect-capacity-ahead",
+      "statement": "Reserves effort when a high-value demand is coming, and spends freely only when nothing important is ahead.",
+      "nudge": "Look at what the next few days hold before deciding how hard to push today.",
+      "smaller_steps": [
+        "What demanding work is due later this week that needs you at your best?"
+      ],
+      "reasoning": "Strategic conservation is what makes peak performance available when it counts. Spending everything today leaves nothing for tomorrow's important call."
+    },
+    {
+      "id": "minimum-viable-effort",
+      "statement": "Gives required but low-value tasks the least effort that completes them, and gives high-value tasks full effort.",
+      "nudge": "Ask what adequate looks like for this task.",
+      "smaller_steps": [
+        "What is the least this task needs to be done properly?",
+        "What one check would tell you this routine document is not routine?"
+      ],
+      "reasoning": "Not everything deserves maximum effort, and deciding in advance what to do adequately keeps excellence for where it pays. Minimum viable is not zero: a routine document still gets a scan for terms that are out of place, such as an unusual ownership or exclusivity clause. If the scan finds one, the task is no longer low value and the effort should rise."
+    },
+    {
+      "id": "plan-around-recovery",
+      "statement": "When depleted, either recovers before demanding work or knowingly accepts lower quality, and plans effort around recovery time when it is available.",
+      "nudge": "Notice your own state before starting demanding work.",
+      "smaller_steps": [
+        "Is this a task to start now, or after a break?"
+      ],
+      "reasoning": "Depletion is temporary but has to be managed. Doing hard work tired produces lower quality; recognizing that lets you choose between waiting and accepting the tradeoff."
+    },
+    {
+      "id": "spend-where-leverage-is",
+      "statement": "Puts negotiating effort into the points the other side is likely to move on and the points that matter most, rather than spreading it evenly.",
+      "nudge": "Think about which points the other side can actually give.",
+      "smaller_steps": [
+        "Which of your asks does the other side have room to grant?",
+        "Which of these points would your business lead trade away if asked?"
+      ],
+      "reasoning": "Effort spent on a point the other side cannot or will not move is mostly lost. An experienced counsel weighs the parties' leverage and the value of each point, and concentrates preparation on the few that are both winnable and important. The rest are raised briefly or conceded as trading material."
+    }
+  ],
+  "question_stems": {
+    "what": [
+      "What would adequate, rather than best possible, look like for this task?",
+      "What are you assuming about which terms the business cares about most?"
+    ],
+    "when": [
+      "When in the week will you be at your best for the hardest piece of work?"
+    ],
+    "where": [
+      "Where in this task would extra effort make the most difference to the outcome?"
+    ],
+    "how": [
+      "How far does this task depart from routine work you already know how to do, and where?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "You give a routine task the same care as a high-stakes one.",
+      "remedy": "Decide in advance which tasks get excellence and which get adequacy."
+    },
+    {
+      "sign": "You reach the most important task of the day already worn out.",
+      "remedy": "Schedule demanding work for when your capacity is highest and protect that time."
+    },
+    {
+      "sign": "You keep to your effort plan after the facts have changed.",
+      "remedy": "Check during the work whether the return matches the investment, and reallocate if it does not."
+    },
+    {
+      "sign": "You skim a routine document so fast you miss an unusual term in it.",
+      "remedy": "Keep a short list of terms that always get a look, however routine the paper."
+    },
+    {
+      "sign": "You prepare every point for a negotiation equally and run short on the two that matter.",
+      "remedy": "Rank the points by value and by the other side's room to move, and prepare in that order."
+    }
+  ],
+  "levels": {
+    "novice": "Gives every task the same effort, wears out on low-value work, and has too little left when the important task arrives.",
+    "competent": "Knows some tasks deserve less effort and can hold back when reminded, but does not plan where effort goes.",
+    "expert": "Maps value per unit of effort, reads closely where terms depart from the norm or the risk is severe, does the rest adequately, saves capacity for what is coming, and adjusts as facts change."
+  },
+  "examples": [
+    "Counsel at Pellam Analytics has a large customer agreement to negotiate on Thursday, three routine renewals and a policy question. She handles the renewals against the standard playbook with a light review, answers the policy question briefly, and keeps Wednesday afternoon clear to prepare for Thursday's call.",
+    "Counsel at Marisol Health reviews a vendor's nondisclosure agreement expecting a light check, but her short list of always-check terms turns up a clause letting the vendor keep anything its staff remember. She raises the review to a close read for that clause alone and leaves the rest at a light check."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-attention-allocation",
+      "u-cognitive-load-sensing",
+      "u-depth-calibration",
+      "u-progress-monitoring",
+      "u-strategic-priority-setting"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-effort-allocation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

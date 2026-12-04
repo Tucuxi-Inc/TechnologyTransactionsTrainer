@@ -1,0 +1,191 @@
+{
+  "id": "multi-domain-expertise-synthesis",
+  "kind": "habit",
+  "name": "Synthesize across expert domains",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "Integrate technical, legal, business and regulatory constraints so a deal works in every domain at once, not just on paper.",
+  "tags": [
+    "cross-domain-integration",
+    "constraint-mapping",
+    "interdisciplinary-analysis",
+    "domain-interaction",
+    "expertise-synthesis",
+    "hard-vs-soft-constraints",
+    "practical-enforceability",
+    "spec-matches-architecture"
+  ],
+  "when_to_use": [
+    "Contract promises on security, audit or uptime depend on how the product is built, and nobody has checked the architecture can keep them.",
+    "A regulated-data or cross-border deal where compliance cost, technical design and price all move together.",
+    "Engineering, sales and compliance have each signed off separately and no one has checked that their answers fit together.",
+    "Choosing a structure, market or forum where a legally sound answer may cost more to carry out or enforce than it returns."
+  ],
+  "when_not": [
+    "A call squarely inside one specialist's field, such as which encryption method to deploy: defer to that expert and work on how it touches the deal.",
+    "A routine, low-value deal on standard paper in one market, where mapping four domains costs more than any interaction could.",
+    "The blocking question is one missing fact, such as where the data is actually stored: get it from the engineer before building a cross-domain map."
+  ],
+  "key_ideas": [
+    "The most serious risks often sit where domains meet, such as how an indemnity shapes the vendor's incentive to invest in security, not inside any one domain.",
+    "Contract terms should describe what the system actually does; aspirational security, audit or uptime promises put a party in breach from the day it signs.",
+    "Separate hard constraints (a regulatory mandate, a physical limit, a break-even point) from soft ones, and spend effort where there is give; leverage can move a term between the two.",
+    "Counsel's role is synthesis coordinator: defer to specialists on calls within their field and own the interactions and the translation between them.",
+    "A solution that is legally sound but costs more to enforce or comply with than it returns is a failed synthesis; test the economics too.",
+    "Simpler structures, such as a license or a distributor instead of a joint venture, or a phased start, often deliver most of the benefit at a fraction of the cost."
+  ],
+  "misconceptions": [
+    "Collecting sign-offs from each team in turn is the same as integrating their views.",
+    "Knowing the technical vocabulary is enough to spot where technology and law collide.",
+    "Every constraint will bend with enough money or negotiation.",
+    "If the contract gives us a right, we can count on recovering through it."
+  ],
+  "criteria": [
+    {
+      "id": "maps-the-domains-in-play",
+      "statement": "Identifies which technical, legal, business and regulatory factors materially bear on the matter, and where expertise is missing or out of date.",
+      "nudge": "Look past the legal questions to what else must be true for this deal to work.",
+      "smaller_steps": [
+        "What does the product or system actually do here, and who can confirm it?",
+        "Which assumption about this deal have you not yet confirmed with the person who would know?"
+      ],
+      "reasoning": "An experienced counsel lists the domains before analyzing any one of them, because a missed domain stays invisible later. They also rate their sources: how current, how deep, how reliable. A gap in expertise is itself a finding to report, not something to paper over."
+    },
+    {
+      "id": "finds-the-intersections",
+      "statement": "Names where requirements from different domains reinforce, conflict with or depend on each other, including what must be settled first.",
+      "nudge": "Look at the seams between teams rather than inside any one of them.",
+      "smaller_steps": [
+        "Which promise in the contract depends on a technical capability?",
+        "What has to be decided in one domain before another can move?"
+      ],
+      "reasoning": "Experts expect the biggest risk at the seam: a service-level promise the system's rate limits cannot meet, or a liability term that shapes how much the vendor spends on security. They sort each interaction as reinforcing, conflicting or dependent, because each calls for different handling. Dependencies set the order of work."
+    },
+    {
+      "id": "separates-hard-from-soft",
+      "statement": "Distinguishes constraints that cannot be violated from preferences that can be traded, and spends negotiating effort where there is flexibility.",
+      "nudge": "Ask which of these limits would remain even if everyone at the table agreed to drop it.",
+      "smaller_steps": [
+        "Which of these limits comes from law, physics or break-even, and which from someone's preference?"
+      ],
+      "reasoning": "Treating all constraints as equally negotiable produces proposals that breach a mandate while bending over backward for a mere preference. Experienced counsel sort constraints first and invest effort against the movable ones. They test the label too: a 'fixed' limit may be a cost question in disguise, and leverage decides whose preference becomes hard, since a buyer who can walk away turns a wish into a condition."
+    },
+    {
+      "id": "terms-match-the-system",
+      "statement": "Drafts obligations that reflect what the technology and the business can actually deliver, and says how compliance will be shown.",
+      "nudge": "Set what the clause promises beside what the system does today.",
+      "smaller_steps": [
+        "Could the engineering team show, on request, that this promise is being kept?"
+      ],
+      "reasoning": "A security, audit or notice term that outruns the architecture puts the client in breach from signing. Experts draft to the controls that exist, say how compliance will be evidenced, and tie notice periods to what detection can really do."
+    },
+    {
+      "id": "validates-across-all-domains",
+      "statement": "Tests the proposed solution for technical feasibility, legal enforceability, commercial viability and regulatory compliance together, and reworks it where they conflict.",
+      "nudge": "Run the proposed answer past each domain as its most skeptical owner would.",
+      "smaller_steps": [
+        "Which of the four tests does this solution pass least comfortably?"
+      ],
+      "reasoning": "A solution can satisfy each domain checked alone and still fail where they meet. Experts run all four tests on the same version of the answer and look for unintended effects in each. Where a conflict cannot be resolved by refinement, they consider a different design rather than forcing one domain to absorb it."
+    },
+    {
+      "id": "checks-economic-rationality",
+      "statement": "Asks whether rights can be enforced and compliance funded at a cost the value justifies, and considers simpler structures before complex ones.",
+      "nudge": "Follow the money past signing to what it would cost to use this right.",
+      "smaller_steps": [
+        "Where does the other party hold assets you could reach?",
+        "Is there a simpler structure that gets most of the benefit?"
+      ],
+      "reasoning": "A forum chosen for familiarity may require enforcement in other countries where the debtor's assets sit, at a cost above the claim. Experts compare expected recovery with the cost of getting it, and weigh compliance cost against a market's revenue. They also ask what would change the math: an arbitration clause, a deposit, prepayment or a right to suspend service can be worth more than a judgment no court near the assets will honor."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has the expertise you lack here, and what will you ask them first?"
+    ],
+    "what": [
+      "What would have to be true technically for the promises in this deal to be kept every day?",
+      "What is the tightest constraint here, and which domain does it come from?",
+      "What technical or business fact, if it turned out differently, would most change the view you are forming of this deal?"
+    ],
+    "why": [
+      "If a promise in this deal turned out to be beyond what the product can do, why might the other side still insist on it?"
+    ],
+    "how": [
+      "How would a change in the product's architecture change the legal risk in this deal?"
+    ],
+    "whether": [
+      "Would enforcing the rights this deal gives the client cost less than they are likely worth to the client?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Each team reviews in turn and the deal comes out legally sound but unbuildable or unprofitable.",
+      "remedy": "Bring the domains into one working session early and iterate the solution across them together."
+    },
+    {
+      "sign": "Technical terms in the draft sound precise, but an engineer cannot say what they require.",
+      "remedy": "Explain the term back to the engineer in plain words and revise until they agree it matches the system."
+    },
+    {
+      "sign": "Weeks go into negotiating against a regulatory mandate or a hard technical limit.",
+      "remedy": "Sort constraints into hard and soft first; push only where there is room to move."
+    },
+    {
+      "sign": "Counsel overrides an architect or finance lead on a call within their field.",
+      "remedy": "Ask questions that bring out their judgment, defer on their domain, and own the integration."
+    },
+    {
+      "sign": "A forum or compliance program is chosen without asking what it will cost to use.",
+      "remedy": "Estimate enforcement and compliance cost against likely recovery or revenue before committing."
+    }
+  ],
+  "levels": {
+    "novice": "Treats the matter as purely legal and drafts terms without checking whether the product, the price or the regulator can live with them.",
+    "competent": "Gathers technical, business and compliance input and checks each domain, but one after another, so conflicts surface late and assumptions go untested.",
+    "expert": "Maps where domains collide, sorts hard from negotiable constraints given each side's leverage, names the fact that would change the answer, and shapes one workable, enforceable solution."
+  },
+  "examples": [
+    "Larkspur Analytics, a cloud analytics vendor, gets a health-data addendum from a hospital-network customer promising physically separate hosting. The platform is shared. Counsel works with engineering on dedicated encrypted storage per customer, prices it as a premium tier, and drafts the security terms to the controls that exist.",
+    "Engineers at Brightwater Software find a copyleft component (one whose license can require sharing source code for products built on it) in an on-premises product. Counsel asks how it is linked and whether a permissive substitute exists, asks sales how customers' open-source policies will react, and recommends replacement plus automated license scanning.",
+    "A customer of Tallis Cloud owes a large unpaid balance. The contract names a home-country court, but the customer's assets sit abroad. Counsel checks whether the clause lets suit be brought elsewhere, compares cost and likely recovery on each route, and uses the route that reaches the assets as pressure to settle."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "alternative-solution-generation",
+      "context-aware-risk-calibration",
+      "dynamic-legal-framework-construction",
+      "economic-incentive-design-practical-enforceability",
+      "hierarchical-due-diligence",
+      "multi-perspective-legal-analysis",
+      "negotiation-capital-allocation-battle-selection",
+      "situation-framing-stakeholder-identification",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay",
+      "systemic-legal-impact-analysis"
+    ],
+    "general_moves": [
+      {
+        "card": "u-constraint-reconciliation",
+        "adds": "Counsel tests whether a fixed limit is really a cost question, and remembers leverage decides whose preference turns hard, since a buyer who can walk away turns a wish into a condition.",
+        "reviewed": true
+      },
+      {
+        "card": "u-cross-domain-integration",
+        "adds": "Counsel looks first at the seams, such as a service-level promise against the system's real limits, and owns the translation between specialists while deferring to each on calls inside their own field.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "multi-domain-expertise-synthesis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

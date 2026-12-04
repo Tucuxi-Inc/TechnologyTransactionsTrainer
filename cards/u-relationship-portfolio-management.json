@@ -1,0 +1,153 @@
+{
+  "id": "u-relationship-portfolio-management",
+  "kind": "habit",
+  "name": "Invest in relationships by value",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "List your relationships, judge each one's strategic value, invest time to match, keep the mix balanced, and plan how to maintain each over time.",
+  "tags": [
+    "relationship management",
+    "relationship investment",
+    "strategic relationships",
+    "portfolio",
+    "internal clients",
+    "outside counsel panel",
+    "key vendors",
+    "new in-house role"
+  ],
+  "when_to_use": [
+    "You have just started an in-house role and must decide which business teams, executives and outside contacts to build ties with first.",
+    "Requests from several business teams exceed your time, and you are deciding whose work and relationship come first.",
+    "You are choosing or trimming a panel of outside law firms, or deciding which firm to call on a new kind of matter.",
+    "A key vendor, partner or customer contract is up for renewal and the working relationship behind it has been neglected."
+  ],
+  "when_not": [
+    "Only one relationship is in play, so there is nothing to compare or allocate.",
+    "A legal duty is at stake, such as a deadline or a required notice, and must be met whatever the relationship's value.",
+    "A crisis needs a specific person's help now; ask them now and revisit the portfolio later."
+  ],
+  "key_ideas": [
+    "Not all relationships deserve equal investment; spend more on those of higher strategic value.",
+    "Work in order: list the relationships, judge each one's value, decide how much to invest in each, check the balance of the whole, and plan upkeep.",
+    "A portfolio should be balanced, not concentrated in a few relationships.",
+    "Value includes risk and future need, not only today's usefulness: a small vendor holding sensitive data, or a team about to launch a regulated product, may deserve more attention than its current volume suggests.",
+    "Your ratings are a guess about the future; ask what would change them, such as a reorganization, a new product line or a renewal, and revisit them when that happens.",
+    "Lower investment means less proactive time, never lower quality on legal work owed; every client still gets accurate, timely advice when it asks."
+  ],
+  "misconceptions": [
+    "Every relationship deserves the same time and attention.",
+    "A relationship, once built, maintains itself.",
+    "The most valuable relationships are with the most senior people."
+  ],
+  "criteria": [
+    {
+      "id": "inventories-the-relationships",
+      "statement": "Lists the relationships that exist before deciding where to invest.",
+      "nudge": "Write down everyone you depend on, or who depends on you.",
+      "smaller_steps": [
+        "Which relationships does your work actually rely on?",
+        "Who outside your own team could block or speed up your work?"
+      ],
+      "reasoning": "An experienced counsel cannot allocate attention to relationships they have not named. The list itself often shows gaps."
+    },
+    {
+      "id": "assesses-each-relationship-s-value",
+      "statement": "Judges the strategic value of each relationship.",
+      "nudge": "Ask what each relationship makes possible.",
+      "smaller_steps": [
+        "What would you lose if this relationship weakened?",
+        "What problem could this relationship cause if it were neglected?"
+      ],
+      "reasoning": "Value decides investment. Counsel asks what each relationship contributes to the goals that matter, what harm could follow if it failed, and what it may be needed for next year. Counsel then asks what fact would change the rating, and checks whether that fact is already known."
+    },
+    {
+      "id": "calibrates-investment-to-value",
+      "statement": "Matches the time and attention given to each relationship to its value.",
+      "nudge": "Compare where your time goes with where the value is.",
+      "smaller_steps": [
+        "Which high-value relationship is getting too little of your time?"
+      ],
+      "reasoning": "Attention is limited. Spending it in line with value gets more from the same effort. Counsel also weighs leverage: a relationship where the other side holds the power, such as a vendor that is hard to replace, may need more care than its value alone suggests."
+    },
+    {
+      "id": "checks-portfolio-balance",
+      "statement": "Checks whether the set of relationships is appropriately diversified.",
+      "nudge": "Look at the whole set, not each relationship alone.",
+      "smaller_steps": [
+        "Where does too much depend on a single relationship?"
+      ],
+      "reasoning": "A portfolio concentrated in a few relationships is exposed if one of them fails. Counsel checks for single points of dependence, such as one outside firm for all disputes or one sponsor for every legal initiative, and builds a second line before it is needed."
+    },
+    {
+      "id": "plans-upkeep",
+      "statement": "Plans how each relationship will be maintained over time.",
+      "nudge": "Think about what keeps a relationship strong between moments of need.",
+      "smaller_steps": [
+        "When did you last contact this person without needing something?"
+      ],
+      "reasoning": "Relationships fade without care. Planned upkeep keeps them ready for the moment they are needed."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who could cause the most harm if you stopped paying attention to them?"
+    ],
+    "what": [
+      "What does each of these relationships make possible?",
+      "What would have to change for one of the relationships here to matter more than it does today?"
+    ],
+    "where": [
+      "Where is your time going compared with where the value is?"
+    ],
+    "how": [
+      "How will you keep the relationships that matter most here strong over the next year?"
+    ],
+    "whether": [
+      "Would the relationships here still matter in the same order if the business's priorities or people shifted?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Most of your time goes to whoever contacts you most often.",
+      "remedy": "Compare your time against each relationship's value and rebalance."
+    },
+    {
+      "sign": "Relationships are rated only by how often people bring you work.",
+      "remedy": "Add what harm each could cause if neglected and what it may be needed for next."
+    },
+    {
+      "sign": "You first contact a counterparty's lawyer or a vendor's team when a dispute has already started.",
+      "remedy": "Schedule low-stakes contact with the relationships you will need in a dispute, before there is one."
+    },
+    {
+      "sign": "A low-ranked team's legal request waits far longer than its urgency warrants.",
+      "remedy": "Separate proactive investment from responsive work; respond to every legal request by its urgency."
+    }
+  ],
+  "levels": {
+    "novice": "Gives every relationship the same attention, or attention to whoever asks loudest.",
+    "competent": "Inventories relationships and judges each by its value, counting risk and future need as well as current usefulness, then invests more in those of higher value.",
+    "expert": "Doubts its own value ratings, counts who holds leverage and who could cause harm if ignored, keeps the mix balanced, and plans upkeep before the relationship is needed."
+  },
+  "examples": [
+    "A new in-house lawyer lists the teams and outside contacts she works with, judges which matter most to the company's goals, sets regular time with the most important ones, and notices that too much depends on one outside firm.",
+    "Counsel at a mid-sized company ranks the facilities team low because it rarely asks for help. Then counsel asks what harm it could cause, learns it is about to sign a building-access system that stores employee biometric data, and moves it up the list for the next quarter."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-stakeholder-ecosystem-mapping",
+      "u-strategic-priority-setting"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-relationship-portfolio-management",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

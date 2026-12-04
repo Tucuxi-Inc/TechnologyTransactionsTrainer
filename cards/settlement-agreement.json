@@ -1,0 +1,130 @@
+{
+  "id": "settlement-agreement",
+  "kind": "topic",
+  "name": "Settlement agreements",
+  "what_it_is": "A contract that ends a dispute, threatened or already in court, by trading a release of claims for consideration, usually money. It comes as a litigation settlement, a pre-suit settlement, an employment settlement, a commercial dispute settlement, or an IP settlement that often adds a license or coexistence terms. The usual order runs: recitals, definitions, payment, release, dismissal, confidentiality, non-disparagement, representations, no admission, tax, enforcement, general terms. Each term is priced against what each side expects if the dispute goes on, so counsel works out that alternative before arguing about wording.",
+  "why_business_cares": "A settlement is meant to buy finality. A vague release, missing dismissal steps or a defective employment waiver leaves claims alive, keeps a lawsuit open or makes the release unenforceable, so the company pays and still has the dispute. Confidentiality and tax terms decide what becomes public and who bears the tax cost.",
+  "usual_positions": [
+    "Release scope is the central choice: a general release of all claims, known or unknown, up to signing; a release tied to the dispute; or a limited release with stated carve-outs. Mutual or one-way depends on whether both sides have claims to give up.",
+    "A release meant to reach unknown claims carries an express waiver of California Civil Code Section 1542 and of similar laws elsewhere. Check the statute's current text, and whether the law governing the release has its own unknown-claims rule.",
+    "Payment terms state the amount, timing, method and tax treatment; installment deals add acceleration of the whole balance, with interest, if a payment is missed.",
+    "Where a suit is pending, dismissal with prejudice follows receipt of payment, each side bearing its own fees. Where payment is deferred, the case is stayed and dismissed after full performance, and the plaintiff may enforce the agreement or resume the suit on breach.",
+    "Confidentiality covers the terms, with exceptions for advisors, family, legal compulsion and enforcement, often with an agreed one-line public statement. Non-disparagement carries carve-outs for truthful statements the law requires and for enforcement proceedings.",
+    "Standard protections: no admission of liability; representations of authority, no assignment of released claims, no other known claims and the chance to consult counsel; a covenant not to sue; fee shifting; and a court retaining jurisdiction to enforce.",
+    "An employment release of age discrimination claims meets the federal ADEA waiver requirements, which govern the release's wording, consideration, advice to consult counsel, and periods to consider and revoke that differ for group exits and for settling a filed charge or suit; check the current requirements."
+  ],
+  "what_to_ask": [
+    "Should the release be general, or limited to this dispute?",
+    "Does our side hold claims against them that a mutual release would give up, and do we know what those claims are worth?",
+    "Lump sum or installments, and what happens if a payment is missed?",
+    "Is the settlement public or confidential, and what may each side say if asked?",
+    "Is dismissal with or without prejudice, and when is it filed?",
+    "Should unknown claims be released, with a Section 1542 waiver?",
+    "What is each side's likely result if the dispute goes on, and which side needs the settlement more?",
+    "How is the payment allocated for tax, and does a statutory review period apply?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "No waiver of unknown claims in a release meant to be broad.",
+      "remedy": "Claims the releasing party did not know about may survive; add a Section 1542 waiver and a waiver of similar laws."
+    },
+    {
+      "sign": "Vague release scope.",
+      "remedy": "Future claims stay possible; define the claims, the parties released and the time period covered."
+    },
+    {
+      "sign": "No dismissal mechanics while a suit is pending.",
+      "remedy": "The litigation simply continues; state who files what and when, with or without prejudice, and attach the stipulation as an exhibit."
+    },
+    {
+      "sign": "No representation of authority.",
+      "remedy": "The agreement may be voidable; add authority and no-assignment representations."
+    },
+    {
+      "sign": "No remedy for breach of the settlement.",
+      "remedy": "Enforcement becomes hard; add fee shifting, retained jurisdiction, acceleration of payments and injunctive relief for confidentiality and non-disparagement."
+    },
+    {
+      "sign": "No tax allocation of the payment.",
+      "remedy": "Tax disputes follow; allocate the payment by category, and in employment settlements withhold on the wage portion and report the rest separately, confirming the reporting with a tax advisor."
+    },
+    {
+      "sign": "An employment release with no ADEA language.",
+      "remedy": "The release of age claims may be unenforceable; include each element the federal waiver law needs, and check the current periods to consider and revoke, or whether a filed charge needs only a reasonable period."
+    },
+    {
+      "sign": "The case is dismissed and the settlement says a court will enforce it, but the dismissal order does not.",
+      "remedy": "A later breach may need a new lawsuit; check what the court's rules require for it to keep jurisdiction, such as stating it in the dismissal order itself."
+    }
+  ],
+  "check_questions": [
+    "A defendant offers to pay in three installments and wants the case dismissed with prejudice on signing. What would you change to protect the plaintiff?",
+    "Your client is settling one contract dispute with a long-term supplier, and the draft releases every claim either side has ever had against the other. What would you ask your client before signing?",
+    "A settlement draft for a departing 58-year-old employee says nothing about age discrimination claims. What is at risk, and what does the release need?",
+    "The other side wants the settlement amount public and your client wants it confidential. What exceptions would any confidentiality clause still need?",
+    "An employer wants strict confidentiality and non-disparagement in a severance agreement with a non-supervisory employee. What would you check before agreeing to use its standard form?"
+  ],
+  "glossary": [
+    {
+      "term": "General release",
+      "meaning": "A release of all claims, known or unknown, the releasing party has against the released party up to the signing date."
+    },
+    {
+      "term": "Limited release",
+      "meaning": "A release confined to a stated matter, contract or incident, with anything else carved out."
+    },
+    {
+      "term": "Mutual release",
+      "meaning": "A release in which each party gives up its claims against the other."
+    },
+    {
+      "term": "Covenant not to sue",
+      "meaning": "A promise not to bring or continue a suit on the released claims, usually with damages and fees if broken."
+    },
+    {
+      "term": "Dismissal with prejudice",
+      "meaning": "A dismissal that ends the case for good, so the same claims cannot be refiled."
+    },
+    {
+      "term": "Section 1542 waiver",
+      "meaning": "An express waiver of California's statutory rule that a general release does not reach claims the releasing party did not know of."
+    },
+    {
+      "term": "No-admission clause",
+      "meaning": "A term stating the settlement is not an admission of liability or fault."
+    },
+    {
+      "term": "Acceleration",
+      "meaning": "A term making the whole unpaid balance due at once if an installment is missed."
+    },
+    {
+      "term": "Retained jurisdiction",
+      "meaning": "A court's continuing power, agreed in the settlement or dismissal order, to enforce the settlement after the case ends."
+    },
+    {
+      "term": "Revocation period",
+      "meaning": "A set number of days after signing during which the employee may cancel the release; the agreement takes effect only once it ends."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "business-strategy-implementation-planning",
+      "confidentiality",
+      "dispute-resolution",
+      "economic-incentive-design-practical-enforceability",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "settlement-agreement",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

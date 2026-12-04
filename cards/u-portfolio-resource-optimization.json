@@ -1,0 +1,162 @@
+{
+  "id": "u-portfolio-resource-optimization",
+  "kind": "habit",
+  "name": "Allocating effort across matters",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Spread limited time, people and budget across competing matters to get the best total result, not the best result on each one.",
+  "tags": [
+    "resource-optimization",
+    "portfolio-management",
+    "allocation",
+    "opportunity-cost",
+    "rebalancing",
+    "contract-queue-triage",
+    "negotiation-leverage"
+  ],
+  "when_to_use": [
+    "Several deals, projects or commitments compete for the same limited time, budget or people",
+    "Circumstances have changed mid-stream and the current split of effort may no longer fit",
+    "In-house counsel faces a contract queue or legal budget that cannot cover every request at full depth",
+    "One negotiation has many open points and limited goodwill, and counsel must choose which to fight for"
+  ],
+  "when_not": [
+    "A single matter with no other work competing for the same resources",
+    "A filing deadline or regulatory response that must be done fully, whatever it displaces",
+    "The real question is whether to take on a matter at all, not how to split effort among accepted ones"
+  ],
+  "key_ideas": [
+    "The goal is the best total result across all the work, not the best result on each item taken alone.",
+    "Every allocation has an opportunity cost: effort given to one matter is effort another matter does not get.",
+    "Value and need are separate questions: what each item is worth, and what it takes to deliver it.",
+    "A split of effort is not set once; it is adjusted as circumstances change.",
+    "Some items have a floor: a deadline, a duty owed or a risk that cannot go unmanaged sets a minimum before any optimizing begins.",
+    "Value estimates are guesses; before moving large effort, find the one fact that would most change the estimate."
+  ],
+  "misconceptions": [
+    "That doing each matter as well as possible adds up to the best overall outcome.",
+    "That a good opportunity always deserves resources.",
+    "That giving a matter less effort is a private choice the business does not need to hear about."
+  ],
+  "criteria": [
+    {
+      "id": "inventories-competing-demands",
+      "statement": "Names the matters, initiatives or commitments that compete for the same limited resources.",
+      "nudge": "Look past the matter in front of you.",
+      "smaller_steps": [
+        "What else is waiting on the same people, hours or budget?",
+        "Which of those items has a hard deadline or a duty that sets a minimum?"
+      ],
+      "reasoning": "A choice about one matter only makes sense against what it displaces. So the first move is to see the whole queue, not just the request that arrived last."
+    },
+    {
+      "id": "estimates-each-item-s-value",
+      "statement": "Estimates the expected value of each competing item rather than treating them as equal.",
+      "nudge": "Ask what each item is worth, not just how loud it is.",
+      "smaller_steps": [
+        "What does each item gain or protect if it goes well?",
+        "What one fact, if you learned it, would most change that estimate?"
+      ],
+      "reasoning": "Expected value weighs what an item could deliver by how likely that is, so very different work can be compared on one scale. An experienced counsel treats each estimate as a guess, asks who in the business knows the real deal size or risk, and checks the shakiest guess before moving large effort on it."
+    },
+    {
+      "id": "maps-resources-to-needs",
+      "statement": "Sets out what resources are available and what each item needs to succeed.",
+      "nudge": "Compare supply with demand before choosing.",
+      "smaller_steps": [
+        "How many hours, people or dollars does each item actually need?"
+      ],
+      "reasoning": "Allocation fails when demand quietly exceeds supply. Writing down both sides shows where the shortfall is and how large it is. The expert also counts cheaper resources, such as standard terms, a playbook or outside counsel, that can meet a low-value need without senior time."
+    },
+    {
+      "id": "allocates-for-total-value",
+      "statement": "Allocates resources to maximize the value of the whole set of work, accepting that some good items get less.",
+      "nudge": "Think about the whole set, not each item.",
+      "smaller_steps": [
+        "Which good item would you give less so a great one gets enough?",
+        "Who will notice that item getting less, and have they been told?"
+      ],
+      "reasoning": "Spreading effort evenly feels fair but usually leaves the best items under-resourced, so the expert accepts starving a good item to feed a great one. Before doing so they confirm the starved item still gets its floor, and they tell its business owner what it will get and why, since a surprise shortfall costs more trust than the effort saved."
+    },
+    {
+      "id": "plans-for-rebalancing",
+      "statement": "Says how the allocation will be revisited and adjusted as circumstances change.",
+      "nudge": "Ask what would make you move effort later.",
+      "smaller_steps": [
+        "What event would make you revisit this split?"
+      ],
+      "reasoning": "Conditions shift: a deal accelerates, a priority drops away. An allocation that is never revisited drifts away from where the value is."
+    },
+    {
+      "id": "tests-its-own-assumptions",
+      "statement": "Names what the allocation assumes and what new fact or shift in leverage would change it.",
+      "nudge": "Ask what your ranking depends on.",
+      "smaller_steps": [
+        "Which assumption, if it turned out false, would reorder your list?"
+      ],
+      "reasoning": "Rankings rest on guesses about deal size, timing and how hard the other side will push. An experienced counsel names those guesses, notes where the other party holds leverage that could force effort back onto a starved item, and decides in advance what would make them rebalance."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who loses if this matter gets less, and how much leverage do they have to object?"
+    ],
+    "what": [
+      "What else competes for the same time or budget as this matter?",
+      "What is each item worth if it goes well, and how likely is that?"
+    ],
+    "how": [
+      "How would the effort spread across this work need to shift if a new priority arrived tomorrow?"
+    ],
+    "whether": [
+      "Does any item have a deadline or duty that sets a minimum it must get, whatever it displaces?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Effort follows whoever asks first or loudest.",
+      "remedy": "List the competing items and compare their expected value before committing time."
+    },
+    {
+      "sign": "Effort is spread evenly so every matter gets something.",
+      "remedy": "Concentrate on the highest-value items and accept that some good ones get less."
+    },
+    {
+      "sign": "A matter is starved below the care it needs to be handled competently.",
+      "remedy": "Set each matter's floor first, then optimize what is left, and tell the business plainly what gets less."
+    },
+    {
+      "sign": "First guesses about value are treated as facts and never checked.",
+      "remedy": "Note the assumption behind each estimate and revisit it when a new fact arrives."
+    }
+  ],
+  "levels": {
+    "novice": "Gives each matter the effort it seems to ask for, in the order it arrived, and runs out of capacity before the most valuable work is done.",
+    "competent": "Lists the competing matters and ranks them by value, but sets the split of effort once and does not revisit it as facts change.",
+    "expert": "Sets each matter's floor first, then concentrates effort where value is highest, names the guesses behind each estimate and the event that would trigger a rebalance."
+  },
+  "examples": [
+    "A two-lawyer team at Brightwell Labs has one quarter for forty routine vendor renewals, a strategic partnership and a privacy program refresh. Counsel sends the low-value renewals out on standard terms with a short fallback list, puts most hours into the partnership, and revisits the split when a large customer audit lands mid-quarter.",
+    "In one cloud services negotiation for Tallow Health, counsel has twelve open redline points and limited goodwill with the customer. She spends it on the uncapped breach indemnity and the termination right, concedes notice mechanics, and holds two mid-value points as trades to release if the customer pushes hard on liability."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-opportunity-qualification",
+      "u-strategic-priority-setting",
+      "u-strategy-to-execution-translation",
+      "u-systemic-impact-tracing",
+      "u-temporal-strategic-analysis"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-portfolio-resource-optimization",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

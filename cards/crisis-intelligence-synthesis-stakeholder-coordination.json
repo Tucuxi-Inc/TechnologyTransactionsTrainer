@@ -1,0 +1,168 @@
+{
+  "id": "crisis-intelligence-synthesis-stakeholder-coordination",
+  "kind": "habit",
+  "name": "Briefing decision-makers in a crisis",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Validate conflicting crisis data across sources, then give each decision-maker the depth they need instead of broadcasting raw data.",
+  "tags": [
+    "crisis briefing",
+    "triangulation",
+    "stakeholder segmentation",
+    "escalation thresholds",
+    "hidden systemic risk",
+    "cross-functional coordination",
+    "privileged crisis briefing"
+  ],
+  "when_to_use": [
+    "Several teams report on the same incident and their numbers and stories do not match on how severe it is.",
+    "Decision-makers sit in different functions, regions or levels and each needs a different slice of the crisis picture.",
+    "Headline metrics look acceptable but customer feedback or front-line reports suggest a deeper systematic problem.",
+    "You are asked to pull the facts together for others to decide, under time pressure, rather than make the call yourself."
+  ],
+  "when_not": [
+    "An issue confined to one function with low chance of escalation: normal reporting channels are enough.",
+    "Leadership has already decided and needs only an execution plan: re-opening the synthesis delays action without changing the call.",
+    "A suspected safety or data incident with a legal notice clock: settle whether a deadline applies before refining the briefing structure."
+  ],
+  "key_ideas": [
+    "Your role is to synthesize validated insight for the people who decide, not to make the decision or pass on raw data.",
+    "One source showing a crisis is a hypothesis; confirm it with an independent source before escalating.",
+    "Set a baseline for normal variation first, so you can tell a real deviation from ordinary business noise.",
+    "When the numbers look fine but feedback says otherwise, the gap itself is a signal worth investigating.",
+    "Match depth and timing to each audience's decision authority: detail for those who decide, summaries for the wider network.",
+    "A crisis briefing is a document others may read later: state facts at the confidence you have, mark open questions, and keep legal analysis in a channel meant for legal advice."
+  ],
+  "misconceptions": [
+    "Sending everyone all the data gives them what they need to decide.",
+    "The loudest or most visible complaint is the best guide to where the real problem lies.",
+    "If the aggregate metrics are within range, there is no systematic problem.",
+    "Copying a lawyer on a wide crisis distribution keeps the analysis privileged."
+  ],
+  "criteria": [
+    {
+      "id": "classify-systematic-versus-isolated",
+      "statement": "Treats an issue as systematic only when independent sources show it and it exceeds normal variation, and leaves single-source or in-range reports to ordinary handling.",
+      "nudge": "Ask how many independent places the problem shows up, and against what baseline.",
+      "smaller_steps": [
+        "Which independent sources report this same problem?",
+        "Is the frequency outside the normal range for this time of year or product stage?"
+      ],
+      "reasoning": "An experienced counsel saves organizational attention for problems that show up in several independent sources and above normal variation. Reports from one source, or within normal range, go to standard handling. This keeps resources from chasing noise while making sure real failures get a response."
+    },
+    {
+      "id": "match-urgency-and-granularity",
+      "statement": "Gives primary decision-makers prompt, detailed briefings when an issue could escalate fast or cuts across decision domains, with summaries for the wider network.",
+      "nudge": "Think about who decides what, and what each of them needs to know now.",
+      "smaller_steps": [
+        "Who has authority to decide the next step on this issue?",
+        "Could this issue escalate quickly or reach more than one team's decisions?"
+      ],
+      "reasoning": "Where an issue could escalate quickly or touches several decision domains, primary decision-makers get immediate detail and the broader network gets a summary. An issue contained in one function with low escalation risk goes through normal reporting. Before sending, ask who truly needs the legal analysis: a wider circle makes coordination easier but leaves less room to keep that analysis privileged."
+    },
+    {
+      "id": "triangulate-before-escalating",
+      "statement": "Requires confirmation from an independent source before escalating a single-source alarm, and keeps validating after communication begins.",
+      "nudge": "Before raising the alarm, look for a second witness that does not depend on the first.",
+      "smaller_steps": [
+        "What independent source could confirm or refute this report?",
+        "What would you keep checking after the first briefing goes out?"
+      ],
+      "reasoning": "A single source signalling crisis needs independent confirmation before escalation; once several independent sources agree, communicate while continuing to validate. Check that the sources really are independent: two dashboards fed by the same log are one witness. Ask also whether a source is being shaped by the response itself, as when a support script changes what customers report."
+    },
+    {
+      "id": "probe-masked-systematic-risk",
+      "statement": "Escalates for deeper investigation when quantitative metrics look acceptable but qualitative feedback shows systematic dissatisfaction, and keeps monitoring when both align.",
+      "nudge": "Look for places where the numbers and the stories disagree.",
+      "smaller_steps": [
+        "Do the performance numbers match what customers are saying?",
+        "What could an average be hiding about a smaller group of users?"
+      ],
+      "reasoning": "Surface metrics can mask a systematic problem that qualitative feedback reveals early. When the two disagree, the disagreement is grounds for deeper investigation. When both sit within acceptable ranges, monitoring without escalation is enough."
+    },
+    {
+      "id": "state-limits-and-what-changes-the-read",
+      "statement": "Tells decision-makers what is known, what is not, how confident the synthesis is, and what new fact would change the recommendation.",
+      "nudge": "Think about what a decision-maker would wish they had been warned about.",
+      "smaller_steps": [
+        "Which part of your summary rests on the weakest source?",
+        "What fact, if it turned up tomorrow, would reverse your assessment?"
+      ],
+      "reasoning": "Under time pressure, decision-makers treat a clean summary as settled fact. Marking the weak points and naming the fact that would change the read keeps them from overcommitting. It also tells the teams what to look for next, so the synthesis improves as the crisis moves."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has authority to decide here, and who only needs to be kept informed?"
+    ],
+    "what": [
+      "What might look acceptable on average here while one group of customers is having a much worse time?",
+      "What would you need to learn before you could tell leadership this is isolated?",
+      "Which point in this crisis picture would you state more carefully if you knew a regulator might read what you write a year from now?"
+    ],
+    "how": [
+      "How would you check a single-source alarm in this crisis against a second, independent source before passing it on?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Collecting all available data and distributing it broadly to every stakeholder.",
+      "remedy": "Validate across sources, then build differentiated briefings sized to each audience's decisions."
+    },
+    {
+      "sign": "Responding to the loudest or most visible signal.",
+      "remedy": "Assess the underlying pattern across sources before allocating response resources."
+    },
+    {
+      "sign": "One briefing format for every audience.",
+      "remedy": "Segment audiences by decision authority, operational responsibility and region, and tailor depth and timing."
+    },
+    {
+      "sign": "A summary that states a working hypothesis as settled fact.",
+      "remedy": "Label confidence and open questions in the briefing itself."
+    }
+  ],
+  "levels": {
+    "novice": "Collects whatever data is at hand and sends it to everyone, assuming more information means better decisions.",
+    "competent": "Checks sources against one another and separates systematic issues from one-offs, but sends the same briefing to every audience.",
+    "expert": "Triangulates before escalating, says what is still unknown and what would change the read, and gives each decision-maker the depth and timing their authority needs, in a form fit to be read later."
+  },
+  "examples": [
+    "After a billing-platform outage at a software company, Corvel Systems, finance reports few failed charges while support logs a wave of double-billing complaints from one region. Counsel checks the payment processor's records as an independent source, confirms a regional fault the aggregate figures hid, briefs the operations and regional leads in detail, and sends the executive team a short summary with the open questions marked.",
+    "Different pressure: a health-records vendor, Pellham Data, sees login anomalies that could mean customer data was exposed. Before polishing the briefing structure, counsel asks whether customer contracts or data-breach laws start a notice clock, sends that question and the confirmed facts to the small group that decides, and keeps the wider update to operational status."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-multi-source-data-reconciliation",
+        "adds": "Before escalating a single-source alarm, find a second source that does not draw on the first, set a baseline for normal variation, and treat a gap between metrics and customer accounts as a signal.",
+        "reviewed": true
+      },
+      {
+        "card": "u-strategic-communication-architecture",
+        "adds": "Segment readers by decision authority: detail now for those who decide, a summary for the wider network, and legal analysis kept to the small group that needs it so it can stay privileged.",
+        "reviewed": true
+      },
+      {
+        "card": "u-uncertainty-tracking",
+        "adds": "Put the limits in the briefing itself: say what is known, what is not, how sure you are, and which fact would reverse the read, worded for a reader who may see it a year later.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "crisis-intelligence-synthesis-stakeholder-coordination",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

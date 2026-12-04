@@ -1,0 +1,205 @@
+{
+  "id": "multi-perspective-legal-analysis",
+  "kind": "habit",
+  "name": "Multi-perspective legal analysis",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "Work a legal issue from each stakeholder's view: how they read it, what they fear, what they need. Then design terms the key ones can accept.",
+  "tags": [
+    "perspective",
+    "stakeholder",
+    "interests",
+    "positions",
+    "multi-party negotiation",
+    "adversarial stress test",
+    "batna",
+    "risk allocation"
+  ],
+  "when_to_use": [
+    "A deal with several parties, or several teams in one party, that must all accept the same clause before signing.",
+    "The other side keeps rejecting a term and you cannot yet explain what they are protecting against.",
+    "Building strategy for a deal or dispute where a regulator, court or arbitrator may later judge the terms.",
+    "A counterparty's legal, security and business teams send conflicting markups on a data security, AI liability or open source clause."
+  ],
+  "when_not": [
+    "A low-value boilerplate term, such as notice method or payment days, where deep analysis costs more than the term is worth.",
+    "The parties and teams involved are not yet known: map who is involved first, then return for the deep analysis.",
+    "A plain question of what a statute or your own company policy requires, with no counterparty to persuade: research the rule first."
+  ],
+  "key_ideas": [
+    "The same clause reads differently to each stakeholder. Ask how each would interpret it, what each fears from it, and what each needs it to do, and treat your answer as a guess until their words or conduct confirm it.",
+    "\"The customer\" is rarely one voice: its legal, security, business and finance teams often want different things from the same term.",
+    "A position is what a party says it wants; an interest is why it wants it. Workable solutions are usually found at the level of interests.",
+    "Some perspectives that matter are not at the table: regulators, end users, and the judge or arbitrator who may one day read the clause.",
+    "Mapping views is not the finished work. Sort each conflict by its source, then design a bridge that fits that source.",
+    "Bargaining power comes from each side's alternatives (its BATNA, best alternative to a negotiated agreement), not from who has the better legal argument, and it shifts after signing."
+  ],
+  "misconceptions": [
+    "If the other side rejects our terms, they are being unreasonable.",
+    "A party's stated demand is the thing it actually needs.",
+    "If both parties are satisfied, the structure is sound, whatever a regulator or court might think.",
+    "Laying out each party's view in detail is the finished analysis."
+  ],
+  "criteria": [
+    {
+      "id": "names-the-perspectives-that-matter",
+      "statement": "Selects the perspectives worth deep analysis by power, stake, legal exposure, regulatory authority or opposed interests, including separate teams inside each party.",
+      "nudge": "Look past the two signature blocks on the page.",
+      "smaller_steps": [
+        "Which team inside the other party will have to live with this clause day to day?",
+        "Who outside the deal could later review or challenge this term?"
+      ],
+      "reasoning": "Experienced counsel keep the deep list short, three to five perspectives, chosen for power to block, size of stake, legal exposure, or opposed interests. They split each organization into its legal, technical, business and finance voices, because pushback that looks irrational often comes from one team the clause would burden."
+    },
+    {
+      "id": "reads-the-clause-from-each-chair",
+      "statement": "For each key perspective, states the most favorable and most worrying reading of the provision, the interest behind the position, and the risk that side is trying to avoid.",
+      "nudge": "Read the clause again as if you sat in the other chair.",
+      "smaller_steps": [
+        "What is the most worrying way the other side could read this term?",
+        "What would getting this term give them that they lack now?"
+      ],
+      "reasoning": "For each key perspective, counsel ask how that side would read the clause at its most favorable and at its most worrying, and why it wants what it asks for. They hold each answer as a hypothesis, because a guessed interest can send the whole bridge off course. The cheapest test is often a direct question to opposing counsel about how their team will run the clause day to day."
+    },
+    {
+      "id": "sorts-conflicts-by-source",
+      "statement": "Classifies each disagreement as an information gap, a genuine ambiguity, a different view of the risk, or truly opposed interests, and matches the fix to the source.",
+      "nudge": "Before solving the disagreement, ask what kind of disagreement it is.",
+      "smaller_steps": [
+        "Would this dispute disappear if both sides had the same facts?",
+        "Is the language itself open to two fair readings?"
+      ],
+      "reasoning": "Not every conflict is the same kind. A gap in information is fixed by sharing facts, genuine ambiguity by clearer drafting, and different views of how likely or severe a risk is by data or a mitigation mechanism. Only truly opposed interests need a trade or a creative structure."
+    },
+    {
+      "id": "designs-a-bridge",
+      "statement": "Proposes terms that trade on what each side values differently, such as tiers, phasing, contingent triggers or unbundling, and checks the result against each key perspective.",
+      "nudge": "Look for something one side prizes that costs the other little.",
+      "smaller_steps": [
+        "Which term does the other side care about far more than your client does?",
+        "Could the protection switch on only if the feared event actually happens?"
+      ],
+      "reasoning": "Bridges come from differential valuation: one side cares intensely about a term the other cares little about, so they trade. Tiers, phased rights, contingent triggers and splitting a bundled term apart are the usual tools. Counsel then read the proposed language back through each key perspective and ask what concern remains."
+    },
+    {
+      "id": "tests-against-adversaries-and-neutrals",
+      "statement": "Stress-tests the position by arguing the other side's strongest case and asking how a regulator and a judge or arbitrator would view it.",
+      "nudge": "Argue the other side's case as well as their best lawyer would.",
+      "smaller_steps": [
+        "What is the strongest reading of this clause against your client?",
+        "Which regulator's mission does this structure touch?"
+      ],
+      "reasoning": "Counsel argue the other side's best case on purpose: the strongest textual reading, the ambiguity an adversary would exploit, the document that would hurt in discovery. They ask how a regulator's mandate and a neutral decision-maker's standards bear on the clause. The test ends in a decision: fix the language now, accept the remaining risk knowingly, or tell the client the position will probably not hold if challenged."
+    },
+    {
+      "id": "weighs-leverage-and-effort",
+      "statement": "Accounts for each side's alternatives, how leverage will shift after signing, and which few terms deserve the negotiation effort.",
+      "nudge": "Ask what each side does if this deal never closes.",
+      "smaller_steps": [
+        "What is the other side's best option if talks fail?",
+        "Which three terms carry most of the value at stake?"
+      ],
+      "reasoning": "Leverage comes from each side's alternatives, not from whose legal argument is stronger, and it moves: a party strong before signing can become dependent once integrated, so protections against later hold-up must be won while leverage lasts. Counsel ask what they are assuming about the other side's options and which single fact, such as a rival bidder or a funding deadline, would change the plan. Effort then goes to the few terms that carry most of the value."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who inside the other party will operate under this clause, and what do they need from it?"
+    ],
+    "what": [
+      "What does each side value highly here that the other values little?",
+      "What would you expect to happen to this deal if you held firm on every point?"
+    ],
+    "when": [
+      "When will leverage shift between the parties, and what must be secured before then?"
+    ],
+    "why": [
+      "Why does the other side want this term: what are they protecting against?",
+      "Why might your reading of the other side's priorities be mistaken?"
+    ],
+    "how": [
+      "How would a judge or arbitrator read this provision if the relationship soured?"
+    ],
+    "whether": [
+      "Where the sides disagree here, is it about the facts each holds rather than about what each wants?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Your analysis assumes the other side is unreasonable if it does not accept your draft, and its objections surprise you.",
+      "remedy": "Write out the other side's view in its own terms and ask whether a neutral reader would call your draft balanced."
+    },
+    {
+      "sign": "You keep saying \"the customer wants\" without naming which team inside the customer.",
+      "remedy": "List the internal teams on each side, analyze each, and ask opposing counsel how their operations team will run the clause."
+    },
+    {
+      "sign": "Both parties like the structure, but no one has asked how a regulator or a court would see it.",
+      "remedy": "Add the regulator's and the adjudicator's view to the analysis and look at how similar structures have fared."
+    },
+    {
+      "sign": "Your memo ends with \"A wants X, B wants Y\" and no proposal.",
+      "remedy": "For each conflict, brainstorm at least one tiered, contingent, phased or risk-sharing option."
+    },
+    {
+      "sign": "Parties hold hard positions and you cannot say why.",
+      "remedy": "For each position ask what achieving it would give that party and what it is guarding against."
+    }
+  ],
+  "levels": {
+    "novice": "Analyzes the issue only from the client's side and treats the other party as one voice whose objections look unreasonable.",
+    "competent": "States how each party reads the clause and what it asks for, but stops at listing the conflict without separating interests or proposing a bridge.",
+    "expert": "Treats each side's view as a guess to test, weighs alternatives and how leverage shifts after signing, spends effort on the terms that matter, and designs trades from differing values."
+  },
+  "examples": [
+    "Counsel for Larkspur Payroll, a cloud HR vendor, faces a customer demanding notice of any \"possible\" security incident within hours. Splitting the customer's view shows its security team wants early visibility while its legal team needs time to meet its own notice duties; the vendor's engineers fear false alarms. A tiered definition, fast notice for confirmed breaches and slower notice for unconfirmed signals, plus a duty to shorten timelines when the customer's legal obligations require it, meets all three.",
+    "Counsel for Tessera Health, which licenses a diagnostic support model to a hospital network, sees the hospital's lawyers demand a warranty that the model is free of bias while the vendor's data scientists say no model can promise that. Hearing the hospital's clinicians reveals they need test results across patient groups and a joint monitoring process. Liability tied to which side caused a problem, plus a clause preserving patients' own remedies, replaces the all-or-nothing warranty.",
+    "A buyer insists on termination for convenience on thirty days' notice. Asking why reveals the real worry: being stuck if service quality slips. Counsel for the vendor, Brightwater Analytics, offers a termination right triggered by repeated service-level failures, which meets the interest while protecting the vendor's setup investment."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "adaptive-strategy-formulation",
+      "alternative-solution-generation",
+      "context-aware-risk-calibration",
+      "cross-jurisdictional-complexity-analysis",
+      "dynamic-legal-framework-construction",
+      "economic-incentive-design-practical-enforceability",
+      "hierarchical-due-diligence",
+      "multi-domain-expertise-synthesis",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay",
+      "systemic-legal-impact-analysis"
+    ],
+    "general_moves": [
+      {
+        "card": "u-adversarial-perspective-taking",
+        "adds": "Counsel also asks how a regulator and a judge or arbitrator would read the clause, and ends the test with a decision: fix the language, accept the risk knowingly, or warn the client it may not hold.",
+        "reviewed": true
+      },
+      {
+        "card": "u-multi-perspective-analysis",
+        "adds": "Counsel splits each party into its legal, security, business and finance teams, sorts each conflict by source before fixing it, and builds trades from terms one side prizes that cost the other little.",
+        "reviewed": true
+      },
+      {
+        "card": "u-relationship-leverage-analysis",
+        "adds": "Counsel expects leverage to move after signing, when a party becomes dependent on an integrated product, so protections against later hold-up are won while leverage lasts.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "multi-perspective-legal-analysis",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

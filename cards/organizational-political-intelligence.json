@@ -1,0 +1,196 @@
+{
+  "id": "organizational-political-intelligence",
+  "kind": "habit",
+  "name": "Read the politics before engaging",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Before pushing a change that may threaten someone's interests, map who holds real influence, who backs them and what they stand to lose.",
+  "tags": [
+    "political-capital",
+    "power-mapping",
+    "protected-positions",
+    "cross-functional-resistance",
+    "sales-legal-tension",
+    "informal-authority",
+    "negotiation-authority"
+  ],
+  "when_to_use": [
+    "You are proposing a change that may cut into someone's budget, authority or reputation, and they are in a position to resist it.",
+    "Someone's influence looks larger than their title, or resistance to a sound proposal makes no business sense.",
+    "Working across departments with competing metrics, such as sales pushing to close while legal or security slows the deal.",
+    "A counterparty's contact keeps trading drafts on a key term, such as a liability cap, and may not be the person authorized to agree."
+  ],
+  "when_not": [
+    "A routine approval where no one's interests are threatened and the process runs as written.",
+    "The issue is a legal requirement or a duty to report; politics shapes how you raise it, never whether you raise it.",
+    "You already know the players and only need to count which votes carry a decision; that is coalition mapping, a later step."
+  ],
+  "key_ideas": [
+    "A sound business answer can still fail if people with power oppose it. Build support before the visible fight, not during it.",
+    "Influence often differs from the organization chart. When someone's sway exceeds their title, find its source: an executive sponsor, long tenure or knowledge no one else has.",
+    "Resistance that looks irrational on business grounds often signals a threatened interest, such as budget, authority or reputation.",
+    "Departments carry built-in tensions from competing metrics, such as sales measured on closing and legal on risk. Knowing them predicts who will resist and who will help.",
+    "Choose how to engage: directly, by building support first, or by working around the obstacle; in public or in private; and when.",
+    "Treat your political map as a set of guesses. Confirm what you can, and keep the company's interest as the aim, since heavy-handed maneuvering looks manipulative and costs trust."
+  ],
+  "misconceptions": [
+    "The right answer will win on its merits.",
+    "Resistance to a proposal means its logic was poor.",
+    "Working through formal channels is enough, because the organization chart shows who decides.",
+    "Mapping the politics means maneuvering behind people's backs, so a principled lawyer should skip it."
+  ],
+  "criteria": [
+    {
+      "id": "research-outsized-influence",
+      "statement": "When a stakeholder's influence seems larger than their role, pauses to learn their connections and what they protect before engaging.",
+      "nudge": "Consider why this person carries the weight they do.",
+      "smaller_steps": [
+        "Who does this person report to, and who has backed them in the past?",
+        "What would this person lose if your proposal went through?"
+      ],
+      "reasoning": "Experienced counsel treat influence that outruns a title as a signal. They find its source, whether an executive sponsor, tenure or specialized knowledge, because that source tells them what triggers a defensive reaction and how far the protection reaches. They also hold their read loosely, since acting on a mistaken guess about who protects whom can offend both the person and the sponsor."
+    },
+    {
+      "id": "build-support-before-visibility",
+      "statement": "When a proposal threatens powerful interests, secures allies before raising it in a visible forum.",
+      "nudge": "Think about the order of conversations.",
+      "smaller_steps": [
+        "Who benefits from this proposal and could support it early?",
+        "What will opponents argue, and who can answer it?"
+      ],
+      "reasoning": "Once a threatened party opposes a proposal in public, it is harder for them to back down and for others to side against them. Experienced counsel line up allies privately first, learn what each needs in exchange, and prepare for the arguments opponents will raise. The visible meeting then confirms a decision rather than starting a fight."
+    },
+    {
+      "id": "map-incentive-conflicts",
+      "statement": "Treats resistance between departments as a clash of incentives and looks for interests that line up.",
+      "nudge": "Look at how each group is measured.",
+      "smaller_steps": [
+        "What metric is each group judged on here?",
+        "Where could your proposal help a group's metric instead of hurting it?"
+      ],
+      "reasoning": "Sales, legal, product and engineering often resist each other because they are rewarded for different things, not because anyone acts in bad faith. Experienced counsel name who bears the cost of a proposal and look for a framing that serves both groups' measures. History between the groups matters too, since old conflicts shape new ones."
+    },
+    {
+      "id": "shift-out-of-argument-mode",
+      "statement": "When sound reasoning meets resistance that makes no business sense, recognizes political dynamics and changes approach instead of repeating the argument.",
+      "nudge": "Consider what the resistance might be protecting.",
+      "smaller_steps": [
+        "What else could explain this resistance besides disagreement on the merits?",
+        "Would a different messenger or setting change the response?"
+      ],
+      "reasoning": "Repeating a sound argument more forcefully rarely moves someone defending an interest. Experienced counsel read stubborn resistance as information about what is at stake for the person resisting. They then shift to building support or reframing, so the proposal threatens less."
+    },
+    {
+      "id": "executive-s-own-constraints",
+      "statement": "When executive support is needed, accounts for the executive's own political constraints in shaping the ask.",
+      "nudge": "Think about who the executive answers to.",
+      "smaller_steps": [
+        "What pressures does this executive face from peers or from their own boss?",
+        "What would supporting this cost the executive?"
+      ],
+      "reasoning": "Executives have their own alliances, budgets and reputations to protect. Experienced counsel shape the ask so that supporting it is affordable for the executive, and avoid putting them where backing the proposal costs them elsewhere. They also weigh their own standing with the executive: how much credibility a request spends, and whether a smaller ask now keeps a larger one possible later."
+    },
+    {
+      "id": "choose-the-engagement-path",
+      "statement": "Chooses between engaging directly, building support first or working around an obstacle, and between private and public settings, by weighing each path's likely outcome.",
+      "nudge": "Think past this matter to the next one with the same people.",
+      "smaller_steps": [
+        "What is the likely result if you raise this directly with the person who resists?",
+        "What would working around them cost you on the next matter?"
+      ],
+      "reasoning": "Each path has a likely result: direct engagement is fast but can harden opposition, and building support takes time the deal may not have. Working around someone may succeed once while costing trust on every later deal, and it is the move most likely to be remembered. Experienced counsel ask which path the timeline and their own standing can bear, and prepare for each response."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who backs the person most likely to resist this, and what might they be guarding?",
+      "Who actually has the authority to agree to this, and is it the person you would otherwise be dealing with?"
+    ],
+    "what": [
+      "What does each person or group touched by this stand to gain or lose if it goes through?",
+      "What do you believe about who holds influence here that is only a guess, and how could you confirm it before acting?"
+    ],
+    "why": [
+      "Why does each person who could block this have the say they do, and is it larger than their title?"
+    ],
+    "how": [
+      "How could you frame this so it threatens the key players less?"
+    ],
+    "whether": [
+      "Should you raise this directly, build support first, or find a way around the obstacle?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Presenting a sensitive proposal to all stakeholders at once in one large meeting.",
+      "remedy": "Order the conversations by the political landscape, starting with likely allies."
+    },
+    {
+      "sign": "Answering resistance by repeating the business case.",
+      "remedy": "Ask what interest the resistance protects, and address that interest."
+    },
+    {
+      "sign": "Relying on formal channels and the organization chart alone.",
+      "remedy": "Map the informal influence around the formal decision makers."
+    },
+    {
+      "sign": "Judging a colleague's or counterpart's ability by their school or prior firm.",
+      "remedy": "Judge by what they have done on matters like this one; pedigree is a weak signal."
+    },
+    {
+      "sign": "Negotiating a key term for weeks with a counterpart who cannot agree to it.",
+      "remedy": "Ask early who on the other side is authorized to settle the point, and bring that person in."
+    }
+  ],
+  "levels": {
+    "novice": "Presents the merits to everyone at once and reads resistance as poor logic, without asking whose interests the proposal threatens.",
+    "competent": "Notes who supports and who resists, but does not trace where a person's influence comes from or plan the order of conversations.",
+    "expert": "Maps formal and real authority, what each player protects and who backs them, confirms the guesses it can, and picks framing, order and setting with the company's interest as the aim."
+  },
+  "examples": [
+    "In-house counsel wants every deal above a set size to get legal review before signature. A sales operations director, whose influence exceeds her title because she built the deal process for the head of sales, sees the rule as a threat to her process. Counsel meets her first, frames the rule as protecting her team's quarter-end forecasts from late surprises, and brings her to the decision meeting as a co-sponsor.",
+    "A product team keeps stalling a privacy review that counsel considers necessary. The resistance makes little business sense until counsel learns the launch date is tied to the team lead's goals for the year. Counsel proposes a phased review that clears low-risk features on time, and the stalling stops.",
+    "On a customer deal, the vendor's counsel keeps trading drafts on liability caps with the customer's contract manager, who cannot approve caps. Counsel asks who on the customer side has authority to agree, and proposes a call with that person, which settles the point in one meeting."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "coalition-possibility-mapping",
+      "cross-functional-constraint-synthesis",
+      "expertise-authority-boundary-recognition-enhanced",
+      "multi-dimensional-risk-architecture",
+      "post-task-reflection-process-improvement",
+      "stakeholder-mental-model-construction",
+      "strategic-communication-framing",
+      "strategic-multi-objective-optimization",
+      "strategic-timing-window-recognition-enhanced",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-message-sequencing-strategy",
+        "adds": "Line up likely allies privately and prepare answers to opponents before any visible meeting, because a threatened party who objects in public finds it hard to back down.",
+        "reviewed": true
+      },
+      {
+        "card": "u-multi-perspective-analysis",
+        "adds": "Read resistance between departments as a clash of how each is measured, such as sales on closing and legal on risk, and frame the proposal to help the resisting group's own metric.",
+        "reviewed": true
+      },
+      {
+        "card": "u-stakeholder-influence-mapping",
+        "adds": "When someone's sway exceeds their title, trace its source, such as an executive sponsor, long tenure or rare knowledge, since that source shows what they guard and how far protection reaches.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "organizational-political-intelligence",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

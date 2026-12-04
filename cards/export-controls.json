@@ -1,0 +1,125 @@
+{
+  "id": "export-controls",
+  "kind": "topic",
+  "name": "Export controls and sanctions",
+  "what_it_is": "Export controls are U.S. laws that restrict sending goods, software, technology and services out of the country, and releasing controlled technology to foreign persons. Three regimes matter most: the Export Administration Regulations (EAR), run by the Commerce Department's Bureau of Industry and Security (BIS), for dual-use items, meaning commercial items that could also serve a military purpose; the International Traffic in Arms Regulations (ITAR), run by the State Department, for defense articles and services; and economic sanctions run by the Treasury Department's Office of Foreign Assets Control (OFAC). For a technology company, source code, encryption, cloud access, foreign customers and foreign-national staff can all bring these rules into play. These rules change often, sometimes by rules that take effect the day they are published, so check the current regulations (the EAR at 15 CFR Parts 730-774, the ITAR at 22 CFR Parts 120-130, OFAC's rules at 31 CFR Chapter V) and the agencies' own sites before relying on any detail on this card.",
+  "why_business_cares": "Violations carry civil fines per violation, loss of export privileges, debarment from defense trade and, for willful violations, criminal prosecution; some civil violations need no intent at all. The maximum fines are adjusted for inflation every year, so check the agency's current figure rather than quoting one. An export can happen without a shipment: a foreign hire seeing source code, a foreign administrator on a cloud server, or a sale to a customer that turns out to be a listed party. Export terms also sit inside customer, reseller and acquisition deals, where a promise of compliance or a representation about past exports adds contract exposure to the regulatory one.",
+  "usual_positions": [
+    "Classify every product, piece of software and technology before it goes abroad: either an Export Control Classification Number (ECCN) on the Commerce Control List, or EAR99 for items not on the list. Record who classified it, on what basis and for which version; a classification made for an old release may not fit the current one.",
+    "Decide ITAR or EAR first: an item on the U.S. Munitions List, or specially designed for military use, is ITAR; else EAR. Check the current list.",
+    "Much commercial encryption software can move without a license under an exception, and publicly available open-source code is generally outside license requirements. The classification, reporting and notification steps for encryption have been changed by rule more than once, so check the current EAR encryption provisions before advising on any filing.",
+    "Screen every customer, partner and end user, and their owners, against the current restricted-party lists, such as OFAC's Specially Designated Nationals list and BIS's Entity List; check which lists apply. A company on no list can still be off limits because of who owns it; check the current ownership rules of both OFAC and BIS, which have moved, before clearing one.",
+    "Treat release of controlled technology or source code to a foreign national inside the United States as an export to that person's home country (a deemed export): review before hiring anyone onto controlled work, and restrict access under a Technology Control Plan.",
+    "Keep ITAR technical data on U.S. servers, reachable only by U.S. persons or authorized foreign persons; a standard cloud region with foreign administrator access does not meet that. Check the current ITAR definitions, including any carve-outs for encrypted data, before treating encryption as either a cure or beside the point.",
+    "For software as a service (SaaS) sold abroad: classify the service, screen customers, refuse comprehensively sanctioned destinations without a license, and have customers promise export compliance in the terms of service. A large customer may push for mutual terms, but the provider cannot contract out of its own screening duty, so keep a right to suspend when screening turns up a hit."
+  ],
+  "what_to_ask": [
+    "What is the item's classification, who made it, and does it still match the current version of the product?",
+    "Does the product use encryption, and is it standard encryption or something the team built itself?",
+    "Who is asking, and what turns on the answer: a launch, a hire, a deal clause, or a possible past violation?",
+    "Where is it going, to whom, and who owns that customer, and has each of them been screened against the restricted-party lists?",
+    "What will the item be used for, and does any military, weapons or nuclear end use appear?",
+    "Will foreign nationals get access to controlled technology, and what are their nationalities and immigration status?",
+    "Where are the servers, and who has administrator access?",
+    "Has anything already gone out, or been shown to someone, that may have needed a license, and when was that found?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "Products or software go abroad with no classification on file, or with EAR99 assumed without analysis.",
+      "remedy": "Classify each item and record the basis; treat EAR99 as a conclusion that needs reasons."
+    },
+    {
+      "sign": "No screening of customers, partners or end users against the restricted-party lists.",
+      "remedy": "Screen every party, ideally with an automated tool, and rescreen as the lists change."
+    },
+    {
+      "sign": "A foreign national is hired onto work with controlled technology without an export review.",
+      "remedy": "Review before the offer, restrict access under a Technology Control Plan, and get a license first if one is needed."
+    },
+    {
+      "sign": "Controlled source code or ITAR data sits on servers with foreign administrator access.",
+      "remedy": "Move it to U.S.-only infrastructure with access limited to U.S. persons or authorized foreign persons."
+    },
+    {
+      "sign": "A customer will not say how it will use the product, asks to ship through a third country or to a freight forwarder, or pays from a third country.",
+      "remedy": "Ask and document the answers; if the concern cannot be resolved, do not export; if the export already happened, consider a voluntary self-disclosure."
+    },
+    {
+      "sign": "A business request asks the company to certify goods are not of Israeli origin or to avoid dealing with Israel.",
+      "remedy": "Do not agree to it, and check the current anti-boycott rules on whether and when the request must be reported to the Commerce Department."
+    },
+    {
+      "sign": "Export records are thin: nothing shows the classification or the license exception relied on.",
+      "remedy": "Keep invoices, licenses, classifications and correspondence for the retention period the current rules set; check it for each regime, since the periods differ and have been lengthened for sanctions records."
+    },
+    {
+      "sign": "An export clause in a customer or reseller contract is waved through as boilerplate, or an acquisition target's statement that it has always complied is accepted without diligence.",
+      "remedy": "Ask what the clause commits the company to and whether it can perform it; in an acquisition, test the statement against classifications, screening logs and any past disclosures, since the buyer inherits the history."
+    }
+  ],
+  "check_questions": [
+    "An engineer shows encryption source code to a new colleague who is a foreign national working in the U.S. office. Why might that be an export even though nothing left the country?",
+    "Why can a customer that is not named on any list still be one the company may not deal with?",
+    "What decides whether an item falls under the ITAR or the EAR?",
+    "A customer will not explain its end use and asks to route delivery through a third country. What should happen before anything ships?",
+    "A reseller abroad asks to strike the export compliance clause from its distribution agreement. What would you want to know before deciding how hard to push back?"
+  ],
+  "glossary": [
+    {
+      "term": "ECCN",
+      "meaning": "Export Control Classification Number: the five-character code that places an item on the Commerce Control List and sets its reasons for control."
+    },
+    {
+      "term": "EAR99",
+      "meaning": "The catch-all for items subject to the EAR but not listed on the Commerce Control List; few license requirements, but sanctions still apply."
+    },
+    {
+      "term": "Commerce Control List",
+      "meaning": "The EAR's list of controlled dual-use items, organized by category and product group."
+    },
+    {
+      "term": "U.S. Munitions List",
+      "meaning": "The ITAR's list of defense articles; an item on it, or specially designed for a military use, is under the ITAR."
+    },
+    {
+      "term": "Deemed export",
+      "meaning": "Release of controlled technology or source code to a foreign national inside the United States, treated as an export to that person's country."
+    },
+    {
+      "term": "License exception",
+      "meaning": "A provision that lets an item go without a license if its conditions are met, such as ENC for encryption."
+    },
+    {
+      "term": "SDN List",
+      "meaning": "OFAC's list of Specially Designated Nationals: persons and entities whose property is blocked and with whom U.S. persons generally may not deal."
+    },
+    {
+      "term": "Entity List",
+      "meaning": "BIS's list of foreign parties for which exports of items subject to the EAR need a license."
+    },
+    {
+      "term": "Technology Control Plan",
+      "meaning": "An internal program that identifies controlled technology and limits who can reach it."
+    },
+    {
+      "term": "Voluntary self-disclosure",
+      "meaning": "Reporting a possible violation to the agency before it learns of it, which usually lowers the penalty. Check how it differs in your jurisdiction."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "confidentiality",
+      "data-agreements",
+      "international-tax",
+      "technology-licensing"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "export-controls",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

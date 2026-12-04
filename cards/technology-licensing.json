@@ -1,0 +1,132 @@
+{
+  "id": "technology-licensing",
+  "kind": "topic",
+  "name": "Technology licensing agreements",
+  "what_it_is": "A technology license lets another party make, use, sell or import products built on your patents, trademarks or know-how without transferring ownership, usually in return for royalties tied to the licensee's sales. It differs from a software license, which grants the right to run a program for a fixed fee or subscription.",
+  "why_business_cares": "The grant, the exclusivity, the field and territory, and the royalty structure decide who captures the value of the technology and who bears the risk if the product fails. Some drafting gaps cost more than money: a trademark licensed without quality control, or know-how shared without confidentiality, can leave the owner without the right it was licensing. Before reaching for any clause, find out what the client needs the deal to do and who needs it more: that decides which of these terms are worth spending leverage on.",
+  "usual_positions": [
+    "Exclusivity comes in three grades: exclusive (no one else may practice), sole (only licensor and licensee) and non-exclusive (anyone). Exclusive grants often still reserve research or internal-use rights to the licensor; read the reservation, not the label. Exclusivity is usually paid for with minimum royalties and diligence duties.",
+    "Payment follows risk: a running royalty on net sales shares risk; a one-time upfront fee shifts it to the licensee; an upfront payment plus milestones plus a lower running royalty suits technology still in development.",
+    "Net sales means gross invoiced sales less discounts, returns, sales taxes and outbound freight. Licensees seek to exclude sales to affiliates, free samples and clinical use; licensors accept the affiliate exclusion only if the affiliate's resale is counted.",
+    "A trademark license carries written quality standards, inspection and testing rights, approval of new products and marketing before use, and termination for quality failures.",
+    "A know-how license carries confidentiality that survives termination, and on termination the licensee stops using the know-how and returns or destroys materials. Licensees push to keep selling products developed during the term.",
+    "Field-of-use and territory splits let one licensor grant different exclusive partners different markets; the boundaries are drawn with examples, exclusions and a rule for products that fall in two fields.",
+    "Assignment needs the licensor's consent, not to be unreasonably withheld, often paired with a licensor right to terminate if a competitor acquires the licensee."
+  ],
+  "what_to_ask": [
+    "What exactly is licensed: which patents by number and country, which marks, what know-how, are pending applications included, and does the licensor actually own and maintain them?",
+    "Is the grant exclusive, sole or non-exclusive, and in which field and territory?",
+    "How mature is the technology, how likely is commercial success, and how long can the licensor wait for royalties?",
+    "Who needs this deal more: does the licensee have a design-around or second source, and does the licensor have other willing licensees in this field?",
+    "Are other licensors charging royalties on the same product, and is the total burden sustainable against the product's margin?",
+    "Is any licensed patent essential to a technical standard and subject to a commitment to license on fair, reasonable and non-discriminatory terms?",
+    "Does the license survive a change of control or assignment, and could the licensee be acquired by a competitor of the licensor?",
+    "Will technical data reach foreign persons, even employees in the US (a release there can count as a deemed export; check the current export rules), or will personal data move?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The licensed patents or the licensed products are described loosely, so no one can say what the royalty covers.",
+      "remedy": "List patents by number and jurisdiction, with continuations and divisionals named, and define licensed products by claims or by field."
+    },
+    {
+      "sign": "An exclusive license has no minimum royalty, no diligence milestones and no remedy if the licensee never launches.",
+      "remedy": "Add escalating minimum royalties and dated milestones, with conversion to non-exclusive or termination if a milestone is missed."
+    },
+    {
+      "sign": "A trademark license has no quality control terms, or has them but the licensor never inspects or approves anything.",
+      "remedy": "Add standards, inspection, approval and termination rights, and set up a routine to exercise and document them."
+    },
+    {
+      "sign": "A know-how license has no confidentiality duty or leaves post-termination use open.",
+      "remedy": "Add confidentiality that survives termination, use limited to the licensed purpose, and cease-use and return-or-destroy duties on termination."
+    },
+    {
+      "sign": "Net sales is undefined, or sales to affiliates are excluded with nothing to capture the affiliate's resale.",
+      "remedy": "Define net sales with listed deductions and count the affiliate's sale to the outside customer."
+    },
+    {
+      "sign": "Royalties under a patent-only license keep running after the last licensed patent expires.",
+      "remedy": "Royalties for use after expiry are unenforceable (check current patent case law); tie later payments to know-how at a stepped-down rate or end them at the last expiry."
+    },
+    {
+      "sign": "The licensor has no audit right, or the audit right has no limits on frequency or scope.",
+      "remedy": "Provide audits about once a year, on notice, in business hours, with the licensee keeping records and bearing the cost if underpayment exceeds an agreed margin."
+    },
+    {
+      "sign": "Several licensors each charge a royalty on the same product and the total eats the margin.",
+      "remedy": "Consider an aggregate royalty cap with pro-rata reduction, a portfolio rate, or a patent pool."
+    }
+  ],
+  "check_questions": [
+    "Why does a licensor granting exclusivity usually ask for a minimum royalty, and what does the minimum do if the licensee decides not to launch?",
+    "What can happen to a trademark when its owner licenses it without controlling quality?",
+    "As licensor's counsel, what would you ask for in return when the licensee wants affiliate sales excluded from net sales?",
+    "When would milestones plus a running royalty serve both sides better than one upfront fee?",
+    "Your client licensor has only one company able to bring the product to market. How does that change how hard you press for minimum royalties and milestones?"
+  ],
+  "glossary": [
+    {
+      "term": "Exclusive license",
+      "meaning": "A grant under which no one else, often not even the licensor, may practice the licensed rights in the defined field and territory."
+    },
+    {
+      "term": "Sole license",
+      "meaning": "A grant under which only the licensor and the licensee may practice; the licensor promises no third-party licenses."
+    },
+    {
+      "term": "Running royalty",
+      "meaning": "A payment calculated on each period's sales, as a percentage of net sales or a fixed amount per unit."
+    },
+    {
+      "term": "Minimum royalty",
+      "meaning": "A floor the licensee pays each year whatever its sales, usually the greater of the running royalty or a set amount."
+    },
+    {
+      "term": "Net sales",
+      "meaning": "The defined revenue base a royalty percentage applies to: gross sales less agreed deductions."
+    },
+    {
+      "term": "Field of use",
+      "meaning": "The markets or applications a license covers, such as medical devices but not consumer products."
+    },
+    {
+      "term": "Naked license",
+      "meaning": "A trademark license under which the owner does not control the quality of the licensee's goods; it risks the mark being treated as abandoned."
+    },
+    {
+      "term": "Royalty stacking",
+      "meaning": "Several licensors each charging a royalty on one product, so the combined burden threatens its profitability."
+    },
+    {
+      "term": "Standard-essential patent (SEP)",
+      "meaning": "A patent that cannot be avoided when implementing a technical standard; its owner usually promised the standards body to license on fair, reasonable and non-discriminatory (FRAND) terms."
+    },
+    {
+      "term": "Patent exhaustion",
+      "meaning": "An authorized sale of a patented item, in the US or abroad, ends patent rights in that item; later limits on the buyer rest on contract (check current patent exhaustion case law)."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "business-strategy-implementation-planning",
+      "economic-incentive-design-practical-enforceability",
+      "indemnification",
+      "ip-ownership",
+      "ml-algorithm-licensing",
+      "multi-domain-expertise-synthesis",
+      "oem-licensing",
+      "payment-terms",
+      "software-licensing",
+      "strategic-partnerships",
+      "systemic-legal-impact-analysis"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "technology-licensing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

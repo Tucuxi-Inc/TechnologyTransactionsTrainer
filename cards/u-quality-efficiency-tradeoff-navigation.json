@@ -1,0 +1,162 @@
+{
+  "id": "u-quality-efficiency-tradeoff-navigation",
+  "kind": "habit",
+  "name": "Balance quality against speed",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "When a deal or review cannot be both fast and thorough, decide how much care this one deserves, spend it where errors cost most, and say what was traded.",
+  "tags": [
+    "quality efficiency",
+    "tradeoffs",
+    "constraint management",
+    "resource optimization",
+    "contract review depth",
+    "risk tiering",
+    "deal velocity",
+    "playbook fallbacks"
+  ],
+  "when_to_use": [
+    "Sales wants a customer contract signed by quarter end and there is no time to negotiate every clause to your preferred position.",
+    "A queue of low-value vendor agreements, NDAs or order forms is waiting, and how deeply to review each is undecided.",
+    "Deciding whether a product launch can go out on a short-form terms update or needs a full legal review first.",
+    "A business lead asks for a quick yes or no on a risk question where a full memo would take a week."
+  ],
+  "when_not": [
+    "There is no real deadline or budget limit, and the matter can be done properly without giving anything up.",
+    "A regulatory filing, a court deadline or a bet-the-company term where the minimum quality is fixed and only speed can give.",
+    "The constraint itself is the issue, such as an unrealistic deadline; escalate the deadline before trading quality to meet it."
+  ],
+  "key_ideas": [
+    "There is a time for good enough and fast, and a time for excellent and slow; the skill is knowing which situation you are in.",
+    "Find where quality and efficiency actually conflict, and name the constraints that drive the conflict.",
+    "The value of quality depends on the context: weigh it against the value of speed before choosing.",
+    "Good enough can be the right target: satisficing (choosing the first option that meets the need) is often better than chasing the best possible answer.",
+    "A tradeoff is not finished until stakeholders understand what was traded and why.",
+    "The cost of an error depends on whether it can be fixed later: a term locked into a multi-year master agreement deserves more care than one in a short pilot that renews soon."
+  ],
+  "misconceptions": [
+    "More quality is always better, whatever it costs in time.",
+    "Speed always means cutting corners.",
+    "The deadline someone sets is fixed, so the only question is what to cut.",
+    "Accepting a weaker term to close fast is a private decision for the lawyer."
+  ],
+  "criteria": [
+    {
+      "id": "tradeoff-is-recognized",
+      "statement": "Identifies where quality and efficiency actually conflict in the task.",
+      "nudge": "Look for the point where doing it better means doing it slower.",
+      "smaller_steps": [
+        "Where would more care cost more time or money?"
+      ],
+      "reasoning": "A tradeoff that is not named gets made by default, usually in favor of whoever is pushing hardest. Counsel names the specific clauses or review steps where more care would cost time, such as data protection terms, indemnities or an export check, so the choice is made in the open."
+    },
+    {
+      "id": "constraints-are-named",
+      "statement": "Names the constraints, such as time, budget or people, that force the tradeoff.",
+      "nudge": "Ask what is forcing the choice.",
+      "smaller_steps": [
+        "What constraint makes it impossible to have both?",
+        "Who set this deadline, and what happens if it slips a week?"
+      ],
+      "reasoning": "Counsel asks whether the constraint is as hard as it sounds. A quarter-end date may matter for the sales team's numbers but not for the customer, who may sign a week later on better terms. The answer changes with who set the deadline and what it really protects."
+    },
+    {
+      "id": "value-is-weighed",
+      "statement": "Weighs what quality is worth against what speed is worth in this context.",
+      "nudge": "Consider what each extra unit of quality buys here.",
+      "smaller_steps": [
+        "What would a lower-quality result cost in this situation?",
+        "If this term proves a mistake, how hard would it be to change later?"
+      ],
+      "reasoning": "Counsel weighs the deal's value, the data or systems involved, and how hard an error would be to undo. A shortcut in a low-value, easily ended order form costs little; the same shortcut in a long master agreement carrying sensitive data can last for years. Leverage matters too: if the client holds little of it, extra rounds of negotiation may buy nothing."
+    },
+    {
+      "id": "balance-is-chosen",
+      "statement": "Chooses a specific balance between quality and efficiency suited to the situation.",
+      "nudge": "Decide where on the line this situation belongs.",
+      "smaller_steps": [
+        "Is this a situation for fast and sufficient work, or for slow and polished work?"
+      ],
+      "reasoning": "Counsel rarely chooses one level for the whole deal. The usual answer is to hold firm on the few terms where an error is costly, accept the standard position or a playbook fallback elsewhere, and leave a route to revisit, such as a renewal review. Then counsel asks what fact would move the balance."
+    },
+    {
+      "id": "tradeoff-is-explained",
+      "statement": "Explains the tradeoff and the reasons for it to the people affected.",
+      "nudge": "Think about who needs to know what was traded.",
+      "smaller_steps": [
+        "Who needs to understand the tradeoff you made?",
+        "Who in the business should sign off on the risk you are leaving?"
+      ],
+      "reasoning": "The business owner, not counsel alone, should knowingly accept the risk that speed leaves behind. Counsel states in a line or two what was not negotiated or reviewed, why, and what would trigger a second look, and keeps a record so the next reviewer is not surprised."
+    },
+    {
+      "id": "shortcut-is-reversible",
+      "statement": "Checks whether a quality shortcut could be corrected later, and spends more care where it could not.",
+      "nudge": "Think about what it would take to undo this choice later.",
+      "smaller_steps": [
+        "Could this term be changed at renewal, or is it fixed for years?"
+      ],
+      "reasoning": "The worst tradeoffs are fast choices that cannot be undone. Counsel asks how long the term lasts, whether it renews automatically, and whether the other side would agree to revisit it. A reversible shortcut is often fine; an irreversible one needs a stronger reason."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who should accept the risk that a faster path leaves behind?"
+    ],
+    "what": [
+      "What is the right balance between quality and speed here?",
+      "What would make you spend more time on this deal, not less?"
+    ],
+    "how": [
+      "How hard would a shortcut taken here be to undo once the work is done and everyone has moved on?"
+    ],
+    "whether": [
+      "Does what is at stake here call for careful, polished work, or would quick and adequate work serve?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Every task gets the same level of care, regardless of what it is worth.",
+      "remedy": "Match the care to the value of quality in this context."
+    },
+    {
+      "sign": "The tradeoff is made but nobody is told.",
+      "remedy": "Explain to stakeholders what was traded and why."
+    },
+    {
+      "sign": "The deadline is accepted without asking who set it or what slipping would cost.",
+      "remedy": "Ask what the date protects before deciding what to trade for it."
+    },
+    {
+      "sign": "A shortcut taken to close one deal becomes the starting point for the next.",
+      "remedy": "Record it as a one-off exception, so later deals start from the playbook position."
+    }
+  ],
+  "levels": {
+    "novice": "Gives every contract the same full review, or waves everything through under deadline pressure, without asking what an error would cost here.",
+    "competent": "Speeds up under pressure and saves effort on low-value deals, but does not test whether the deadline is real or tell anyone what risk was left.",
+    "expert": "Tests whether the constraint is real, spends care where an error is costly or hard to undo, accepts good enough elsewhere, and records the risk left."
+  },
+  "examples": [
+    "Fenwick Robotics wants a customer agreement signed in two days for quarter end. Counsel holds firm on the liability cap and data terms, accepts the customer's form elsewhere, and tells the sales lead in writing what was left open.",
+    "Counsel at Halverton faces forty vendor order forms in a week; low-spend tools with no customer data get a checklist review, while two that touch personal data get a full read."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-diminishing-returns-detection",
+      "u-satisficing-vs-optimizing",
+      "u-strategy-to-execution-translation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-quality-efficiency-tradeoff-navigation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

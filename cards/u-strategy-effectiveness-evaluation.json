@@ -1,0 +1,154 @@
+{
+  "id": "u-strategy-effectiveness-evaluation",
+  "kind": "habit",
+  "name": "Judge which approaches actually work",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "After a task, judge how much your approach caused the result and in which situations it works, so your next choice of approach is better grounded.",
+  "tags": [
+    "evaluation",
+    "strategy-assessment",
+    "method-calibration",
+    "effectiveness-tracking",
+    "negotiation-debrief",
+    "deal-post-mortem",
+    "outcome-attribution"
+  ],
+  "when_to_use": [
+    "A negotiation has closed and you can ask whether your tactics, such as sending your own form first or conceding early, actually drove the result.",
+    "An upcoming task could be approached several ways, and you want to rely on what has worked before.",
+    "You are helping someone else choose an approach, or revising a belief about what works.",
+    "A colleague says a tactic always works, such as escalating to the business sponsor, and it is unclear in which deals it really does."
+  ],
+  "when_not": [
+    "A first-of-its-kind matter with nothing comparable behind it, where there is too little evidence to update a belief on.",
+    "In the middle of a live negotiation, where the question is the next move; do the full review afterward and adjust now only on clear signals.",
+    "The result was plainly caused by an outside event, such as the buyer's budget freeze, and says nothing about the approach."
+  ],
+  "key_ideas": [
+    "An approach is not good or bad in the abstract; it is good or bad in a particular context.",
+    "Credit an approach only for the part of the outcome it caused; other factors and luck deserve their share.",
+    "Judge an approach across many outcomes, not by the most recent one.",
+    "Ask why an approach worked or failed, so you can use it again where the same conditions hold.",
+    "Hold beliefs about what works with confidence matched to the evidence, and give old evidence less weight when conditions have changed.",
+    "In deals, the other side's leverage is often the biggest cause of the result: a tactic that succeeded against a small vendor may say nothing about a large customer."
+  ],
+  "misconceptions": [
+    "An approach either works or it does not.",
+    "If it worked last time, it will work next time.",
+    "A sense of what works is reliable without checking actual outcomes.",
+    "A good outcome proves the approach was a good choice."
+  ],
+  "criteria": [
+    {
+      "id": "credit-matches-contribution",
+      "statement": "Updates its view of an approach in proportion to how much the approach, rather than other factors or luck, caused the outcome.",
+      "nudge": "List everything else that could have produced this result.",
+      "smaller_steps": [
+        "What else changed between the start and the end of this matter?",
+        "Would the other side have agreed anyway, given how much it needed the deal?"
+      ],
+      "reasoning": "Updates should reflect what the approach actually contributed. An experienced counsel first asks what each side needed, how much time pressure each faced and who had alternatives, because leverage often explains a result that looks like tactics. A clear causal link then earns a strong update, a mix of causes a proportional one, and luck almost none."
+    },
+    {
+      "id": "context-specific-conclusions",
+      "statement": "Limits a conclusion to the kinds of context where the approach was tried, and generalizes only when it has worked across varied contexts.",
+      "nudge": "Describe the conditions this result came from.",
+      "smaller_steps": [
+        "What features of the task, the resources and the setting were present?",
+        "Which of those conditions will differ in the next matter?"
+      ],
+      "reasoning": "Effectiveness is often tied to context. An experienced counsel records the conditions with the result: deal size, whose form was used, who held leverage, the timeline and who sat across the table. A lesson learned against a vendor with no alternatives is then not carried over to a customer with many."
+    },
+    {
+      "id": "confidence-matches-evidence",
+      "statement": "States its confidence in a belief about an approach in proportion to the number of comparable observations behind it.",
+      "nudge": "Count the comparable cases this belief rests on.",
+      "smaller_steps": [
+        "How many matters like this one have you actually seen?"
+      ],
+      "reasoning": "Confidence should match evidence. Many comparable observations support a firm view; a few support only a tentative one. Since few counsel see many truly comparable deals, an experienced counsel borrows colleagues' experience or tries a different approach on a low-stakes matter to learn more."
+    },
+    {
+      "id": "recent-relevant-evidence-weighted",
+      "statement": "Gives more weight to recent, relevant evidence and less to old evidence or evidence from conditions that have since changed.",
+      "nudge": "Ask what has changed since the evidence was gathered.",
+      "smaller_steps": [
+        "Has the market, the law or the counterparty changed since this approach last worked?"
+      ],
+      "reasoning": "Effectiveness can change over time, so a recent, relevant result counts for more and an old one from a changed setting for less. Weighting recent evidence is not the same as judging by the last outcome: one vivid recent result is still one observation."
+    },
+    {
+      "id": "lesson-recorded-for-reuse",
+      "statement": "Writes the lesson down in a form usable next time: the approach, the context, the result, and how confident the conclusion is.",
+      "nudge": "Think about what you would want to read before the next similar matter.",
+      "smaller_steps": [
+        "Where will you find this lesson when the next similar deal arrives?"
+      ],
+      "reasoning": "A lesson held only in memory drifts toward whatever story is most flattering. An experienced counsel keeps a short note per matter, so beliefs about what works can be checked against what actually happened."
+    }
+  ],
+  "question_stems": {
+    "what": [
+      "What alternatives to the approach in question were available, and how might they have fared in the same conditions?",
+      "What forces other than the approach itself could explain how this turned out?"
+    ],
+    "where": [
+      "Where, in what kinds of deals or settings, would this approach probably not work?"
+    ],
+    "why": [
+      "Why might this approach have worked in the deals where it did, and would those reasons hold elsewhere?"
+    ],
+    "how": [
+      "How much did the approach taken here, rather than leverage or luck, actually contribute to the result?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Judging an approach by the last matter alone.",
+      "remedy": "Pool results across matters, weighting most heavily those where the cause is clearest."
+    },
+    {
+      "sign": "Dropping an approach after one failure, or keeping one after one success.",
+      "remedy": "Ask why it worked or failed before deciding where to use it."
+    },
+    {
+      "sign": "A firm belief built on two or three cases.",
+      "remedy": "Hold it as tentative and look for more comparable cases."
+    },
+    {
+      "sign": "Crediting tactics for a result the other side's leverage produced.",
+      "remedy": "Before drawing a lesson, write down what each side needed and what alternatives it had."
+    }
+  ],
+  "levels": {
+    "novice": "Keeps using a preferred approach whatever the results, or judges it by the most recent outcome alone.",
+    "competent": "Notices whether an approach worked and senses that context matters, but does not separate the approach from other causes of the result.",
+    "expert": "Separates the approach's effect from leverage, timing and luck, maps the deal contexts it suits, and holds each belief with confidence matched to how many comparable matters back it."
+  },
+  "examples": [
+    "An associate gets a favorable liability cap, a limit on how much one party can owe the other, after sending the company's own contract form first. Before concluding that sending your own form first always works, she notes the customer was small, needed to launch within a month and had no rival vendor; the lesson holds for deals like that.",
+    "A counsel who believes escalating to a customer's executive breaks deadlocks reviews several past deals and finds it worked only when the customer's team, not its fixed procurement policy, was the obstacle."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-approach-selection",
+      "u-learning-extraction",
+      "u-outcome-assessment",
+      "u-post-task-reflection",
+      "u-strategy-adjustment",
+      "u-strategy-selection"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-strategy-effectiveness-evaluation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

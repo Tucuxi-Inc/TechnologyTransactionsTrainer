@@ -1,0 +1,158 @@
+{
+  "id": "u-learning-extraction",
+  "kind": "habit",
+  "name": "Draw a lesson from experience",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "After a matter, work out which features caused the outcome and state a lesson general enough to reuse, with the limits on when it applies.",
+  "tags": [
+    "abstraction",
+    "transfer-learning",
+    "principle-formation",
+    "deal-postmortem",
+    "playbook-update",
+    "clause-library"
+  ],
+  "when_to_use": [
+    "A deal has closed, stalled or fallen apart, and you are deciding what to carry into the next negotiation.",
+    "The same clause fight, such as over liability caps or data use, keeps recurring with different counterparties.",
+    "You are updating a contract playbook, fallback positions or clause library, or briefing a junior lawyer.",
+    "A dispute or customer escalation has traced back to a term you drafted or accepted."
+  ],
+  "when_not": [
+    "A one-off matter whose outcome turned on facts unlikely to recur; note it rather than forming a rule from it.",
+    "Mid-negotiation, when the task is the next move; draw the lesson once the outcome and its causes are known."
+  ],
+  "key_ideas": [
+    "A useful lesson is abstract enough to transfer but concrete enough to recognize when it applies.",
+    "The lesson rests on the features that caused the outcome, not on features that were merely present.",
+    "Every lesson needs its limits: when it applies and when it does not.",
+    "A lesson from one matter is a tentative hypothesis; it gains confidence as more matters confirm it.",
+    "A lesson helps only if it comes to mind when needed, so record the cues that should bring it back.",
+    "A good result does not prove a good decision: the outcome may have turned on leverage, timing or luck, so ask what different facts would have produced."
+  ],
+  "misconceptions": [
+    "One experience teaches one lesson that applies the same way next time.",
+    "Remembering the details of past matters is enough to recognize the next similar one.",
+    "Lessons come from what a situation looked like.",
+    "A deal that closed on good terms shows the approach taken was sound."
+  ],
+  "criteria": [
+    {
+      "id": "right-level-of-abstraction",
+      "statement": "States the lesson at a level general enough to apply to new matters yet concrete enough to recognize and act on.",
+      "nudge": "Check whether your lesson is too narrow or too broad to use.",
+      "smaller_steps": [
+        "Would this lesson help in a matter that is not identical to this one?",
+        "Could someone else tell when to apply it?"
+      ],
+      "reasoning": "A lesson that is too specific transfers to little; one that is too abstract is hard to apply. Experienced counsel look for the level in between, often stated as an if-then rule they could explain to someone facing a new situation."
+    },
+    {
+      "id": "strength-of-evidence",
+      "statement": "Matches confidence in a lesson to how many experiences support it.",
+      "nudge": "Look at what the lesson actually rests on.",
+      "smaller_steps": [
+        "How many matters support this lesson?",
+        "Would you hold it as a rule or as a hypothesis?"
+      ],
+      "reasoning": "A lesson drawn from many experiences earns more confidence than one drawn from a single matter, which stays a tentative hypothesis. Experienced counsel revise or strengthen lessons as new matters come in. They also ask whether the matters they remember are skewed: escalations and painful deals stick in memory and can make a rare risk look common."
+    },
+    {
+      "id": "clear-boundaries",
+      "statement": "Names the conditions under which the lesson applies and those under which it does not.",
+      "nudge": "Think about where this lesson would stop working.",
+      "smaller_steps": [
+        "What feature of this matter does the lesson depend on?",
+        "When would the lesson not hold?"
+      ],
+      "reasoning": "Misapplication is the main risk of a learned lesson. Where the boundaries are clear the lesson is safe to use; where they are unclear, counsel apply it with caution and update it with experience. In deal work the boundary often lies in the circumstances rather than the clause, such as the parties' leverage, the deal size, the kind of data or the regulator, so these go into the lesson as stated."
+    },
+    {
+      "id": "retrieval-cues",
+      "statement": "Records the specific cues that should bring the lesson to mind in a future matter.",
+      "nudge": "Ask what you would need to notice next time for this lesson to come back.",
+      "smaller_steps": [
+        "What would signal that this lesson is relevant?",
+        "Where would you record it so it is found again?"
+      ],
+      "reasoning": "A lesson is useless if it is not recalled when needed. Specific, valid cues make it come to mind at the right moment; vague cues mean it is missed or misfires. In practice the cue is concrete, such as a kind of counterparty, a clause or a request from the business, and the lesson is written where the team will meet it, such as the playbook entry for that clause."
+    },
+    {
+      "id": "outcome-separated-from-luck",
+      "statement": "Distinguishes what the decision contributed to the outcome from what leverage, timing or chance contributed.",
+      "nudge": "Consider what else might explain how this matter turned out.",
+      "smaller_steps": [
+        "Would the same approach have worked if the other side had more leverage?",
+        "Which part of the result came from factors outside your control?"
+      ],
+      "reasoning": "Experienced counsel do not judge a decision only by its result. A term the other side accepted because it was desperate to close teaches less than one won after a hard negotiation. Asking which variations would have changed the outcome keeps a lucky result from becoming a poor rule."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who besides you would need what this matter teaches the next time something like it comes up?"
+    ],
+    "what": [
+      "What feature of this matter actually caused the outcome?",
+      "What would have happened with a counterparty that held more leverage?"
+    ],
+    "when": [
+      "When would the lesson you are drawing from this matter stop applying?"
+    ],
+    "how": [
+      "How would you state what this matter teaches as an if-then rule?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Stating a lesson so broadly that it seems to fit every matter.",
+      "remedy": "Add the condition that made it true in this matter."
+    },
+    {
+      "sign": "Turning a single matter into a firm rule.",
+      "remedy": "Hold it as a hypothesis until other matters confirm it."
+    },
+    {
+      "sign": "Drawing a lesson from what a matter looked like rather than from what caused its outcome.",
+      "remedy": "Link each part of the lesson to a cause of the outcome."
+    },
+    {
+      "sign": "Keeping the lesson in your head, where colleagues and your future self will not find it.",
+      "remedy": "Write it where it will be used: the playbook entry, clause note or checklist for that kind of deal."
+    }
+  ],
+  "levels": {
+    "novice": "Remembers what happened in a past matter but draws no lesson that would apply beyond it.",
+    "competent": "Draws lessons from major matters, but states them too broadly and applies them where they do not fit.",
+    "expert": "Separates what caused the outcome from luck and leverage, states a lesson that transfers, names its limits, and holds it as tentative until other matters confirm it."
+  },
+  "examples": [
+    "After a software license negotiation stalls over who owns improvements, counsel asks what drove the impasse, states the lesson as an if-then rule about when an ownership fight is likely, and notes the kinds of deal where it would not hold.",
+    "Counsel at Tamarack Systems won an uncapped data-breach indemnity from a vendor last month. Before adding it to the playbook as the standard ask, counsel notes the vendor was small and needed a well-known customer, and records it as an opening position for deals where the company holds that kind of leverage."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-approach-selection",
+      "u-feeling-of-knowing",
+      "u-knowledge-boundary-awareness",
+      "u-outcome-assessment",
+      "u-post-task-reflection",
+      "u-source-monitoring",
+      "u-strategy-effectiveness-evaluation",
+      "u-strategy-selection",
+      "u-transfer-evaluation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-learning-extraction",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

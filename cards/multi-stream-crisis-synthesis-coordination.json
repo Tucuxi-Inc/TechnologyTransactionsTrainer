@@ -1,0 +1,185 @@
+{
+  "id": "multi-stream-crisis-synthesis-coordination",
+  "kind": "habit",
+  "name": "Synthesize signals in a crisis",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "In a launch problem or crisis, read scattered signals against their baselines, confirm them across sources, and give every group one consistent picture.",
+  "tags": [
+    "crisis coordination",
+    "launch problems",
+    "signal versus noise",
+    "baseline deviation",
+    "cross-stream validation",
+    "stakeholder updates",
+    "incident response",
+    "outage"
+  ],
+  "when_to_use": [
+    "A product launch or system rollout is going badly and technical metrics, customer complaints and market reaction arrive at once.",
+    "Engineering, support, sales and executives must act on the same problem, but each group sees only its own slice of it.",
+    "A time-sensitive call must be made and slow or muddled synthesis of the facts could set off cascading harm.",
+    "Counsel is pulled into an outage or suspected data incident and executives want to know what is confirmed before deciding on customer notice."
+  ],
+  "when_not": [
+    "Routine monitoring, or a problem touching one group only, where the overhead of coordinating would outweigh the benefit.",
+    "The facts are settled and agreed, and the open question is one legal judgment, such as whether a contract term was breached."
+  ],
+  "key_ideas": [
+    "Judge a signal by how far it departs from its own normal level for a comparable period, not by a fixed absolute number.",
+    "An anomaly in one source is checked against sources that normally move with it; consistent anomalies across several sources point to a systemic problem.",
+    "Groups need different depth: those making operational decisions need detail, those making strategic decisions need a summary they can drill into.",
+    "One coordinated, versioned and timestamped picture sent to every group at once prevents silos and conflicting responses.",
+    "The person synthesizing the facts keeps a clear line between presenting them and making the decision, so those who own the decision keep their options.",
+    "Every written update may be read later by a customer, regulator or opposing party, so it labels each point as confirmed, likely or unknown and avoids guessing at cause or fault."
+  ],
+  "misconceptions": [
+    "Waiting until a problem is obvious avoids false alarms.",
+    "Each group is best served by its own separate report.",
+    "A fixed alert threshold works in every context.",
+    "Whoever gathers the facts should also tell everyone what to decide."
+  ],
+  "criteria": [
+    {
+      "id": "escalate-on-baseline-deviation",
+      "statement": "Measures each signal against its normal range and raises the level of attention in proportion to how far it departs.",
+      "nudge": "Ask what normal looks like before deciding whether this is alarming.",
+      "smaller_steps": [
+        "What does this measure usually look like in a comparable period?",
+        "How far outside that range is the current reading?"
+      ],
+      "reasoning": "A relative measure separates real anomalies from ordinary variation better than an absolute threshold. As a rule of thumb, a reading about two standard deviations from baseline calls for closer watching, and about three calls for immediate escalation. An experienced counsel first asks whether the baseline deserves trust: a new launch may have little history, and a holiday or a marketing push can make normal look abnormal."
+    },
+    {
+      "id": "confirm-across-streams",
+      "statement": "Checks an anomaly in one source against related sources before escalating, and treats consistent anomalies across sources as a systemic issue.",
+      "nudge": "Look for what else should be moving if this signal is real.",
+      "smaller_steps": [
+        "Which other source should change if this anomaly is real?",
+        "Do the customer complaints line up with the error logs?"
+      ],
+      "reasoning": "Cross-checking cuts false alarms while bringing systemic problems to light. When several related sources move together, the problem calls for a coordinated response rather than a local fix. Counsel also asks whether the sources are truly independent: two dashboards fed by the same faulty log do not confirm each other."
+    },
+    {
+      "id": "match-detail-to-the-decider",
+      "statement": "Gives each group the depth of information its decisions require: detail for operational decisions, a summary with drill-down for strategic ones.",
+      "nudge": "Start from the decision each group has to make.",
+      "smaller_steps": [
+        "What decision does this group have to make next?",
+        "How much detail does that decision need?"
+      ],
+      "reasoning": "Matching granularity to the decision keeps coordination efficient. A single tiered report, with a summary, analysis and supporting detail, lets each group read to the depth it needs while all work from the same facts."
+    },
+    {
+      "id": "give-the-trend-context",
+      "statement": "Where current patterns depart from history, explains the direction of the trend and what it implies, not only the current value.",
+      "nudge": "Look at where the numbers are heading, not only where they are.",
+      "smaller_steps": [
+        "Is this a normal evolution or a break from the usual pattern?",
+        "Where does the trend lead if nothing changes?"
+      ],
+      "reasoning": "Without temporal context, decision-makers cannot tell normal evolution from a concerning shift. Where a trend suggests a change of trajectory, scenarios of where it leads help them decide in time."
+    },
+    {
+      "id": "pace-updates-to-urgency",
+      "statement": "Sets the rhythm of reporting by the state of the situation: regular when stable, faster for affected measures on anomalies, real time in a crisis.",
+      "nudge": "Consider how fast the situation is changing.",
+      "smaller_steps": [
+        "How quickly is the situation changing now?",
+        "Which measures need more frequent reporting?"
+      ],
+      "reasoning": "Reporting that lags the situation leaves groups acting on stale facts, while constant updates in a calm period cause overload. Tying frequency to urgency keeps everyone current without drowning them."
+    },
+    {
+      "id": "spot-legal-clocks-early",
+      "statement": "Identifies which facts could start legal or contractual duties, such as notice to customers or service credits, and makes sure decision-makers see them in time.",
+      "nudge": "Ask which facts would oblige someone to act or give notice.",
+      "smaller_steps": [
+        "Which customer contracts require notice of an incident, and by when?",
+        "Which fact, once confirmed, would start a notice period?"
+      ],
+      "reasoning": "Some facts in a crisis are legally loaded: confirming that personal data was accessed, or that a service level was missed, may start notice periods under contracts or statutes. Counsel finds those triggers early and checks the current deadlines in the governing contracts and laws rather than relying on memory. Decision-makers then see the clock alongside the facts."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has to decide something on the basis of what is known so far?"
+    ],
+    "what": [
+      "What would normal look like for the signals that matter here, and how would you find out?",
+      "What would confirm that an unusual signal here is real rather than a one-off?",
+      "What do you not know yet, and when could you find it out?"
+    ],
+    "why": [
+      "Why might an alarming signal here be noise rather than a real change?"
+    ],
+    "how": [
+      "How will every group hear the same account of this problem as it develops?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The response starts only once the problem is obvious, and each source of data is read on its own.",
+      "remedy": "Watch each measure against its baseline and look for patterns across sources."
+    },
+    {
+      "sign": "Each group receives its own separate report.",
+      "remedy": "Issue one coordinated picture with layers of detail suited to each group."
+    },
+    {
+      "sign": "Alerts fire on fixed thresholds and produce many false alarms.",
+      "remedy": "Use thresholds relative to baseline, adjust them as conditions change, and confirm across sources."
+    },
+    {
+      "sign": "The person gathering the facts announces conclusions and recommendations before the decision-makers have seen the facts.",
+      "remedy": "Keep synthesis separate from decision, and leave the choice with those who own it."
+    },
+    {
+      "sign": "An update states the cause or the customer impact as fact before the investigation has confirmed it.",
+      "remedy": "Label each statement as confirmed, likely or unknown, and have counsel review updates before they circulate widely."
+    }
+  ],
+  "levels": {
+    "novice": "Waits until a problem is obvious, passes reports up a chain, and reads each source of data on its own.",
+    "competent": "Compares signals with normal levels and sends updates, but reports to each group separately and mixes interpretation into the facts.",
+    "expert": "Doubts the baseline and the sources, confirms signals across them, sends one tiered, dated picture that separates fact from guess, and leaves each decision with its owner."
+  },
+  "examples": [
+    "A software company launches a new billing feature and within hours error rates climb, support tickets spike and critical posts appear. The coordinator compares each measure with the prior month, finds that errors and tickets rose together while posts stayed near normal, and sends one timestamped summary: detail for engineering, a short overview for executives.",
+    "During an outage, counsel hears that some customer records may have been exposed. She asks engineering whether the access logs confirm it, checks which enterprise contracts carry incident-notice duties, and adds a section to the shared update listing what is confirmed, under investigation and unknown, so executives can weigh customer notice."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-crisis-intelligence-synthesis",
+        "adds": "Label each point confirmed, likely or unknown, avoid guessing at cause or fault, and flag early any fact that could start a customer notice duty or service credit under a contract.",
+        "reviewed": true
+      },
+      {
+        "card": "u-multi-source-data-reconciliation",
+        "adds": "Judge each signal against its own normal level for a comparable period, and check it against sources that usually move with it before escalating, such as access logs behind a report.",
+        "reviewed": true
+      },
+      {
+        "card": "u-strategic-communication-architecture",
+        "adds": "Send one versioned update to every group at once, with detail for operational teams and a drill-down summary for executives, so no group acts on its own slice.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "multi-stream-crisis-synthesis-coordination",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

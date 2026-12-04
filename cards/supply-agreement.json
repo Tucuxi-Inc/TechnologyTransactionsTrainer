@@ -1,0 +1,131 @@
+{
+  "id": "supply-agreement",
+  "kind": "topic",
+  "name": "Supply and manufacturing agreements",
+  "what_it_is": "A contract for producing and delivering goods: parts bought from a component supplier, products built by a contract manufacturer, products made for resale under the buyer's brand (OEM, or original equipment manufacturer, and private-label deals), or toll manufacturing, where the buyer supplies the materials and the manufacturer processes them. It sets specifications, ordering, price, delivery, quality, warranty and what happens to tooling and supply when the relationship ends.",
+  "why_business_cares": "The buyer's own products and promises to its customers depend on parts arriving on time and to specification. When the agreement lacks specifications, quality standards, change control, a warranty, end-of-life notice or tooling ownership, the buyer faces quality disputes, unannounced changes to parts, no recourse for defects, sudden supply gaps, and being stranded without its tooling if the relationship ends.",
+  "usual_positions": [
+    "Products must conform to specifications in an exhibit. Neither side changes the specifications without the other's written consent, the supplier gives advance notice of any proposed change, and changes that affect form, fit or function need the buyer's written approval.",
+    "The buyer gives rolling forecasts, with the first few months binding and the rest non-binding estimates. Purchase orders come a set time before delivery, the supplier accepts or rejects them within a few business days, and there are minimum order and annual purchase quantities.",
+    "Unit prices sit in a schedule with volume tiers. The supplier may adjust prices once a year on notice, capped unless documented raw-material costs rise sharply, and tooling and one-time engineering costs are priced separately.",
+    "The contract names a delivery term and when risk of loss passes, either on handing goods to the carrier or on arrival at the buyer. The buyer has a set period to inspect and reject; goods not rejected in time are deemed accepted, and rejected goods are replaced, repaired or refunded with the supplier paying return shipping.",
+    "The supplier keeps a certified quality management system, tests to agreed procedures, keeps test records and accepts periodic audits. It warrants conformity to specifications, freedom from defects, compliance with law (including no forced or child labor), clear title and non-infringement, for a set period, with repair, replacement or refund at the buyer's option plus the buyer's claim costs. For imported goods, check current U.S. import restrictions on goods made with forced labor, which can hold shipments at the border whatever the warranty says.",
+    "Tooling the buyer pays for is the buyer's property, insured by the supplier and returned at the end, with a right to use it with another supplier if this one fails to deliver. The supplier holds safety stock, gives long notice before discontinuing a product and allows a last-time buy, and a defect rate above a threshold triggers containment, root-cause analysis, replacement and recall costs.",
+    "Leverage follows substitutability. A buyer with large volume for a commodity part can usually get price caps, audits and broad warranties; a buyer depending on a sole-source or custom component often trades price for supply security, and a supplier asked to reserve capacity or build custom tooling will expect binding volume in return."
+  ],
+  "what_to_ask": [
+    "Which forecast months are binding, and what minimum quantities is the buyer committing to?",
+    "Which specification changes can the supplier make on notice, and which need the buyer's written approval?",
+    "What delivery term applies, and at what point does risk of loss pass to the buyer?",
+    "How long does the buyer have to inspect, and what happens to goods not rejected within that time?",
+    "Who owns the tooling, and can the buyer move it to another supplier if this one fails to deliver?",
+    "How much notice comes before a product is discontinued, and how large a last-time buy may the buyer place?",
+    "What defect rate counts as an epidemic failure, and which recall and field replacement costs does the supplier reimburse?",
+    "How critical is this part to the buyer's product, how many qualified alternative suppliers exist, and how long would qualifying a new one take?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "There are no specifications, or only a general product description.",
+      "remedy": "Attach detailed specifications and require conformity to them."
+    },
+    {
+      "sign": "There is no change control.",
+      "remedy": "Require notice of proposed changes and the buyer's approval for any change to form, fit or function."
+    },
+    {
+      "sign": "There is no product warranty.",
+      "remedy": "Add warranties on conformity, defects, compliance, title and infringement, with a period and a remedy."
+    },
+    {
+      "sign": "There is no end-of-life notice.",
+      "remedy": "Require long notice before discontinuance and a right to a last-time buy."
+    },
+    {
+      "sign": "Tooling ownership is not addressed.",
+      "remedy": "Make paid-for tooling the buyer's property, with return on termination and use with another supplier."
+    },
+    {
+      "sign": "There is no epidemic failure provision.",
+      "remedy": "Set a defect-rate trigger with containment, root-cause analysis, replacement and recall cost reimbursement."
+    },
+    {
+      "sign": "Purchase orders and order acknowledgments carry their own preprinted terms that conflict with the master agreement.",
+      "remedy": "State that the master agreement controls over any order form terms, and check how the governing state's commercial code treats conflicting forms."
+    },
+    {
+      "sign": "A short inspection window with deemed acceptance is treated as the end of the buyer's protection.",
+      "remedy": "Make clear that acceptance does not waive warranty claims for defects that could not reasonably be found on inspection."
+    }
+  ],
+  "check_questions": [
+    "Why does a buyer want the binding part of a forecast short, while a supplier wants it long?",
+    "Why does tooling ownership matter most at the end of the relationship?",
+    "What does an epidemic failure clause give the buyer that an ordinary warranty does not?",
+    "Which side usually pushes for raw-material price pass-through, and which for caps on increases?",
+    "If the supplier is the only qualified source for a custom part, which buyer asks would you expect to give up, and which would you hold?"
+  ],
+  "glossary": [
+    {
+      "term": "OEM (original equipment manufacturer)",
+      "meaning": "A deal in which products are made for the buyer to resell, often under the buyer's brand."
+    },
+    {
+      "term": "contract manufacturing",
+      "meaning": "Production of the buyer's product by a third-party manufacturer."
+    },
+    {
+      "term": "binding forecast",
+      "meaning": "The near-term part of a demand forecast that the buyer commits to purchase."
+    },
+    {
+      "term": "NRE (non-recurring engineering)",
+      "meaning": "One-time design, setup or engineering costs, priced separately from unit prices."
+    },
+    {
+      "term": "risk of loss",
+      "meaning": "Which party bears the cost if goods are lost or damaged at a given point in shipping."
+    },
+    {
+      "term": "deemed acceptance",
+      "meaning": "Goods are treated as accepted if the buyer does not reject them within the inspection period."
+    },
+    {
+      "term": "epidemic failure",
+      "meaning": "A defect affecting more than a set share of units in a set period, which triggers remedies beyond ordinary warranty."
+    },
+    {
+      "term": "last-time buy",
+      "meaning": "A final order the buyer may place before a product is discontinued."
+    },
+    {
+      "term": "Incoterms",
+      "meaning": "Standard trade delivery terms published by the International Chamber of Commerce, such as FOB or DDP, saying who arranges shipping and when risk passes. They are revised from time to time, so check which edition the contract names."
+    },
+    {
+      "term": "battle of the forms",
+      "meaning": "A dispute over whose preprinted terms govern when a buyer's purchase order and a seller's acknowledgment conflict."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "economic-incentive-design-practical-enforceability",
+      "hierarchical-due-diligence",
+      "indemnification",
+      "multi-domain-expertise-synthesis",
+      "scenario-based-contingency-planning",
+      "systematic-risk-assessment-regulatory-overlay",
+      "termination",
+      "warranties-and-representations"
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "supply-agreement",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

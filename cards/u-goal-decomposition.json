@@ -1,0 +1,146 @@
+{
+  "id": "u-goal-decomposition",
+  "kind": "habit",
+  "name": "Break goals into testable subgoals",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Break a large objective into a hierarchy of clear, testable subgoals with explicit dependencies, so the work can be delegated, ordered and tracked.",
+  "tags": [
+    "goal-setting",
+    "decomposition",
+    "task-structuring",
+    "planning",
+    "contract-due-diligence",
+    "dependency-mapping",
+    "complex-negotiation"
+  ],
+  "when_to_use": [
+    "An objective is too large or complex to approach directly, or it is unclear how to move toward it.",
+    "Several workstreams must be coordinated, delegated or run in parallel.",
+    "Leadership asks how close an abstract goal is, such as readiness for an enterprise customer's audit, and no one can say.",
+    "A large matter lands, such as diligence on a target's contracts or a complex master agreement, and must be split among several people."
+  ],
+  "when_not": [
+    "A task small enough to finish in one sitting, where breaking it down adds overhead without benefit.",
+    "The end state itself is unclear or disputed; breaking it down now locks the structure around a goal that may change.",
+    "The goal is already broken down and the question is who does what, by when, with what resources; that is execution planning."
+  ],
+  "key_ideas": [
+    "Each subgoal should be small enough to tackle with confidence but large enough to count as real progress.",
+    "If you cannot tell whether a subgoal is complete, it is not yet well defined.",
+    "Choose how to split the goal: by phase in sequence, by component in parallel, or by level of detail.",
+    "Subgoals should be mutually exclusive and collectively exhaustive, often called MECE: no overlaps and no gaps.",
+    "Make dependencies explicit and find the critical path, the chain of steps that sets the finish date.",
+    "In legal work some subgoals depend on people outside your control, such as a counterparty's answers or a third party's consent; mark these, since they usually set the pace."
+  ],
+  "misconceptions": [
+    "A long flat list of tasks is a breakdown of the goal.",
+    "Once a goal is broken down, the structure is fixed.",
+    "Dependencies are obvious and need not be written down.",
+    "Splitting work by who is free is the same as splitting it by what the goal needs."
+  ],
+  "criteria": [
+    {
+      "id": "granularity-fits-the-use",
+      "statement": "Breaks the goal down to the level the work needs: single-owner pieces when delegating, session-sized pieces for one's own work.",
+      "nudge": "Think about who will pick up each piece.",
+      "smaller_steps": [
+        "Could one person own this piece from start to finish?",
+        "How fine does the person tracking status need this to be?"
+      ],
+      "reasoning": "Granularity should match how the work will be done and tracked. Delegated pieces need one owner each; pieces you do yourself should fit a working session. An experienced counsel also asks how fine the person tracking status needs it, since going finer than anyone acts on only adds tracking cost."
+    },
+    {
+      "id": "dependencies-made-explicit",
+      "statement": "Writes every dependency into the structure, and treats an uncertain dependency as real until shown otherwise.",
+      "nudge": "For each piece, ask what must be true before it can start.",
+      "smaller_steps": [
+        "What must finish before this piece can begin?",
+        "Which piece waits on someone outside the team?"
+      ],
+      "reasoning": "Hidden dependencies cause coordination failures. In deal work the hidden ones often sit outside the team: a counterparty's disclosures, a third party's consent, or the business settling a commercial term before the related legal term can be drafted. Where it is unclear whether one piece depends on another, an experienced counsel assumes it does, then checks quickly."
+    },
+    {
+      "id": "pieces-add-up-no-overlap",
+      "statement": "Checks that the subgoals together achieve the parent goal, fills any gap, and removes significant overlap.",
+      "nudge": "Lay the pieces side by side against the end state.",
+      "smaller_steps": [
+        "If every subgoal were done, what would still be missing?"
+      ],
+      "reasoning": "A structure with no gaps and no duplication prevents both dropped work and wasted effort. An experienced counsel tests completeness against the end state, not against the list. Gaps in legal work often sit between pieces, such as no one checking that the indemnity fits the liability cap when two people draft them."
+    },
+    {
+      "id": "each-subgoal-testable",
+      "statement": "Refines each subgoal until it is clear when it is complete, and states completion criteria where they are ambiguous.",
+      "nudge": "Imagine reporting this piece as done and what you would point to.",
+      "smaller_steps": [
+        "What would show that this subgoal is complete?"
+      ],
+      "reasoning": "Untestable goals cannot be tracked. An experienced counsel writes each subgoal so someone else could confirm it is done: a general review of the contracts is not testable, but a list of every contract with a change-of-control clause, one triggered when a party's ownership changes, and whether consent is needed, is."
+    }
+  ],
+  "question_stems": {
+    "what": [
+      "What exactly is the end state you are trying to reach?",
+      "What would partial success look like?",
+      "What piece of this goal would rest on something no one has confirmed yet?"
+    ],
+    "when": [
+      "When, as this matter unfolds, would you need to go back and redraw how the goal is split?"
+    ],
+    "how": [
+      "How would you split this goal: by phase, by component or by level of detail?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Starting work on the whole goal at once.",
+      "remedy": "Spend time on the breakdown before beginning."
+    },
+    {
+      "sign": "A long flat task list with no parent and child structure.",
+      "remedy": "Group tasks under the subgoals they serve."
+    },
+    {
+      "sign": "A breakdown made once and never revisited.",
+      "remedy": "Revise it as understanding changes."
+    },
+    {
+      "sign": "Dependencies kept in people's heads.",
+      "remedy": "Map them explicitly and mark the critical path."
+    },
+    {
+      "sign": "Related clauses go to different people and no one checks how they fit together.",
+      "remedy": "Add an integration subgoal that owns the fit between related pieces."
+    }
+  ],
+  "levels": {
+    "novice": "Starts on the big goal without breaking it down, gets overwhelmed, and misses dependencies.",
+    "competent": "Breaks the goal into reasonable pieces with some sense of dependencies, but the structure is flat or the pieces are hard to test.",
+    "expert": "Builds a hierarchy of testable subgoals with dependencies and the critical path explicit, and revisits it when facts change, asking which subgoal rests on an unchecked assumption."
+  },
+  "examples": [
+    "Asked to get a company's customer contracts ready for a sale of the business, a counsel splits the goal into finding every contract, flagging those that need the customer's consent to transfer, drafting consent requests, and tracking replies; the requests cannot start until the flagging is done.",
+    "Negotiating a large cloud services agreement, a counsel splits the open issues into commercial terms, data protection, liability and intellectual property, noting that the liability cap cannot be settled until the data protection duties are known."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-approach-selection",
+      "u-depth-calibration",
+      "u-effort-allocation",
+      "u-progress-monitoring",
+      "u-strategic-priority-setting"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-goal-decomposition",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

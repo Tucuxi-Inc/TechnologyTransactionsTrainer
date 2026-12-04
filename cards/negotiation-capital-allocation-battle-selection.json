@@ -1,0 +1,196 @@
+{
+  "id": "negotiation-capital-allocation-battle-selection",
+  "kind": "habit",
+  "name": "Choose which battles to fight",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Spend limited leverage, goodwill and time on the few terms that matter most, and concede the rest early and on purpose.",
+  "tags": [
+    "battle-selection",
+    "give-to-get",
+    "leverage-allocation",
+    "negotiation-capital",
+    "negotiation-efficiency",
+    "negotiation-strategy",
+    "redline-triage",
+    "issues-list"
+  ],
+  "when_to_use": [
+    "The business asks you to 'get the best terms on everything' before the first markup goes out, and which few terms are worth pushing is not settled.",
+    "The other side's redlines arrive, and it is open which changes to fight, counter or simply accept.",
+    "When talks stall or turn adversarial, or your side's patience or deadline is running out.",
+    "When deciding whether to escalate a point to senior people, concede it, or walk away from the deal."
+  ],
+  "when_not": [
+    "A small, routine deal where a quick read and a short issues list will do; a full scoring exercise would cost more time than it saves.",
+    "A term your side has already decided it can live with given its risk tolerance; there is nothing to spend on it.",
+    "A term that is a legal requirement or a fixed policy line for the client; it is not a chip to price or trade, so state it plainly and move on."
+  ],
+  "key_ideas": [
+    "Negotiation capital is finite: leverage, goodwill with the other side, time, your credibility and your own side's patience. What is spent on minor points is not there for the terms that matter.",
+    "A few terms usually carry most of a deal's value, such as price and payment, the liability cap and indemnities, IP ownership, exclusivity and termination. Most of the effort belongs there.",
+    "A battle is worth fighting only if your realistic chance of winning, times what you would gain, is greater than what it will cost in leverage, goodwill and time. The figures are rough guesses; the value is in saying each one out loud and asking what would change it.",
+    "Conceding early and openly on points the other side cares about and you do not builds reciprocity you can call on for your critical issues.",
+    "Using leverage has a cost. Keep it for critical issues and escalate step by step: first reasons, then a firm statement of need, and only last a mention of alternatives.",
+    "The value of the relationship and of closing quickly can outweigh better terms. Press harder in a one-time deal than with a long-term partner the client depends on."
+  ],
+  "misconceptions": [
+    "Winning more points means a better deal.",
+    "Being reasonable means giving way on critical terms to keep the relationship smooth.",
+    "Having already spent a lot of effort on a point is a reason to keep fighting for it.",
+    "Pointing to your alternatives on many small points shows strength."
+  ],
+  "criteria": [
+    {
+      "id": "sizes-the-capital-first",
+      "statement": "Assesses the leverage, relationship value and time available before deciding how many issues to press.",
+      "nudge": "Before looking at the issues, look at your own side's position.",
+      "smaller_steps": [
+        "What would the client do if this deal fell through?",
+        "How long can your side afford to keep negotiating?"
+      ],
+      "reasoning": "An experienced counsel first asks how much room the client really has: its alternatives, whether the other side faces competition, who is under more time pressure, and how much the relationship matters. Leverage the business describes is often hope, so counsel asks what the alternative actually is and whether the other side knows of it. Weak leverage, a key long-term partner or a tight deadline shrink how many points can be pressed, and that budget sets how many issues can be fought."
+    },
+    {
+      "id": "tiers-the-issues",
+      "statement": "Sorts the open issues into critical, important, minor and trivial by their economic, strategic, risk and operational weight.",
+      "nudge": "Not every change in the markup carries the same weight.",
+      "smaller_steps": [
+        "Which two or three terms could change whether the client signs?",
+        "Which changes would the client never notice once the contract is signed?"
+      ],
+      "reasoning": "Counsel rates each issue on the money at stake, its strategic effect, the risk it carries and the operational burden it creates, then groups the issues. The ranking is the client's to make, so counsel confirms with the business owner and whoever carries the risk which terms are truly critical before saying so to the other side. Critical issues decide whether the deal works; trivial ones are accepted at once."
+    },
+    {
+      "id": "prices-each-battle",
+      "statement": "Weighs, for each contested issue, the realistic chance of winning and the value gained against what the fight will cost, and drops fights that do not pay.",
+      "nudge": "Think about odds and cost, not only importance.",
+      "smaller_steps": [
+        "How likely is the other side to move on this point?",
+        "What would pressing it cost you in goodwill or time?"
+      ],
+      "reasoning": "Counsel estimates the odds from the client's leverage, how reasonable and market-standard the ask is, and how much the other side cares about the term. That last input is usually a guess, so counsel asks the other side where it has flexibility and treats 'this is our standard' as a sign the cost is high. A critical term with poor odds may still be worth a fight, but a low-odds, costly ask on a lesser term is better conceded."
+    },
+    {
+      "id": "concedes-early-on-purpose",
+      "statement": "Concedes minor issues proactively and explicitly, and links those concessions to its requests on the critical ones.",
+      "nudge": "Consider what giving something away could buy you.",
+      "smaller_steps": [
+        "Which of their changes could you accept today without harm?",
+        "How would you tie those concessions to your one key request?"
+      ],
+      "reasoning": "Counsel accepts the low-value changes in one batch, says so plainly, and names the few items left to discuss. That shows reasonableness, speeds the deal and frames the remaining points as the ones that matter. It also creates a felt obligation to give something back on the critical issues."
+    },
+    {
+      "id": "uses-leverage-sparingly",
+      "statement": "Saves leverage for critical issues and escalates it in proportion to the gap between the positions.",
+      "nudge": "Ask where pressure is worth what it costs.",
+      "smaller_steps": [
+        "On which single issue, if any, would you mention the client's alternatives?",
+        "What softer step could come before that?"
+      ],
+      "reasoning": "Each use of leverage spends credibility and goodwill, and pressure applied to everything loses its force. Counsel starts with reasons and market data, moves to stating a firm need, and keeps any mention of alternatives for a gap that would break the deal. A pointer to alternatives works only if it is real and the client would act on it; a bluff that is called costs more than the point was worth."
+    },
+    {
+      "id": "tracks-spend-knows-when-to-stop",
+      "statement": "Tracks what has been spent as talks move, re-allocates when surprises come, and chooses between continuing, accepting a worse outcome and walking away on forward-looking value rather than effort already spent.",
+      "nudge": "Look at what is left, not at what is gone.",
+      "smaller_steps": [
+        "Which issue has taken more effort than you planned?",
+        "If you were starting fresh today, would you still fight it?"
+      ],
+      "reasoning": "Counsel checks the budget mid-stream: an easy win frees capital, and an unexpected fight has to be funded from somewhere else. Past effort is sunk and does not justify more. Whether to accept a worse outcome or walk away is the client's call, so counsel lays out each path and where it is likely to lead, and if the deal ends, leaves with the door open."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who on the client's side decides which terms are deal-breakers?"
+    ],
+    "what": [
+      "What are the two or three terms in this deal the client could not live without?",
+      "What could the client turn to instead if talks here collapsed, and how good is that option?",
+      "What do you not yet know about the other side's priorities that you could simply ask them?"
+    ],
+    "when": [
+      "When would you stop pressing a term the other side keeps refusing?"
+    ],
+    "why": [
+      "Why is this point worth the goodwill it would cost to press?"
+    ],
+    "how": [
+      "How would you estimate the other side's willingness to move on this term?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Spending as long on the notice clause as on the liability cap, and hearing that you are difficult on everything.",
+      "remedy": "Tier the issues and ask which three you would fight if you could fight only three; concede the rest."
+    },
+    {
+      "sign": "Mentioning the client's alternatives again and again, or calling many points must-haves.",
+      "remedy": "Keep leverage for critical issues and use reasons and market data on the minor ones."
+    },
+    {
+      "sign": "Pushing on a point the other side calls its standard while never asking where it has flexibility.",
+      "remedy": "Ask which terms matter most to them, and trade what they care about and you do not for what you need."
+    },
+    {
+      "sign": "Pressing on with a stalled issue because so much has already gone into it.",
+      "remedy": "Set a budget per issue; when it is spent without movement, concede or make it a real deal-breaker you would walk over."
+    },
+    {
+      "sign": "Accepting the first counter on a critical term so as not to seem difficult.",
+      "remedy": "Spend the effort set aside for critical terms; being reasonable means conceding the minor points, not the deal-defining ones."
+    }
+  ],
+  "levels": {
+    "novice": "Treats every redline as equally important, pushes on all of them, and gives way only when worn down, often winning minor points while losing a critical one.",
+    "competent": "Sorts the terms into critical, important and minor, concedes the minor ones quickly, and focuses effort on the few that drive value and risk.",
+    "expert": "Sizes leverage, goodwill and time, prices each battle by value, odds and cost, tests its guess at the other side's priorities by asking, and re-tiers as their answers come in."
+  },
+  "examples": [
+    "Brightwell Analytics, a software vendor, gets a customer markup with thirty changes. Its counsel accepts the twenty-odd minor ones in a single message, offers compromises on a handful of important ones, and puts the liability cap, data-breach exposure and termination on the agenda for a call between senior people.",
+    "Fernway, a young company, needs a distribution deal with a much larger platform before its next funding round. Counsel accepts nearly all of the platform's standard terms, asks only for the annual minimum commitment to ramp up over three years, and agrees with the client beforehand that it signs even if the answer is no.",
+    "A buyer knows the vendor, Corliss Systems, must close by quarter-end. Rather than use that pressure on fifteen points, the buyer's counsel accepts the vendor's position on twelve minor ones at once and uses the deadline only on the three terms that matter."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "alternative-solution-generation",
+      "context-aware-risk-calibration",
+      "economic-incentive-design-practical-enforceability",
+      "multi-perspective-legal-analysis",
+      "situation-framing-stakeholder-identification",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay",
+      "temporal-factor-integration"
+    ],
+    "general_moves": [
+      {
+        "card": "u-negotiation-resource-management",
+        "adds": "Price each fight as the odds of winning times the value gained against the goodwill and time it costs, and concede the minor points in one batch tied to your one key ask.",
+        "reviewed": true
+      },
+      {
+        "card": "u-relationship-leverage-analysis",
+        "adds": "Size leverage before looking at the issues: ask what the client would really do if the deal fell through and whether the other side knows it, since described leverage is often hope.",
+        "reviewed": true
+      },
+      {
+        "card": "u-strategy-adjustment",
+        "adds": "Give each contested term a budget; once it is spent without movement, concede or make it a real deal-breaker, and leave the choice to accept less or walk away to the client.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "negotiation-capital-allocation-battle-selection",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

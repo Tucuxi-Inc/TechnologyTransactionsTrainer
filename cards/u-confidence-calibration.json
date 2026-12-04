@@ -1,0 +1,153 @@
+{
+  "id": "u-confidence-calibration",
+  "kind": "habit",
+  "name": "Match confidence to evidence",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Hold and state each view with the confidence its evidence supports, no more and no less, and update it as new facts arrive.",
+  "tags": [
+    "confidence calibration",
+    "uncertainty expression",
+    "overconfidence",
+    "evidence weighing",
+    "risk advice to business",
+    "enforceability opinion",
+    "hedged advice"
+  ],
+  "when_to_use": [
+    "Giving a judgment on uncertain facts or law, where how sure you are matters to the decision.",
+    "Telling a client or colleague how confident you are in a reading of a clause or a prediction.",
+    "Assessing your own grasp of an area before relying on it.",
+    "The business asks whether a clause will hold up or whether it is covered, and wants a yes or no the evidence does not support."
+  ],
+  "when_not": [
+    "A low-stakes call where a simple answer serves and spelling out degrees of doubt would only add noise.",
+    "The answer is settled by a clear contract term or a rule you have just read; hedging a plain answer only makes advice harder to use."
+  ],
+  "key_ideas": [
+    "Being well calibrated means that views held with 80 percent confidence turn out right about 80 percent of the time.",
+    "Most people run overconfident, so the first step is knowing which way your own bias runs and correcting for it.",
+    "A feeling of certainty is not evidence; check it against the evidence and your track record.",
+    "Stating uncertainty plainly is not weakness, and changing your confidence when new evidence arrives is rational.",
+    "Calibration varies by area: you can be well calibrated in one field and overconfident in another.",
+    "Words like likely and possible mean different odds to different readers, so where a decision turns on it, give a rough range and name what drives it."
+  ],
+  "misconceptions": [
+    "If it feels right, it is right.",
+    "Maximum confidence makes advice sound authoritative, and so makes it better.",
+    "One level of confidence suits every area you work in.",
+    "Once you have stated a view, changing it shows weakness."
+  ],
+  "criteria": [
+    {
+      "id": "confidence-tracks-evidence",
+      "statement": "Sets confidence by the strength of the evidence: high when strong, moderate when weak or mixed, low or withheld when absent.",
+      "nudge": "Look at what is actually behind the view.",
+      "smaller_steps": [
+        "What evidence supports this view, and how strong is it?",
+        "What evidence points the other way?"
+      ],
+      "reasoning": "Confidence should follow the evidence, not the feeling. Experienced counsel ask what they are assuming and have not checked, such as which version of the contract governs or what the product actually does, and whether a fact they could find would move their view. Strong evidence earns high confidence, weak or mixed evidence moderate, and none calls for low confidence or for holding the view until the fact is in."
+    },
+    {
+      "id": "correction-by-area",
+      "statement": "Adjusts confidence down in areas where it tends to run high, and trusts it where the track record is good.",
+      "nudge": "Recall how your views in this area have held up before.",
+      "smaller_steps": [
+        "How often have views like this one turned out right?",
+        "Is this an area where you tend to be overconfident?"
+      ],
+      "reasoning": "Overconfidence is the default and tends to be worst where competence is lowest. Knowing your track record by area lets you apply a learned correction rather than a guess."
+    },
+    {
+      "id": "expression-matched-to-stakes",
+      "statement": "Spells out uncertainty more explicitly when the stakes are high, and keeps it simple when they are low.",
+      "nudge": "Think about what the reader will do with your answer.",
+      "smaller_steps": [
+        "What decision will this view feed?",
+        "What happens if the view is off?"
+      ],
+      "reasoning": "Uncertainty matters more when consequences are large. Experienced counsel ask what the business will do with the answer and what each likely outcome would cost: a deal team deciding whether to walk away needs the odds and what drives them, not a hedge. On a small call, a simple answer serves."
+    },
+    {
+      "id": "updating-over-time",
+      "statement": "Updates confidence when new evidence arrives, and learns from where earlier confidence was off.",
+      "nudge": "Compare what you expected with what happened.",
+      "smaller_steps": [
+        "What new evidence has arrived since you formed the view?",
+        "When you were confident before in this area, how often were you right?"
+      ],
+      "reasoning": "Calibration is ongoing. Revising confidence on new evidence is rational, and tracking where past confidence missed is how the correction for next time is learned."
+    },
+    {
+      "id": "says-what-would-change-it",
+      "statement": "Names the facts or developments that would move the view up or down, so the reader knows what to watch for.",
+      "nudge": "Ask what you would need to learn to change your mind.",
+      "smaller_steps": [
+        "What single fact, if you learned it, would most change your view?",
+        "Can that fact be found before the decision is made?"
+      ],
+      "reasoning": "A calibrated view comes with its hinges. Naming the fact that would move it tells the business what to find out, and often that fact can be found cheaply before the decision. It also makes later updating easier, because the trigger was named in advance."
+    }
+  ],
+  "question_stems": {
+    "what": [
+      "What evidence would point the other way?",
+      "What one fact, if it came to light, would move your view the furthest?"
+    ],
+    "how": [
+      "How sure are you, and what is that confidence resting on?",
+      "How have your views in this area held up before?",
+      "How would you state your confidence so the business can act on it?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Telling the business a clause is certain to be enforced when the case law is mixed.",
+      "remedy": "Say how sure you are and what the doubt rests on."
+    },
+    {
+      "sign": "Hedging every point equally, so the reader cannot tell the real risks from the remote ones.",
+      "remedy": "Save explicit uncertainty for points where it matters, and be plain elsewhere."
+    },
+    {
+      "sign": "Holding to a first view after new facts undercut it.",
+      "remedy": "Revisit the view whenever a material fact changes."
+    },
+    {
+      "sign": "Answering a question outside your field, such as a tax or export point, with the same confidence as one in your home area.",
+      "remedy": "Mark the answer as outside your usual area, lower your confidence, or check with a specialist."
+    }
+  ],
+  "levels": {
+    "novice": "States views with the same high confidence whatever the evidence, so how sure the answer sounds says nothing about whether it holds.",
+    "competent": "Notices when a view is clearly shaky or clearly solid and says so, but treats the middle cases alike.",
+    "expert": "Ties each view's confidence to its evidence, says what would change it, gives the business a usable likelihood rather than a hedge, and updates when facts arrive."
+  },
+  "examples": [
+    "Asked whether a customer can end a contract early, a counsel finds a clear termination clause and answers plainly; asked whether a broad non-solicitation clause will be enforced in several states, she says it is uncertain and explains why.",
+    "An associate notices his readings of indemnity clauses usually hold up but his estimates of how long negotiations will take usually run short, and starts adjusting the estimates.",
+    "Before a pricing launch, a product counsel tells the business she thinks a regulator inquiry is unlikely but not remote, names the one fact about how prices are shown that would raise it, and offers to check it by Friday."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-feeling-of-knowing",
+      "u-judgment-of-learning",
+      "u-knowledge-boundary-awareness",
+      "u-progress-monitoring",
+      "u-source-monitoring",
+      "u-uncertainty-tracking"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-confidence-calibration",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

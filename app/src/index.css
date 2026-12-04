@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/*
+ * The box that holds the learner's text on the reading screen. Its height is a share of the screen: the viewport unit is
+ * the fallback line, and the dynamic unit (which follows a phone's collapsing address bar) is used where it is known.
+ */
+.own-box {
+  max-height: 40vh;
+  max-height: 40dvh;
+}
+@media (min-width: 768px) {
+  .own-box {
+    max-height: 60vh;
+    max-height: 60dvh;
+  }
+}
+/*
+ * The cue that more text lies below: drawn by the page over the box's bottom edge, only while there is more. A fade from
+ * nothing to the ink color at the edge, so it is a change of lightness in both looks (darker in dawn, lighter in
+ * lamplight), not only of hue. No transition and no animation.
+ */
+.own-cue {
+  position: absolute;
+  left: 1px;
+  right: 1px;
+  bottom: 1px;
+  height: 2.5rem;
+  border-radius: 0 0 0.25rem 0.25rem;
+  background: linear-gradient(to bottom, transparent, color-mix(in srgb, var(--ink) 28%, transparent));
+}
+/*
+ * The 3D graph's hover name (Task 18): the graph library's tooltip, drawn in the app's own pair, --ink on --sheet, in its own font,
+ * in place of the library's white on translucent black. The name and, in the progress look, the state's word.
+ */
+[data-graph3d] .float-tooltip-kap {
+  color: var(--ink);
+  background: var(--sheet);
+  border: 1px solid var(--line);
+  font: 600 0.875rem var(--font-ui);
+}
+[data-graph3d] .float-tooltip-kap [data-graph-tip] span {
+  display: block;
+  font-weight: 400;
+}

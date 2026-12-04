@@ -1,0 +1,202 @@
+{
+  "id": "dynamic-legal-framework-construction",
+  "kind": "habit",
+  "name": "Contracts built for legal change",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "Map the law and where it is heading, then build a modular deal with set ways to adapt as rules, standards and technology change.",
+  "tags": [
+    "regulatory change",
+    "compliance",
+    "change-in-law clause",
+    "modular contract design",
+    "data processing agreement",
+    "long-term tech partnership",
+    "ai model license"
+  ],
+  "when_to_use": [
+    "A tech deal will run for years while the rules that govern it, such as privacy, AI or security rules, are still changing.",
+    "The deal spans several jurisdictions whose rules may conflict or change on different timetables.",
+    "You are planning long-term compliance for a product in a novel legal area with little precedent or guidance.",
+    "A client asks how a multiyear SaaS, data or API deal will keep up if a new law or security standard lands mid-term."
+  ],
+  "when_not": [
+    "A short, one-off purchase in a settled area of law, where a plain fixed-term contract does the job.",
+    "A small deal where neither side can staff a committee, monitoring or reviews; a simple change-in-law clause and an exit will serve better.",
+    "The question is what a current rule requires today; answer that first, then decide whether the deal needs room to change."
+  ],
+  "key_ideas": [
+    "No contract can foresee every rule, so plan for change; but change terms only bite if a side could credibly leave, so technical lock-in matters as much as drafting.",
+    "Split the deal into a stable core (rights, economics, term) and a changing periphery (technical specs, security standards, regulatory schedules) that can be updated alone.",
+    "Fit a mechanism to each changing element (automatic update, triggered negotiation, fast-track amendment, update with notice and objection, scheduled review) and to who controls the change.",
+    "Flexibility without governance breeds disputes: someone must have authority to decide what a flexible term requires now, with a way to break a deadlock.",
+    "Map where the law is heading, not only where it is: pending bills, agency rulemaking agendas, enforcement trends, court rulings and developments abroad.",
+    "A framework the parties cannot staff and run will be ignored; test it against real monitoring and decision capacity before signing."
+  ],
+  "misconceptions": [
+    "That a promise to comply with applicable laws as amended settles things, when it leaves open who pays for a change and what happens if one side can no longer perform.",
+    "That a deal is modular because it has schedules, even when the schedules depend on each other's details.",
+    "That strong contract protections make up for being technically locked in to a vendor.",
+    "That more flexibility is always better, even when it leaves the parties unsure what they must do today."
+  ],
+  "criteria": [
+    {
+      "id": "maps-law-and-its-direction",
+      "statement": "Identifies the rules that govern the deal now, how they interact or conflict, where they are likely heading, and where the law is unsettled.",
+      "nudge": "Look past today's rules to what is pending or moving.",
+      "smaller_steps": [
+        "Which laws, standards and customer commitments govern this deal today?",
+        "Which of those is most likely to change during the term?"
+      ],
+      "reasoning": "An experienced counsel builds flexibility only where change is likely, so the map comes first. Pending bills, agency agendas, enforcement actions and court rulings show which areas are moving. Before designing, the expert asks what they assume will stay still and which single development would change the design. Where a fact is knowable now, such as where the data sits or who the users are, they find it out instead of building flexibility around it."
+    },
+    {
+      "id": "separates-stable-from-changing",
+      "statement": "Splits the deal into a stable core and modules grouped by function, governing law and rate of change, with clear interfaces so one module can change without disturbing the others.",
+      "nudge": "Sort the terms by how often each is likely to change.",
+      "smaller_steps": [
+        "Which terms should stay fixed for the whole term?",
+        "If this schedule changed tomorrow, which other sections would also need to change?"
+      ],
+      "reasoning": "Foundational terms such as rights, economics and term stay stable, while technical specifications, security standards and regulatory schedules move. Grouping by rate of change keeps routine updates out of the core. The test is whether one module can be updated without rewriting another; if a schedule points at another schedule's internal details, the two are not independent."
+    },
+    {
+      "id": "fits-mechanism-to-change",
+      "statement": "For each changing element, picks an adaptation mechanism suited to how often, how predictably and how disruptively it changes, and to how far the parties are likely to agree.",
+      "nudge": "Ask what kind of change this is before choosing how the contract handles it.",
+      "smaller_steps": [
+        "Is this change mandated with no choice, or does the response need both sides' judgment?",
+        "Would an update by one side with notice and an objection right work here?"
+      ],
+      "reasoning": "Mandated changes with no discretion suit automatic conformity; uncertain impacts suit a trigger to negotiate; expected, limited changes suit a fast-track amendment; slow drift suits scheduled review. Unilateral update with notice and an objection right suits changes one side needs and the other rarely minds. Leverage decides what is achievable: a vendor selling one form to many customers will resist bespoke approvals, while a large customer can insist on objection and exit rights."
+    },
+    {
+      "id": "names-who-decides-changes",
+      "statement": "Sets out who decides on changes, by what vote, what needs escalation or a formal amendment, and how a deadlock is broken.",
+      "nudge": "Picture the first disagreement over a change and trace what happens next.",
+      "smaller_steps": [
+        "Who has authority to approve an update to this schedule?",
+        "What happens if the committee cannot agree?"
+      ],
+      "reasoning": "Change terms without a decision process become a veto for whoever benefits from the status quo. A joint committee with a charter, a stated voting rule and limits on what it can decide without a formal amendment keeps changes moving. An escalation path, such as committee to executives to mediation or expert determination, keeps a dispute from freezing the deal."
+    },
+    {
+      "id": "plans-for-known-uncertainties",
+      "statement": "For identified legal uncertainties, writes contingent terms that switch on if a particular development happens, including a way out if compliance becomes too burdensome.",
+      "nudge": "Take the regulatory outcome that worries the client most and ask what the deal does then.",
+      "smaller_steps": [
+        "If a regulator classed this product as high-risk next year, what would each party have to do?",
+        "Does either side have an exit if a change makes the deal unworkable?"
+      ],
+      "reasoning": "Where a specific development is foreseeable, if-then terms and tiered obligations settle the response now, while the parties still agree. A compliance ratchet (meet whichever is stricter, the contract or the law) handles tightening rules. A bare promise to negotiate in good faith often leads nowhere when one side gains from the change, and courts differ on enforcing it, so pair it with a default outcome or an exit. A wind-down exit handles changes too burdensome to absorb."
+    },
+    {
+      "id": "checks-it-can-actually-run",
+      "statement": "Tests whether the parties can staff the monitoring, assessment, decisions and records the framework calls for, and simplifies it where they cannot.",
+      "nudge": "Ask which role does each thing the clause requires, and what happens when nobody does.",
+      "smaller_steps": [
+        "Who will watch for the rule changes that trigger this clause?",
+        "How many decisions a year will these mechanisms create?"
+      ],
+      "reasoning": "An elegant framework that nobody runs is ignored in practice, which can be worse than a simple one that is followed. Each mechanism needs an operational owner, a realistic cadence and records showing that changes were assessed. Where capacity is short, simplify the framework or build the support before signing."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who decides what a flexible term requires today?"
+    ],
+    "what": [
+      "What rule governing this deal is most likely to change before it ends?",
+      "What happens to price and performance if complying with a new rule costs one side far more?"
+    ],
+    "when": [
+      "When should this deal stop absorbing change and let a party walk away?"
+    ],
+    "why": [
+      "Why would the other side agree to let a term change without its consent?"
+    ],
+    "how": [
+      "How would this contract absorb a new rule without a full renegotiation?"
+    ],
+    "whether": [
+      "Could the part of this deal most likely to change be altered without forcing a change somewhere else in the contract?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Flexible terms point to vague standards like industry best practice with no reference point, and the parties argue over what is required now.",
+      "remedy": "Anchor each flexible term to a named outside source, keep a current-baseline record of what it means today, and give a body authority to interpret it."
+    },
+    {
+      "sign": "The contract allows updates but does not say who decides or how disputes are resolved.",
+      "remedy": "Charter a committee, state the approval rule, and add escalation and a tie-breaker such as expert determination."
+    },
+    {
+      "sign": "Changing one schedule forces changes to others.",
+      "remedy": "Have modules refer only to what each provides to and needs from the other, version them separately, and test whether each can change alone."
+    },
+    {
+      "sign": "The framework assumes today's rules will hold and is caught out by foreseeable change.",
+      "remedy": "Review pending bills, agency agendas and enforcement trends, and design for classes of change, including preemption by a broader law."
+    },
+    {
+      "sign": "Update duties outrun anyone's capacity, so the clause is ignored.",
+      "remedy": "Assign an owner to each mechanism, set a realistic cadence, and build in grace periods."
+    }
+  ],
+  "levels": {
+    "novice": "Drafts fixed terms for today's rules only, or adds a bare promise to comply with all laws, with nothing on who decides what that requires later.",
+    "competent": "Maps current rules and splits the deal into a stable core and updatable schedules, but leaves who decides, who pays for change and who monitors vague.",
+    "expert": "Maps rules and their direction, sizes flexibility to each module's rate of change and to each side's leverage, names who decides and pays, and checks the parties can run it."
+  },
+  "examples": [
+    "A cloud analytics provider's data processing terms keep a short stable core and put processing details, security measures and each jurisdiction's privacy requirements in separate schedules, with a notice-and-objection process for changes and an annual joint review; a large customer with leverage adds a right to end the deal if a change is materially adverse to it.",
+    "A license of a diagnostic AI model to a hospital group fixes the IP grant and liability core, covers later model versions that meet set performance measures, and adds a trigger: if a regulator classes the model as high-risk, named validation steps start within a set period, and if the use is banned, either side may end the deal with a wind-down.",
+    "A five-year API partnership between Northgate Bank and a budgeting app keeps the economics stable while API specs, security requirements and data rights sit in versioned schedules; the bank supports the prior API version through a deprecation window, and a joint committee handles regulatory change."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "adaptive-strategy-formulation",
+      "alternative-solution-generation",
+      "context-aware-risk-calibration",
+      "cross-jurisdictional-complexity-analysis",
+      "economic-incentive-design-practical-enforceability",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay",
+      "systemic-legal-impact-analysis"
+    ],
+    "general_moves": [
+      {
+        "card": "u-adaptive-framework-construction",
+        "adds": "Group terms by rate of change and governing law, give each changing module its own mechanism, such as automatic update, a trigger to negotiate or scheduled review, and remember change terms bite only if a side could credibly leave.",
+        "reviewed": true
+      },
+      {
+        "card": "u-contingency-planning",
+        "adds": "Write the if-then response into the deal while both sides still agree, pair any promise to negotiate with a default outcome or an exit, and use a meet-the-stricter ratchet for tightening rules.",
+        "reviewed": true
+      },
+      {
+        "card": "u-environmental-intelligence-synthesis",
+        "adds": "Read pending bills, agency rulemaking agendas, enforcement trends and developments abroad to see which areas of law are moving, build flexibility only there, and find out facts that are knowable now.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "dynamic-legal-framework-construction",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

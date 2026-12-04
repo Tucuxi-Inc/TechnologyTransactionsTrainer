@@ -1,0 +1,152 @@
+{
+  "id": "u-creative-option-generation",
+  "kind": "habit",
+  "name": "Generating creative options",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Look past the first proposal to the parties' underlying interests and widen the range of options before narrowing to one that works.",
+  "tags": [
+    "creative-options",
+    "interest-based",
+    "alternative-generation",
+    "solution-design",
+    "integrative-bargaining",
+    "negotiation-deadlock",
+    "liability-cap-tradeoffs"
+  ],
+  "when_to_use": [
+    "Parties are stuck on opposing positions and the obvious options do not satisfy both",
+    "The first solution on the table seems to be the only one anyone has considered",
+    "A counterparty rejects a redline outright, such as a liability cap, audit right or exclusivity term, and the deal is stalling",
+    "A business team asks counsel for a yes or no on a term where neither answer meets what it needs"
+  ],
+  "when_not": [
+    "The answer is already fixed by a constraint no option can change",
+    "The counterparty offers non-negotiable standard terms and the deal is too small to justify a custom ask",
+    "The client has already decided the trade-off and needs the agreed term drafted, not reopened"
+  ],
+  "key_ideas": [
+    "A position is what a party asks for; an interest is why they want it. Options are built on interests.",
+    "The first solution that comes to mind is usually not the best one: widen the options before narrowing.",
+    "The best outcomes often serve several parties' interests at once, enlarging what there is to share rather than dividing it.",
+    "A creative option is only useful if it survives a feasibility check against real constraints.",
+    "Your read of the other side's interest is a guess until tested; ask or propose a probe before building a whole option on it.",
+    "Common levers in technology deals include caps and carve-outs, insurance, term length, price, phased rollout, escrow and transition help."
+  ],
+  "misconceptions": [
+    "That negotiation means dividing a fixed amount between the parties.",
+    "That the options on the table are the only ones available.",
+    "That proposing a creative option signals weakness or a willingness to give more ground."
+  ],
+  "criteria": [
+    {
+      "id": "clarifies-underlying-interests",
+      "statement": "Identifies the interests behind each party's stated position.",
+      "nudge": "Ask why each side wants what it asks for.",
+      "smaller_steps": [
+        "What problem is this demand meant to solve for the party making it?",
+        "How could you check that guess with the other side before relying on it?"
+      ],
+      "reasoning": "Positions usually admit one answer; interests admit many. Moving from the ask to the reason behind it opens room for options. An experienced counsel treats their reading of the other side's interest as a guess and tests it, often by asking what risk a term is meant to cover."
+    },
+    {
+      "id": "maps-the-constraints",
+      "statement": "Sets out the constraints that shape which solutions are possible.",
+      "nudge": "Find the edges of the space before filling it.",
+      "smaller_steps": [
+        "What limits would any solution have to respect?",
+        "Which of those limits is a policy someone could approve an exception to?"
+      ],
+      "reasoning": "Knowing the limits early keeps option generation focused. It also shows which limits are real and which are only assumed. Many apparent limits are internal policies, insurance terms or approval thresholds that a finance or risk owner can move if the deal is worth it."
+    },
+    {
+      "id": "expands-the-options",
+      "statement": "Generates several alternatives that serve the interests before judging any of them.",
+      "nudge": "Hold off on judging until you have several.",
+      "smaller_steps": [
+        "What are three other ways to meet the same interest?"
+      ],
+      "reasoning": "Judging too early collapses the search onto the first idea. The best outcomes often come from options no one initially considered."
+    },
+    {
+      "id": "seeks-integrated-solutions",
+      "statement": "Looks for options that serve several parties' interests at the same time.",
+      "nudge": "Look for a move that helps both sides.",
+      "smaller_steps": [
+        "Which option gives each side something it values more than it costs the other?"
+      ],
+      "reasoning": "Parties rarely value every issue equally. Options that trade on those differences can leave both better off than a compromise."
+    },
+    {
+      "id": "checks-feasibility",
+      "statement": "Tests the creative options for whether they can actually be achieved.",
+      "nudge": "Ask whether each option can really happen.",
+      "smaller_steps": [
+        "What would have to be true for this option to work?",
+        "Who on your side must sign off or deliver for it to hold?"
+      ],
+      "reasoning": "An attractive option that cannot be delivered wastes time and goodwill, so the narrowing step keeps only those that survive. The expert also weighs leverage: a party with strong alternatives may reject any option that asks it to give something, so the likely outcome of each option shapes which to lead with."
+    }
+  ],
+  "question_stems": {
+    "what": [
+      "What options beyond the one on the table would meet what each side actually needs?",
+      "What does the other side value that costs your client little to give?"
+    ],
+    "why": [
+      "Why does the other side want this particular term?"
+    ],
+    "how": [
+      "How could one option serve both sides' interests at once?"
+    ],
+    "whether": [
+      "Does the other side have the leverage to refuse a creative option and hold out for its first position?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The first workable idea is adopted without looking for others.",
+      "remedy": "Generate several alternatives before choosing."
+    },
+    {
+      "sign": "Options are built around positions rather than interests.",
+      "remedy": "Ask why each party wants what it asks for, then design to that."
+    },
+    {
+      "sign": "A clever option is offered before the business has agreed it can deliver it.",
+      "remedy": "Confirm feasibility and internal sign-off before putting the option on the table."
+    },
+    {
+      "sign": "Several options are offered at once and the other side takes the best parts of each.",
+      "remedy": "Present options as packages, each balanced on its own terms."
+    }
+  ],
+  "levels": {
+    "novice": "Takes the first solution that comes to mind, or splits the difference between the two stated positions.",
+    "competent": "Identifies the interests behind the positions and proposes one or two alternatives to the opening offer.",
+    "expert": "Tests its guess at each side's interest, widens options before narrowing, trades on what each side values differently, and checks options against leverage and constraints."
+  },
+  "examples": [
+    "A customer named Fernhill Bank insists on unlimited vendor liability for data breaches. Counsel for the vendor asks what the bank needs and hears that it wants assurance breach costs will be covered. She proposes a separate higher cap for breach claims, backed by the vendor's cyber insurance and stronger security commitments, which both sides accept.",
+    "A startup licensor, Quillmark, refuses a large customer's request for source code escrow. Counsel learns the customer fears being stranded if the startup fails, and offers extended transition help and a longer termination notice instead, at a modest price increase the customer accepts."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-adaptive-strategy-design",
+      "u-multi-perspective-analysis",
+      "u-representation-choice",
+      "u-scenario-construction-contingency-planning"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-creative-option-generation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,191 @@
+{
+  "id": "strategic-deal-qualification-resource-allocation",
+  "kind": "habit",
+  "name": "Is this deal worth pursuing?",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Before spending time and negotiating leverage on a deal, weigh its strategic value and odds of closing against its cost and what else that effort could do.",
+  "tags": [
+    "deal-qualification",
+    "go-no-go-decision",
+    "negotiation-roi",
+    "opportunity-cost",
+    "resource-allocation",
+    "strategic-value",
+    "walk-away-criteria",
+    "sunk-cost"
+  ],
+  "when_to_use": [
+    "A new transaction would need significant legal, business or executive time before anyone has asked whether it is worth it",
+    "Several deals in the pipeline compete for the same attorneys, deal team or executive attention",
+    "A negotiation has stalled or run well past its time and cost estimates",
+    "A sales lead wants a long custom redline fought hard on a deal with modest value or unclear odds of closing"
+  ],
+  "when_not": [
+    "A small deal on standard paper, where a full qualification would cost more than the deal is worth and a quick screen is enough",
+    "A must-have renewal of a vendor the business cannot run without: declining is not a real option, so the work is terms and fallback plans"
+  ],
+  "key_ideas": [
+    "Ask whether the deal is worth pursuing, and how hard to fight, before asking how to structure it; counsel brings the facts and a recommendation, and the business owner usually decides.",
+    "Value is weighed by the chance of closing: a large deal unlikely to close can be worth less than a modest deal that very likely will.",
+    "Strategic value, such as market access, a reference customer, technology or future options, can outweigh contract value, and strategic harm can outweigh profit.",
+    "Effort spent on one deal is effort not spent on another; the cost of a deal includes the better opportunity it crowds out.",
+    "Calibrate effort to priority: accept weaker terms on low-priority deals to save negotiating capital for the fights that matter.",
+    "Set re-evaluation and walk-away triggers at the start, and judge whether to continue by the value ahead, not the cost already spent."
+  ],
+  "misconceptions": [
+    "Once a negotiation has taken a lot of effort, walking away wastes that investment.",
+    "Any deal that is worthwhile on its own deserves to be pursued.",
+    "Contract value alone tells you how much a deal matters.",
+    "Every deal deserves the same fight for the best possible terms."
+  ],
+  "criteria": [
+    {
+      "id": "screens-for-structural-barriers",
+      "statement": "Checks for obstacles that would sink the deal however well it is negotiated, before estimating effort or debating terms.",
+      "nudge": "Look past the redline to what has to be true for anyone to sign.",
+      "smaller_steps": [
+        "Does the other side have the authority and the budget to sign?",
+        "Does the deal make economic sense for both sides without optimistic assumptions?"
+      ],
+      "reasoning": "Some deals fail for reasons no negotiation can fix: a counterparty without budget or signing authority, a regulatory obstacle, economics that only work for one side, or timelines that cannot meet. Experienced counsel tests the assumption that the deal is real by asking who signs, whether budget is approved and where the other side's procurement stands, rather than relying on the sponsor's enthusiasm. A barrier found early is the cheapest moment to decline, or to reshape the deal around it."
+    },
+    {
+      "id": "weighs-value-by-likelihood",
+      "statement": "Estimates a realistic chance of closing and weighs the deal's value by that chance rather than by its upside.",
+      "nudge": "Ask how often deals like this one actually close, not how good this one would be.",
+      "smaller_steps": [
+        "How far apart are the parties on the terms that matter most?",
+        "Is the other side aligned internally on wanting this deal?"
+      ],
+      "reasoning": "A valuable deal unlikely to close can be worth less than a modest one that very likely will. The chance turns on the contested issues, the gap between positions, the other side's internal alignment, and who needs the deal more: a party with a ready alternative can hold out, which lowers both the odds and the terms within reach. Estimates for exciting deals run high, so ask the business what share of similar deals actually closed and update as the talks reveal more."
+    },
+    {
+      "id": "counts-strategic-value-and-harm",
+      "statement": "Looks beyond contract value to what the deal does for, or against, the business's strategy.",
+      "nudge": "Consider what this deal opens up, or ties you to, after it is signed.",
+      "smaller_steps": [
+        "Would this customer or partner attract others like it?",
+        "Would these terms become a precedent that later counterparties ask for?"
+      ],
+      "reasoning": "Contract value understates deals that open a new market, bring a reference customer, give access to technology or data, or create options for later expansion. It overstates deals that pull resources from the core business, create dependence on a problematic partner, or set precedents that constrain future deals. A deal critical to strategy may justify proceeding below the usual bar, and a misaligned one may be declined even when it pays well."
+    },
+    {
+      "id": "names-the-opportunity-cost",
+      "statement": "Identifies what the same people and time would otherwise be spent on and counts that as a cost of this deal.",
+      "nudge": "Think about who else is waiting for the same lawyers and deal team.",
+      "smaller_steps": [
+        "Which other deals in the pipeline need the same attorneys or business leads?",
+        "Would pursuing this deal delay another one, or end it?"
+      ],
+      "reasoning": "Every hour on a marginal deal is an hour not spent on a better one, and the people best suited to a hard negotiation are usually the scarcest. If this deal stops another, the cost is that other deal's value; if it only delays it, the cost is the delay and the risk the other deal dies while waiting. A worthwhile deal can still be the one to decline when a better use of the same people is waiting."
+    },
+    {
+      "id": "matches-effort-to-priority",
+      "statement": "Sets the level of investment and the intensity of negotiation to the deal's priority instead of giving every deal the same treatment.",
+      "nudge": "Decide how hard to fight before deciding what to fight about.",
+      "smaller_steps": [
+        "Which terms on this deal are true deal breakers?",
+        "Which of the other side's standard terms could be accepted as they are?"
+      ],
+      "reasoning": "A priority deal gets the best people, early executive involvement and a hard push on every material issue. A standard deal gets effort on the highest-impact terms, with market terms accepted elsewhere. A low-priority deal gets junior people with oversight, the other side's paper on most issues, attention to deal breakers only, and a strict time limit. Accepting weaker terms on a low-priority deal is a deliberate trade, so name the risks accepted and get the business owner's sign-off."
+    },
+    {
+      "id": "sets-walk-away-triggers",
+      "statement": "Defines at the outset the time, cost and probability signals that would prompt a fresh look or an exit, and judges continuing by what lies ahead rather than what has been spent.",
+      "nudge": "Picture the point at which you would want someone to call a halt.",
+      "smaller_steps": [
+        "If nothing had been spent yet, would you start this negotiation today on what you now know?"
+      ],
+      "reasoning": "Negotiations drift as requests pile up and timelines stretch. Agreed triggers, such as weeks elapsed, spend against estimate or a drop in the odds of closing, force a re-look before momentum decides. Money already spent is gone whatever happens next, so the only question is whether the remaining effort is worth the remaining value. Walking away is reallocation, not failure, and a counterparty using the talks to gather competitive information is reason to leave."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who on the business side owns the decision to proceed?"
+    ],
+    "what": [
+      "What else would the same people be working on if this deal went away?",
+      "What is the other side's best alternative if this deal falls through?",
+      "What would have to be true for this deal to close?"
+    ],
+    "how": [
+      "How likely is this deal to close, judged by how similar deals have gone?"
+    ],
+    "whether": [
+      "Does this deal deserve full, standard or minimal effort?",
+      "Knowing what you know now, would it be worth beginning this negotiation if no time had gone into it?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Arguing to continue because of how much has already been spent.",
+      "remedy": "Judge only the effort still to come against the value still available, and enforce the walk-away terms set at the start."
+    },
+    {
+      "sign": "Saying yes to every deal that looks worthwhile on its own.",
+      "remedy": "Keep a view of the whole pipeline and what each deal needs, and decline a good deal when a better one needs the same people."
+    },
+    {
+      "sign": "High confidence in closing a deal with major open issues and a fragmented decision process on the other side.",
+      "remedy": "Separate structural barriers from negotiation difficulty, compare with how similar deals closed, and ask what could make this one fail."
+    },
+    {
+      "sign": "Timelines and costs running far past the first estimate with no one reassessing.",
+      "remedy": "Set exit criteria at the outset, review long negotiations on a regular schedule, and treat walking away as reallocation."
+    },
+    {
+      "sign": "Spending days analyzing whether to pursue a small, standard deal.",
+      "remedy": "Match the depth of the screen to the deal: a quick screen for small standard deals, the full analysis only for large or uncertain ones."
+    }
+  ],
+  "levels": {
+    "novice": "Treats the deal as a given and asks only how to get the best terms, fighting equally hard on every deal and every point.",
+    "competent": "Weighs value, odds of closing and cost to reach a go or no-go call and an effort level, but takes the business's estimates at face value and treats the call as settled.",
+    "expert": "Tests its own estimates against who signs, who needs the deal more and how similar deals went; sets effort across the pipeline; frames the call for the business owner and re-tests it as talks unfold."
+  },
+  "examples": [
+    "A mid-sized software customer is comparing several vendors on price and offers little reference value. The deal is worth doing but not worth a long fight: use the standard template, concede secondary terms quickly and set a short deadline.",
+    "A technology partnership could be very valuable, but a hard technical integration makes closing doubtful. Rather than commit a full negotiation team now, fund a short proof of concept to test feasibility, then decide again.",
+    "Four months into a partnership negotiation, the other side adds a new demand at every round and a new decision maker has appeared. Counsel asks whether, knowing what is known now, the company would start these talks today, and recommends either a firm deadline with a narrowed issue list or a courteous exit."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "alternative-solution-generation",
+      "context-aware-risk-calibration",
+      "economic-incentive-design-practical-enforceability",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-negotiation-resource-management",
+        "adds": "Counsel sets how hard to fight by the deal's priority, accepting the other side's paper on low-priority deals, and gets the business owner's sign-off on the risks accepted.",
+        "reviewed": true
+      },
+      {
+        "card": "u-opportunity-qualification",
+        "adds": "Counsel first screens for barriers no negotiation can fix, such as missing budget or signing authority, then weighs value by the realistic odds of closing and counts the deals the same people would otherwise work.",
+        "reviewed": true
+      },
+      {
+        "card": "u-strategy-adjustment",
+        "adds": "Counsel agrees walk-away triggers at the start, such as weeks elapsed or a drop in the odds of closing, and asks whether the company would begin these talks today on what it now knows.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "strategic-deal-qualification-resource-allocation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,182 @@
+{
+  "id": "multi-stakeholder-resource-optimization-hiring",
+  "kind": "habit",
+  "name": "One evaluation, several deciders",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Design one staged evaluation that serves several decision-makers, surfaces real time pressure, and leaves the final choice with them.",
+  "tags": [
+    "multi-stakeholder coordination",
+    "progressive filtering",
+    "split-loop evaluation",
+    "decision autonomy",
+    "competitive timing",
+    "risk profiling",
+    "vendor selection",
+    "senior hiring"
+  ],
+  "when_to_use": [
+    "Three or more qualified options must be assessed by several stakeholders while the expert evaluators have little time to spare.",
+    "Stakeholders need to learn much the same things about the options but weigh them differently, and thoroughness is pulling against speed.",
+    "An outside competitor (another employer, a rival bidder) is shrinking the window for a choice, and the deciders may not see it.",
+    "Counsel is asked to run or advise on a vendor, partner or senior-hire selection where several business owners each hold a vote."
+  ],
+  "when_not": [
+    "One decision-maker is choosing between two plain options; a light, informal comparison is enough.",
+    "The choice is already made and counsel is asked only to paper it; redesigning the evaluation would reopen a closed decision.",
+    "A formal procurement or bid process already fixes the steps and timing; follow its rules rather than designing your own."
+  ],
+  "key_ideas": [
+    "One evaluation can serve several deciders at once when their needs overlap: share the evaluators, and add a role only when one stakeholder's need justifies it.",
+    "Coordination cost grows faster than headcount, so keep the core evaluation group small and give each person a defined role.",
+    "Run every option through the same stages and record what each stage learns, so weak options drop out early and the rest build a full profile.",
+    "The coordinator facilitates and does not decide: the deciders get the complete record, disagreements included, rather than a filtered recommendation.",
+    "A good option loses value the longer the choice waits when others are pursuing it; check the claimed deadline, then surface it to the deciders without pushing them.",
+    "Compare options on common criteria and also name the risks peculiar to each, so deciders with different risk appetites can weigh them."
+  ],
+  "misconceptions": [
+    "A single ranking or score tells the deciders what they need to know.",
+    "Rushing the process is the right response when a competitor is circling an option.",
+    "Each stakeholder group should run its own evaluation of the same options.",
+    "Passing along 'the other side says it needs an answer Friday' is neutral news; relayed unchecked, it works as the other side's pressure tactic."
+  ],
+  "criteria": [
+    {
+      "id": "shares-evaluation-resources",
+      "statement": "Designs a shared evaluation where stakeholders' needs largely overlap, and gives each participant a defined role once the group grows beyond a handful.",
+      "nudge": "Look at where the stakeholders' questions coincide before scheduling anyone.",
+      "smaller_steps": [
+        "Which questions do two or more stakeholders both need answered?",
+        "Which stakeholder would lose something they need if their separate session were folded into the shared one?"
+      ],
+      "reasoning": "An experienced counsel maps what each decider needs to learn and finds the overlap first. Where most of it is shared, one well-staffed evaluation replaces several duplicated ones. Past about six participants, coordination cost climbs quickly, so roles and accountability are written down."
+    },
+    {
+      "id": "responds-to-time-pressure",
+      "statement": "Treats a short outside deadline as something to raise with the deciders, backed by an independent check, rather than as a reason to cut stages.",
+      "nudge": "Ask what is driving the clock.",
+      "smaller_steps": [
+        "What outside event is shortening the window for this choice?",
+        "How do you know the deadline is real and not a negotiating move by the option being chosen?"
+      ],
+      "reasoning": "Delay costs value when another party is pursuing the same option, but a deadline announced by that option is also its leverage. When the window is short, about two weeks or less, the expert checks the claim, then brings it to the deciders with a source they will trust. The process keeps its stages; the deciders choose whether to move faster."
+    },
+    {
+      "id": "gives-deciders-the-record",
+      "statement": "For senior or high-stakes choices, or where authority is shared, passes along the complete evaluation, disagreements included, rather than a filtered recommendation.",
+      "nudge": "Consider whose decision this is and what they would need to make it themselves.",
+      "smaller_steps": [
+        "Who holds final authority, and who only advises?",
+        "Which evaluator's dissent would a decider most want to hear before choosing?"
+      ],
+      "reasoning": "When the stakes are high or several people share the decision, a filtered recommendation quietly moves the choice to the coordinator. Passing the full record keeps the decision where it belongs. Organizing it for quick comparison keeps it usable."
+    },
+    {
+      "id": "profiles-risk-per-option",
+      "statement": "Where options carry markedly different risks, or deciders differ in risk appetite, presents both a common comparison and each option's particular risks.",
+      "nudge": "Think about what could turn out badly with each option that the shared criteria would miss.",
+      "smaller_steps": [
+        "What risk does this option carry that the others do not?",
+        "What would it cost to unwind this choice if that risk came true?"
+      ],
+      "reasoning": "A common scorecard makes options comparable but hides the risks unique to each. Setting those risks beside the scores lets a cautious decider and a bolder one each find their answer in the same material."
+    },
+    {
+      "id": "tests-the-premises-first",
+      "statement": "Before designing the process, confirms who actually decides, how firm the timing is, and how much leverage each side holds, and sizes the effort to the stakes.",
+      "nudge": "Question the setup you were handed before building on it.",
+      "smaller_steps": [
+        "Who could overrule the people you were told are the deciders?",
+        "If you lose this option, how good is the next one?"
+      ],
+      "reasoning": "The stated decision-makers, deadline and shortlist are often assumptions rather than facts. An experienced counsel asks who can overrule whom, what the walk-away alternative is, and who needs the deal more. Strong alternatives argue for a fuller process; a scarce option argues for speed and an early, clear signal of interest."
+    },
+    {
+      "id": "keeps-the-record-defensible",
+      "statement": "Ties each evaluator's notes to stated, relevant criteria, keeps options' confidential information within the group, and avoids commitments before the deciders have chosen.",
+      "nudge": "Picture someone outside the room reading the file later.",
+      "smaller_steps": [
+        "Could each note in the file be explained by a criterion set out in advance?"
+      ],
+      "reasoning": "An evaluation record can later be read by a disappointed candidate or bidder, a regulator or a court. Notes tied to criteria set in advance show why each option advanced or dropped. Confidentiality terms and a clear 'no commitment until signed' stance keep the selection from creating obligations of its own."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who holds final authority here, and who is only advising?"
+    ],
+    "what": [
+      "What does each stakeholder need to learn that the others do not?",
+      "What would change in how you approach this if the deadline you were given turned out to be soft?"
+    ],
+    "when": [
+      "When would a lighter process serve these deciders better than a staged one?"
+    ],
+    "why": [
+      "Why might sending a ranked shortlist take the decision away from the people who own it?"
+    ],
+    "how": [
+      "How would you raise any outside pressure on the timing with the deciders without pushing them toward a choice?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Each stakeholder group schedules its own interviews or demos with the same options.",
+      "remedy": "Combine overlapping needs into one shared evaluation with defined roles."
+    },
+    {
+      "sign": "The summary sent to the deciders is a ranked list of scores.",
+      "remedy": "Send the full feedback, organized for comparison, with disagreements shown in context."
+    },
+    {
+      "sign": "News of a rival offer triggers skipped stages or a rushed call.",
+      "remedy": "Check the pressure, raise it with the deciders, and let them choose the pace."
+    },
+    {
+      "sign": "Every option is judged on the same checklist and nothing else.",
+      "remedy": "Keep the common criteria and add each option's particular risks."
+    },
+    {
+      "sign": "Evaluation notes record impressions unrelated to the role or requirement.",
+      "remedy": "Tie each note to criteria set in advance so the file shows why each option advanced or dropped."
+    }
+  ],
+  "levels": {
+    "novice": "Runs separate sessions for each stakeholder, reduces each option to one score, and either ignores outside pressure or rushes because of it.",
+    "competent": "Shares evaluators, filters in stages, passes full feedback and flags time pressure, but takes stated deadlines and decision rights at face value.",
+    "expert": "Checks who truly decides and how firm the deadline is, sizes the process to the stakes, shows each option's distinct risks, and leaves the choice with the deciders."
+  },
+  "examples": [
+    "Three department heads each want input on a new head of partnerships: one combined panel covers the questions they share, and each head adds a single session for a concern only they hold.",
+    "A product team is choosing among four hosting vendors while one vendor says its discount ends at month-end; counsel confirms the expiry in writing before telling the steering group, and sets each vendor's data and exit risks beside the shared scorecard."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-decision-authority-mapping",
+        "adds": "Confirm who decides, how firm the timing is and how much leverage each side holds before designing the evaluation, then hand the deciders the full record, disagreements included.",
+        "reviewed": true
+      },
+      {
+        "card": "u-temporal-strategic-analysis",
+        "adds": "When a vendor or candidate cites an outside deadline, confirm it independently, such as a discount expiry in writing, then raise it with the deciders instead of cutting evaluation stages.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "multi-stakeholder-resource-optimization-hiring",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

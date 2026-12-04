@@ -1,0 +1,171 @@
+{
+  "id": "crisis-resource-triage",
+  "kind": "habit",
+  "name": "Triage work in a crisis",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When a crisis brings more urgent matters than the team can handle, sort them into explicit priority tiers and accept planned slippage on the rest.",
+  "tags": [
+    "crisis triage",
+    "resource allocation",
+    "critical function identification",
+    "controlled degradation",
+    "capacity management",
+    "trade-off decisions",
+    "legal matter portfolio",
+    "fixed deadline mapping"
+  ],
+  "when_to_use": [
+    "After a breach, outage or recall, the legal team faces more urgent matters than it has people, hours or budget to handle.",
+    "Several urgent matters compete for the same few experts, and normal intake and prioritization move too slowly.",
+    "The business must choose openly which functions get support now and which must wait.",
+    "The acute phase is passing and someone must decide what to restore first."
+  ],
+  "when_not": [
+    "Demand fits capacity; the work can be scheduled through the usual intake and planning.",
+    "One matter dominates and nothing else competes for the same people; work that matter's own plan instead.",
+    "Help can be added faster than any matter would suffer, such as outside counsel already engaged and briefed."
+  ],
+  "key_ideas": [
+    "Treating every matter equally means none gets enough; triage aims to protect the most value overall, not to save every matter.",
+    "Start with an inventory: every matter, what it needs (time, expertise, budget) and when it is due, set against the capacity you actually have.",
+    "Find the bottleneck, the one resource that is scarcest, because it sets the pace more than total hours do.",
+    "Sort matters into tiers (critical, urgent, important, deferrable, abandon) and resist letting everything be critical.",
+    "Tell owners of deferred matters what is paused, when it will resume and what would bring it back sooner.",
+    "Re-triage on a set rhythm, daily in the acute phase, and be clear who has authority to change priorities."
+  ],
+  "misconceptions": [
+    "Working hard on everything at once is the responsible response.",
+    "A matter that is urgent to its owner is critical to the business.",
+    "A matter can be deferred or dropped quietly without telling anyone.",
+    "A priority list set on the first day holds for the whole crisis."
+  ],
+  "criteria": [
+    {
+      "id": "size-the-gap-first",
+      "statement": "Inventories the competing matters and the available capacity, and identifies the scarcest resource before assigning work.",
+      "nudge": "Count both sides of the ledger before deciding anything.",
+      "smaller_steps": [
+        "What does each matter need, and by when?",
+        "Which resource runs out first: people, a particular expertise, budget or time?"
+      ],
+      "reasoning": "An experienced counsel lists every matter with its needs and deadline, then sets that against current bandwidth, budget flexibility and outside help. The gap and its bottleneck show whether to add capacity, cut demand or both. They also mark every deadline fixed by law, contract or a court, because those set the order more than any internal ranking does."
+    },
+    {
+      "id": "assign-explicit-tiers",
+      "statement": "Places each matter in a defined tier with an action attached, and keeps the critical tier small.",
+      "nudge": "Ask what happens to each matter if it waits a week.",
+      "smaller_steps": [
+        "What damage follows if this matter is delayed, and can it be undone?",
+        "If everything is critical, which item would you move down first?"
+      ],
+      "reasoning": "Critical means an existential threat needing action now; urgent means serious but recoverable harm if delayed, so it gets resources within about a day; important can tolerate delay; deferrable is low impact and fully recoverable; abandon is an explicit write-off. An experienced counsel caps how much each tier may hold and records the reason for borderline calls. They ask who pressed for each placement and why, since the loudest stakeholder may not have the most at stake."
+    },
+    {
+      "id": "communicate-the-deferrals",
+      "statement": "Tells the owners of deferred or dropped matters what is paused, when attention will resume and what would trigger re-prioritization.",
+      "nudge": "Think about who is waiting and what they assume is happening.",
+      "smaller_steps": [
+        "Who owns each deferred matter, and do they know it is paused?",
+        "What event would move a deferred matter back up?"
+      ],
+      "reasoning": "Owners of deferred matters must understand and accept the decision, or they will escalate around it. Setting a date for resumed attention and naming escalation triggers turns a deferral into a plan rather than neglect. When a deferral touches an outside party, such as a vendor awaiting a signed contract, counsel weighs a short holding message or an agreed extension to protect the relationship and any deadline."
+    },
+    {
+      "id": "re-triage-on-a-rhythm",
+      "statement": "Reassesses priorities on a set schedule as matters resolve, escalate or arrive, with clear authority for changing them.",
+      "nudge": "Ask what has changed since the list was made.",
+      "smaller_steps": [
+        "Which matters have moved since the last review?",
+        "Who has authority to change a matter's tier?"
+      ],
+      "reasoning": "Categories shift as a crisis develops: new matters arrive, some resolve and some escalate. An experienced counsel reassesses daily during the acute phase and keeps an explicit protocol for emergency changes. Clear authority stops each stakeholder from re-ranking their own matter."
+    },
+    {
+      "id": "add-capacity-or-cut-demand",
+      "statement": "Weighs bringing in more help against reducing incoming work, and counts the cost of briefing new help.",
+      "nudge": "Ask whether new help would be useful before the deadlines arrive.",
+      "smaller_steps": [
+        "How long would outside help take to become useful on this matter?",
+        "Which incoming requests could be declined, batched or handled by a template?"
+      ],
+      "reasoning": "When work arrives faster than it can be handled, the queue keeps growing, so the team must add capacity, reduce what comes in, or both. Outside counsel or borrowed staff help only if they can be briefed in time, and briefing consumes the scarcest people. An experienced counsel hands out self-contained matters and keeps the ones that need knowledge of the business."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who would need to be told if their matter were put on hold, and what would they need to hear?"
+    ],
+    "what": [
+      "What lasting harm would each matter suffer if it were left to wait, and which of those harms could not be reversed?",
+      "What is the scarcest resource on the team right now?",
+      "Which deadlines here, if any, are fixed by law or contract and cannot move?"
+    ],
+    "when": [
+      "When should the team next revisit what it is working on first, and who may change that order?"
+    ],
+    "how": [
+      "How would your sense of what comes first change if this crisis lasted far longer than the team now expects?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Most matters end up labeled critical.",
+      "remedy": "Cap each tier and force a ranking within the critical tier."
+    },
+    {
+      "sign": "Deferred matters are paused without telling their owners.",
+      "remedy": "Tell each owner what is paused, when it resumes and what would bring it back."
+    },
+    {
+      "sign": "The first-day priority list is never revisited.",
+      "remedy": "Re-triage daily during the acute phase."
+    },
+    {
+      "sign": "Borderline calls are made without a recorded reason.",
+      "remedy": "Write down the reason so the call can be revisited and explained."
+    },
+    {
+      "sign": "A deferred matter carries a legal or contractual deadline that quietly runs out.",
+      "remedy": "Calendar every fixed deadline before deferring, and seek an extension or send any required notice first."
+    }
+  ],
+  "levels": {
+    "novice": "Works every matter at once or in arrival order, labels most of them critical, and lets the loudest stakeholder set the priority.",
+    "competent": "Lists all matters with their needs and deadlines, sorts them into tiers, and tells owners of deferred matters when they will get attention.",
+    "expert": "Sizes the demand-capacity gap, triages against the scarcest resource with recorded reasons, names what would move a deferred matter up, and re-triages daily."
+  },
+  "examples": [
+    "After a ransomware attack at an invented retailer, its three-lawyer team faces incident response, customers demanding security assurances, a pending acquisition and routine sales contracts. The team puts incident response first, sets a date to resume the acquisition work, and tells sales that routine deals will close on the approved template without negotiation for two weeks.",
+    "During a product recall, counsel learns that a deferred supplier dispute has a contractual notice deadline in five days. The matter moves up just long enough to send the notice, then returns to the deferred tier."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "crisis-driven-financial-engineering-with-portfolio-coherence",
+      "cross-functional-crisis-decision-authority-framework",
+      "strategic-deal-qualification-resource-allocation"
+    ],
+    "general_moves": [
+      {
+        "card": "u-crisis-resource-triage",
+        "adds": "Start by finding the scarcest resource and every deadline fixed by law, contract or a court, cap the critical tier, record the reason for borderline calls, and re-sort daily while the crisis is acute.",
+        "reviewed": true
+      },
+      {
+        "card": "u-strategic-priority-setting",
+        "adds": "Drop work openly: tell each deferred matter's owner what is paused, when it resumes and what would bring it back, and send any required notice or get an extension before deferring.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "crisis-resource-triage",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

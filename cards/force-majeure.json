@@ -1,0 +1,129 @@
+{
+  "id": "force-majeure",
+  "kind": "topic",
+  "name": "Force majeure",
+  "what_it_is": "A force majeure clause (French for \"superior force\") excuses a party's failure or delay in performing when an extraordinary event beyond its reasonable control, unforeseeable at signing and unavoidable despite reasonable precautions, prevents performance. It exists only by contract: without one, a party falls back on the narrower common-law doctrines of impossibility, impracticability and frustration of purpose. A full clause has five parts: which events qualify, notice, which obligations are excused, mitigation, and a right to end the contract if the event lasts too long.",
+  "why_business_cares": "The clause decides who carries the cost of a rare, serious disruption: the party that cannot perform or the party that cannot get what it paid for. Drafted loosely, it can excuse ordinary business risks such as a supplier delay or the vendor's own server failure; left out, it can leave a party in breach when performance was out of reach. Since the COVID-19 pandemic these clauses are read and negotiated closely instead of being treated as boilerplate.",
+  "usual_positions": [
+    "Customer: a narrow definition limited to truly extraordinary events, with economic hardship, the vendor's own systems, labor disputes with its own employees, supplier failures and foreseeable events expressly excluded.",
+    "Vendor: a broad definition with an open-ended catch-all for anything outside its reasonable control, expressly covering third-party cloud and supplier failures, cyberattacks and pandemics.",
+    "Payment: force majeure usually does not excuse paying, but customers commonly get fees suspended for service not delivered; a middle ground keeps subscription fees while access continues, suspends usage and services fees, and credits prepaid amounts for long outages.",
+    "Scope of excuse: vendors want every non-payment obligation excused; customers want only the obligations the event actually prevents excused, only while it prevents them, with unaffected services and regions continuing.",
+    "Termination: either party may end the contract once the event runs past a set period; customers push for about 30 days, vendors for 90 to 180, and 60 to 90 days is the usual middle, with a refund of prepaid fees for service not delivered.",
+    "Pandemics, cyberattacks and cloud outages: the middle ground covers them only on proof of a specific operational impact, such as a government closure order or a wide outage despite reasonable redundancy, and never for cost increases or work that could be done remotely.",
+    "Leverage sets how far either side gets: a customer buying a critical service in a crowded market can hold a narrow list and a short exit, while a buyer of a dominant platform usually accepts the vendor's form and fights for data-protection carve-outs and a refund on exit."
+  ],
+  "what_to_ask": [
+    "Is the event list closed or open-ended, and does it expressly include or exclude pandemics, cyberattacks and third-party cloud or supplier failures?",
+    "Which events are excluded: economic hardship, the party's own equipment, labor disputes with its own employees, foreseeable events, events its own negligence caused?",
+    "How fast must notice be given, what must it contain, how often are updates due, and what does late notice cost the claiming party?",
+    "Which obligations are excused, and do confidentiality, data protection, data security and indemnification keep running?",
+    "What mitigation standard applies, who pays for mitigation, and does a failure to mitigate forfeit the relief?",
+    "After how long may a party terminate, which party may, on what notice, and what refund or extension of the term follows?",
+    "What does the service actually depend on (one hosting region, one supplier, one team), and does the clause treat those choices as the vendor's own risk?",
+    "If an event is already under way, does the claiming party's record show that the event, rather than its own choices, stopped performance?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The definition excuses any event outside the vendor's control.",
+      "remedy": "List the qualifying events and expressly exclude ordinary business risks such as cost increases, supplier delays and the vendor's own systems."
+    },
+    {
+      "sign": "The vendor is excused from performing while the customer keeps paying.",
+      "remedy": "Suspend fees for service not delivered and provide a credit or refund of prepaid amounts."
+    },
+    {
+      "sign": "There is no termination right, so the customer is stuck in a suspended contract.",
+      "remedy": "Add a right to terminate after a stated period of continued force majeure."
+    },
+    {
+      "sign": "Every supplier or cloud-provider disruption counts as force majeure.",
+      "remedy": "Require reasonable redundancy and limit relief to major outages that redundancy could not have avoided."
+    },
+    {
+      "sign": "No duty to mitigate, so the claiming party can simply wait out the event.",
+      "remedy": "Require both parties to use commercially reasonable efforts to mitigate and resume performance."
+    },
+    {
+      "sign": "The vendor loses its defense by giving notice late or by claiming a foreseeable event, such as a hurricane in hurricane season.",
+      "remedy": "Build the notice steps into the vendor's incident playbook and claim relief only for genuinely unforeseeable events."
+    },
+    {
+      "sign": "The SLA (service level agreement) excludes any outage the vendor labels force majeure, so service credits quietly disappear.",
+      "remedy": "Tie the SLA exclusion to timely notice, real mitigation and reasonable redundancy, so the label alone does not cancel credits."
+    },
+    {
+      "sign": "Relying on the catch-all to cover an event that matters to the deal but is not listed.",
+      "remedy": "List the events that matter most, and check how the governing state's courts read general words that follow a list before relying on them."
+    }
+  ],
+  "check_questions": [
+    "A vendor's own server fails and the customer's service is down for a day. Does a standard force majeure clause excuse the outage?",
+    "A storm floods one of a vendor's two data centers. Under a clause that excuses performance only to the extent the event prevents it, which services must keep running?",
+    "A pandemic raises a vendor's costs, but its team can work remotely. What would the vendor need to show to claim force majeure?",
+    "A contract has no force majeure clause. Why are the common-law doctrines that remain harder to rely on?",
+    "A vendor sends a force majeure notice two weeks after a regional outage that began on day one. Before you reply for the customer, what do you want to know first?"
+  ],
+  "glossary": [
+    {
+      "term": "Force majeure",
+      "meaning": "A contract clause that excuses performance when an extraordinary event beyond a party's reasonable control prevents it."
+    },
+    {
+      "term": "Affected party",
+      "meaning": "The party claiming force majeure relief because the event has stopped or delayed its performance."
+    },
+    {
+      "term": "Impossibility",
+      "meaning": "A common-law doctrine that excuses performance only when an unforeseen event makes it objectively impossible, not merely harder or costlier, as with destruction of the subject matter or a new law forbidding it. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Impracticability",
+      "meaning": "A doctrine, broader than impossibility but still narrow, that excuses performance made impracticable by an unforeseen event whose non-occurrence was a basic assumption of the contract. For sales of goods the UCC states it; whether a software deal is a sale of goods is often disputed, so check the current law."
+    },
+    {
+      "term": "Frustration of purpose",
+      "meaning": "A rarely applied doctrine that excuses performance when an unforeseen event substantially defeats the principal purpose of the contract. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Catch-all",
+      "meaning": "General words in the definition that cover events beyond a party's reasonable control even when they are not on the list."
+    },
+    {
+      "term": "Commercially reasonable efforts",
+      "meaning": "An effort standard requiring reasonable alternatives, such as a backup site or other suppliers, but not extraordinary expense, illegal acts or unsafe acts. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Foreseeability",
+      "meaning": "Whether an event could reasonably have been anticipated at signing; foreseeable events are usually excluded from relief."
+    },
+    {
+      "term": "Ejusdem generis",
+      "meaning": "Latin for \"of the same kind\": a reading rule some courts apply so that general words after a list cover only events like those listed. Check how the governing state's courts apply it."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "context-aware-risk-calibration",
+      "economic-incentive-design-practical-enforceability",
+      "limitation-of-liability",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "scenario-based-contingency-planning",
+      "service-levels",
+      "situation-framing-stakeholder-identification",
+      "temporal-factor-integration",
+      "termination",
+      "warranties-and-representations"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "force-majeure",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

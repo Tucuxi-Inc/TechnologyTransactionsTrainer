@@ -1,0 +1,127 @@
+{
+  "id": "escrow",
+  "kind": "topic",
+  "name": "Source code escrow",
+  "what_it_is": "Source code escrow is a three-party arrangement in which a software vendor (the depositor) places its source code, and the materials needed to build and run it, with a neutral escrow agent, who releases them to the customer (the beneficiary) if agreed trigger events occur, such as the vendor's bankruptcy or its failure to support the software. The license agreement between vendor and customer requires the escrow; the escrow agreement with the agent sets what is deposited, how it is checked, and when and how it is released.",
+  "why_business_cares": "It protects business continuity when a customer depends on software it cannot replace quickly: core enterprise systems, software built for that customer, or a long-term SaaS (software as a service) dependency on a vendor with a thin financial record. Without it, a customer whose vendor fails can be left running software nobody can fix, update or move. Escrow is only as strong as its weakest link: a deposit nobody has tried to build, a trigger nobody can prove, or use rights that stop short of the people who would do the work. In regulated industries such as financial services, a regulator or auditor may expect it, which turns it from a preference into a requirement.",
+  "usual_positions": [
+    "Customers ask for broad triggers: bankruptcy or insolvency, ceasing business, failure to support or uncured material breach, and discontinuing the product without a migration path; vendors try to limit release to bankruptcy. How far a customer gets tracks leverage: a large buyer of a mission-critical or custom system often wins breach and abandonment triggers, while a buyer of an off-the-shelf product usually takes the vendor's standard terms.",
+    "Deposits cover complete source code, build instructions and scripts, database schemas, configuration files, a list of third-party components, and technical documentation; customers push to add test suites, deployment scripts and any proprietary build tools.",
+    "The first deposit is made shortly after signing and updated on each new release and at set intervals, with the vendor certifying that each deposit matches the version the customer runs; automated deposits from the vendor's build pipeline keep it current without relying on someone to remember.",
+    "Verification runs from an inventory check, to a technical build, to a full build and functional test; the customer usually pays for verification it requests unless it finds material gaps, in which case the vendor pays and cures.",
+    "On release the customer usually gets a perpetual, royalty-free license limited to internal use, maintenance and fixes, including use of contractors bound by confidentiality; it may not distribute, commercialize or compete with the code.",
+    "The vendor keeps a right to dispute a release request within a short window, with disputes going to quick arbitration while the agent holds the materials.",
+    "The vendor usually pays setup, maintenance and deposit fees and the customer pays for verification it asks for; off-the-shelf products usually sit in a shared multi-beneficiary escrow on standard terms, while custom software gets a negotiated single-beneficiary one."
+  ],
+  "what_to_ask": [
+    "Is the complete source code in the deposit, with build instructions someone outside the vendor could follow?",
+    "Are all third-party libraries and tools identified, and can the customer license them itself?",
+    "Which failure is most likely for this vendor, and does a trigger cover it: insolvency, sale to a competitor, or quietly abandoning the product?",
+    "If the code were released tomorrow, who would actually maintain it, and do the use rights let them?",
+    "Is there a verification right, and at what level?",
+    "How is a disputed release request resolved, and how fast?",
+    "How critical is this software, and how long would replacing it take if the vendor failed tomorrow?",
+    "For SaaS, could the customer actually stand the service up elsewhere, with its own data, from what is deposited?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "A critical system goes live with no escrow, on the assumption the vendor will always be there.",
+      "remedy": "Weigh the cost of escrow against the cost of losing the system before signing."
+    },
+    {
+      "sign": "The only release trigger is the vendor's bankruptcy.",
+      "remedy": "Add failure to support, uncured material breach and discontinuation, defined clearly enough to prove. Also check, with bankruptcy counsel if the stakes warrant it, how the Bankruptcy Code's protection for intellectual property licensees (11 U.S.C. § 365(n)) would treat the license and the escrow, since release on a bankruptcy filing alone may be contested in the vendor's case."
+    },
+    {
+      "sign": "No verification, so nobody learns the deposit is incomplete until it is needed.",
+      "remedy": "Require at least a periodic technical build verification, with a duty to cure any failure."
+    },
+    {
+      "sign": "Use rights after release do not reach affiliates or the contractors who would do the work.",
+      "remedy": "Extend the release license to affiliates and to contractors bound by confidentiality."
+    },
+    {
+      "sign": "A SaaS escrow holds code but no data export or migration tools.",
+      "remedy": "Add data export tools, schemas, deployment scripts and infrastructure code to the deposit."
+    },
+    {
+      "sign": "On the vendor's side, triggers so broad that any support delay releases the code.",
+      "remedy": "Tie triggers to defined, sustained failures after notice and a cure period, and keep a dispute right."
+    },
+    {
+      "sign": "Deposits fall behind releases, so a verification fails.",
+      "remedy": "Tie update duties to each release, or automate deposits from the build pipeline."
+    },
+    {
+      "sign": "The vendor can veto or stall release indefinitely.",
+      "remedy": "Limit the objection window and send disputes to quick arbitration while the agent holds the materials."
+    }
+  ],
+  "check_questions": [
+    "Why might a customer holding an escrow deposit still be unable to run the software after release?",
+    "What does a vendor gain by keeping a right to dispute a release request, and what does the customer give up?",
+    "Why does escrow for a SaaS product need more than the application's source code?",
+    "What would a customer give up by accepting release only on the vendor's bankruptcy?",
+    "A small vendor of a system the customer's billing depends on offers read access to its code repository instead of a third-party escrow. What would you want to know before accepting?"
+  ],
+  "glossary": [
+    {
+      "term": "Depositor",
+      "meaning": "The vendor that owns the source code and places it in escrow."
+    },
+    {
+      "term": "Beneficiary",
+      "meaning": "The customer entitled to receive the deposit if a release condition occurs."
+    },
+    {
+      "term": "Escrow agent",
+      "meaning": "The neutral third party that stores the deposit and processes release requests; it usually has no duty to investigate whether a release condition really occurred."
+    },
+    {
+      "term": "Deposit materials",
+      "meaning": "Everything placed in escrow: source code, build instructions, documentation, schemas, and the list of third-party components."
+    },
+    {
+      "term": "Release condition",
+      "meaning": "An agreed event, also called a trigger event, that entitles the beneficiary to ask for the deposit."
+    },
+    {
+      "term": "Verification",
+      "meaning": "Testing of the deposit, from a file inventory up to a full build and functional test, to confirm it is complete and usable."
+    },
+    {
+      "term": "Multi-beneficiary escrow",
+      "meaning": "One deposit shared by many customers of the same product, each with its own release rights, at lower cost and on standard terms."
+    },
+    {
+      "term": "License upon release",
+      "meaning": "The rights the beneficiary gets to use, modify and maintain the released code, usually for internal purposes only."
+    },
+    {
+      "term": "Cure period",
+      "meaning": "Time the vendor has after notice to fix a failure before it becomes a release condition."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "confidentiality",
+      "context-aware-risk-calibration",
+      "dynamic-legal-framework-construction",
+      "hierarchical-due-diligence",
+      "ip-ownership",
+      "scenario-based-contingency-planning",
+      "software-licensing",
+      "systematic-risk-assessment-regulatory-overlay",
+      "termination"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "escrow",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

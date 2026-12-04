@@ -1,0 +1,71 @@
+{
+  "counterparty": "Tidewell Cold Chain",
+  "sizing": {
+    "stakes": 2,
+    "complexity": 1,
+    "reversibility": 2,
+    "time": 1
+  },
+  "ask": {
+    "text": "Tidewell's lawyer sent the partner agreement back. They want us fully liable, no cap, for any spoiled cargo if our routing API goes down. I'd like to sign by the 15th. Can we just agree?"
+  },
+  "brief": "You are product counsel at Larkspur Routing, a logistics platform that plans delivery routes for trucking companies. Ingrid, VP Partnerships, wants to sign an API integration partnership with Tidewell Cold Chain, a refrigerated trucking company, by the 15th. Tidewell's lawyer wants Larkspur to carry unlimited liability for spoiled cargo whenever Larkspur's routing service fails.",
+  "facts": {
+    "who": {
+      "question": "Who would handle a spoilage claim?",
+      "text": "A spoilage claim would go to Larkspur's two-person claims desk, and finance would pay it. Larkspur's insurance does not cover cargo losses. Neither team has seen Tidewell's request.",
+      "matters": true,
+      "why": "It shows who lives with the term after signing, and that no insurance stands behind it.",
+      "who_knows": "The claims lead and the finance director"
+    },
+    "what": {
+      "question": "What does our API actually control?",
+      "text": "The API only suggests routes. Tidewell's own equipment runs the cooling units, and drivers can leave a suggested route.",
+      "matters": true,
+      "why": "It decides how often an outage of ours could really spoil a load, and so how large the exposure is.",
+      "who_knows": "The product manager for the routing API"
+    },
+    "when": {
+      "question": "When does Tidewell need the integration live?",
+      "text": "Tidewell wants it live by September 1, before its peak season, and its engineers have already built against Larkspur's test system.",
+      "matters": true,
+      "why": "Tidewell has already invested in the integration, which gives Larkspur room to hold a limit.",
+      "who_knows": "The partner engineering lead"
+    },
+    "where": {
+      "question": "Where would a dispute be decided?",
+      "text": "The draft names Delaware law and Delaware courts, Larkspur's usual choice.",
+      "matters": false,
+      "why": "The forum is ordinary here and does not change the risk of the term.",
+      "who_knows": "Ingrid"
+    },
+    "why": {
+      "question": "Why does Ingrid want it signed by the 15th?",
+      "text": "Ingrid wants to announce the partnership at a logistics trade show on the 18th. Nothing in Tidewell's draft depends on that date.",
+      "matters": true,
+      "why": "It shows the date belongs to Ingrid's plans, not to anything Tidewell needs.",
+      "who_knows": "Ingrid"
+    },
+    "how": {
+      "question": "How much is the deal worth?",
+      "text": "The partnership pays Larkspur about $240,000 a year. One refrigerated load of Tidewell's can be worth $300,000.",
+      "matters": true,
+      "why": "One spoiled load could cost more than a year of fees, so an uncapped term could outweigh the deal.",
+      "who_knows": "Ingrid and finance"
+    }
+  },
+  "most": "what",
+  "advise": {
+    "audience": "Ingrid, who is not a lawyer",
+    "good_points": [
+      "Name who at Larkspur would carry a spoilage claim.",
+      "Say what the 15th is tied to, and that Tidewell's own date is later.",
+      "Offer a yes with a stated limit tied to what the API controls."
+    ]
+  },
+  "variant": {
+    "changed_fact": "The API also sets the temperature on Tidewell's cooling units, and the trucks follow it automatically.",
+    "still_holds": false,
+    "why": "If Tidewell's trucks follow Larkspur's set temperature automatically, an outage of ours could spoil a load directly. The exposure becomes real and large, so a separate limit would need to be priced with insurance and fees in mind, and the earlier comfort no longer holds without much more care."
+  }
+}

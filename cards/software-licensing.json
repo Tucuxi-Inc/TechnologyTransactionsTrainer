@@ -1,0 +1,128 @@
+{
+  "id": "software-licensing",
+  "kind": "topic",
+  "name": "Software license agreements",
+  "what_it_is": "A software license gives a customer (the licensee) permission to use copyrighted code without transferring ownership of it. What the licensee may do is set by the license's scope: how long, how many users or servers, where, and for what purpose. A traditional license puts the software on the licensee's own systems; a cloud subscription (SaaS, software as a service) gives access only, on the vendor's servers. The deal is usually perpetual (one fee, use without end), a term subscription (use only while paying), or an embedded license that lets the licensee build the software into its own products.",
+  "why_business_cares": "The license model and the counting rule (the license metric) decide what the software really costs over the years, how exposed the company is when the vendor audits its use, and whether it can keep running a system the business depends on once the relationship ends. For the vendor the same choices decide cash flow, recurring revenue and how much unpaid use slips through. A gap between what was licensed and how the business actually uses the software turns into a back-payment claim, a termination threat or a forced migration.",
+  "usual_positions": [
+    "The grant is usually non-exclusive, non-transferable and limited to the licensee's internal business purposes, in object code (compiled, machine-readable form) only; source code licenses are rare and priced at a steep premium.",
+    "A perpetual license is paid once and survives the end of maintenance; updates and support come under a separate maintenance agreement renewed yearly, and major new versions may cost extra. A subscription bundles updates and support, and use ends with the term.",
+    "Each license metric counts differently: named users (specific people), concurrent users (how many at once), servers or sites, or consumption (calls, storage, compute). The metric decides both price and audit exposure.",
+    "Standard restrictions bar reverse engineering, sublicensing or renting, removing notices, and using the software to serve third parties (service bureau use) unless a higher-priced right to do that is bought.",
+    "The licensor may audit roughly once a year, on advance notice and during business hours; the licensee pays for the shortfall, and pays the audit costs only when overuse passes an agreed threshold.",
+    "The licensor gives a short limited warranty that the software substantially conforms to its documentation, with repair, replacement or refund as the only remedy, and disclaims implied warranties in conspicuous text. It defends and indemnifies against infringement claims, subject to exclusions for modification, combination and out-of-scope use, with refund as a last resort; liability is capped, often at twelve months' fees, with indirect damages excluded and the indemnity carved out of the cap.",
+    "Non-transferable grants usually stop assignment without consent, including to an acquirer or a business being sold off; licensees seek a right to assign to a successor and a transition period for a divested unit."
+  ],
+  "what_to_ask": [
+    "Is this a perpetual license, a term subscription or a cloud service, and does that match how long and how the business plans to rely on it?",
+    "What is the license metric, and can we count it ourselves the way an auditor would, contractors and service providers included?",
+    "Is use limited to internal operations, or will we use it to serve customers, or let affiliates or offices in other countries use it, and how is \"affiliate\" defined?",
+    "What does maintenance include (patches only, or major upgrades and stated response times too), and how much can fees rise at each renewal?",
+    "Which side are we on, what are our alternatives if this vendor walks away, and given that leverage, which two or three terms are worth spending it on?",
+    "What do the audit terms say about frequency, notice, scope, who pays and the remedy for overuse?",
+    "If the vendor fails, is acquired or drops the product, is the source code held in escrow, and are the release triggers clear?",
+    "What happens at termination: must we uninstall, can we extract our data, and which terms survive?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The grant says internal use only, but the business plans to run the software to deliver services to its own clients.",
+      "remedy": "Raise it before signing and either buy a service-provider right or change the plan; this use is otherwise unlicensed."
+    },
+    {
+      "sign": "Contractors, affiliates or test and development servers are left out of the internal count.",
+      "remedy": "Read the definitions and count every person and installation the metric reaches, then license to that number."
+    },
+    {
+      "sign": "A perpetual license is treated as permanent security, though the vendor can stop offering maintenance.",
+      "remedy": "Seek a minimum maintenance commitment, transition support and source code escrow for systems the business cannot run without."
+    },
+    {
+      "sign": "Overuse lets the licensor terminate immediately, with no chance to fix it.",
+      "remedy": "Before accepting an overuse figure, test it: are inactive accounts, duplicates or permitted users being counted? Then negotiate a cure period, and pricing for any true-up at the contract's unit price, not current list."
+    },
+    {
+      "sign": "Maintenance renews at the licensor's then-current list price.",
+      "remedy": "Cap renewal increases at a fixed percentage or an inflation index, whichever is lower."
+    },
+    {
+      "sign": "The infringement indemnity lets the licensor simply refund and walk away, or covers copyright but not patents.",
+      "remedy": "Require the licensor to obtain rights or provide a non-infringing version first, with refund only when those are not commercially reasonable, and cover patents."
+    },
+    {
+      "sign": "The vendor states that it owns all the software, but the product contains open source components under copyleft licenses (licenses requiring derivative works to be shared on the same terms).",
+      "remedy": "Ask for a list of third-party and open source components and a promise of compliance with their licenses, and confirm whether a copyleft component affects the rights being granted."
+    },
+    {
+      "sign": "Licensed software is moved onto virtual machines or a public cloud under a license priced per processor, core or server.",
+      "remedy": "Before the move, read how the metric counts virtual and cloud deployments and get the vendor's written agreement on how it will be measured."
+    }
+  ],
+  "check_questions": [
+    "A licensee bought 100 named-user licenses and an audit finds 150 people with access; what would you check before accepting the auditor's number?",
+    "A vendor announces it will end maintenance for the on-premises version of a perpetually licensed system; what rights does the customer still hold, and what does it lack?",
+    "The business wants to use licensed accounting software to process its customers' books for a fee; which part of the license decides whether it may?",
+    "Why can a perpetual license cost the customer more over time than its one-time fee suggests?",
+    "Your company is a small customer on the vendor's standard form, and the business must sign this quarter; which one term would you spend your limited leverage on, and why?"
+  ],
+  "glossary": [
+    {
+      "term": "Perpetual license",
+      "meaning": "A license paid for once that allows use of the licensed version without end, unless terminated for breach."
+    },
+    {
+      "term": "Term license (subscription)",
+      "meaning": "A license for a fixed period, usually with updates and support included, that ends when payments stop."
+    },
+    {
+      "term": "Named user",
+      "meaning": "A license metric counting each specific person authorized to use the software, whether or not they use it at the same time."
+    },
+    {
+      "term": "Concurrent user",
+      "meaning": "A license metric counting how many people use the software at the same moment, from a shared pool."
+    },
+    {
+      "term": "Service bureau use",
+      "meaning": "Using licensed software to provide services to third parties; usually barred unless a separate, higher-priced right is bought."
+    },
+    {
+      "term": "Source code escrow",
+      "meaning": "An arrangement in which the vendor deposits its source code with a neutral agent, released to the licensee on agreed events such as insolvency or abandonment of the product."
+    },
+    {
+      "term": "Update versus upgrade",
+      "meaning": "An update is a patch or minor fix, usually included in maintenance; an upgrade is a major new version that may cost extra under a perpetual license."
+    },
+    {
+      "term": "True-up",
+      "meaning": "A payment that brings license fees into line with actual use found by an audit or self-count."
+    },
+    {
+      "term": "Implied warranty of merchantability",
+      "meaning": "A warranty, implied by sales law unless disclaimed, that a product is fit for its ordinary purpose. Courts differ on whether Article 2 of the Uniform Commercial Code reaches software licenses, so vendors draft as if it does: the UCC sets requirements for the wording and form of a valid disclaimer; check the current text."
+    },
+    {
+      "term": "Section 365(n) election",
+      "meaning": "A federal bankruptcy rule letting a licensee keep its rights under an intellectual property license, and under supplementary agreements such as escrow, when a bankrupt licensor rejects the contract, if it keeps paying royalties. Check its current scope and that the escrow agreement is drafted to fit it."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "business-strategy-implementation-planning",
+      "indemnification",
+      "ip-ownership",
+      "limitation-of-liability",
+      "multi-domain-expertise-synthesis",
+      "negotiation-capital-allocation-battle-selection",
+      "scenario-based-contingency-planning"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "software-licensing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

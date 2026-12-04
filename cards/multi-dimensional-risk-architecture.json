@@ -1,0 +1,178 @@
+{
+  "id": "multi-dimensional-risk-architecture",
+  "kind": "habit",
+  "name": "Map how risks spread",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Trace how a risk in one dimension feeds others, then design boundaries and allocations that stop it cascading.",
+  "tags": [
+    "liability allocation",
+    "risk cascade",
+    "compliance failure spillover",
+    "diligence vs reliance",
+    "indemnity and liability caps",
+    "entity structuring"
+  ],
+  "when_to_use": [
+    "A risk touches legal, operational, reputational and financial exposure at the same time",
+    "A compliance problem in one area could draw scrutiny to related areas",
+    "Liability must be placed across several entities or jurisdictions in a structure",
+    "Counsel must decide how far to rely on a counterparty's representations instead of checking for themselves"
+  ],
+  "when_not": [
+    "The risk sits in one dimension and a single-dimension assessment covers it",
+    "An immediate deadline, such as a breach notice clock, must be met before any wider risk mapping",
+    "A low-value, standard deal on the company's own paper where the usual allocation already fits"
+  ],
+  "key_ideas": [
+    "Risk is not a single number but a web: legal risk can amplify reputational risk, and an operational failure can create legal exposure.",
+    "Liability can be distributed: the structure of a deal decides where risk lands when something fails.",
+    "Compliance risk cascades: one failure invites scrutiny of neighboring areas.",
+    "Uneven or unpredictable enforcement is itself a risk to plan for.",
+    "Diligence has a cost; set its depth by the size of the risk and how reliable the counterparty is.",
+    "Separate likelihood from impact: a rare risk with a severe impact needs different handling from a frequent minor one."
+  ],
+  "misconceptions": [
+    "Risks in different dimensions can be assessed one at a time and added up.",
+    "Doing more diligence is always the safer choice.",
+    "A separate entity or a contract cap fully walls off a risk once it is in place."
+  ],
+  "criteria": [
+    {
+      "id": "maps-every-dimension",
+      "statement": "Identifies each dimension of risk the situation raises, such as legal, operational, reputational, financial and strategic.",
+      "nudge": "Look beyond the legal exposure.",
+      "smaller_steps": [
+        "If this went badly, who outside the legal team would feel it first?"
+      ],
+      "reasoning": "The dimension counsel does not list is the one that surprises the company. Naming them all first keeps the analysis from settling on the risk that is easiest to see."
+    },
+    {
+      "id": "traces-cross-dimension-effects",
+      "statement": "Shows how a risk in one dimension creates or amplifies risk in another.",
+      "nudge": "Follow one failure forward a few steps.",
+      "smaller_steps": [
+        "What would this operational failure lead to in legal or reputational terms?"
+      ],
+      "reasoning": "Risks rarely stay where they start: a service outage becomes a breach of contract claim and then a press story. Tracing those links shows where a small risk becomes a large one."
+    },
+    {
+      "id": "follows-the-liability-chain",
+      "statement": "Traces how liability would flow through the entities and decisions involved.",
+      "nudge": "Ask where the loss would land.",
+      "smaller_steps": [
+        "Which entity would a harmed party most likely pursue, and why?"
+      ],
+      "reasoning": "Liability follows contracts, ownership and conduct, not the org chart. Seeing the chain tells counsel which link to strengthen."
+    },
+    {
+      "id": "designs-containment-and-allocation",
+      "statement": "Proposes boundaries and contract allocations that keep a failure in one place from spreading and place each risk with the party best able to bear it.",
+      "nudge": "Think about walls and about who holds each risk.",
+      "smaller_steps": [
+        "What boundary, in the structure or the contract, would stop this risk from spreading?"
+      ],
+      "reasoning": "Containment and allocation are designed before the failure, not after. Separate entities, jurisdiction choices, indemnities and caps are the tools. Counsel then asks whether each wall would hold: whether a court or regulator could look through the structure, whether the cap has carve-outs, and whether the party holding the risk could pay. Leverage decides how much of the ideal allocation the other side will accept."
+    },
+    {
+      "id": "stays-within-thresholds",
+      "statement": "Sets an acceptable level of risk for each dimension and checks the plan against each one.",
+      "nudge": "Ask how much risk is acceptable on each dimension.",
+      "smaller_steps": [
+        "What level of reputational risk would the business accept here?"
+      ],
+      "reasoning": "A plan can be acceptable on legal risk and unacceptable on reputational risk. Separate thresholds keep one comfortable dimension from hiding an uncomfortable one."
+    },
+    {
+      "id": "calibrates-diligence-depth",
+      "statement": "Sets how much to verify independently by weighing the size of the risk against the counterparty's reliability and the remedy available if a statement turns out untrue.",
+      "nudge": "Ask what you would do if their assurance proved false.",
+      "smaller_steps": [
+        "If this representation proved untrue, what remedy would you have and could the counterparty pay it?"
+      ],
+      "reasoning": "A representation is only as useful as the remedy behind it and the counterparty's ability to honor it. Where the risk is large and the remedy weak, counsel verifies; where the risk is small or the remedy strong, reliance may be enough. Counsel also asks what is already known about the counterparty's record before deciding how deep to go."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who is best able to bear this risk, and will they accept it?"
+    ],
+    "what": [
+      "What dimensions of risk does this situation raise besides legal exposure?",
+      "What would a failure here set off in the other dimensions?",
+      "What do you not yet know about this risk that you could find out before deciding?"
+    ],
+    "where": [
+      "Where would the liability land if this went badly?"
+    ],
+    "why": [
+      "Why would any boundary drawn here between entities or contracts hold if a court or regulator tested it?"
+    ],
+    "how": [
+      "How much of what this rests on should be checked independently rather than taken on trust?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The analysis rates legal risk alone and stops there.",
+      "remedy": "List each dimension of risk and trace how they connect."
+    },
+    {
+      "sign": "A compliance fix is scoped only to the area where the problem was found.",
+      "remedy": "Ask which neighboring areas a regulator would look at next."
+    },
+    {
+      "sign": "Every risk gets the same depth of review regardless of size.",
+      "remedy": "Separate likelihood from impact and spend effort where severe outcomes are possible."
+    },
+    {
+      "sign": "A risk is assigned to a party that could not pay if it materialized.",
+      "remedy": "Check the party's ability to stand behind the allocation, such as insurance or financial strength."
+    }
+  ],
+  "levels": {
+    "novice": "Rates the risk as one number on one dimension, usually legal.",
+    "competent": "Lists the risks in each dimension but treats them as separate.",
+    "expert": "Shows how risk in one dimension feeds others, designs boundaries that contain it, and asks what it does not yet know and whether the boundaries would hold under pressure."
+  },
+  "examples": [
+    "Norbury Analytics plans to offer a data service in several countries. Counsel sets up the offering so that a regulatory problem in one country is less likely to reach the operating entities elsewhere.",
+    "During an acquisition review, the target's privacy notice turns out to be out of date. Counsel asks what else a regulator would examine once that came to light, not only how to fix the notice.",
+    "A reseller assures Pellham Software that its sales team follows export rules. Counsel weighs the size of the risk and the reseller's record to decide how much to verify independently."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "cross-functional-constraint-synthesis",
+      "document-lifecycle-intelligence",
+      "regulatory-path-optimization",
+      "stakeholder-mental-model-construction",
+      "strategic-communication-framing",
+      "strategic-multi-objective-optimization",
+      "strategic-timing-window-recognition-enhanced",
+      "systems-architecture-reasoning",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-multi-dimensional-risk-assessment",
+        "adds": "Follow one failure forward a few steps across legal, operational, reputational and financial lines, and ask which neighboring areas a regulator would examine once one compliance problem comes to light.",
+        "reviewed": true
+      },
+      {
+        "card": "u-trust-calibration",
+        "adds": "Set how far to rely on a counterparty's representation by the size of the risk and the remedy behind it, and verify where the risk is large, the remedy weak or the counterparty unable to pay.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "multi-dimensional-risk-architecture",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

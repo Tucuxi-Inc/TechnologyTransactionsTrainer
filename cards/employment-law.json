@@ -1,0 +1,122 @@
+{
+  "id": "employment-law",
+  "kind": "topic",
+  "name": "Employment law fundamentals",
+  "what_it_is": "The rules that govern hiring, paying and parting with employees in the United States. The default is at-will employment: either side may end the relationship at any time for any lawful reason, subject to exceptions for discrimination, retaliation, public policy and promises that create an implied contract. On top of that sit the provisions a technology company writes into offer letters and employment agreements (invention assignment, confidentiality, non-competes, non-solicitation, non-disparagement), the wage-and-hour rules on who must be paid overtime, the anti-discrimination statutes, and the immigration rules on verifying and sponsoring workers.",
+  "why_business_cares": "A technology company's value sits largely in what its people create and know. A gap in an invention assignment can leave code or patents with the employee; a covenant the governing state will not enforce gives false comfort and can invite a lawsuit; misclassifying someone as exempt from overtime produces back pay and penalties; and immigration missteps disrupt hiring. These same items are what an acquirer reviews in diligence.",
+  "usual_positions": [
+    "Most hires get an offer letter confirming pay, title, start date and at-will status and pointing to the handbook; a full employment agreement with a fixed term or for-cause-only termination is kept for executives, specialized roles and some international hires.",
+    "Employers ask for assignment of all inventions related to the business; California carves out inventions made entirely on the employee's own time, without the employer's equipment, supplies, facilities or trade secrets, unless they relate to the employer's business or research or result from work for the employer, and requires written notice of that carve-out when the agreement is signed; check the current statute. Several other states have similar statutes; check the employee's state.",
+    "Non-competes are void in California except in narrow cases such as the sale of a business; check whether California currently bars employers from trying to enforce them even when signed and worked outside the state. A few other states restrict them sharply and many set pay floors that change; most enforce them only if reasonable in duration and geography, tied to a protectable interest, and supported by consideration. A federal FTC rule banning most non-competes was set aside in court; check the FTC's current approach.",
+    "A customer non-solicitation limited to customers the employee actually dealt with is the covenant most often enforced; an employee non-solicitation is enforceable in many states if reasonable. California courts have grown skeptical of both outside the protection of trade secrets, so check current California decisions before relying on either there.",
+    "Trade secrets are protected even without an agreement; confidentiality agreements reach more broadly (customer lists, strategy, financial data) and survive termination, indefinitely for trade secrets and for a set period for other information.",
+    "Severance agreements often carry mutual non-disparagement and confidentiality; the National Labor Relations Board has treated overly broad versions as interfering with employees' right to discuss working conditions (check its current position), so the safer drafting limits the clause to knowingly false statements. That protection covers non-supervisory employees, so the risk is lower for a departing manager.",
+    "Leverage moves these terms: a senior hire with competing offers can negotiate the covenants, severance and invention carve-outs, while most hires sign the template. For the employer, the question is less what it can demand than what a court in the employee's state would enforce, and whether a tighter covenant it can actually enforce protects more than a broad one it cannot."
+  ],
+  "what_to_ask": [
+    "Where does the employee live and work? State law decides much of what follows.",
+    "Is the role exempt from overtime, judged by its actual duties and pay, and does the pay meet the current federal and state salary thresholds (published by the Department of Labor and state labor agencies, and they change)?",
+    "Does the invention assignment include the state-required notice of what the employee keeps?",
+    "What legitimate interest is a restrictive covenant meant to protect, and would non-solicitation plus confidentiality protect it instead?",
+    "Does a non-disparagement or confidentiality clause in a severance agreement reach employees' discussion of pay or working conditions?",
+    "Does the hire need work authorization or visa sponsorship, and was employment eligibility verified on time?",
+    "Is the new hire bound by a prior employer's non-compete, non-solicitation or confidentiality agreement?",
+    "Is this person an employee or an independent contractor under the tests that apply in their state, and does a signed, present-tense assignment cover what they create?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "A role is labeled exempt because of its title or salary alone.",
+      "remedy": "Test the actual duties and pay against the exemption with employment counsel, especially for borderline roles, and track hours for non-exempt staff."
+    },
+    {
+      "sign": "A non-compete appears in a template used for California employees.",
+      "remedy": "Remove it and rely on confidentiality and a narrow customer non-solicitation instead."
+    },
+    {
+      "sign": "A California employment agreement assigns inventions without the statutory notice.",
+      "remedy": "Add the notice of the employee's retained inventions to the agreement."
+    },
+    {
+      "sign": "A severance agreement bars any negative statement about the company.",
+      "remedy": "Narrow it to knowingly false statements or exclude protected discussion of pay and conditions."
+    },
+    {
+      "sign": "Non-exempt California staff routinely miss meal or rest breaks.",
+      "remedy": "Schedule and record breaks; check the current pay premium for missed ones."
+    },
+    {
+      "sign": "Employment eligibility forms are incomplete, late or rest on the wrong documents.",
+      "remedy": "Audit them regularly and correct errors before a government audit does."
+    },
+    {
+      "sign": "The invention assignment says the employee agrees to assign future inventions rather than hereby assigns them.",
+      "remedy": "Use present assignment wording plus a promise to sign further documents; courts have read a promise to assign as leaving title with the employee until a later transfer. Check how courts in the relevant circuit treat the wording."
+    },
+    {
+      "sign": "A contractor or early founder wrote core code under a statement of work or informal arrangement with no written assignment.",
+      "remedy": "Get a signed assignment now, with consideration; do not rely on work-for-hire wording, which covers only limited categories for non-employees. Check the copyright statute's categories before relying on it."
+    }
+  ],
+  "check_questions": [
+    "A startup wants a one-year non-compete for an engineer who will work remotely from California; what would you advise and what would you offer in its place?",
+    "Why does an invention assignment that reaches everything an employee creates fail in some states, and how do you draft around that?",
+    "What facts decide whether a software developer is exempt from overtime?",
+    "What makes a non-disparagement clause in a severance agreement risky under federal labor law?",
+    "A key engineer resigns to join a competitor in a state that enforces non-competes, and her agreement has one; what would you want to find out before advising the company whether to sue?"
+  ],
+  "glossary": [
+    {
+      "term": "At-will employment",
+      "meaning": "Employment either side may end at any time for any lawful reason, with or without notice. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Exempt employee",
+      "meaning": "An employee whose duties and pay take the role outside overtime rules. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Non-compete",
+      "meaning": "A promise not to work for a competitor or compete for a period after leaving."
+    },
+    {
+      "term": "Non-solicitation",
+      "meaning": "A promise not to pursue the former employer's customers or recruit its employees for a period."
+    },
+    {
+      "term": "Invention assignment",
+      "meaning": "A clause transferring to the employer the rights in what the employee creates."
+    },
+    {
+      "term": "Protected concerted activity",
+      "meaning": "Employees acting together or discussing pay and working conditions, which federal labor law protects."
+    },
+    {
+      "term": "Form I-9",
+      "meaning": "The federal form an employer completes to verify a new hire's identity and authorization to work."
+    },
+    {
+      "term": "H-1B",
+      "meaning": "A temporary work visa for specialty occupations that usually require a bachelor's degree, often used for engineers."
+    },
+    {
+      "term": "Present assignment",
+      "meaning": "Wording that transfers rights now (hereby assigns), as opposed to a promise to transfer them later."
+    },
+    {
+      "term": "Independent contractor",
+      "meaning": "A worker who is not an employee; their work is not automatically owned by the hiring company without a written assignment. Check how it differs in your jurisdiction."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "ip-law"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "employment-law",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

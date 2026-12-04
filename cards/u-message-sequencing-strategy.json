@@ -1,0 +1,160 @@
+{
+  "id": "u-message-sequencing-strategy",
+  "kind": "habit",
+  "name": "Plan the message sequence",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "To move an audience to a decision, define the end point, judge where they stand now, and plan a series of timed messages through the steps between.",
+  "tags": [
+    "message-sequencing",
+    "persuasion",
+    "strategic-timing",
+    "communication-influence",
+    "executive-buy-in",
+    "negotiation-rounds",
+    "policy-rollout"
+  ],
+  "when_to_use": [
+    "You need an audience to reach a position that is too far from where they stand now to reach in one message.",
+    "Leadership must approve a costly compliance or privacy change that the business team currently sees as unnecessary.",
+    "A counterparty rejected a clause outright and the deal leaves time for several rounds before signing.",
+    "A new contract term or internal policy must be accepted by sales or customers who are used to the old one."
+  ],
+  "when_not": [
+    "The audience is already close to the position you need, so one clear message will do.",
+    "A crisis or a deadline that leaves no time for steps; the audience needs the full picture now.",
+    "The sequence would hold back facts the audience needs to decide, or would feel like a bait-and-switch to a counterparty."
+  ],
+  "key_ideas": [
+    "Persuasion is rarely one message; it is a series that moves an audience from where it is to where you need it to be.",
+    "Start from a clear end point: the decision or position you need at the close.",
+    "Judge honestly where the audience stands now, because the distance to the end point sets how many steps you need.",
+    "Plan intermediate positions, each a step the audience can accept, and time each message to land when they are ready for it.",
+    "Your read of where the audience stands is a guess. Test it with a short conversation before building the sequence on it.",
+    "Staging is not hiding. Each message should be complete and honest on its own, so that no later step feels like a reversal."
+  ],
+  "misconceptions": [
+    "A strong enough argument, made once, will move anyone.",
+    "Once the sequence is planned, it should be followed whatever the audience says.",
+    "Holding back the real ask until the audience is committed is a fair way to sequence."
+  ],
+  "criteria": [
+    {
+      "id": "defines-the-end-point",
+      "statement": "The answer states the decision or position the audience should reach.",
+      "nudge": "Say exactly what you need the audience to decide or accept.",
+      "smaller_steps": [
+        "What would the audience say or sign if this worked?"
+      ],
+      "reasoning": "Without a precise end point, messages drift. An experienced counsel names the exact decision needed before drafting anything."
+    },
+    {
+      "id": "assesses-the-starting-point",
+      "statement": "The answer judges where the audience stands now on the issue.",
+      "nudge": "Describe what the audience believes about this today.",
+      "smaller_steps": [
+        "What does the audience currently think the risk or benefit is?",
+        "Who could tell you what the audience is really worried about?"
+      ],
+      "reasoning": "The gap between the starting point and the end point decides how many steps are needed. Misjudging the start leads to messages the audience is not ready to hear. An experienced counsel tests the guess first, by asking someone close to the audience what worries them, before building on it."
+    },
+    {
+      "id": "identifies-the-waypoints",
+      "statement": "The answer names intermediate positions the audience must reach along the way.",
+      "nudge": "Break the distance into steps the audience could accept one at a time.",
+      "smaller_steps": [
+        "What smaller point must the audience accept before the main one makes sense?"
+      ],
+      "reasoning": "People move in steps they can accept. Each waypoint is a position the audience can agree to that makes the next one easier."
+    },
+    {
+      "id": "designs-the-sequence",
+      "statement": "The answer plans which message moves the audience to each waypoint.",
+      "nudge": "Match one message to each step.",
+      "smaller_steps": [
+        "Which message would move the audience to the first step?"
+      ],
+      "reasoning": "Each message has one job: carry the audience to the next waypoint. Messages that try to do several jobs at once tend to do none of them."
+    },
+    {
+      "id": "calibrates-the-timing",
+      "statement": "The answer decides when each message should be delivered.",
+      "nudge": "Ask when the audience will be ready for each message.",
+      "smaller_steps": [
+        "What needs to happen before the audience is ready for the next message?"
+      ],
+      "reasoning": "A message delivered too early meets resistance; too late, it misses the decision. Timing ties each message to the audience's readiness and to the calendar of the decision, such as a board meeting or a signing date. When the deadline is close, an expert shortens the sequence rather than letting the decision pass."
+    },
+    {
+      "id": "adapts-and-stays-candid",
+      "statement": "The answer plans what to watch for after each message, how to revise the remaining steps, and keeps each message complete and honest on its own.",
+      "nudge": "Decide in advance what response would make you change the next message.",
+      "smaller_steps": [
+        "What reply to the first message would tell you the plan needs to change?",
+        "Would the audience feel misled if they later saw your whole plan?"
+      ],
+      "reasoning": "A sequence is a set of guesses about how people will move. An expert watches each response and revises the rest. Leverage matters too: a counterparty that needs the deal will tolerate more steps than one that can walk away, and anyone who later feels steered will distrust everything that came before."
+    }
+  ],
+  "question_stems": {
+    "what": [
+      "What intermediate point must the audience accept first?"
+    ],
+    "when": [
+      "When is the decision actually made, and how much time does that leave to bring the audience along?"
+    ],
+    "where": [
+      "Where does the audience stand on this issue today?"
+    ],
+    "why": [
+      "Why would the audience accept an early, smaller point without first seeing where it leads?"
+    ],
+    "how": [
+      "How would you tell whether an opening message had moved the audience at all?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The whole argument goes into one long memo or email.",
+      "remedy": "Map the steps between where the audience is and where you need it, and plan a message for each."
+    },
+    {
+      "sign": "The sequence assumes where the audience stands without anyone having asked them.",
+      "remedy": "Test the starting point with a short conversation before sending the first message."
+    },
+    {
+      "sign": "The real ask appears only at the end and the audience feels steered.",
+      "remedy": "Say early where the conversation is heading, and let each message stand on its own."
+    },
+    {
+      "sign": "The sequence is still running when the decision is made.",
+      "remedy": "Work back from the decision date and shorten the steps to fit."
+    }
+  ],
+  "levels": {
+    "novice": "Makes the whole case in one message and is surprised when the audience does not move.",
+    "competent": "Plans several messages but does not start from where the audience actually stands or plan the steps in between.",
+    "expert": "Defines the end point, tests its guess of where the audience stands, plans steps it can accept, and revises the plan when a message lands differently than expected."
+  },
+  "examples": [
+    "A product counsel needs the leadership team of a fitness app to approve deleting old location data the product team wants to keep. She first shares a short note on a competitor's regulatory trouble over retained data, then a one-page view of what the app actually holds, and only then proposes a retention limit.",
+    "A vendor's counsel needs a large customer to accept a cap on liability for data loss, which the customer first rejects. In the next round she agrees a shared list of realistic loss scenarios, then shows what insurance covers each, and only then proposes a cap tied to that coverage."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-strategic-communication-architecture",
+      "u-temporal-strategic-analysis"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-message-sequencing-strategy",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

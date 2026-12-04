@@ -1,0 +1,132 @@
+{
+  "id": "cloud-infrastructure-agreements",
+  "kind": "topic",
+  "name": "Cloud infrastructure agreements",
+  "what_it_is": "Contracts for renting computing infrastructure or platforms over the internet: infrastructure as a service (raw servers, storage and networking), platform as a service (a managed environment to run code), and related cloud services. The recurring issues are who secures what, sharing hardware with other customers, where data sits, how capacity grows, and how hard it is to leave.",
+  "why_business_cares": "When a security incident or outage happens, the contract's split of responsibilities decides who bears it, and the provider is usually not liable for a customer's own misconfiguration. Costs that look small per unit, such as moving data out, add up, and proprietary tools can make leaving slow and expensive. Service credits rarely match what an outage costs the business, so for a critical workload the real protection is the customer's own design across zones or regions plus usable exit rights; and with large providers the room to change terms usually depends on how much spend the customer will commit.",
+  "usual_positions": [
+    "Shared responsibility: the provider secures the cloud itself (facilities, hardware, network up to the customer's boundary); the customer secures what it puts in the cloud (applications, data, access, keys it manages, backups), and the provider disclaims incidents caused by the customer's misconfiguration.",
+    "The split moves with the service model: under infrastructure as a service the customer runs operating systems, patches, network settings and backups; under platform as a service the provider takes the runtime, patches and databases; under software as a service the provider runs nearly everything but user data and access.",
+    "Data location: the customer picks a primary region, with exceptions for backup copies, disaster recovery replication, account metadata and logs processed elsewhere, transfers required by law, and support access with approval.",
+    "Multi-tenancy: the provider commits to logical separation between customers through virtualization, network segmentation, access controls and encryption; single-tenant or private infrastructure is available at a markedly higher price.",
+    "Elasticity: bursting above baseline is best-effort and may be throttled, the customer pays for all usage that auto-scaling creates, capacity is not guaranteed during extreme demand, and account and rate limits rise only on request.",
+    "Service levels: monthly uptime commitments with service credits that grow as availability falls, excluding the customer's own configurations and changes, scheduled maintenance on notice, force majeure and attacks aimed at the customer. Check whether credits are the sole remedy, whether they must be claimed within a deadline, and whether repeated failure allows termination.",
+    "Exit: the customer may export data at any time in standard formats without fees; after termination there is a short retrieval window before deletion; the provider may terminate without cause on longer notice; and migration help beyond tools and documentation costs extra."
+  ],
+  "what_to_ask": [
+    "Which service model is this, and which security tasks am I assuming the provider handles that the contract actually leaves with the customer?",
+    "Where will the data be stored and processed, counting backups, disaster recovery copies, metadata, logs and support access?",
+    "Are these the provider's standard online terms or an enterprise agreement, and what committed spend or reserved capacity would buy changes?",
+    "Is capacity committed or best-effort, and what account and rate limits apply?",
+    "What does the service level commitment cover, what does it exclude, and what credit applies at each level?",
+    "What will it cost to get data out: transfer fees, formats, tools and the retrieval period?",
+    "Which compliance commitments (independent security reports, health data, payment cards, government work) are offered, and only at a premium tier?",
+    "On termination, what notice applies to each side, how long is the retrieval window, and what refund and migration help follows?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The customer assumes the provider manages everything, including patching and access.",
+      "remedy": "Map each security task to a party under the shared responsibility clause for this service model."
+    },
+    {
+      "sign": "The customer treats region selection as a promise that data never leaves the region.",
+      "remedy": "Read the exceptions for backups, disaster recovery, metadata and logs, and test them against the customer's own obligations."
+    },
+    {
+      "sign": "No one has estimated the cost of moving data out.",
+      "remedy": "Model transfer-out fees for normal use and for a full exit before signing."
+    },
+    {
+      "sign": "The customer pays for capacity it does not use.",
+      "remedy": "Match commitments to measured demand and use auto-scaling for peaks."
+    },
+    {
+      "sign": "The build relies on proprietary interfaces and data formats.",
+      "remedy": "Favor standard interfaces, portable containers and standard export formats, and secure export rights in the contract."
+    },
+    {
+      "sign": "The customer assumes the provider's backups protect its data.",
+      "remedy": "Confirm who backs up what, and keep a customer-controlled backup and recovery plan."
+    },
+    {
+      "sign": "The agreement lets the provider change its policies, service terms or features by updating a web page.",
+      "remedy": "Seek notice of material adverse changes, a fixed version for the term, or a right to exit without penalty if a change hurts the customer."
+    },
+    {
+      "sign": "A business-critical workload rests on a single region with service credits as its only protection.",
+      "remedy": "Ask whether the client's architecture spans zones or regions, and negotiate a termination right for chronic failure."
+    }
+  ],
+  "check_questions": [
+    "A client's rented servers were breached through an unpatched operating system. Under a usual shared responsibility clause, who bears that incident?",
+    "A client chose a European region, and the provider's account logs are processed in the United States. What did choosing the region actually secure?",
+    "Which service level exclusion matters most to a client whose application is attacked directly, and why?",
+    "Why would a client push for a longer data retrieval window after termination?",
+    "A mid-sized client wants a guaranteed region, a 90-day retrieval window and a termination right for repeated outages, but will commit no minimum spend. Which one would you press for first, and why?"
+  ],
+  "glossary": [
+    {
+      "term": "Infrastructure as a service",
+      "meaning": "Renting servers, storage and networking, with the customer running the operating systems and everything above them."
+    },
+    {
+      "term": "Platform as a service",
+      "meaning": "A managed environment where the customer supplies code and data, and the provider runs the runtime, patches and databases."
+    },
+    {
+      "term": "Software as a service",
+      "meaning": "A finished application the provider runs; the customer manages its users, data and integrations."
+    },
+    {
+      "term": "Shared responsibility model",
+      "meaning": "The split under which the provider secures the cloud itself and the customer secures what it puts in it."
+    },
+    {
+      "term": "Multi-tenancy",
+      "meaning": "Many customers sharing the same physical infrastructure, kept apart by logical controls."
+    },
+    {
+      "term": "Noisy neighbor",
+      "meaning": "Another customer on shared hardware consuming resources and degrading your performance."
+    },
+    {
+      "term": "Data residency",
+      "meaning": "A commitment about the geographic region where data is stored and processed."
+    },
+    {
+      "term": "Egress fees",
+      "meaning": "Charges for moving data out of the provider's network."
+    },
+    {
+      "term": "Reserved capacity",
+      "meaning": "Capacity bought on a one- or multi-year commitment at a discount, with availability guaranteed."
+    },
+    {
+      "term": "Spot capacity",
+      "meaning": "Spare capacity sold at a deep discount that the provider can reclaim on short notice."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "context-aware-risk-calibration",
+      "data-agreements",
+      "data-protection",
+      "dynamic-legal-framework-construction",
+      "limitation-of-liability",
+      "multi-domain-expertise-synthesis",
+      "professional-services-agreements",
+      "saas-agreements",
+      "service-levels",
+      "systematic-risk-assessment-regulatory-overlay",
+      "termination"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "cloud-infrastructure-agreements",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

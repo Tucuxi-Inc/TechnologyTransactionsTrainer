@@ -1,0 +1,134 @@
+{
+  "id": "saas-agreements",
+  "kind": "topic",
+  "name": "SaaS subscription agreements",
+  "what_it_is": "A software-as-a-service (SaaS) agreement gives a customer the right to reach software that the vendor hosts and runs, over the internet, for a subscription term. It is a service relationship, not the transfer of a license to a copy: it sets who may use the service and how, the service levels the vendor commits to, who owns and may use the customer's data, fees and renewal, and what happens to the data when the relationship ends.",
+  "why_business_cares": "The vendor holds the customer's data and controls whether the service is up, so outages, data misuse, surprise renewals, price increases and the difficulty of leaving all land directly on the customer's operations and budget. For the vendor, the same terms decide predictable revenue and how much risk it carries for every customer at once. How hard to push depends on three facts worth finding before reading a clause: how badly an outage would hurt, what data will go in, and whether this vendor negotiates its paper at this deal size at all.",
+  "usual_positions": [
+    "The grant is a non-exclusive, non-transferable right to access and use the service during the term, for the customer's internal business purposes only, limited to a stated number of named or concurrent users, with no resale.",
+    "The vendor commits to a monthly uptime level, often 99.9%, measured by a stated formula, with scheduled maintenance, customer-caused problems and force majeure excluded; the remedy is service credits against fees, usually capped and often the sole remedy.",
+    "The customer owns its data; the vendor gets only a limited right to use it to provide the service, though vendors often keep rights in feedback and in aggregated or anonymized data.",
+    "Initial terms run one to three years and renew automatically unless a party gives notice, commonly 30 to 90 days before the term ends; renewal price increases are capped and need advance notice.",
+    "Each side's liability is capped, commonly at about twelve months of fees, and consequential damages are excluded for both; for data breaches a common middle ground is a separate, higher cap (a super-cap) rather than no cap at all.",
+    "The vendor indemnifies the customer if the service infringes someone else's intellectual property, with remedies of securing the right to continue, modifying, replacing, or terminating and refunding prepaid fees; the customer indemnifies for its own data and misuse.",
+    "On termination, access ends, the customer gets a window (commonly 30 to 90 days) to export its data, and the vendor then deletes it and certifies deletion on request."
+  ],
+  "what_to_ask": [
+    "How is uptime measured, what is excluded from the calculation, and what is the remedy when the commitment is missed?",
+    "What rights does the vendor take in customer data beyond what it needs to provide the service?",
+    "Where is the data stored and processed, including backups, disaster recovery sites and subprocessors, and is there a data processing addendum?",
+    "What security reports or certifications does the vendor hold, how recent are they, and does their scope cover the systems this customer will use?",
+    "What are the termination rights, for cause and for convenience, and how much notice does auto-renewal require?",
+    "How does the customer get its data out at the end: in what formats, over what period, and at what cost?",
+    "What is the liability cap, and which claims sit outside it?",
+    "Before marking up anything: how critical is this service, what data will go into it, and will this vendor change its standard terms for a deal of this size?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The contract renews automatically for another multi-year term unless notice is given months ahead, and nobody has the date.",
+      "remedy": "Negotiate annual renewal periods or a longer notice period that leaves time to evaluate the service before the deadline, plus a vendor reminder before the deadline and a named owner who calendars it."
+    },
+    {
+      "sign": "The uptime promise looks strong, but the only remedy for missing it is a promise to try to fix the problem.",
+      "remedy": "Ask for a schedule of service credits that grows as uptime falls, and a right to terminate for repeated failure."
+    },
+    {
+      "sign": "The customer's data can only come out through a short, manual export window, in the vendor's own format, with no API (a programmatic interface) and costly migration help.",
+      "remedy": "Secure automated export in standard formats, a longer retrieval period, documented APIs and reasonable pricing for transition help."
+    },
+    {
+      "sign": "The vendor's total liability is capped at a token amount far below what the customer pays.",
+      "remedy": "Set the cap at no less than twelve months of fees, with exceptions for indemnity and data breaches."
+    },
+    {
+      "sign": "The vendor may use customer data for any business purpose.",
+      "remedy": "Limit the vendor's use to delivering the service, with separate, express permission for analytics or training machine-learning models."
+    },
+    {
+      "sign": "Security is described only as industry standard, which cannot be checked.",
+      "remedy": "Ask for specific commitments: encryption in transit and at rest, a current independent audit report and regular penetration testing."
+    },
+    {
+      "sign": "The vendor may hand the data to any third party without telling the customer.",
+      "remedy": "Get a list of current subprocessors, advance notice of new ones, a right to object, and the vendor's liability for their failures."
+    },
+    {
+      "sign": "Every SaaS order gets the same full markup, whether it is a low-cost team tool holding no sensitive data or the system the business runs on.",
+      "remedy": "Sort the deal first by criticality, data sensitivity and spend; on a low-risk tool, accept the vendor's paper with a short list of must-haves and save negotiating capital for the deals that need it."
+    }
+  ],
+  "check_questions": [
+    "A vendor tells the business its contract guarantees 99.9% uptime with a full refund if it misses. What would you look for in the service level terms before repeating that promise?",
+    "A vendor selling into a hospital says its service meets health-privacy rules and holds a security audit report. What documents would you ask for before relying on that?",
+    "A small company is offered a three-year term that renews automatically with 90 days' notice to cancel, and the vendor says its terms are standard. If the vendor will move on only one point, which would you ask for?",
+    "Why does software escrow, where source code is held by a third party for release if the vendor fails, matter less for SaaS than for software the customer installs itself?",
+    "The vendor wants to train its AI features on customer data. What would the customer want settled in the agreement?"
+  ],
+  "glossary": [
+    {
+      "term": "SaaS",
+      "meaning": "Software as a service: software the vendor hosts and runs, which the customer reaches over the internet for a recurring fee instead of installing it."
+    },
+    {
+      "term": "Service level agreement (SLA)",
+      "meaning": "The vendor's measurable promises about availability, performance and support response, and the remedies when they are missed."
+    },
+    {
+      "term": "Service credit",
+      "meaning": "A reduction in future fees owed to the customer when the vendor misses a service level; usually capped and not a cash refund."
+    },
+    {
+      "term": "SOC 2 Type II report",
+      "meaning": "An independent auditor's report on whether a service provider's controls over security and related areas worked over a period of time, not just on one date. Read the period covered and the exceptions noted, not only the opinion."
+    },
+    {
+      "term": "ISO 27001",
+      "meaning": "An international standard for running an information security management system; certification comes from a third-party audit and has a scope and expiry date."
+    },
+    {
+      "term": "Data processing addendum (DPA)",
+      "meaning": "A contract addendum that sets the rules for how the vendor handles personal data on the customer's behalf: instructions, security, subprocessors and audit rights. Privacy laws can require specific terms in it; check which laws apply to this data and what each currently requires."
+    },
+    {
+      "term": "Subprocessor",
+      "meaning": "A third party, such as a cloud hosting provider, that the vendor uses to process customer data."
+    },
+    {
+      "term": "Auto-renewal",
+      "meaning": "A term under which the subscription renews by itself unless a party gives notice of non-renewal by a deadline."
+    },
+    {
+      "term": "Termination for convenience",
+      "meaning": "A right to end the agreement without having to show the other side breached it."
+    },
+    {
+      "term": "Business associate agreement (BAA)",
+      "meaning": "The contract a vendor handling protected health information signs with a health-care customer, setting how that information may be used and safeguarded. Check the current federal health-privacy rules for the terms it must contain."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "business-strategy-implementation-planning",
+      "cloud-infrastructure-agreements",
+      "context-aware-risk-calibration",
+      "data-agreements",
+      "data-protection",
+      "hierarchical-due-diligence",
+      "limitation-of-liability",
+      "multi-domain-expertise-synthesis",
+      "professional-services-agreements",
+      "service-levels",
+      "software-licensing",
+      "systematic-risk-assessment-regulatory-overlay",
+      "termination"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "saas-agreements",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

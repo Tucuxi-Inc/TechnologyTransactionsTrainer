@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Say a load spoils next spring and Tidewell blames our routing service: who at Larkspur gets the first call, and who pays?",
+    "key": {
+      "label": "Named the teams who carry it after signing",
+      "text": "The people who would live with an uncapped spoilage term are not the ones negotiating it, and they need a say before anyone agrees to it."
+    },
+    "second": {
+      "label": "Named the claims desk and finance",
+      "text": "Here that is Larkspur's two-person claims desk, which would field Tidewell's spoilage claims, and finance, which would pay them."
+    },
+    "third": {
+      "label": "Saw that our insurance does not cover cargo",
+      "text": "With no insurance behind cargo losses, an uncapped claim would be paid from Larkspur's own funds."
+    },
+    "reveal": "Ingrid negotiates the deal, but others live with the term. A spoilage claim would land on Larkspur's two-person claims desk, and finance would pay it. Larkspur's insurance does not cover cargo, so an uncapped claim would come from the company's own money. Neither team has seen Tidewell's request, so ask them before Ingrid says yes."
+  },
+  {
+    "question": "The ask is to sign by the 15th. Why that date, and not the week after?",
+    "key": {
+      "label": "Asked what the 15th is attached to",
+      "text": "The 15th was chosen for a reason, and how firmly to hold it depends on what it serves and whose need it is."
+    },
+    "second": {
+      "label": "Tied the 15th to the trade show",
+      "text": "The 15th serves Ingrid's plan to announce the partnership at a trade show on the 18th."
+    },
+    "third": {
+      "label": "Saw that Tidewell's own date is later",
+      "text": "Tidewell's own date is going live by September 1, and nothing in its draft turns on the 15th."
+    },
+    "reveal": "The 15th is tied to Ingrid's plan to announce the partnership at a trade show on the 18th. That is a real goal for Ingrid, but nothing in Tidewell's draft depends on it, and Tidewell's own date is going live by September 1. Knowing that tells you how much weight the 15th deserves when it presses against a term like unlimited liability."
+  },
+  {
+    "question": "Tidewell wants us to carry unlimited liability for spoiled cargo. How could we give Tidewell most of what it asks for and keep our exposure small?",
+    "key": {
+      "label": "Offered a yes with a condition attached",
+      "text": "Between agreeing outright and refusing there is a yes with a condition: Larkspur agrees once a stated term changes, so Tidewell still gets most of what it asked for."
+    },
+    "second": {
+      "label": "Kept a stated limit on spoilage claims",
+      "text": "The condition keeps a stated limit on spoilage claims, a separate sum or a multiple of the fees, rather than no cap at all."
+    },
+    "third": {
+      "label": "Tied liability to what our service controls",
+      "text": "Liability for spoilage applies only where Larkspur's outage caused it, not where a cooling unit failed or a driver left the route."
+    },
+    "reveal": "Offer a yes-if: Larkspur could agree to a separate, higher limit for spoilage claims, set at a stated sum, that applies only where Larkspur's outage caused the loss. Because the routing service only suggests routes and Tidewell's own equipment runs the cooling, that limit matches the risk Larkspur actually controls, and Ingrid has a specific counter-offer to send Tidewell's lawyer."
+  }
+]

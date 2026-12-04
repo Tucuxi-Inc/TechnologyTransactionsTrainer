@@ -1,0 +1,196 @@
+{
+  "id": "post-task-reflection-process-improvement",
+  "kind": "habit",
+  "name": "Learn from a finished matter",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "When a matter ends or nearly goes badly, trace it to root causes and change the process so it does not happen again.",
+  "tags": [
+    "root-cause-analysis",
+    "process-improvement",
+    "lessons-learned",
+    "post-mortem",
+    "near-miss",
+    "missed-deadline",
+    "playbook-update",
+    "hindsight-bias"
+  ],
+  "when_to_use": [
+    "A deal, negotiation or incident has just wrapped up, well or badly, and nobody has yet asked what to keep and what to change.",
+    "The same problem keeps coming back across matters, which points to a gap in process rather than a one-off slip.",
+    "A deadline or quality target was missed, or time was burned in a way likely to repeat on the next matter.",
+    "A near miss exposed a weak spot, even though no harm resulted this time."
+  ],
+  "when_not": [
+    "A matter that went smoothly needs only a light look at what to keep, not a full root-cause review.",
+    "The incident is still live, such as a breach or a deal at the brink: contain and resolve first, and review once it is stable.",
+    "A one-off, low-stakes matter unlikely to recur, where a short note to file costs less than a full review would save."
+  ],
+  "key_ideas": [
+    "A failure is worth something only if its lesson changes how work is done; a resolution to be more careful changes nothing.",
+    "Ask why it happened, then why that happened, until you reach a cause in the system rather than a symptom or a person.",
+    "Ask what process, had it existed or worked properly, would have prevented this.",
+    "A good fix prevents recurrence without adding so much overhead that people work around it, and comes with a way to tell whether it worked.",
+    "Judge decisions by what was known when they were made: a good call can end badly and a poor one end well, so outcome alone does not show what to change.",
+    "A lesson lasts only once it lives in a template, checklist or procedure, not just in the memory of the people who learned it."
+  ],
+  "misconceptions": [
+    "Resolving to be more careful next time counts as a fix.",
+    "The point of a review is to find out who made the mistake.",
+    "Writing the lessons down closes the loop.",
+    "Only failures are worth reviewing."
+  ],
+  "criteria": [
+    {
+      "id": "depth-matched-to-outcome",
+      "statement": "Sets the depth of review by what happened: a light look at what to keep after a success, a full root-cause review after a miss or near miss, and a cross-matter look when a problem recurs.",
+      "nudge": "Before starting, consider what kind of ending this was and how much review it has earned.",
+      "smaller_steps": [
+        "Did this matter succeed, miss a target, nearly fail, or repeat a problem seen before?"
+      ],
+      "reasoning": "Not every matter earns the same scrutiny. A success calls for noting what to preserve, while a miss calls for a full analysis. A near miss is treated like a failure and reviewed while memories are fresh. A problem that keeps recurring calls for looking across several matters at once."
+    },
+    {
+      "id": "gap-stated-and-measured",
+      "statement": "States what was expected and what actually happened, sizes the gap, names who was affected downstream, and sets out the timeline that led there.",
+      "nudge": "Pin down the gap before explaining it.",
+      "smaller_steps": [
+        "What was supposed to happen, and by when?",
+        "What happened instead, and who felt the effect?"
+      ],
+      "reasoning": "A review that starts with causes tends to argue about them. Setting out expected against actual, with the time lost or quality missed in numbers where possible, gives everyone the same facts. The timeline often shows where the matter turned."
+    },
+    {
+      "id": "systemic-cause-not-blame",
+      "statement": "Moves past the symptom and past individual error to the systemic factor that allowed it, including factors that cross team boundaries, and asks whether it was foreseeable.",
+      "nudge": "If the answer is a person's name, ask one more why.",
+      "smaller_steps": [
+        "What made it easy for a careful person to make this slip?"
+      ],
+      "reasoning": "Asking why recursively moves from what failed to what allowed the failure. A person's error is usually a symptom of a missing step, an unclear handoff or an absent check. Then separate causes you control, such as intake and briefing, from those the other side's leverage set, such as their paper or their deadline. The fix belongs on the first kind; the second calls for earlier warning or a fallback, not blame."
+    },
+    {
+      "id": "specific-proportionate-fix",
+      "statement": "Proposes a specific, implementable change that would have prevented this, weighs its overhead and side effects, and names how its effect will be measured.",
+      "nudge": "Picture the fix in use on the next matter.",
+      "smaller_steps": [
+        "What new problem could this change create?"
+      ],
+      "reasoning": "A vague resolution is not a control. The change should be concrete enough that someone can follow it on the next matter, and light enough that they will. Naming a measure up front is what lets you tell later whether it worked."
+    },
+    {
+      "id": "loop-closed-and-followed-up",
+      "statement": "Puts the change into the template, checklist or procedure itself, tells the people it affects, records the review for later, and schedules a follow-up to confirm the change was adopted and works.",
+      "nudge": "Ask what will make the lesson outlast the people who learned it.",
+      "smaller_steps": [
+        "Who owns the change, and when will someone check on it?"
+      ],
+      "reasoning": "Lessons that are written down but never built into the work fade. Updating the actual artifact people use, and telling them, is what turns a lesson into practice. A scheduled check catches a fix that was never adopted or did not help."
+    },
+    {
+      "id": "causal-story-tested",
+      "statement": "Treats its first explanation as a hypothesis, checks it against what was known at the time and against the view of people in other teams, and changes it if the facts point elsewhere.",
+      "nudge": "Ask what you would expect to see if your explanation were not the real cause.",
+      "smaller_steps": [
+        "What did we actually know at the moment that decision was made?",
+        "Who saw this from another side, and what would they say caused it?"
+      ],
+      "reasoning": "The first story is often the one that flatters the reviewer or blames the absent. Hindsight makes the warning signs look clearer than they were, so reconstruct what was known then. People in sales, procurement or engineering often saw a different cause. A fix built on an untested story can add overhead and leave the real gap open."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who outside legal watched this matter from another angle, and how would they explain the way it turned out?"
+    ],
+    "what": [
+      "What process, had it existed or worked, would have prevented this?",
+      "What from this matter applies beyond it, to the matters that come next?"
+    ],
+    "when": [
+      "When should someone check that any change made after this matter was adopted and works, and who should that be?"
+    ],
+    "why": [
+      "Why did this happen, and why did that happen?",
+      "Why might the first cause that comes to mind be only what looks like the cause in hindsight?"
+    ],
+    "how": [
+      "How could what this matter teaches persist after the people who lived through it move on?"
+    ],
+    "whether": [
+      "Will whatever comes out of this review change a template, checklist or procedure, or only leave a resolution to be more careful?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The action item reads 'be more careful next time'.",
+      "remedy": "Name a specific control: a checklist step, a template field, a calendar trigger with an owner."
+    },
+    {
+      "sign": "The review names a person as the cause.",
+      "remedy": "Ask what let a reasonable person make that slip, and fix that."
+    },
+    {
+      "sign": "Lessons are documented but nothing about the work changes.",
+      "remedy": "Change the template or procedure itself and give each change an owner and a date."
+    },
+    {
+      "sign": "Nobody checks later whether the fix took.",
+      "remedy": "Schedule a follow-up to confirm the change was adopted and helped."
+    },
+    {
+      "sign": "A frank written review of an incident that may lead to a dispute is drafted and circulated widely before anyone thinks about who may later read it.",
+      "remedy": "Before writing conclusions, ask litigation counsel how the review should be run and recorded, and keep facts separate from opinions."
+    }
+  ],
+  "levels": {
+    "novice": "Treats the matter as closed, or pins it on one person, and resolves to be more careful next time with no change to how the work is done.",
+    "competent": "Holds a review, names the obvious cause and proposes a fix, but takes the first explanation at face value and does not check later whether the fix was adopted or worked.",
+    "expert": "Tests its own causal story against what was known at the time, fixes the systemic cause within the team's control with a specific control, and schedules a check that it worked."
+  },
+  "examples": [
+    "A software subscription renewed for three more years because the window to give notice of non-renewal passed unnoticed. The review finds no one owned notice dates after signing. The fix adds notice dates to the contract intake form and a calendar alert owned by the business lead, with a quarterly check that alerts are firing.",
+    "A customer deal at Larkspur Analytics closed two weeks early. A short review finds that walking the sales lead through the fallback positions before the first call cut two rounds of markup, and the team makes that briefing a standard step.",
+    "A shared drive link sent to a vendor nearly exposed another customer's pricing exhibit; a colleague caught it before it opened. Counsel treats the near miss as a failure, finds that folders were organized by deal team rather than by recipient, and changes the sharing template. A month later counsel checks two outgoing packages."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "cross-functional-constraint-synthesis",
+      "document-lifecycle-intelligence",
+      "epistemic-validation-reconciliation",
+      "information-architecture-flow",
+      "multi-dimensional-risk-architecture",
+      "precedent-based-reasoning",
+      "strategic-communication-framing",
+      "strategic-multi-objective-optimization",
+      "strategic-timing-window-recognition-enhanced",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-depth-calibration",
+        "adds": "Treat a near miss like a failure and review it while memories are fresh, give a success only a short note on what to keep, and look across matters when a problem keeps coming back.",
+        "reviewed": true
+      },
+      {
+        "card": "u-outcome-assessment",
+        "adds": "Set what was expected against what happened, in numbers where possible, with who downstream felt it and the timeline, before anyone argues about causes; the timeline often shows where it turned.",
+        "reviewed": true
+      },
+      {
+        "card": "u-post-task-reflection",
+        "adds": "Ask why until you reach a cause in the system rather than a person, judge decisions by what was known then, and build the fix into the template or checklist with an owner and a dated check.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "post-task-reflection-process-improvement",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

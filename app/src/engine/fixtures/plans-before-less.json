@@ -1,0 +1,2684 @@
+{
+ "stubs next 0": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-071",
+     "criterion": "c1",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-083",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-042",
+     "criterion": "c1",
+     "reason": "Bears on this scenario's deal topic."
+    }
+   ],
+   "industry": "cloud infrastructure provider",
+   "dealType": "API integration partnership",
+   "topics": [
+    "stub-topic-5"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "adversary",
+    "evidence",
+    "audience"
+   ],
+   "anchor": "stub-071"
+  }
+ },
+ "stubs look-alike 0": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-020",
+     "criterion": "c1",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-001",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-029",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "edtech company",
+   "dealType": "SaaS vendor agreement",
+   "topics": [
+    "stub-topic-0"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "adversary",
+    "audience",
+    "stakes"
+   ],
+   "anchor": "stub-020"
+  }
+ },
+ "stubs next 1": {
+  "calls": 12,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-100",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-027",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-036",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-116",
+     "criterion": "c1",
+     "reason": "Practiced once; this is a second, different case."
+    }
+   ],
+   "industry": "gaming company",
+   "dealType": "enterprise software license",
+   "topics": [
+    "stub-topic-8"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "adversary",
+    "audience",
+    "evidence",
+    "stakes"
+   ],
+   "anchor": "stub-116"
+  }
+ },
+ "stubs look-alike 1": {
+  "calls": 12,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-022",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-001",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-030",
+     "criterion": "c1",
+     "reason": "Bears on this scenario's deal topic."
+    },
+    {
+     "habit": "stub-057",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "legal tech company",
+   "dealType": "white-label licensing",
+   "topics": [
+    "stub-topic-9"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "adversary",
+    "evidence",
+    "stakes",
+    "audience"
+   ],
+   "anchor": "stub-022"
+  }
+ },
+ "stubs next 2": {
+  "calls": 14,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-017",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-021",
+     "criterion": "c1",
+     "reason": "Bears on this scenario's deal topic."
+    },
+    {
+     "habit": "stub-032",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-067",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-119",
+     "criterion": "c1",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-058",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "real estate tech",
+   "dealType": "SaaS vendor agreement",
+   "topics": [
+    "stub-topic-4"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "audience",
+    "stakes",
+    "assumptions",
+    "depth",
+    "adversary",
+    "evidence"
+   ],
+   "anchor": "stub-119"
+  }
+ },
+ "stubs look-alike 2": {
+  "calls": 14,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-004",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-012",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-080",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-112",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-091",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-088",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "HR tech company",
+   "dealType": "data licensing deal",
+   "topics": [
+    "stub-topic-2"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "audience",
+    "depth",
+    "evidence",
+    "adversary",
+    "assumptions",
+    "stakes"
+   ],
+   "anchor": "stub-091"
+  }
+ },
+ "stubs next 3": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-054",
+     "criterion": "c1",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-045",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-102",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "edtech company",
+   "dealType": "consulting services agreement",
+   "topics": [
+    "stub-topic-5"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "assumptions",
+    "audience",
+    "adversary"
+   ],
+   "anchor": "stub-054"
+  }
+ },
+ "stubs look-alike 3": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-100",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-001",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-057",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "healthtech platform",
+   "dealType": "OEM agreement",
+   "topics": [
+    "stub-topic-0"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "evidence",
+    "adversary",
+    "stakes"
+   ],
+   "anchor": "stub-100"
+  }
+ },
+ "stubs next 4": {
+  "calls": 12,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-049",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-050",
+     "criterion": "c1",
+     "reason": "Bears on this scenario's deal topic."
+    },
+    {
+     "habit": "stub-102",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-042",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    }
+   ],
+   "industry": "fintech startup",
+   "dealType": "joint venture",
+   "topics": [
+    "stub-topic-5"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "depth",
+    "adversary",
+    "evidence",
+    "assumptions"
+   ],
+   "anchor": "stub-042"
+  }
+ },
+ "stubs look-alike 4": {
+  "calls": 12,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-102",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-100",
+     "criterion": "c1",
+     "reason": "Bears on this scenario's deal topic."
+    },
+    {
+     "habit": "stub-020",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-047",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "healthtech platform",
+   "dealType": "API integration partnership",
+   "topics": [
+    "stub-topic-0"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "depth",
+    "evidence",
+    "adversary",
+    "assumptions"
+   ],
+   "anchor": "stub-102"
+  }
+ },
+ "stubs next 5": {
+  "calls": 14,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-072",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-079",
+     "criterion": "c1",
+     "reason": "Bears on this scenario's deal topic."
+    },
+    {
+     "habit": "stub-082",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-043",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-035",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-025",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "cybersecurity vendor",
+   "dealType": "technology acquisition",
+   "topics": [
+    "stub-topic-3"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "audience",
+    "assumptions",
+    "evidence",
+    "adversary",
+    "stakes",
+    "depth"
+   ],
+   "anchor": "stub-072"
+  }
+ },
+ "stubs look-alike 5": {
+  "calls": 14,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-112",
+     "criterion": "c1",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-043",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-118",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-058",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-029",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-047",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "e-commerce marketplace",
+   "dealType": "OEM agreement",
+   "topics": [
+    "stub-topic-9"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "stakes",
+    "depth",
+    "adversary",
+    "evidence",
+    "assumptions",
+    "audience"
+   ],
+   "anchor": "stub-112"
+  }
+ },
+ "stubs next 6": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-007",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-118",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-092",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    }
+   ],
+   "industry": "edtech company",
+   "dealType": "joint venture",
+   "topics": [
+    "stub-topic-4"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "depth",
+    "adversary",
+    "stakes"
+   ],
+   "anchor": "stub-092"
+  }
+ },
+ "stubs look-alike 6": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-104",
+     "criterion": "c1",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-084",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-005",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "edtech company",
+   "dealType": "data processing agreement",
+   "topics": [
+    "stub-topic-2"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "stakes",
+    "assumptions",
+    "depth"
+   ],
+   "anchor": "stub-104"
+  }
+ },
+ "stubs next 7": {
+  "calls": 12,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-048",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-096",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-107",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-016",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "gaming company",
+   "dealType": "reseller arrangement",
+   "topics": [
+    "stub-topic-5"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "depth",
+    "assumptions",
+    "stakes",
+    "evidence"
+   ],
+   "anchor": "stub-048"
+  }
+ },
+ "stubs look-alike 7": {
+  "calls": 12,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-077",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-073",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-076",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-062",
+     "criterion": "c1",
+     "reason": "Practiced once; this is a second, different case."
+    }
+   ],
+   "industry": "fintech startup",
+   "dealType": "consulting services agreement",
+   "topics": [
+    "stub-topic-10"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "audience",
+    "stakes",
+    "depth",
+    "assumptions"
+   ],
+   "anchor": "stub-062"
+  }
+ },
+ "stubs next 8": {
+  "calls": 14,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-017",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-118",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-119",
+     "criterion": "c1",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-039",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-009",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-099",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "AI/ML startup",
+   "dealType": "strategic partnership",
+   "topics": [
+    "stub-topic-11"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "evidence",
+    "adversary",
+    "assumptions",
+    "depth",
+    "stakes",
+    "audience"
+   ],
+   "anchor": "stub-119"
+  }
+ },
+ "stubs look-alike 8": {
+  "calls": 14,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-102",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-014",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-020",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-077",
+     "criterion": "c1",
+     "reason": "Bears on this scenario's deal topic."
+    },
+    {
+     "habit": "stub-068",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-039",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "HR tech company",
+   "dealType": "enterprise software license",
+   "topics": [
+    "stub-topic-2"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "assumptions",
+    "evidence",
+    "audience",
+    "depth",
+    "adversary",
+    "stakes"
+   ],
+   "anchor": "stub-102"
+  }
+ },
+ "stubs next 9": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-014",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-107",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-095",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    }
+   ],
+   "industry": "fintech startup",
+   "dealType": "OEM agreement",
+   "topics": [
+    "stub-topic-3"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "depth",
+    "stakes",
+    "audience"
+   ],
+   "anchor": "stub-095"
+  }
+ },
+ "stubs look-alike 9": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-022",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-000",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-001",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    }
+   ],
+   "industry": "fintech startup",
+   "dealType": "SaaS vendor agreement",
+   "topics": [
+    "stub-topic-0"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "evidence",
+    "depth",
+    "stakes"
+   ],
+   "anchor": "stub-001"
+  }
+ },
+ "stubs next 10": {
+  "calls": 12,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-104",
+     "criterion": "c1",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-077",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-106",
+     "criterion": "c1",
+     "reason": "Bears on this scenario's deal topic."
+    },
+    {
+     "habit": "stub-105",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "healthtech platform",
+   "dealType": "platform integration",
+   "topics": [
+    "stub-topic-2"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "adversary",
+    "audience",
+    "depth",
+    "assumptions"
+   ],
+   "anchor": "stub-104"
+  }
+ },
+ "stubs look-alike 10": {
+  "calls": 12,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-007",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-006",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-034",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-020",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "logistics platform",
+   "dealType": "OEM agreement",
+   "topics": [
+    "stub-topic-5"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "audience",
+    "depth",
+    "adversary",
+    "stakes"
+   ],
+   "anchor": "stub-007"
+  }
+ },
+ "stubs next 11": {
+  "calls": 14,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-035",
+     "criterion": "c1",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-030",
+     "criterion": "c1",
+     "reason": "Bears on this scenario's deal topic."
+    },
+    {
+     "habit": "stub-051",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-010",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-008",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-057",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "cloud infrastructure provider",
+   "dealType": "SaaS vendor agreement",
+   "topics": [
+    "stub-topic-3"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "stakes",
+    "audience",
+    "evidence",
+    "adversary",
+    "depth",
+    "assumptions"
+   ],
+   "anchor": "stub-035"
+  }
+ },
+ "stubs look-alike 11": {
+  "calls": 14,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-010",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-026",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-113",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-060",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-036",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-005",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "AI/ML startup",
+   "dealType": "API integration partnership",
+   "topics": [
+    "stub-topic-3"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "audience",
+    "evidence",
+    "depth",
+    "stakes",
+    "adversary",
+    "assumptions"
+   ],
+   "anchor": "stub-026"
+  }
+ },
+ "stubs next 12": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-101",
+     "criterion": "c1",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-082",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-047",
+     "criterion": "c1",
+     "reason": "Bears on this scenario's deal topic."
+    }
+   ],
+   "industry": "enterprise SaaS company",
+   "dealType": "technology acquisition",
+   "topics": [
+    "stub-topic-4"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "evidence",
+    "depth",
+    "stakes"
+   ],
+   "anchor": "stub-101"
+  }
+ },
+ "stubs look-alike 12": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-027",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-050",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-116",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "e-commerce marketplace",
+   "dealType": "technology acquisition",
+   "topics": [
+    "stub-topic-10"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "depth",
+    "stakes",
+    "assumptions"
+   ],
+   "anchor": "stub-027"
+  }
+ },
+ "stubs next 13": {
+  "calls": 12,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-061",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-109",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-083",
+     "criterion": "c1",
+     "reason": "Bears on this scenario's deal topic."
+    },
+    {
+     "habit": "stub-106",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    }
+   ],
+   "industry": "cybersecurity vendor",
+   "dealType": "API integration partnership",
+   "topics": [
+    "stub-topic-2"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "stakes",
+    "depth",
+    "evidence",
+    "audience"
+   ],
+   "anchor": "stub-106"
+  }
+ },
+ "stubs look-alike 13": {
+  "calls": 12,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-101",
+     "criterion": "c1",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-078",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-019",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-064",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "logistics platform",
+   "dealType": "API integration partnership",
+   "topics": [
+    "stub-topic-4"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "depth",
+    "stakes",
+    "evidence",
+    "adversary"
+   ],
+   "anchor": "stub-101"
+  }
+ },
+ "stubs next 14": {
+  "calls": 14,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-076",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-014",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-109",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-007",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-106",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-115",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "gaming company",
+   "dealType": "SaaS vendor agreement",
+   "topics": [
+    "stub-topic-4"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "depth",
+    "audience",
+    "adversary",
+    "stakes",
+    "assumptions",
+    "evidence"
+   ],
+   "anchor": "stub-076"
+  }
+ },
+ "stubs look-alike 14": {
+  "calls": 14,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-072",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-030",
+     "criterion": "c1",
+     "reason": "Bears on this scenario's deal topic."
+    },
+    {
+     "habit": "stub-021",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-056",
+     "criterion": "c1",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-058",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-068",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "healthtech platform",
+   "dealType": "enterprise software license",
+   "topics": [
+    "stub-topic-3"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "stakes",
+    "assumptions",
+    "adversary",
+    "audience",
+    "depth",
+    "evidence"
+   ],
+   "anchor": "stub-056"
+  }
+ },
+ "stubs next 15": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-015",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-026",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-005",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    }
+   ],
+   "industry": "healthtech platform",
+   "dealType": "technology acquisition",
+   "topics": [
+    "stub-topic-8"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "evidence",
+    "adversary",
+    "assumptions"
+   ],
+   "anchor": "stub-005"
+  }
+ },
+ "stubs look-alike 15": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-084",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-015",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-077",
+     "criterion": "c1",
+     "reason": "Bears on this scenario's deal topic."
+    }
+   ],
+   "industry": "legal tech company",
+   "dealType": "enterprise software license",
+   "topics": [
+    "stub-topic-2"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "evidence",
+    "adversary",
+    "audience"
+   ],
+   "anchor": "stub-084"
+  }
+ },
+ "stubs next 16": {
+  "calls": 12,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-037",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-045",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-049",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-065",
+     "criterion": "c1",
+     "reason": "Bears on this scenario's deal topic."
+    }
+   ],
+   "industry": "healthtech platform",
+   "dealType": "reseller arrangement",
+   "topics": [
+    "stub-topic-9"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "evidence",
+    "stakes",
+    "assumptions",
+    "depth"
+   ],
+   "anchor": "stub-037"
+  }
+ },
+ "stubs look-alike 16": {
+  "calls": 12,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-017",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-022",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-042",
+     "criterion": "c1",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "stub-053",
+     "criterion": "c1",
+     "reason": "Bears on this scenario's deal topic."
+    }
+   ],
+   "industry": "cloud infrastructure provider",
+   "dealType": "API integration partnership",
+   "topics": [
+    "stub-topic-11"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "audience",
+    "depth",
+    "evidence",
+    "assumptions"
+   ],
+   "anchor": "stub-017"
+  }
+ },
+ "stubs next 17": {
+  "calls": 14,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-001",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-008",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-011",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-085",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-013",
+     "criterion": "c1",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-075",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "HR tech company",
+   "dealType": "co-development agreement",
+   "topics": [
+    "stub-topic-7"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "audience",
+    "evidence",
+    "assumptions",
+    "stakes",
+    "adversary",
+    "depth"
+   ],
+   "anchor": "stub-013"
+  }
+ },
+ "stubs look-alike 17": {
+  "calls": 14,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "stub-069",
+     "criterion": "c2",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "stub-113",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-059",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-024",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-075",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    },
+    {
+     "habit": "stub-047",
+     "criterion": "c1",
+     "reason": "Applies in this kind of situation."
+    }
+   ],
+   "industry": "e-commerce marketplace",
+   "dealType": "enterprise software license",
+   "topics": [
+    "stub-topic-9"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "evidence",
+    "stakes",
+    "assumptions",
+    "depth",
+    "adversary",
+    "audience"
+   ],
+   "anchor": "stub-069"
+  }
+ },
+ "frozen next 0": {
+  "calls": 0,
+  "plan": {
+   "source": "seed",
+   "scenarioId": "friday-signature",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Part of this reviewed scenario."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Part of this reviewed scenario."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Part of this reviewed scenario."
+    }
+   ]
+  }
+ },
+ "frozen look-alike 0": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case."
+    }
+   ],
+   "industry": "edtech company",
+   "dealType": "SaaS vendor agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "adversary",
+    "audience",
+    "stakes"
+   ],
+   "anchor": "offer-a-yes-if"
+  }
+ },
+ "frozen next 1": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "gaming company",
+   "dealType": "OEM agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "assumptions",
+    "adversary",
+    "evidence"
+   ],
+   "anchor": "who-else-is-affected"
+  }
+ },
+ "frozen look-alike 1": {
+  "calls": 1,
+  "plan": null
+ },
+ "frozen next 2": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case."
+    }
+   ],
+   "industry": "AI/ML startup",
+   "dealType": "SaaS vendor agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "depth",
+    "adversary",
+    "assumptions"
+   ],
+   "anchor": "offer-a-yes-if"
+  }
+ },
+ "frozen look-alike 2": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case."
+    }
+   ],
+   "industry": "cloud infrastructure provider",
+   "dealType": "consulting services agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "assumptions",
+    "adversary",
+    "audience"
+   ],
+   "anchor": "offer-a-yes-if"
+  }
+ },
+ "frozen next 3": {
+  "calls": 13,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "stakes",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Not met yet."
+    }
+   ],
+   "industry": "fintech startup",
+   "dealType": "consulting services agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "evidence",
+    "adversary",
+    "assumptions"
+   ],
+   "anchor": "offer-a-yes-if"
+  }
+ },
+ "frozen look-alike 3": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "healthtech platform",
+   "dealType": "OEM agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "evidence",
+    "adversary",
+    "stakes"
+   ],
+   "anchor": "who-else-is-affected"
+  }
+ },
+ "frozen next 4": {
+  "calls": 13,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "routine",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Not met yet."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "cybersecurity vendor",
+   "dealType": "enterprise software license",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "depth",
+    "audience",
+    "evidence"
+   ],
+   "anchor": "who-else-is-affected"
+  }
+ },
+ "frozen look-alike 4": {
+  "calls": 1,
+  "plan": null
+ },
+ "frozen next 5": {
+  "calls": 13,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Not met yet."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "gaming company",
+   "dealType": "technology acquisition",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "depth",
+    "audience",
+    "assumptions"
+   ],
+   "anchor": "who-else-is-affected"
+  }
+ },
+ "frozen look-alike 5": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case."
+    }
+   ],
+   "industry": "fintech startup",
+   "dealType": "data processing agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "audience",
+    "stakes",
+    "evidence"
+   ],
+   "anchor": "offer-a-yes-if"
+  }
+ },
+ "frozen next 6": {
+  "calls": 0,
+  "plan": {
+   "source": "seed",
+   "scenarioId": "friday-signature",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Part of this reviewed scenario."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Part of this reviewed scenario."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Part of this reviewed scenario."
+    }
+   ]
+  }
+ },
+ "frozen look-alike 6": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case."
+    }
+   ],
+   "industry": "edtech company",
+   "dealType": "data processing agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "stakes",
+    "assumptions",
+    "depth"
+   ],
+   "anchor": "offer-a-yes-if"
+  }
+ },
+ "frozen next 7": {
+  "calls": 13,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Not met yet."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "HR tech company",
+   "dealType": "strategic partnership",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "evidence",
+    "assumptions",
+    "audience"
+   ],
+   "anchor": "who-else-is-affected"
+  }
+ },
+ "frozen look-alike 7": {
+  "calls": 1,
+  "plan": null
+ },
+ "frozen next 8": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "IoT platform",
+   "dealType": "reseller arrangement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "evidence",
+    "audience",
+    "depth"
+   ],
+   "anchor": "who-else-is-affected"
+  }
+ },
+ "frozen look-alike 8": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "cybersecurity vendor",
+   "dealType": "platform integration",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "assumptions",
+    "audience",
+    "stakes"
+   ],
+   "anchor": "who-else-is-affected"
+  }
+ },
+ "frozen next 9": {
+  "calls": 13,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "too_little_info",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Met before, not yet practiced."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "HR tech company",
+   "dealType": "reseller arrangement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "depth",
+    "adversary",
+    "stakes"
+   ],
+   "anchor": "who-else-is-affected"
+  }
+ },
+ "frozen look-alike 9": {
+  "calls": 1,
+  "plan": null
+ },
+ "frozen next 10": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "enterprise SaaS company",
+   "dealType": "data licensing deal",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "adversary",
+    "audience",
+    "assumptions"
+   ],
+   "anchor": "who-else-is-affected"
+  }
+ },
+ "frozen look-alike 10": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "cloud infrastructure provider",
+   "dealType": "OEM agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "adversary",
+    "assumptions",
+    "depth"
+   ],
+   "anchor": "who-else-is-affected"
+  }
+ },
+ "frozen next 11": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "edtech company",
+   "dealType": "API integration partnership",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "adversary",
+    "assumptions",
+    "evidence"
+   ],
+   "anchor": "who-else-is-affected"
+  }
+ },
+ "frozen look-alike 11": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "edtech company",
+   "dealType": "white-label licensing",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "depth",
+    "assumptions",
+    "evidence"
+   ],
+   "anchor": "who-else-is-affected"
+  }
+ },
+ "frozen next 12": {
+  "calls": 0,
+  "plan": {
+   "source": "seed",
+   "scenarioId": "friday-signature",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Part of this reviewed scenario."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Part of this reviewed scenario."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Part of this reviewed scenario."
+    }
+   ]
+  }
+ },
+ "frozen look-alike 12": {
+  "calls": 1,
+  "plan": null
+ },
+ "frozen next 13": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Practiced once; this is a second, different case."
+    }
+   ],
+   "industry": "edtech company",
+   "dealType": "joint venture",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "evidence",
+    "adversary",
+    "audience"
+   ],
+   "anchor": "offer-a-yes-if"
+  }
+ },
+ "frozen look-alike 13": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "gaming company",
+   "dealType": "OEM agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "audience",
+    "adversary",
+    "evidence"
+   ],
+   "anchor": "why-now"
+  }
+ },
+ "frozen next 14": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "enterprise SaaS company",
+   "dealType": "white-label licensing",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "depth",
+    "evidence",
+    "assumptions"
+   ],
+   "anchor": "who-else-is-affected"
+  }
+ },
+ "frozen look-alike 14": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "fintech startup",
+   "dealType": "OEM agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "audience",
+    "adversary",
+    "assumptions"
+   ],
+   "anchor": "why-now"
+  }
+ },
+ "frozen next 15": {
+  "calls": 13,
+  "plan": {
+   "source": "generate",
+   "level": "guided",
+   "kind": "breaks_usual",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Not met yet."
+    }
+   ],
+   "industry": "real estate tech",
+   "dealType": "consulting services agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": null,
+   "lenses": [
+    "stakes",
+    "depth",
+    "audience"
+   ],
+   "anchor": "offer-a-yes-if"
+  }
+ },
+ "frozen look-alike 15": {
+  "calls": 1,
+  "plan": null
+ },
+ "frozen next 16": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "supported",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "after-the-sale",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "logistics platform",
+   "dealType": "API integration partnership",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "assumptions",
+    "stakes",
+    "audience"
+   ],
+   "anchor": "why-now"
+  }
+ },
+ "frozen look-alike 16": {
+  "calls": 1,
+  "plan": null
+ },
+ "frozen next 17": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "cost-of-moving",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "a-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "logistics platform",
+   "dealType": "platform integration",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "stakes",
+    "assumptions",
+    "adversary"
+   ],
+   "anchor": "who-else-is-affected"
+  }
+ },
+ "frozen look-alike 17": {
+  "calls": 11,
+  "plan": {
+   "source": "generate",
+   "level": "independent",
+   "kind": "contrast_pair",
+   "targets": [
+    {
+     "habit": "who-else-is-affected",
+     "criterion": "who-says-yes",
+     "reason": "Practiced once; this is a second, different case."
+    },
+    {
+     "habit": "why-now",
+     "criterion": "what-date-is-for",
+     "reason": "Works with the first habit of this session."
+    },
+    {
+     "habit": "offer-a-yes-if",
+     "criterion": "an-actionable-condition",
+     "reason": "Works with the first habit of this session."
+    }
+   ],
+   "industry": "real estate tech",
+   "dealType": "consulting services agreement",
+   "topics": [
+    "liability-caps"
+   ],
+   "contrastWith": "friday-signature",
+   "lenses": [
+    "audience",
+    "depth",
+    "adversary"
+   ],
+   "anchor": "who-else-is-affected"
+  }
+ }
+}

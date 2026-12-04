@@ -1,0 +1,148 @@
+{
+  "id": "u-contingency-planning",
+  "kind": "habit",
+  "name": "Prepare Plan B in advance",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Before a deal, launch or negotiation that matters, name what could fail, prepare fallbacks for the risks that count, and set the trigger to switch.",
+  "tags": [
+    "fallback positions",
+    "risk management",
+    "walk-away point",
+    "preemptive thinking",
+    "vendor exit planning",
+    "deal timelines",
+    "launch readiness"
+  ],
+  "when_to_use": [
+    "Going into a negotiation without a defined fallback position or walk-away point on the terms that matter most.",
+    "A launch or deal date depends on a vendor, a regulator's view, or another team delivering on time.",
+    "Signing with a sole-source vendor whose failure would stop the product, with no exit or transition plan.",
+    "An early step, such as a security review or board approval, would block everything after it if it failed."
+  ],
+  "when_not": [
+    "A risk that is both unlikely and minor, where preparing a fallback costs more than the problem would.",
+    "The problem has already happened; respond to it now, then plan for the next one once the dust settles.",
+    "A routine, low-value deal on standard terms, where a full fallback ladder would slow it for nothing."
+  ],
+  "key_ideas": [
+    "For any plan you care about, you should be able to finish the sentence: if this fails, I will do that. If you cannot, you are hoping, not planning.",
+    "Start by naming what could fail: key dependencies, assumptions that might prove false, and outside factors that could disrupt progress.",
+    "Contingencies cost something, so weigh each risk by how likely and how severe it is, and invest only where the return justifies it.",
+    "A fallback needs a trigger: a defined signal and decision point for switching, so you neither switch too early nor too late.",
+    "Having fallbacks lets you act with confidence, because the downside is covered; planning them while calm produces better options than improvising in a crisis.",
+    "In a negotiation, your best alternative if this deal fails sets how hard you can push; knowing it, and guessing the other side's, turns a fallback into leverage."
+  ],
+  "misconceptions": [
+    "Planning for success is enough; problems can be dealt with when they arise.",
+    "Preparing a backup signals pessimism or a lack of confidence in the plan.",
+    "Full commitment to a single plan is the strongest position."
+  ],
+  "criteria": [
+    {
+      "id": "invests-where-risk-warrants",
+      "statement": "Prepares fallbacks for risks that are likely or severe, and consciously accepts risks that are both unlikely and minor.",
+      "nudge": "Sort the risks before you plan for any of them.",
+      "smaller_steps": [
+        "Which of these risks is most likely, and which would hurt most?",
+        "Who in the business can tell you how likely this one really is?"
+      ],
+      "reasoning": "Contingency planning has a cost, so it goes where the return justifies it. Counsel checks the likelihood guess with the people closest to it, such as engineering on a vendor's uptime or sales on a counterparty's urgency, rather than trusting their own sense. A risk high on either likelihood or impact earns a fallback; one low on both is accepted on purpose, and the client is told."
+    },
+    {
+      "id": "triggers-are-defined",
+      "statement": "Defines in advance the signal that activates a fallback, acts on it when it is met, and gathers more information when it is unclear.",
+      "nudge": "Ask how you would know the main plan is failing.",
+      "smaller_steps": [
+        "What event or signal would tell you to switch?",
+        "Who has authority to make the switch when that signal comes?"
+      ],
+      "reasoning": "Pre-planned triggers allow a fast response. Counsel agrees the trigger and the decision-maker with the client beforehand, for example dropping to the fallback cap if the other side refuses twice, so nobody improvises at the table. When the signal is unclear, more information comes before the switch."
+    },
+    {
+      "id": "options-kept-open",
+      "statement": "Keeps options open when uncertainty is high and commits more fully to the main path when uncertainty is low.",
+      "nudge": "Gauge how uncertain the situation really is.",
+      "smaller_steps": [
+        "What would it cost to keep a second path open for now?",
+        "What would you need to learn to feel safe committing?"
+      ],
+      "reasoning": "Options have value under uncertainty. Keeping a second vendor in diligence or a termination-for-convenience right costs money or leverage, so counsel asks what that option buys and what fact would let the client drop it. When uncertainty is low, full commitment is cheaper and can win better terms."
+    },
+    {
+      "id": "cascades-are-interrupted",
+      "statement": "Recognizes where one failure could set off others and plans a way to interrupt the chain, planning independent risks separately.",
+      "nudge": "Look for failures that would knock over the next step.",
+      "smaller_steps": [
+        "If this step fails, what else stops working?"
+      ],
+      "reasoning": "Cascading failures need a system-level response. A key vendor's outage can breach the client's own customer commitments, so counsel lines up the vendor's service levels, transition help and data return with what the client has promised downstream. Independent risks each get their own contingency."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who holds the leverage if the main plan fails, you or the other side?"
+    ],
+    "what": [
+      "What could fail in this plan, and what does it depend on?",
+      "What would the client do if the step this plan most depends on fell through?",
+      "What is the client's best alternative if this plan does not go ahead as hoped?"
+    ],
+    "how": [
+      "How would the client see early that the path it is counting on has started to go off course?"
+    ],
+    "whether": [
+      "Is this risk worth preparing for, given how likely and how severe it is?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The plan has a single path and no answer to what happens if a key step fails.",
+      "remedy": "Finish the sentence 'if this fails, I will…' for each key risk point."
+    },
+    {
+      "sign": "A fallback exists but nobody has said when it should be used.",
+      "remedy": "Define the trigger and the decision point for switching."
+    },
+    {
+      "sign": "Every conceivable risk gets a backup, and planning crowds out the work.",
+      "remedy": "Rank risks by likelihood and impact; accept the minor ones on purpose."
+    },
+    {
+      "sign": "The fallback position is revealed early in the negotiation, so it becomes the new opening offer.",
+      "remedy": "Keep fallbacks internal and move to them only when the agreed trigger is met."
+    }
+  ],
+  "levels": {
+    "novice": "Shows no contingency thinking; the answer would be surprised by problems that were predictable.",
+    "competent": "Plans for the obvious risks but leaves fallbacks vague and says nothing about when to switch or who decides.",
+    "expert": "Ranks the risks, tests its own assumptions, pre-agrees fallbacks and triggers with the client, and prices what keeping each option open costs."
+  },
+  "examples": [
+    "A team pursuing a goal writes down in advance: if the first approach stalls by a set date, they will move to a named alternative, and they set aside the resources that alternative needs.",
+    "Before negotiating a hosting deal with Brightwell Cloud, counsel and the client agree the ideal liability cap, a fallback cap, and that they will walk away if the vendor refuses uncapped data-breach exposure, since a second provider is already in diligence."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-approach-selection",
+      "u-error-detection",
+      "u-goal-decomposition",
+      "u-post-task-reflection",
+      "u-progress-monitoring",
+      "u-resource-pre-allocation",
+      "u-strategy-adjustment",
+      "u-strategy-selection"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-contingency-planning",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "why-now",
+  "kind": "habit",
+  "name": "Why now",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When a deadline is pushing you, find out what it is really attached to and what moving it would cost.",
+  "tags": ["deadlines", "pressure", "leverage"],
+  "when_to_use": [
+    "Someone says a deal must be signed by a certain date",
+    "The date seems to be doing more work than the terms are"
+  ],
+  "when_not": [
+    "The date is set by law or a court and cannot move"
+  ],
+  "key_ideas": [
+    "Deadlines are often real for one side and soft for the other.",
+    "A date has a reason behind it, and the reason tells you how firm it is.",
+    "Pressure is a fact about the deal, not a reason to skip your questions."
+  ],
+  "misconceptions": [
+    "Treating every deadline as fixed because the business says it is."
+  ],
+  "criteria": [
+    {
+      "id": "what-date-is-for",
+      "statement": "Asks what the deadline is attached to, such as a quarter end, a launch or a budget cycle.",
+      "nudge": "A date usually exists because something else depends on it. What might that something be here?",
+      "smaller_steps": [
+        "What happens on the business side if the signature comes the Monday after?"
+      ],
+      "reasoning": "Counsel who knows the reason behind a date can judge how firm it is. A quarter end matters to a sales target. A court date matters to everyone. They look the same in an email and are very different in practice."
+    },
+    {
+      "id": "cost-of-moving",
+      "statement": "Weighs what it would cost to move the date against what it would cost to give way.",
+      "nudge": "Put the price of waiting next to the price of agreeing now. Which is easier to recover from?",
+      "smaller_steps": [
+        "If the date slips, what is lost, and can it be won back?"
+      ],
+      "reasoning": "A slipped quarter is a known, bounded cost. A term that is hard to undo can run for years. Experienced counsel compares the two before deciding how much weight the date deserves."
+    }
+  ],
+  "question_stems": {
+    "why": ["Why this date and not the next one?"],
+    "what": ["What changes for us if it slips a week?"],
+    "when": ["When does the other side's own deadline fall?"]
+  },
+  "pitfalls": [
+    { "sign": "You hurry because the email says urgent.", "remedy": "Ask what the date is attached to before you change how you review." }
+  ],
+  "levels": {
+    "novice": "Takes the deadline as given and works to it.",
+    "competent": "Asks why the date matters when it feels tight.",
+    "expert": "Learns the reason, weighs the cost of moving it and tells the business plainly what each choice costs."
+  },
+  "examples": [
+    "A customer wants a signature by the end of the month. Their own budget year does not close until fall."
+  ],
+  "links": {
+    "comes_after": ["who-else-is-affected"],
+    "works_with": ["offer-a-yes-if"],
+    "general_moves": []
+  },
+  "provenance": { "origin": "model_drafted", "reviewed": true, "reviewer": "Kevin Keller", "reviewed_on": "2026-11-26", "source_skill": "draft" },
+  "depth": "teaching",
+  "sample_only": true
+}

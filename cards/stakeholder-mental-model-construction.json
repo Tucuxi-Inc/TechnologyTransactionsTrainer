@@ -1,0 +1,176 @@
+{
+  "id": "stakeholder-mental-model-construction",
+  "kind": "habit",
+  "name": "Map what each party wants",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Build a working picture of each party's goals, limits, beliefs, mood and authority so you can predict their moves and shape a deal they can accept.",
+  "tags": [
+    "stakeholder-analysis",
+    "theory-of-mind",
+    "social-reasoning",
+    "negotiation",
+    "interests-vs-positions",
+    "decision-authority",
+    "counterparty-alternatives"
+  ],
+  "when_to_use": [
+    "A deal needs sign-off from procurement, security and a business sponsor on the other side, and it is unclear which of them will push back.",
+    "A counterparty takes a position that looks unreasonable, such as refusing a standard clause, and why it does so is unclear, with a reply still to be sent.",
+    "Parties' interests conflict and you need a path that each of them can accept.",
+    "Sales, product and finance want different things from the same contract and you need them aligned before the next turn of the draft."
+  ],
+  "when_not": [
+    "A simple matter with one decision maker whose position is already clear.",
+    "You can simply ask the person what they need and why: ask, rather than build a model by inference.",
+    "A non-negotiable form or click-through where no party's reaction will change the terms."
+  ],
+  "key_ideas": [
+    "People act sensibly given the constraints and goals they perceive. If a party's behavior looks irrational, you have probably mismapped their constraints, goals or beliefs.",
+    "For each key party, model five things: goals, constraints, information and beliefs, emotional state, and decision authority. Mark which parts you know and which you are guessing, and check the guesses that matter most.",
+    "Separate stated positions from underlying interests; a different mechanism can often meet the same interest.",
+    "Look past formal authority: informal influence, and who advises the decision maker, often shape the outcome.",
+    "Different parties can legitimately weigh the same criteria differently; do not force agreement where their operations justify different priorities.",
+    "Anticipate what each party will need to see and have it ready before they ask; surprise is a sign someone is working from incomplete information."
+  ],
+  "misconceptions": [
+    "The other side shares your goals, constraints and information.",
+    "A party's stated position is what they actually need.",
+    "The person with formal authority is the only one who matters.",
+    "A party that behaves unexpectedly is being irrational."
+  ],
+  "criteria": [
+    {
+      "id": "fill-gaps-that-matter",
+      "statement": "Gathers more information before acting when a party with significant influence on the outcome is poorly understood.",
+      "nudge": "Consider which party's view you are least sure of.",
+      "smaller_steps": [
+        "Whose reaction would most change the outcome, and what do you not know about them?"
+      ],
+      "reasoning": "When a party has real influence on the outcome and the picture of them is thin, an experienced counsel finds out more before proceeding. A thin model leads to predictions that miss and persuasion that misfires."
+    },
+    {
+      "id": "update-on-surprises",
+      "statement": "Revises the model when a party acts against prediction, reassessing their constraints, goals or beliefs instead of assuming irrationality.",
+      "nudge": "Think about what would have to be true for their move to make sense.",
+      "smaller_steps": [
+        "What constraint might this party face that you have not accounted for?",
+        "How could you check that guess with them before relying on it?"
+      ],
+      "reasoning": "Behavior that contradicts the model is a sign the model has a gap, not that the party is deficient. Counsel go back over constraints, goals and beliefs and ask what would make the move sensible from where that party sits."
+    },
+    {
+      "id": "prioritize-who-to-model",
+      "statement": "When time is short, models first the parties who combine decision authority with impact on the outcome.",
+      "nudge": "Look for who can say yes or no, and whose answer moves the deal most.",
+      "smaller_steps": [
+        "Which party can most change the outcome, and can they decide alone?"
+      ],
+      "reasoning": "Not every party needs a full model. Under time pressure, counsel rank parties by decision authority and impact on the outcome together, since parties high on both drive results. They also ask who can veto without being the signer, such as a security reviewer whose objection the buyer's executive will not override."
+    },
+    {
+      "id": "let-the-model-shape-approach",
+      "statement": "Uses what it has learned about each party to choose what to emphasize, which analysis to lead with and how to frame the proposal.",
+      "nudge": "Consider what this party would need to hear first.",
+      "smaller_steps": [
+        "Is this party more worried about risk, the relationship or a rule that binds them?"
+      ],
+      "reasoning": "The model decides which tools come next. A risk-averse party gets the risk analysis up front; a party that values the relationship gets a tone and pace to match; a party bound by regulation gets the regulatory analysis first."
+    },
+    {
+      "id": "map-each-side-s-fallback",
+      "statement": "Considers what each party would do if no agreement is reached, and uses that to judge how hard each can push and what outcome is realistic.",
+      "nudge": "Think about where each party goes if this deal falls through.",
+      "smaller_steps": [
+        "Which side would be hurt more by walking away, and does the other side know it?"
+      ],
+      "reasoning": "Leverage comes largely from each side's best alternative if talks fail, often called the walk-away option. A vendor with many buyers, or a customer that has already started building in-house, can hold firm on terms; a party with no good alternative cannot. Counsel ask whether their read of the other side's options is known or assumed, since an overestimate of their own leverage leads to asks that stall the deal."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who influences the person who decides for the other side?"
+    ],
+    "what": [
+      "What does the other side need for the deal to count as a success on its side?",
+      "What does the other side believe that may not be true?",
+      "What would each party do if there were no deal at all?"
+    ],
+    "why": [
+      "Why might the other side's position make sense from where it sits?"
+    ],
+    "how": [
+      "How could you find out what is limiting the other side before you build your position on it?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Assumes the other side reasons from the same goals and facts as you.",
+      "remedy": "Build a separate model for each party from their own premises."
+    },
+    {
+      "sign": "Argues directly against a party's stated position.",
+      "remedy": "Look for the interest beneath it and another way to meet it."
+    },
+    {
+      "sign": "Considers only formal authority and stated positions.",
+      "remedy": "Map informal influence, mood and underlying motives too."
+    },
+    {
+      "sign": "Dismisses an unexpected move as irrational.",
+      "remedy": "Recheck the party's constraints, goals and beliefs."
+    },
+    {
+      "sign": "Treats an inferred motive as fact and builds the strategy on it.",
+      "remedy": "Mark guesses as guesses and test the important ones before relying on them."
+    }
+  ],
+  "levels": {
+    "novice": "Names the obvious parties and assumes they share the same goals.",
+    "competent": "Maps each party's stated interests and recognizes some of their constraints.",
+    "expert": "Builds an explicit model of each key party's goals, limits, beliefs, mood, authority and fallback, tests it against what they do, and revises it when they surprise."
+  },
+  "examples": [
+    "Before pitching a data-sharing pilot to a hospital customer, counsel at Fernhill Analytics prepares a short summary of the security review, expecting the customer's privacy officer to ask for it.",
+    "A vendor insists on a liability cap that seems unreasonably low. Counsel learns the vendor's insurance tops out near that figure and proposes a separate, higher cap for data breaches backed by a specific policy.",
+    "Sales and finance both object to a customer's payment terms for different reasons; counsel maps each team's concern and proposes terms that meet both."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "behavioral-trajectory-forecasting",
+      "coalition-possibility-mapping",
+      "document-lifecycle-intelligence",
+      "information-revelation-strategy",
+      "multi-dimensional-risk-architecture",
+      "organizational-political-intelligence",
+      "recursive-intention-modeling",
+      "stakeholder-mental-state-inference",
+      "strategic-communication-framing",
+      "strategic-multi-objective-optimization",
+      "strategic-timing-window-recognition-enhanced",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-relationship-leverage-analysis",
+        "adds": "Counsel asks where each side goes if the deal falls through and whether that read is known or assumed, since overestimating the client's own leverage leads to asks that stall the deal.",
+        "reviewed": true
+      },
+      {
+        "card": "u-stakeholder-assessment-validation",
+        "adds": "When a party acts against prediction, counsel asks what constraint would make the move sensible, such as an insurance limit behind a low cap, and checks that guess with them before relying on it.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "stakeholder-mental-model-construction",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

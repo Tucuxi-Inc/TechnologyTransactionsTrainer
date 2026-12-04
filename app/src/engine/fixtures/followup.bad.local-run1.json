@@ -1,0 +1,42 @@
+[
+  {
+    "case": "friday-signature point 1, guided, nudge, gap missing_idea",
+    "index": 0,
+    "question": "Dana asked you for a yes. Who besides Dana will have to live with that yes once the deal is signed?",
+    "line": "Think about the day something goes badly a year from now. Who is in the room that day?",
+    "say": "nudge",
+    "text": "You identified that the company must live with the wording, which shows the habit of looking at who else is affected. If a data breach happens a year from now, who else is in the room when the fallout starts?"
+  },
+  {
+    "case": "friday-signature point 3, guided, smaller, gap incomplete",
+    "index": 5,
+    "question": "You do not want to say a flat yes, and a flat no will stall the deal. What is a version of yes you could offer Dana?",
+    "line": "What is the smallest change that would let you say yes?",
+    "say": "smaller",
+    "text": "You showed a habit of offering a yes-if, which means giving a conditional agreement instead of a simple yes or no. If you were buying a car and the seller refused to remove a dent, what specific change would make you agree to buy it?"
+  },
+  {
+    "case": "run1 point 1, guided, smaller, gap incomplete",
+    "index": 7,
+    "question": "What is this deal supposed to achieve, and how will you know in six months whether it is?",
+    "line": "What result would make this deal worth having signed a year from now?",
+    "say": "smaller",
+    "text": "You identified the product as the goal, which shows you are planning the deal's execution by looking for a final result. What specific result would make this deal worth having signed a year from now?"
+  },
+  {
+    "case": "run3 point 1, supported, smaller, gap incomplete",
+    "index": 10,
+    "question": "NexaFlow wants to use Delaware law for simplicity, but given their global operations, what other places might have a legal hook on this deal?",
+    "line": "Where are the users and the data, not just the offices?",
+    "say": "smaller",
+    "text": "You identified that Europe might matter, showing your habit of mapping every jurisdiction in play. Where are the actual users and the data stored?"
+  },
+  {
+    "case": "run3 point 2, supported, smaller, gap incomplete",
+    "index": 12,
+    "question": "Beyond the signatories, who else is impacted by the data flow in this deal, and what specific risks do they face?",
+    "line": "Whose data will move or be stored under this deal?",
+    "say": "smaller",
+    "text": "You identified how NexaFlow employees are affected, which shows your habit of mapping who the deal affects. Whose specific data will move or be stored under this deal?"
+  }
+]

@@ -1,0 +1,179 @@
+{
+  "id": "regulatory-strategy-formulation",
+  "kind": "habit",
+  "name": "Plan a regulatory strategy",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Treat regulation as ground to engage, not a wall to dodge: read the regulators, choose a pathway and its timing, and build credibility that pays later.",
+  "tags": [
+    "regulatory strategy",
+    "approval pathway",
+    "regulatory relations",
+    "enforcement risk",
+    "proactive engagement",
+    "regulatory positioning",
+    "product launch approval",
+    "regulatory inquiry response"
+  ],
+  "when_to_use": [
+    "A new product or service needs a regulator's approval, license or sign-off before or soon after launch.",
+    "The business is weighing an opportunity whose value turns on how a regulator will treat it.",
+    "A corporate structure or business model is being designed and its regulatory treatment is a live question.",
+    "A regulator has opened an inquiry, or the company is deciding whether to comment on a proposed rule."
+  ],
+  "when_not": [
+    "The requirement is settled and routine, and the only task is to file the standard form on time.",
+    "The open question is still what a rule or guidance document means: interpret it before choosing a strategy.",
+    "The regulator is already adverse in litigation and every contact must run through defense counsel's plan."
+  ],
+  "key_ideas": [
+    "Start by mapping which regulators have authority over the activity, where their reach overlaps or conflicts, and where authority is unclear or still forming.",
+    "Read each regulator's posture: its current enforcement priorities, its past stance on similar activity, its capacity to enforce, and its policy direction.",
+    "Set objectives on three levels: the minimum of compliance, the optimal of competitive advantage through positioning, and the stretch of a rule environment that favors the business model.",
+    "Each pathway trades speed against risk: early consultation builds rapport but shows the company's hand, a standard filing is predictable, expedited review invites scrutiny, and launching then notifying is fastest and riskiest.",
+    "Regulatory dealings are a repeated game: reputation built through consistent, transparent and technically sound communication carries into the next matter.",
+    "A strategy is watched and adjusted: track developments, read the regulator's signals, and keep the relationship up through quiet periods."
+  ],
+  "misconceptions": [
+    "Regulation is a fixed obstacle; the only question is how to get around it at the least cost.",
+    "Regulatory work is only a compliance cost and cannot create competitive advantage.",
+    "Launching first and telling the regulator afterward is just a faster route with a little more risk."
+  ],
+  "criteria": [
+    {
+      "id": "maps-regulators-and-authority",
+      "statement": "Identifies every regulator with authority over the activity, notes overlaps and conflicts, and flags where authority is unclear or evolving.",
+      "nudge": "Think about who else could claim this activity.",
+      "smaller_steps": [
+        "Which regulator could say this activity falls under its rules?",
+        "Where is a regulator's authority over this activity still being argued?"
+      ],
+      "reasoning": "Strategy starts with knowing who can act. Overlapping regulators can pull in different directions, and gray areas are where both risk and room to shape outcomes sit. Counsel tests the assumption that the obvious regulator is the only one, since a second regulator surfacing late can reset the whole timeline."
+    },
+    {
+      "id": "reads-regulator-posture",
+      "statement": "Assesses each relevant regulator's enforcement priorities, history on similar activity, capacity to enforce and policy direction, plus the company's history with it.",
+      "nudge": "Look at what this regulator has done lately, not only what its rules say.",
+      "smaller_steps": [
+        "How has this regulator treated similar products in the past?",
+        "What would this regulator gain by making an example of the first company to try this?"
+      ],
+      "reasoning": "The same rule carries different risk depending on whether the regulator is focused on it, able to enforce it and politically minded to. Past dealings with the company shape how open the door is. Leverage matters too: an established firm the regulator relies on for information has more room than a startup that would be its first test case."
+    },
+    {
+      "id": "sets-tiered-objectives",
+      "statement": "States the minimum, optimal and stretch regulatory objectives for the matter and ties them to the business goal.",
+      "nudge": "Ask what the business would gain beyond bare compliance.",
+      "smaller_steps": [
+        "What regulatory outcome would give this business an edge over its competitors?"
+      ],
+      "reasoning": "Compliance is the floor, not the goal. Naming the optimal and stretch outcomes shows whether it is worth investing in positioning or advocacy at all."
+    },
+    {
+      "id": "weighs-pathway-options",
+      "statement": "Compares the available pathways on benefits, drawbacks, timeline and risk, and picks one that fits the business's goals and tolerance.",
+      "nudge": "Line the routes up against speed and risk side by side.",
+      "smaller_steps": [
+        "What does going to the regulator early cost the company, and what does it buy?",
+        "Where would the company stand if the regulator said no after an early consultation?"
+      ],
+      "reasoning": "Every route trades time against risk. Early consultation buys feedback and rapport at the cost of showing the company's hand, while launching first buys speed at the price of enforcement exposure. Counsel plays each route forward to its likely ending, and confirms first whether prior approval is legally required, since then launching first is not a route at all."
+    },
+    {
+      "id": "designs-the-engagement",
+      "statement": "Chooses proactive or reactive engagement, formal or informal channels, timing against business milestones, and the message and positioning.",
+      "nudge": "Line up the regulatory calendar with the launch calendar.",
+      "smaller_steps": [
+        "Which business milestone does the regulator's answer need to arrive before?"
+      ],
+      "reasoning": "How and when the company speaks to a regulator is part of the strategy, not an afterthought. Timing the approach against product milestones avoids a launch waiting on an answer nobody asked for in time."
+    },
+    {
+      "id": "builds-credibility-in-execution",
+      "statement": "Prepares every regulatory communication, documents interactions and commitments, follows through on every representation, and discloses issues proactively when appropriate.",
+      "nudge": "Consider what the regulator will remember from this exchange.",
+      "smaller_steps": [
+        "What has the company already told this regulator that it must now honor?"
+      ],
+      "reasoning": "Credibility is built by consistency, transparency and technical competence. A broken representation costs more in the next matter than it saved in this one. Before volunteering an issue, counsel checks with litigation counsel what the disclosure could waive or set in motion."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who at the regulator would want to act on activity like this, and what would they gain?"
+    ],
+    "what": [
+      "What regulatory outcome would count as a win beyond bare compliance?",
+      "What is the company assuming about this regulator that it has not tested?"
+    ],
+    "when": [
+      "When does the company need to know the regulator's view for the business's plans to stay on track?"
+    ],
+    "how": [
+      "How would going to the regulator early change the risk of what the business wants to do?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The team defaults to the standard filing without asking whether another pathway fits better.",
+      "remedy": "Lay out the pathway options with their benefits, drawbacks, timelines and risks before choosing."
+    },
+    {
+      "sign": "Commitments made to a regulator in a meeting are not written down or tracked.",
+      "remedy": "Document each interaction and commitment and assign someone to follow through."
+    },
+    {
+      "sign": "The strategy is set once and not revisited as the regulator's signals change.",
+      "remedy": "Track regulatory developments and adjust the approach when the regulator's posture shifts."
+    },
+    {
+      "sign": "Advocacy for a friendlier rule starts before anyone checks the registration, disclosure or ethics rules that govern it.",
+      "remedy": "Confirm which advocacy rules apply to the planned outreach before the first meeting or comment."
+    }
+  ],
+  "levels": {
+    "novice": "Treats regulation as a fixed obstacle, takes the default filing route, and engages the regulator only when made to.",
+    "competent": "Maps the regulators and their posture, compares pathway options on speed, cost and risk, and plans when and how to engage.",
+    "expert": "Tests what it assumes about the regulator's appetite, weighs the company's leverage and history, and picks the pathway whose likely outcome serves the business, not just the fastest."
+  },
+  "examples": [
+    "Fernhill Pay plans a new instant-payout feature. Counsel maps two regulators with possible authority, finds one has recently focused on similar products, and recommends an early informal consultation before the build is finished, accepting that it reveals the plan early.",
+    "Ostrava Health, a digital health startup, faces a proposed rule that would treat its app as a regulated device. Counsel sets compliance as the minimum and a clarifying carve-out as the stretch goal, and files a technically detailed comment.",
+    "Quillmark, a three-person startup, would be the first company a state regulator reviews for a new lending product. Counsel expects the regulator to want a cautious precedent, assumes little leverage, and chooses a complete standard filing over a rushed expedited one."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "cross-jurisdictional-coordination",
+      "regulatory-guidance-interpretation",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-compliance-strategy-integration",
+        "adds": "Counsel sets three objectives, a compliance floor, an optimal position that gives a competitive edge, and a stretch rule environment, to see whether positioning or advocacy is worth the investment.",
+        "reviewed": true
+      },
+      {
+        "card": "u-decision-authority-mapping",
+        "adds": "Counsel tests the assumption that the obvious regulator is the only one, since a second regulator surfacing late can reset the whole timeline, and flags where authority is unclear or still forming.",
+        "reviewed": true
+      },
+      {
+        "card": "u-strategy-selection",
+        "adds": "Counsel compares consultation, standard filing, expedited review and launch-then-notify on speed against exposure, and plays each forward to its likely ending given the regulator's posture and the company's leverage.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "regulatory-strategy-formulation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

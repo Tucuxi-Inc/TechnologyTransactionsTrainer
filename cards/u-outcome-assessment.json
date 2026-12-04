@@ -1,0 +1,156 @@
+{
+  "id": "u-outcome-assessment",
+  "kind": "habit",
+  "name": "Judging how it turned out",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "When a task ends, compare what was achieved with the original goals, adjusted for what changed, and ask whether you succeeded at the right thing.",
+  "tags": [
+    "outcome-analysis",
+    "goal-comparison",
+    "success-measurement",
+    "evaluation",
+    "post-signing-review",
+    "negotiation-debrief",
+    "decision-vs-outcome"
+  ],
+  "when_to_use": [
+    "A contract has just signed, and your business lead or general counsel is waiting to hear how the terms compare with what you set out to get.",
+    "A product launch you reviewed has gone live, and you are deciding whether the legal approach worked.",
+    "You have to report results to someone and want the report to be accurate.",
+    "A claim or dispute tests a clause you negotiated, showing how well the risk allocation actually held."
+  ],
+  "when_not": [
+    "The work is still underway and the question is how it is progressing, not how it turned out.",
+    "The deal has just signed and the terms that matter most, such as indemnities, will only show their worth if a claim arises; do not call them yet."
+  ],
+  "key_ideas": [
+    "An assessment asks not only whether you succeeded but whether you succeeded at the right thing.",
+    "Judge against the criteria set at the start, adjusted if conditions changed, not against whatever standard seems right afterward.",
+    "Results are rarely all or nothing: partial success and productive failure are real outcomes worth naming.",
+    "Side effects and secondary costs belong in the assessment, not only the stated goal.",
+    "Attribute each gap to its cause, whether the approach, the execution or outside factors, because each calls for a different fix.",
+    "A good result can follow a poor decision, and a poor result a sound one; judge the decision by what was known and controllable at the time."
+  ],
+  "misconceptions": [
+    "If it feels like it went well, it went well.",
+    "Every outcome is either a success or a failure.",
+    "Meeting the stated goal is all that matters."
+  ],
+  "criteria": [
+    {
+      "id": "call-the-result",
+      "statement": "Reaches a clear judgment: success where all primary criteria are met, partial success needing analysis where some are, and failure needing diagnosis where none are.",
+      "nudge": "Line up the result against each goal in turn.",
+      "smaller_steps": [
+        "Which of the original goals were fully met?",
+        "What is the gap on the goals that were not?"
+      ],
+      "reasoning": "A clear judgment is what lets you respond to an outcome properly. Partial success is the most common result and the most informative, because the gaps show where to look."
+    },
+    {
+      "id": "adjust-for-context",
+      "statement": "Adjusts the success criteria before judging when conditions changed significantly, and applies the original criteria strictly when they did not.",
+      "nudge": "Ask whether the goal still made sense by the end.",
+      "smaller_steps": [
+        "What changed between the start and the finish that affected the goal?"
+      ],
+      "reasoning": "A fair assessment accounts for changed conditions. Missing a goal that should have changed is not necessarily failure, but holding to the original criteria when nothing changed keeps the assessment honest. An experienced counsel also asks what the parties' leverage made achievable, because judging against the opening ask rather than the realistic range makes every deal look like a loss."
+    },
+    {
+      "id": "find-the-cause",
+      "statement": "Attributes each gap to the approach, the execution or outside factors, and adjusts the approach, the execution or the expectations accordingly.",
+      "nudge": "Separate the plan from how it was carried out.",
+      "smaller_steps": [
+        "Would a better-executed version of the same plan have closed this gap?",
+        "With only what you knew at the time, would you make the same call again?"
+      ],
+      "reasoning": "Correct attribution leads to the correct response. Blaming execution for a flawed plan, or the plan for poor execution, repeats the problem next time. An experienced counsel also checks whether the decision was sound given what was known then, because a good result from a poor call teaches a misleading lesson."
+    },
+    {
+      "id": "look-past-the-headline",
+      "statement": "Calls a result a qualified success when the main goal was met at high secondary cost, and a productive failure when the goal was missed but something valuable was learned.",
+      "nudge": "Look at what else the outcome produced or cost.",
+      "smaller_steps": [
+        "What did reaching this goal cost that was not part of the plan?"
+      ],
+      "reasoning": "A single-dimension assessment misses important outcomes. Costs, side effects and lessons all shape whether the result was worth it."
+    },
+    {
+      "id": "report-it-honestly",
+      "statement": "States the result plainly to the people who need it, including shortfalls and their causes, and says what to carry into the next deal or renewal.",
+      "nudge": "Think about what the reader of your report will do with it.",
+      "smaller_steps": [
+        "What would you tell a colleague taking over this account at renewal?",
+        "Which shortfall would the business most want to know about?"
+      ],
+      "reasoning": "The point of an assessment is a better next decision, so it has to reach the people who make it. An experienced counsel resists the pull to report only the wins, because a business lead who learns of a weak term later loses trust in every report. Naming what to change at renewal turns the assessment into leverage for the next round."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who needs to hear how this turned out, including any gap against the goals, before similar work begins again?"
+    ],
+    "what": [
+      "What did success look like when this work started?",
+      "What could this work realistically have achieved, given the leverage and constraints in play at the start?"
+    ],
+    "why": [
+      "Why did the result land where it did on each goal, and was any gap down to the approach, the execution or outside events?"
+    ],
+    "how": [
+      "How sound was the original call, measured against the information available when it was made?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "You declare success because it felt like it went well.",
+      "remedy": "Write down the original criteria and check each one."
+    },
+    {
+      "sign": "You judge the result against today's standards rather than the goals you set.",
+      "remedy": "Retrieve the original goals, then adjust them only for conditions that truly changed."
+    },
+    {
+      "sign": "You look only at the stated goal and miss the side effects.",
+      "remedy": "Ask what else the outcome produced or cost, in the short and long term."
+    },
+    {
+      "sign": "You count a deal as a loss because it fell short of your opening position.",
+      "remedy": "Judge against what the parties' leverage made achievable, not against your first ask."
+    },
+    {
+      "sign": "There is nothing to compare the result with, because no goals were written down at the start.",
+      "remedy": "At the start of the next matter, write down the must-haves, the nice-to-haves and the point at which you would walk away."
+    }
+  ],
+  "levels": {
+    "novice": "Judges by feel that it went well or badly, without recalling the original goals, and sees only success or failure.",
+    "competent": "Recalls the main goals, compares the result with them, and names the obvious gaps.",
+    "expert": "Retrieves the original criteria, adjusts them for what changed, judges against what the parties' leverage made achievable, weighs side effects, and separates a sound decision from a lucky result."
+  },
+  "examples": [
+    "After closing a software license with a large customer, counsel at Tamsin Data compares the signed terms with the goals she set at the start. The liability cap and data terms met her goals; the payment terms fell short because the business conceded them late to hit a date. She reports a partial success, notes the cause, and flags the payment terms for the renewal."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-approach-selection",
+      "u-learning-extraction",
+      "u-post-task-reflection",
+      "u-progress-monitoring",
+      "u-strategy-effectiveness-evaluation",
+      "u-transfer-evaluation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-outcome-assessment",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,136 @@
+{
+  "id": "ml-algorithm-licensing",
+  "kind": "topic",
+  "name": "Licensing machine learning models",
+  "what_it_is": "A license of a machine learning (ML) model covers more than code: the trained model (its learned weights), sometimes the training data, the documentation of how it was built and validated, and the API through which the licensee gets predictions. Unlike ordinary software, its performance is statistical rather than fixed, it is retrained over time, and its failures include biased or inaccurate predictions as well as bugs.",
+  "why_business_cares": "The customer is buying predictions it will act on, so a vague accuracy promise, an untested claim of no bias or a model that quietly drifts can turn into bad decisions, discrimination claims or lost data. The vendor's value sits in the model and its training data, so delivery model, data rights and liability terms decide whether that value is protected.",
+  "usual_positions": [
+    "API access, the most common model: the vendor keeps the model and the licensee calls it for predictions, paying per call or by subscription. The vendor's IP is protected and updates are easy, but the licensee's data leaves its environment and it depends on the vendor.",
+    "On-premise deployment: the licensee runs the trained model in its own systems. Data stays local and latency is low, so the vendor asks for an encrypted model, a ban on reverse engineering and limits on sharing.",
+    "Co-development: the vendor trains a custom model on the licensee's data, with joint ownership or an exclusive license to the licensee, at high cost and with complex IP ownership.",
+    "Open-source base with commercial extensions: a free base model and a paid enhanced version, cheaper but with the base model's limits public.",
+    "Performance is warranted as defined metrics (such as precision, recall or F1) on a dataset representative of production use, measured on a schedule, with service credits, a retraining duty and termination for sustained degradation as remedies.",
+    "Customer data trains only the customer's own model; the vendor may not use it to improve general models licensed to others without consent, though aggregated, anonymized use for benchmarking is often allowed.",
+    "Liability is shared: the vendor answers for defects in the model, the customer for how it deploys and monitors the model's outputs."
+  ],
+  "what_to_ask": [
+    "Which performance metrics are warranted, on what dataset were they measured, and does that dataset look like the customer's own population and use?",
+    "Has the model been tested for bias, across which groups, with which fairness measures and how often?",
+    "What decision will the model's output drive, and does a person review it before it affects someone? That sets how much explainability and bias testing to demand.",
+    "Who owns the training data, the trained model, any version fine-tuned on the customer's data and the outputs, and does the vendor hold rights to everything it trained on?",
+    "Can the vendor use the customer's data to improve models it licenses to others?",
+    "How often is the model retrained, how is drift monitored, and can the customer test, hold back or roll back a new version?",
+    "What happens to the data sent to the model for predictions: how long is it kept and what may it be used for?",
+    "How is liability split between defects in the model and the customer's decisions about deploying it?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The warranty promises industry-leading accuracy with no metric, dataset or measurement schedule.",
+      "remedy": "Warrant a named metric at a stated level on a dataset representative of production use, measured on a fixed schedule."
+    },
+    {
+      "sign": "The vendor states the model is unbiased but offers no audit.",
+      "remedy": "Ask for disparate impact testing across named groups, the fairness measures used and the audit results."
+    },
+    {
+      "sign": "A black-box model is used for high-stakes decisions about people.",
+      "remedy": "Require an explanation for each prediction (for example, feature importance scores) where decisions affect individuals."
+    },
+    {
+      "sign": "The vendor may train its general model on the customer's data and license that model to competitors.",
+      "remedy": "Limit use of customer data to the customer's own model unless the customer consents."
+    },
+    {
+      "sign": "The vendor guarantees very high accuracy based on a hand-picked test set.",
+      "remedy": "State a target range on representative production data and say that results depend on data quality and use case."
+    },
+    {
+      "sign": "The vendor disclaims all liability for predictions in a high-risk field such as health care or hiring.",
+      "remedy": "Use a shared framework: the vendor for model defects, the customer for deployment decisions and monitoring."
+    },
+    {
+      "sign": "The model is deployed once and never checked again.",
+      "remedy": "Set drift monitoring on a schedule and a retraining trigger when performance falls below a threshold."
+    },
+    {
+      "sign": "The customer treats a vendor warranty or indemnity as moving its own legal duties for the use it makes of the model.",
+      "remedy": "Identify the customer's own duties first and contract for the vendor's help meeting them. For example, New York City's automated hiring tool law may require the employer to have a bias audit done before use, publish a summary and notify candidates (check its current terms); and a health care provider sharing protected health information with a vendor needs a written business associate agreement under HIPAA (check the current rules)."
+    }
+  ],
+  "check_questions": [
+    "A vendor's sales sheet says its model is 95% accurate. What do you need to know before that number means anything?",
+    "A resume-screening vendor says its tool has no discriminatory bias. What would you ask it to show you?",
+    "The vendor plans to update the model monthly and switch every customer automatically. What risk does that create, and what terms would you seek?",
+    "When would a vendor accept on-premise deployment despite the risk to its model, and what protections would it want?",
+    "A large vendor's standard terms refuse any accuracy warranty. How would your ask differ if your client uses the model to route support tickets rather than to screen loan applicants?"
+  ],
+  "glossary": [
+    {
+      "term": "Trained model (weights)",
+      "meaning": "The numerical parameters a model learns from training data; often the most valuable thing licensed."
+    },
+    {
+      "term": "Inference",
+      "meaning": "Running the trained model on new data to get a prediction."
+    },
+    {
+      "term": "Model drift",
+      "meaning": "Decline in a model's performance over time as real-world data moves away from the data it was trained on."
+    },
+    {
+      "term": "Precision and recall",
+      "meaning": "Precision is the share of positive predictions that were right; recall is the share of actual positives the model found."
+    },
+    {
+      "term": "F1 score",
+      "meaning": "A single measure that balances precision and recall."
+    },
+    {
+      "term": "Disparate impact",
+      "meaning": "A neutral-looking practice that produces markedly worse outcomes for a protected group."
+    },
+    {
+      "term": "Explainability",
+      "meaning": "How far the model's outputs can be explained, either its overall behavior (global) or the reason for one prediction (local)."
+    },
+    {
+      "term": "Differential privacy",
+      "meaning": "A technique that limits how much any one person's data affects the model, trading some accuracy for privacy."
+    },
+    {
+      "term": "Version pinning",
+      "meaning": "The customer's right to keep using a specific model version instead of being moved to each update."
+    },
+    {
+      "term": "Four-fifths rule",
+      "meaning": "A federal benchmark for adverse impact in hiring: a group's selection rate well below the highest group's rate is generally treated as evidence of adverse impact, subject to exceptions; check the current federal ratio."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "adaptive-strategy-formulation",
+      "alternative-solution-generation",
+      "context-aware-risk-calibration",
+      "data-agreements",
+      "data-protection",
+      "economic-incentive-design-practical-enforceability",
+      "ip-ownership",
+      "limitation-of-liability",
+      "multi-domain-expertise-synthesis",
+      "saas-agreements",
+      "situation-framing-stakeholder-identification",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-risk-assessment-regulatory-overlay",
+      "technology-licensing",
+      "warranties-and-representations"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "ml-algorithm-licensing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

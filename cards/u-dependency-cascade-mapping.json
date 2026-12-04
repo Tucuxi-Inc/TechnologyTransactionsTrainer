@@ -1,0 +1,166 @@
+{
+  "id": "u-dependency-cascade-mapping",
+  "kind": "habit",
+  "name": "Map how changes cascade",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Before agreeing to a change in one contract, system or vendor, trace what else rests on it, so one concession is not mistaken for one effect.",
+  "tags": [
+    "dependency analysis",
+    "cascade effects",
+    "systems mapping",
+    "intelligence synthesis",
+    "flow-down terms",
+    "back-to-back commitments",
+    "subprocessor changes",
+    "change of control"
+  ],
+  "when_to_use": [
+    "A vendor, subprocessor or hosting provider is changing, and customer contracts, privacy terms or security promises rest on it.",
+    "Asked to accept a lower cap, weaker warranty or looser SLA from a supplier whose performance backs promises made to customers.",
+    "A merger, asset sale or assignment may trip consent, termination or exclusivity rights across many existing agreements.",
+    "A product, data-flow or license change touches a term other documents cross-refer to, such as a defined term or an open source license."
+  ],
+  "when_not": [
+    "A one-off agreement that no other contract, product or policy relies on; mapping adds delay without adding insight.",
+    "The business needs an answer within the hour on a contained point; answer it, then flag which links still need tracing.",
+    "The question is only how one clause reads, and nothing about the surrounding deals or systems has changed since signing."
+  ],
+  "key_ideas": [
+    "The first-order effect is rarely the whole story: through chains of dependency, one change can become many.",
+    "Start with what depends on what, then map how those dependencies link together into chains.",
+    "Trace the path a specific change would travel through those chains before deciding whether it is acceptable.",
+    "Dependencies are not equal: rank them by how critical they are, and look for the points where cascades meet and risk concentrates.",
+    "In contracts, effects travel through flow-down terms, back-to-back promises, defined terms, cross-references, consent and notice rights, and cross-default clauses (where a breach of one agreement counts as a default under another).",
+    "Leverage decides what can be fixed at each link: where you cannot move the stronger party upstream, the practical fix is often to narrow your own downstream promise."
+  ],
+  "misconceptions": [
+    "If the immediate effect of a change is acceptable, the change is acceptable.",
+    "Every dependency deserves the same attention.",
+    "A change made in one agreement stays inside that agreement.",
+    "The contracts show every dependency, so the map can be built from the documents alone."
+  ],
+  "criteria": [
+    {
+      "id": "dependencies-are-identified",
+      "statement": "Identifies what relies on the thing that is changing, and what that thing in turn relies on.",
+      "nudge": "Look at what relies on this, not only at the thing itself.",
+      "smaller_steps": [
+        "What relies directly on the thing that is changing?",
+        "Who in the business would know what relies on this that no contract mentions?"
+      ],
+      "reasoning": "Every cascade starts from a dependency nobody listed. Counsel asks in both directions: which promises, systems and customers rest on this, and what does this rest on. The contract file shows only the promised dependencies, so counsel also asks the people who run the systems what actually relies on what."
+    },
+    {
+      "id": "chains-are-mapped",
+      "statement": "Shows how the dependencies link to one another, beyond the first link.",
+      "nudge": "Follow each dependency one link further.",
+      "smaller_steps": [
+        "What depends on the things that depend on this?"
+      ],
+      "reasoning": "A list of direct dependents hides the chains. Counsel follows flow-down clauses, cross-references and defined terms one more link, because that is where a concession quietly reappears as a promise to someone else. The working question at each link is whether anything rests on this in turn."
+    },
+    {
+      "id": "cascade-path-is-traced",
+      "statement": "Traces where a particular change would travel through the chains of dependency.",
+      "nudge": "Pick the change and walk it through the map.",
+      "smaller_steps": [
+        "If this changed tomorrow, what would be affected second and third?",
+        "At each link, what would now be breached, triggered or owed, and to whom?"
+      ],
+      "reasoning": "A map is only useful once a specific change is run through it. Counsel walks the change link by link and asks at each one what would now be breached, triggered or owed, and to whom. Then counsel asks what would make the path run differently, such as a consent obtained in advance or a notice period that buys time."
+    },
+    {
+      "id": "critical-links-are-ranked",
+      "statement": "Distinguishes the dependencies that matter most from those that matter little.",
+      "nudge": "Ask which links would hurt most if they broke.",
+      "smaller_steps": [
+        "Which dependency, if it failed, would cause the most harm?"
+      ],
+      "reasoning": "Not every dependency deserves the same attention. Counsel ranks links by how likely each is to break and how much harm follows: an uncapped indemnity or a regulator-facing commitment outranks a notice clause. Counsel then asks what fact would change that ranking, and whether it can be found before deciding."
+    },
+    {
+      "id": "risk-concentration-is-found",
+      "statement": "Identifies the points where several cascades meet and risk concentrates.",
+      "nudge": "Look for the places several chains run through.",
+      "smaller_steps": [
+        "Where do several of these chains pass through the same point?"
+      ],
+      "reasoning": "Risk gathers where many paths cross, such as one hosting provider behind every customer promise or one license behind every product. Counsel treats those points as the place to secure terms, add a fallback or diversify. A point that looks minor in each contract can be the largest exposure across the whole portfolio."
+    },
+    {
+      "id": "fixes-match-leverage",
+      "statement": "Chooses a response for each critical link that fits who holds leverage at that point in the chain.",
+      "nudge": "Consider who can actually be moved at each critical link.",
+      "smaller_steps": [
+        "At this link, which party would have to agree, and why would they?",
+        "If that party will not move, what could you change on your own side of the chain?"
+      ],
+      "reasoning": "A map that ends in asks the other side will never grant is not yet advice. Counsel asks at each critical link who holds leverage, and where the stronger party sits upstream, the likely fix is to narrow the downstream promise, add an exclusion, or price the gap. Where the client holds leverage, the fix can sit at the source."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who else holds a promise that would be affected by this change?"
+    ],
+    "what": [
+      "What depends on what here?",
+      "What would change your view of which link is most critical?"
+    ],
+    "where": [
+      "Where would this change cascade next?"
+    ],
+    "how": [
+      "How could you learn about dependencies the contract file does not show?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The analysis stops at the immediate effect of the change.",
+      "remedy": "Ask what depends on each affected item and follow it one more link."
+    },
+    {
+      "sign": "Every dependency is listed with the same weight.",
+      "remedy": "Rank the links by how critical they are and by where cascades meet."
+    },
+    {
+      "sign": "A supplier's cap is accepted while customer contracts promise more than that cap would cover.",
+      "remedy": "Set upstream and downstream terms side by side, then price the gap or narrow the downstream promise."
+    },
+    {
+      "sign": "The map is built from the contracts alone, without the engineers, the vendor list or the data map.",
+      "remedy": "Ask the people who run the systems what relies on what; the contracts show only the promised dependencies."
+    },
+    {
+      "sign": "Every link is mapped in equal depth while the decision is due today.",
+      "remedy": "Trace the critical paths first, give the answer, and list which links remain to be checked."
+    }
+  ],
+  "levels": {
+    "novice": "Judges the change by its effect on the one agreement in front of it, and stops there.",
+    "competent": "Lists the contracts and systems directly affected, but does not follow flow-downs, cross-references or consent rights further along the chain.",
+    "expert": "Traces the change through every agreement and system that rests on it, ranks the critical links, checks what the map may miss, and fits each fix to who holds leverage."
+  },
+  "examples": [
+    "Larkfield, a software company, plans to move hosting to a new cloud provider. Its customer agreements promise advance notice of new subprocessors, data kept in one country and a yearly security audit; counsel traces each promise to the move before approving it.",
+    "Brightmoor's key supplier will accept a cap of twelve months' fees, but Brightmoor's customer contracts carry uncapped data-breach indemnities that depend on that supplier; counsel weighs narrowing the customer promise against pressing the supplier.",
+    "Ostrander Labs is being acquired; counsel lists every customer and vendor contract with a consent, termination or exclusivity right that the change of control could trip, and ranks them by revenue at risk."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-multi-system-complexity-navigation",
+      "u-systemic-impact-tracing"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-dependency-cascade-mapping",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,156 @@
+{
+  "id": "u-risk-prioritized-investigation",
+  "kind": "habit",
+  "name": "Investigate where risk lies",
+  "layer": "universal",
+  "tier": 1,
+  "one_line": "Spend limited investigation effort where a finding could change the decision and uncertainty is greatest, not evenly across everything.",
+  "tags": [
+    "strategic-execution",
+    "investigation",
+    "due-diligence",
+    "risk-based",
+    "ma-diligence",
+    "data-room-review",
+    "vendor-security-review"
+  ],
+  "when_to_use": [
+    "Due diligence must be done with limited time or people, and not everything can be examined deeply.",
+    "There is a real risk of missing a critical issue, and thoroughness must be traded against speed.",
+    "Someone must decide what to examine deeply, what to sample and what to skip.",
+    "Buyer's counsel faces a data room of hundreds of contracts and must find change-of-control, exclusivity and code ownership problems before signing."
+  ],
+  "when_not": [
+    "The areas to review are few and cheap enough to cover fully, so ranking them adds nothing.",
+    "A law, regulator or client policy requires every item in a category to be reviewed; ranking cannot override that duty."
+  ],
+  "key_ideas": [
+    "The aim is not to check every box but to find what would change the decision; a deep look in the right place beats a shallow sweep everywhere.",
+    "Rank areas by the value of looking: the impact if a problem exists, how likely one is, and how much is still unknown.",
+    "Sort areas into must-investigate, skip, and investigate if time permits.",
+    "Set a depth and a stopping rule for each area, and name the findings that would send you deeper.",
+    "Priorities move as findings come in: a discovery can open a new area or close an old one.",
+    "A finding can matter without stopping the deal: it can move the price, a warranty, an indemnity, a closing condition or the plan for after closing."
+  ],
+  "misconceptions": [
+    "Thorough diligence means reviewing everything to the same depth.",
+    "The standard checklist fits every deal.",
+    "The investigation should be finished before any conclusions are drawn."
+  ],
+  "criteria": [
+    {
+      "id": "ask-what-would-change",
+      "statement": "Investigates an area when a finding there could change the decision, and skips or skims it when no finding could.",
+      "nudge": "Picture the worst plausible finding in this area and what the client would do about it.",
+      "smaller_steps": [
+        "If this area held a serious problem, what would the client do differently?"
+      ],
+      "reasoning": "Experienced counsel start from the decision, not the checklist. An area where any finding would be absorbed without changing anything gets little time, however customary it is to review. They read the decision broadly: a finding may not stop the deal yet still move the price, a warranty or a closing condition. And they test the skip list by asking what an area would have to contain to matter, and why that seems unlikely."
+    },
+    {
+      "id": "look-where-you-know-least",
+      "statement": "Directs effort to areas of high uncertainty and spends less where the facts are already well understood.",
+      "nudge": "Consider what you already know about each area, and how you came to know it.",
+      "smaller_steps": [
+        "Where does your understanding rest on the seller's word alone?",
+        "Where do companies like this target usually have gaps?"
+      ],
+      "reasoning": "Uncertainty, not size, is what makes an area worth examining. A large, well-documented area may need only confirmation, while a small area nobody has looked at can hide the deal's biggest risk. Counsel also ask how they know what they know: a summary from the other side, an earlier audit and the documents themselves each deserve a different level of trust."
+    },
+    {
+      "id": "know-when-to-stop",
+      "statement": "Stops investigating an area when more work is unlikely to change the understanding, and continues while it could still reveal something.",
+      "nudge": "Think about what the next hour in this area could realistically turn up.",
+      "smaller_steps": [
+        "What would the next document have to show to change your view?"
+      ],
+      "reasoning": "Each area gets a stopping rule set in advance, such as a sample size or a level of assurance. When the last several items have told the same story, counsel move on rather than finishing the pile. The rule shifts with leverage: a buyer with exclusivity and time can go deeper, while one racing a rival bidder accepts less review and protects itself in the contract instead."
+    },
+    {
+      "id": "let-findings-reset-priorities",
+      "statement": "Reprioritizes when a finding opens a new area or suggests a deeper problem, and goes deeper where the finding points.",
+      "nudge": "Ask what a surprising finding says about the areas not yet examined.",
+      "smaller_steps": [
+        "If this problem exists here, where else would it likely appear?"
+      ],
+      "reasoning": "A finding is a clue about the rest of the target, not only a fact about one document. One missing code ownership assignment from a contractor suggests a gap in process, so counsel check the other contractors before treating it as isolated."
+    },
+    {
+      "id": "agree-scope-with-the-client",
+      "statement": "Tells the client what will be examined deeply, what sampled and what skipped, so the client accepts the remaining risk knowingly.",
+      "nudge": "Consider who should own the risk in the areas you chose not to examine.",
+      "smaller_steps": [
+        "How would the contract protect the client if a skipped area held a problem?"
+      ],
+      "reasoning": "Risk-based review leaves some risk unexamined by design, and the client, not counsel, should own that choice. Counsel set out the scope in writing, say what the skipped areas could hold, and explain how the contract covers them, such as through a warranty or an indemnity. If the buyer plans to insure its warranties, counsel also ask what review the insurer expects, since gaps can narrow the cover."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who on the client's side should agree to which areas get only a light look or none at all?"
+    ],
+    "what": [
+      "What finding in this area would change the decision?"
+    ],
+    "when": [
+      "When is it time to stop reviewing this area?"
+    ],
+    "where": [
+      "Where is uncertainty greatest in this deal?"
+    ],
+    "how": [
+      "How deep does this area need to go?"
+    ],
+    "whether": [
+      "If something serious sits in an area left unexamined, do the deal terms shield the client, or does it carry that risk alone?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Reviewing every contract in the data room to the same depth.",
+      "remedy": "Rank contracts by value and risk and read only the top tier in full."
+    },
+    {
+      "sign": "Running the standard checklist without asking what makes this target different.",
+      "remedy": "Adapt the list to this target's business, history and risk profile."
+    },
+    {
+      "sign": "Treating a finding as isolated and moving on.",
+      "remedy": "Ask where else the same cause would show up, and look there."
+    },
+    {
+      "sign": "Leaving areas out of the review without telling the client.",
+      "remedy": "Record the scope and get the client's agreement to what was left out."
+    }
+  ],
+  "levels": {
+    "novice": "Works through a standard checklist at the same depth everywhere, ending up either overwhelmed or superficial.",
+    "competent": "Sets some priorities but struggles to decide how deep to go in each area.",
+    "expert": "Ranks areas by whether a finding would change price, terms or the decision, sets a stopping rule for each, and doubts the ranking when a finding surprises."
+  },
+  "examples": [
+    "Buyer's counsel has five days to review a software target's data room. Counsel reads the twenty largest customer contracts in full for change-of-control and exclusivity terms, samples the rest, and spends the remaining time on whether founders and contractors assigned their code to the company.",
+    "A security review of a payroll vendor concentrates on who can reach employee data and the vendor's incident history, and gives only a brief look to its office facilities, because only the first could change the decision to sign.",
+    "Midway through review, counsel finds that one contractor never signed over the code it wrote. Counsel checks every other contractor agreement, finds three more gaps, and asks for signed assignments as a condition of closing."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-information-gap-analysis",
+      "u-information-sufficiency-calibration",
+      "u-multi-dimensional-risk-assessment",
+      "u-multi-source-data-reconciliation",
+      "u-strategic-priority-setting"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-risk-prioritized-investigation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

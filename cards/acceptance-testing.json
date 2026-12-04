@@ -1,0 +1,134 @@
+{
+  "id": "acceptance-testing",
+  "kind": "topic",
+  "name": "Acceptance testing",
+  "what_it_is": "Acceptance provisions set out how a deliverable (software, services output or goods) is reviewed and tested, and how it is formally accepted or rejected: the criteria it is measured against, the testing procedure and period, what a rejection must say, how many chances the vendor gets to fix it, and what follows if it still fails.",
+  "why_business_cares": "Acceptance usually decides when the vendor gets paid and when the customer's leverage ends: once it is signed, the customer's remaining tools are warranty claims and a holdback. Clear criteria and a fair process let a project finish; vague criteria, an endless cure loop or a customer who never responds leave both sides arguing over whether the work is done.",
+  "usual_positions": [
+    "Formal acceptance testing: the customer tests against written criteria for a set period (often around 30 days for custom software) and gives written notice of acceptance or rejection.",
+    "Milestone acceptance: each phase of a project is tested and accepted in turn, with a shorter window per milestone, and final acceptance comes when every milestone is accepted.",
+    "Inspection for goods: a short inspection window after delivery, failure to reject within it counts as acceptance, with a longer window for hidden (latent) defects. If the contract is silent, the state's version of UCC Article 2 fills the gap, generally treating goods as accepted when the buyer fails to make an effective rejection after a reasonable chance to inspect; check the governing state's current text.",
+    "Deemed acceptance: acceptance happens automatically on written acceptance, use in production, or the testing period running out without a rejection. Customers narrow these triggers (for example, production use only after a run of days, or use forced by a business deadline not counting); vendors broaden them.",
+    "Rejection and cure: a written rejection naming the unmet criteria, a cure period of about two weeks and a retest, a capped number of rounds, then remedies such as a price reduction, extra vendor resources at its cost, or termination with a refund.",
+    "Payment tied to acceptance: fees paid by milestone, a holdback of part of the fees until final acceptance, or invoicing only on acceptance.",
+    "Leverage sets the terms: a strong customer gets longer testing, more cure rounds, narrow deemed acceptance and partial acceptance; a strong vendor keeps short testing, one or two cures, re-performance as sole remedy and all-or-nothing acceptance."
+  ],
+  "what_to_ask": [
+    "What is driving the go-live date, and how long does the customer realistically need to test this kind of deliverable before that date? What should stop or extend the clock?",
+    "Are the acceptance criteria objective, measurable and written down before work begins, or left to someone's judgment?",
+    "What triggers deemed acceptance, and which rights (warranty, indemnity, latent defects) survive it?",
+    "How many cure attempts does the vendor get, and what can the customer do after the last one fails?",
+    "Are fees tied to milestones, to final acceptance, or partly held back until then?",
+    "Can the customer accept the parts that work and reject the rest, or must it take the deliverable as a whole?",
+    "Who provides and maintains the test environment, and what data, people and response times must the customer supply?",
+    "If the customer must go live before testing ends, does that production use count as acceptance, and is that what both sides intend?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "Criteria are vague or subjective, such as acceptance in the customer's satisfaction or judgment.",
+      "remedy": "Tie acceptance to written specifications, test cases, defect severity limits and performance benchmarks agreed before work starts."
+    },
+    {
+      "sign": "The testing period is too short for the deliverable's complexity.",
+      "remedy": "Size the period to the deliverable (longer for integration projects) and extend it for delays the vendor causes."
+    },
+    {
+      "sign": "There is no deemed acceptance, so the customer can delay a decision indefinitely.",
+      "remedy": "Add a trigger, such as the period ending without a written rejection, while preserving warranty rights."
+    },
+    {
+      "sign": "Cure attempts are unlimited, so the project never ends.",
+      "remedy": "Cap the cure rounds and state the remedies that apply once they are used up."
+    },
+    {
+      "sign": "A rejection gives no detail, so the vendor cannot tell what to fix.",
+      "remedy": "Require a written rejection naming the deficiencies, the criteria not met and the test results."
+    },
+    {
+      "sign": "Acceptance is all or nothing, so a mostly working deliverable stalls the project.",
+      "remedy": "Allow partial acceptance with prorated payment, and the cure process for the rejected parts."
+    },
+    {
+      "sign": "No fees are held back, so the customer has paid in full before acceptance.",
+      "remedy": "Hold back a portion of the fees until final acceptance, payable within a set period after it."
+    },
+    {
+      "sign": "A project manager signs an acceptance form at go-live without checking it against the criteria, and the vendor later treats it as closing every open defect.",
+      "remedy": "Name who may sign acceptance, require it to list open defects against the criteria, and state that acceptance does not waive warranty or latent-defect claims."
+    }
+  ],
+  "check_questions": [
+    "A draft says the deliverable is accepted when it meets the customer's reasonable judgment. Which side carries the risk of that wording, and what would make it objective?",
+    "The testing period is running out while the customer still waits for the vendor to fix the test environment. What should the clause say about the clock?",
+    "After the final failed cure attempt, which remedies would a customer want, and which would a vendor resist?",
+    "A vendor with strong leverage offers re-performance as its sole remedy. What might the customer trade to win a refund right instead?",
+    "The customer must launch on a fixed date for a seasonal sale, well before a full test cycle can finish. How does that change what you ask for on deemed acceptance through production use?"
+  ],
+  "glossary": [
+    {
+      "term": "Acceptance criteria",
+      "meaning": "The written standards a deliverable is tested against, such as specifications, test cases, defect limits and performance benchmarks."
+    },
+    {
+      "term": "Acceptance period",
+      "meaning": "The time the customer has after delivery to test and then accept or reject."
+    },
+    {
+      "term": "Deemed acceptance",
+      "meaning": "Acceptance that happens automatically on a stated event, such as production use or the period ending without a rejection."
+    },
+    {
+      "term": "Cure period",
+      "meaning": "The time a vendor has after a rejection to fix the deficiencies and resubmit for retesting."
+    },
+    {
+      "term": "Holdback",
+      "meaning": "A portion of the fees the customer keeps back until final acceptance."
+    },
+    {
+      "term": "Partial acceptance",
+      "meaning": "Accepting the conforming parts of a deliverable while rejecting the rest, usually with prorated payment."
+    },
+    {
+      "term": "Production acceptance",
+      "meaning": "A further period after initial acceptance in which the deliverable must perform in the customer's live environment."
+    },
+    {
+      "term": "Severity 1 defect",
+      "meaning": "A defect graded at the most serious level, typically one that stops core functions from working."
+    },
+    {
+      "term": "User acceptance testing (UAT)",
+      "meaning": "Testing by the customer's own users to confirm the deliverable works for its intended business use."
+    },
+    {
+      "term": "Revocation of acceptance",
+      "meaning": "For goods, the buyer's right to undo an acceptance. Under the state's UCC Article 2, it applies when a defect substantially impairs the goods' value and was hard to find or promised to be fixed; notice is due within a reasonable time; check the enacted text."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "change-management",
+      "context-aware-risk-calibration",
+      "economic-incentive-design-practical-enforceability",
+      "hierarchical-due-diligence",
+      "multi-domain-expertise-synthesis",
+      "notice-provisions",
+      "payment-terms",
+      "professional-services-agreements",
+      "systematic-risk-assessment-regulatory-overlay",
+      "temporal-factor-integration",
+      "warranties-and-representations"
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "acceptance-testing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

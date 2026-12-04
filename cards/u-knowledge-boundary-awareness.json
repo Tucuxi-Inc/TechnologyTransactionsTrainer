@@ -1,0 +1,145 @@
+{
+  "id": "u-knowledge-boundary-awareness",
+  "kind": "habit",
+  "name": "Knowing where your knowledge ends",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Find the edge of what you actually know before you act or advise, and match your confidence, caveats and help-seeking to it.",
+  "tags": [
+    "knowledge limits",
+    "competence boundaries",
+    "intellectual humility",
+    "epistemic",
+    "meta-cognitive",
+    "specialist referral",
+    "outside counsel",
+    "scope of advice"
+  ],
+  "when_to_use": [
+    "You are asked a question in an area you have only brushed against, and an answer is expected from you now.",
+    "You are about to make a recommendation whose soundness depends on expertise you may not have.",
+    "You are deciding whether to take a task on alone or bring in someone who knows the area better.",
+    "A product team asks you about export controls, tax, securities or foreign law mid-deal, and you are the only lawyer on the thread."
+  ],
+  "when_not": [
+    "The question sits squarely in work you handle routinely; there the risk is speed and care, not a gap in what you know.",
+    "The gap is in the facts of the deal or product, not in law or practice; that calls for asking the client, not doubting your competence."
+  ],
+  "key_ideas": [
+    "Familiarity is not expertise: recognizing a topic is different from being able to do the work on it.",
+    "Expertise shows less in how much you know than in how precisely you can say where your knowledge stops; confidence that runs past competence is the real danger.",
+    "Saying you do not know yet is a legitimate answer, and often the most useful one; admitting a limit is a matter of integrity, not weakness.",
+    "Stakes decide how far you may step past your edge alone: when an error would be cheap, a careful attempt is reasonable; when it would be costly, get help.",
+    "Bringing in help is part of competence, not a lapse in it: professional rules on competence generally contemplate study or working with an experienced lawyer. Check your own state's rule.",
+    "The edges you cannot see are the dangerous ones. A ten-minute call with someone who knows the field, or a checklist of what that field usually asks, finds them faster than reflection alone."
+  ],
+  "misconceptions": [
+    "If someone asks me a question, I must have an answer ready.",
+    "Admitting the limit of what I know makes me look weak.",
+    "Because the topic feels familiar, I know enough to advise on it."
+  ],
+  "criteria": [
+    {
+      "id": "match-action-to-competence",
+      "statement": "Places the question within, at, or past the edge of solid knowledge and chooses to act, act with care and caveats, or defer accordingly.",
+      "nudge": "Before answering, sort the parts of the question by how firm your footing is on each.",
+      "smaller_steps": [
+        "Which part of this question have you handled before, and which part is new to you?",
+        "What are you assuming about this area that you have never actually checked?"
+      ],
+      "reasoning": "Experienced counsel run a quick inventory: what do I know about this, how deeply, and where did I learn it. They then place the question inside, at, or past that edge. Inside, they act plainly; at the edge, they add care and caveats; past it, they bring in help or defer."
+    },
+    {
+      "id": "calibrate-each-claim",
+      "statement": "States conclusions with confidence that matches the knowledge behind each one, hedging where knowledge is limited and declining to opine where it is absent.",
+      "nudge": "Look at each statement you plan to make and ask how firm the footing is under it.",
+      "smaller_steps": [
+        "Which sentence in your answer would you be least comfortable defending to a specialist?"
+      ],
+      "reasoning": "Each claim carries its own level of support. An expert speaks plainly where they know, hedges where their knowledge is thin, and stays silent where they have none. The hedge is attached to the specific claim rather than spread over the whole answer."
+    },
+    {
+      "id": "let-stakes-trigger-help",
+      "statement": "When the question goes past the edge of knowledge, weighs the stakes and seeks help when they are high, attempting alone only with caution when they are low.",
+      "nudge": "Think about what happens if this part of your answer turns out to be off.",
+      "smaller_steps": [
+        "What would it cost the client if this part of the answer were off?"
+      ],
+      "reasoning": "Crossing the edge of what you know is a risk decision, so weigh what an error would cost, whether it can be undone, and who bears it. A fixable internal note allows a careful attempt; a signed term, a regulator filing or a statement to a board does not. Weigh the deadline and budget too, since a short specialist call often costs less than the repair. Then say plainly which path you chose and why."
+    },
+    {
+      "id": "learn-or-hand-off",
+      "statement": "Decides whether to close a gap in knowledge by learning or by bringing in others, according to how often the gap recurs.",
+      "nudge": "Consider whether this gap is one you will meet again.",
+      "smaller_steps": [
+        "How often does this kind of question reach you?"
+      ],
+      "reasoning": "A gap that keeps coming back is worth the investment of learning the area. A rare one is cheaper to hand to someone who already knows it."
+    },
+    {
+      "id": "tell-them-where-it-ends",
+      "statement": "Tells the person asking which parts of the answer are solid, which are a working view, and who or what source can settle the rest, without implying expertise the lawyer lacks.",
+      "nudge": "Think about what the reader of your answer needs to know about its limits.",
+      "smaller_steps": [
+        "What would the person asking do differently if they knew which part of your answer is thin?"
+      ],
+      "reasoning": "A boundary that stays in your head does not protect the client. Experienced counsel put it in the answer: what is solid, what is a working view, and what needs a specialist, with a rough time and cost for closing the gap. That lets the business decide whether to wait, spend or accept the risk, which is often its call to make."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who already knows this area well enough to tell you quickly what you are missing?"
+    ],
+    "what": [
+      "What do you actually know about this, and where did that knowledge come from?",
+      "What would you need to know here that you do not know yet?",
+      "What single fact or answer would move this question from thin ice to solid ground?"
+    ],
+    "how": [
+      "How would a specialist in this area approach the question differently?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The answer carries the same confidence across parts the lawyer knows well and parts they barely know.",
+      "remedy": "Mark which parts rest on solid knowledge and attach caveats to the rest."
+    },
+    {
+      "sign": "No source or colleague is named for the thin part because the answer felt close enough.",
+      "remedy": "Name who or what source would settle the part you are unsure of."
+    },
+    {
+      "sign": "Every sentence is hedged equally, so the reader cannot tell the solid parts from the guesses.",
+      "remedy": "Attach caveats only to the claims that need them and state the rest plainly."
+    }
+  ],
+  "levels": {
+    "novice": "Answers confidently past what is actually known, unaware of the gaps; recognizing a topic is treated as being able to advise on it.",
+    "competent": "Names the major limits of what is known, but the map is rough and help is sought late, after the answer has gone out.",
+    "expert": "Maps solid, thin and unknown ground claim by claim, says what would change the answer, and brings in help in proportion to the stakes and the deadline."
+  },
+  "examples": [
+    "A first-year associate is asked by a product manager at Larkspur Apps whether a new data feature can launch in two European countries next week. She knows the U.S. side well and the European rules only by name, so she answers the U.S. part, says the European part is beyond what she can answer reliably, and proposes a call with a privacy specialist before the date is set."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-confidence-calibration",
+      "u-feeling-of-knowing",
+      "u-help-seeking-judgment",
+      "u-overconfidence-detection",
+      "u-source-monitoring",
+      "u-uncertainty-tracking"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-knowledge-boundary-awareness",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

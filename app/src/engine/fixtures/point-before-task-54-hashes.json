@@ -1,0 +1,17 @@
+{
+  "about": "SHA-256 of JSON.stringify([system, user]) of prompts as the tree at 0c0a9fe1 (before Task 54) built them, from a scratch checkout of that commit: the 'do less' point's own prompt (point 2 of 3, a concede statement) of a plan with one such point, and every point of a look-alike with no 'do less' target, at each level, on the test content, with no earlier questions. The plans are built in generate-other-points.test.ts.",
+  "hashes": {
+    "own|guided": "62065ce0e21080e4d40dab2c13ff773473473f08b8ca323b0995fed6d490b869",
+    "look-alike|guided|0": "a65ed55e8a74de8d00e8809947fa4627a27f8d96a19ebbc1aabc1be120b98dba",
+    "look-alike|guided|1": "e96d5b91ec48225b4857649c4fc33686d2dc791122df53a8b4a59a54e82a13bb",
+    "look-alike|guided|2": "3ae40313ad9a0473b1562a7e7219a9b92a787fde08fa773cd3864ec605626688",
+    "own|supported": "62065ce0e21080e4d40dab2c13ff773473473f08b8ca323b0995fed6d490b869",
+    "look-alike|supported|0": "a65ed55e8a74de8d00e8809947fa4627a27f8d96a19ebbc1aabc1be120b98dba",
+    "look-alike|supported|1": "e96d5b91ec48225b4857649c4fc33686d2dc791122df53a8b4a59a54e82a13bb",
+    "look-alike|supported|2": "3ae40313ad9a0473b1562a7e7219a9b92a787fde08fa773cd3864ec605626688",
+    "own|independent": "62065ce0e21080e4d40dab2c13ff773473473f08b8ca323b0995fed6d490b869",
+    "look-alike|independent|0": "a65ed55e8a74de8d00e8809947fa4627a27f8d96a19ebbc1aabc1be120b98dba",
+    "look-alike|independent|1": "e96d5b91ec48225b4857649c4fc33686d2dc791122df53a8b4a59a54e82a13bb",
+    "look-alike|independent|2": "3ae40313ad9a0473b1562a7e7219a9b92a787fde08fa773cd3864ec605626688"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Technology Transactions Trainer",
+  "version": "../../app/package.json",
+  "identifier": "com.tucuxi.technologytransactionstrainer",
+  "build": {
+    "devUrl": "http://localhost:5173",
+    "beforeDevCommand": "npm --prefix ../app run dev -- --port 5173 --strictPort",
+    "beforeBuildCommand": "npm --prefix ../app run build:desktop",
+    "frontendDist": "../../app/dist-desktop"
+  },
+  "app": {
+    "windows": [
+      { "label": "main", "title": "Technology Transactions Trainer", "width": 1280, "height": 860, "minWidth": 400, "minHeight": 560, "resizable": true }
+    ],
+    "security": {
+      "dangerousDisableAssetCspModification": ["style-src"],
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; worker-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app"],
+    "createUpdaterArtifacts": false,
+    "category": "Education",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/256x256.png", "icons/512x512.png"],
+    "macOS": {
+      "minimumSystemVersion": "13.0",
+      "hardenedRuntime": true
+    }
+  },
+  "plugins": {}
+}

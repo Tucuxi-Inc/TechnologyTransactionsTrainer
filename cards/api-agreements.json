@@ -1,0 +1,137 @@
+{
+  "id": "api-agreements",
+  "kind": "topic",
+  "name": "API agreements",
+  "what_it_is": "An API agreement sets the terms on which one party's software may call another party's application programming interface (API: a defined way for one program to request data or actions from another). It covers who may use the API and for what purpose, how much they may use it (rate limits), how access is secured, who owns and may use the data passing through, service levels, how the API may change, pricing, and when access can be cut off. It comes in three common forms: public developer terms accepted online without negotiation, negotiated enterprise agreements (often a master services agreement with an API addendum), and partner or integration agreements with certification, co-marketing and revenue sharing.",
+  "why_business_cares": "APIs sit underneath SaaS integrations, platform partnerships, data exchanges and third-party developer programs. For the business consuming an API, the terms decide whether its product keeps working (limits, uptime, version changes, suspension), what it may build with the data it receives, and whether the pricing holds up at the volume it expects. For the provider, the same terms protect its systems from abuse, keep control of its data and brand, and set the API up as a revenue channel.",
+  "usual_positions": [
+    "Access is a limited license: non-exclusive, non-transferable and revocable, for a stated purpose, with bans on reverse engineering, building a competing service, reselling access, and scraping beyond the intended use.",
+    "Rate limits are set by tier, with enterprise customers negotiating custom limits and burst allowances; requests over the limit are throttled or rejected, and repeated overuse can lead to suspension. A fair-use clause often lets the provider throttle even below the stated limits.",
+    "Each side keeps ownership of its own data. The customer may use data returned by the API only for documented purposes, may cache it only for a set period and must delete it at the end; the provider may use customer data to run the service and to produce aggregated, de-identified analytics, but not sell it.",
+    "Free tiers carry no service-level commitment. Paid and enterprise tiers carry an availability target and sometimes latency targets, with service credits on a sliding scale, often as the sole remedy, and exclusions for scheduled maintenance, attacks and problems on the customer's side.",
+    "The provider gives advance notice before retiring an API version (commonly around a year, with customers pushing for longer), shorter notice for breaking changes forced by security or law, and makes non-breaking additions without notice.",
+    "The provider keeps broad rights to suspend or terminate for abuse, security risk, legal requirement or nonpayment; the customer seeks prompt notice, a cure period, a window to export its data and a prorated refund of prepaid fees if the provider ends the deal without cause.",
+    "The provider keeps all rights in the API, its documentation and the data it returns; the customer keeps its own applications, integration code and data, and may say its product works with the API only within the provider's trademark guidelines and without implying endorsement."
+  ],
+  "what_to_ask": [
+    "Which side are we on, which form is this (online terms, enterprise, partner), and what leverage do we hold to change it: volume, alternatives, strategic value?",
+    "Do the rate limits cover our planned use at peak, and can the provider lower them without notice?",
+    "What may we do with data the API returns (store it, cache it, combine it with other data, show it to our users), and for how long?",
+    "What availability and latency does our tier promise, and what is the remedy when the provider misses it?",
+    "How much notice do we get before a version is retired or a breaking change ships?",
+    "When can the provider suspend or terminate access, and do we get notice, time to cure and time to export our data?",
+    "Does personal, health or payment card data pass through the API, and which privacy law, health-privacy rule (HIPAA) or card-industry standard (PCI DSS) should we check before it does?",
+    "If this API were switched off tomorrow, what would break for our own customers, and how long would moving to another provider take?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "A production product is built on free-tier terms accepted online.",
+      "remedy": "Free tiers usually carry no service level and only community support; move to a paid or enterprise tier, or negotiate, before customers depend on the integration."
+    },
+    {
+      "sign": "The customer's own terms with its users say nothing about the API provider's restrictions.",
+      "remedy": "Limits on caching, display, resale and data use reach your users' conduct too; carry them into your own customer terms (flow them down) so you are not in breach through someone else's use."
+    },
+    {
+      "sign": "The data clause says little about what either side may do with data passing through.",
+      "remedy": "Spell out ownership, permitted uses, caching periods, the provider's de-identified analytics right and deletion at the end."
+    },
+    {
+      "sign": "No notice is promised before versions are retired or breaking changes ship.",
+      "remedy": "Ask for a deprecation notice period, notice for breaking changes, a working old version during the transition and a migration guide."
+    },
+    {
+      "sign": "Credential duties are missing or vague.",
+      "remedy": "Require confidential keys, separate keys for each environment, regular rotation, immediate revocation of compromised keys and prompt notice of incidents."
+    },
+    {
+      "sign": "Key limits live in documentation or a fair-use policy the provider can edit at will.",
+      "remedy": "Find every document the agreement pulls in by link; ask for notice before adverse changes, protection for prepaid commitments, and a right to exit if a change bites."
+    },
+    {
+      "sign": "Personal data flows through the API with no privacy terms.",
+      "remedy": "Add a data processing agreement and the privacy obligations the data calls for."
+    },
+    {
+      "sign": "Overage charges were never modeled against expected traffic.",
+      "remedy": "Price expected and peak volume under each tier, including overage rates and volume discounts, before signing."
+    }
+  ],
+  "check_questions": [
+    "A startup plans to launch its core product on a provider's free tier. What does that tier usually leave out?",
+    "Which provisions decide whether you may keep data returned by the API in your own database?",
+    "Why would a customer ask that any cut to rate limits not affect commitments it has already paid for?",
+    "Why does notice matter more for a breaking change than for a new optional field?",
+    "A small startup and the provider's largest customer both ask for two years' notice before a version is retired. What would you expect each to get?"
+  ],
+  "glossary": [
+    {
+      "term": "API",
+      "meaning": "Application programming interface: a defined way for one program to request data or actions from another."
+    },
+    {
+      "term": "Rate limit",
+      "meaning": "A cap on how many requests a customer may send in a period, such as per second, day or month."
+    },
+    {
+      "term": "Throttling",
+      "meaning": "Slowing or rejecting requests over the limit, usually with an error telling the caller to try again later."
+    },
+    {
+      "term": "API key",
+      "meaning": "A secret credential that identifies the caller to the API; whoever holds it can use the account."
+    },
+    {
+      "term": "OAuth 2.0",
+      "meaning": "A widely used authorization standard that lets a user grant an application limited access to their data on another service without sharing a password."
+    },
+    {
+      "term": "Deprecation",
+      "meaning": "Announcing that an API version will be retired; the retirement date is often called the sunset."
+    },
+    {
+      "term": "Breaking change",
+      "meaning": "A change that stops existing integrations from working unless they are rewritten, as opposed to a backward-compatible addition."
+    },
+    {
+      "term": "Service credit",
+      "meaning": "A discount on future fees owed when the provider misses a service level, often the customer's only remedy."
+    },
+    {
+      "term": "Clickwrap",
+      "meaning": "Terms a user accepts online by clicking, with no negotiation."
+    },
+    {
+      "term": "Flow-down",
+      "meaning": "Passing a term you accepted from a supplier on to your own customers, so their use stays within what the supplier allows."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "alternative-solution-generation",
+      "business-strategy-implementation-planning",
+      "confidentiality",
+      "context-aware-risk-calibration",
+      "data-agreements",
+      "data-protection",
+      "dynamic-legal-framework-construction",
+      "limitation-of-liability",
+      "multi-domain-expertise-synthesis",
+      "saas-agreements",
+      "scenario-based-contingency-planning",
+      "service-levels",
+      "strategic-deal-qualification-resource-allocation",
+      "technology-licensing",
+      "temporal-factor-integration",
+      "termination"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "api-agreements",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

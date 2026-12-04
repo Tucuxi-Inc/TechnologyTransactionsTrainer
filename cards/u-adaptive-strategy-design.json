@@ -1,0 +1,162 @@
+{
+  "id": "u-adaptive-strategy-design",
+  "kind": "habit",
+  "name": "Build flexibility into strategy",
+  "layer": "universal",
+  "tier": 1,
+  "one_line": "Design a strategy that works across likely futures and can adapt at planned points, not a fixed plan tuned to one prediction.",
+  "tags": [
+    "adaptive-strategy",
+    "optionality",
+    "flexibility",
+    "strategic-design",
+    "termination-for-convenience",
+    "phased-commitment",
+    "pilot-to-expansion",
+    "renewal-and-exit-planning"
+  ],
+  "when_to_use": [
+    "A client wants a multi-year platform, supply or outsourcing deal while its own volumes, roadmap or regulation are still uncertain.",
+    "The business team wants to offer exclusivity, a minimum commitment or a long term to win a better price.",
+    "A pilot or first phase is being papered and both sides expect to expand only if it works.",
+    "The deal depends on a technology, law or partner that may change before the term ends."
+  ],
+  "when_not": [
+    "A routine, short, low-value purchase where needs are steady, so full commitment costs little and options are not worth paying for.",
+    "The client's leverage rests on a firm commitment now, such as a volume pledge that wins the price or an exclusive that wins the deal.",
+    "A decision with a near deadline, where the time spent designing options would cost more than the options are worth."
+  ],
+  "key_ideas": [
+    "Aim for a strategy that works well enough across scenarios and can adapt as facts emerge, not one that is best only if a prediction comes true.",
+    "Flexibility has a cost: invest in it where uncertainty is high, and commit more fully where conditions are stable.",
+    "Keep an option open only when it is valuable and cheap to preserve; the other side will price any option it grants, so ask what you would trade for it.",
+    "When to commit is itself a choice: defer when waiting creates value, and commit early when commitment creates value such as credibility or efficiency.",
+    "A strategy is adaptive only if the signals for change, the decision points and the process for changing are set up in advance.",
+    "In a contract, modular design means separable pieces, such as order forms under a master agreement, so one part can change or end without reopening the whole deal."
+  ],
+  "misconceptions": [
+    "A detailed fixed plan, carried out as designed, is the safest strategy.",
+    "Committing early is always better because it locks in benefits.",
+    "Planning for the expected scenario is enough.",
+    "Having to change the plan means the planning failed."
+  ],
+  "criteria": [
+    {
+      "id": "flexibility-investment",
+      "statement": "Matches the amount of flexibility built in to how uncertain the situation is, and commits more fully where conditions are stable.",
+      "nudge": "Which parts of this deal could still change, and how costly would a firm commitment be if they did?",
+      "smaller_steps": [
+        "Which facts in this situation are most likely to change before the plan is carried out?",
+        "What would the client lose if it were bound to today's volumes for the full term?"
+      ],
+      "reasoning": "An experienced counsel first names the specific uncertainties, such as the client's volumes, the vendor's roadmap or a pending rule change, rather than calling the deal uncertain in general. She asks what being locked in would cost if each one moved against the client, and spends flexibility only there. Where needs are steady, she lets the client commit and takes the better price. She also asks the business team what it knows that she does not."
+    },
+    {
+      "id": "option-preservation",
+      "statement": "Keeps open the options that are valuable and cheap to preserve, and lets go of options that cost too much or are worth little.",
+      "nudge": "Think about which options are worth their price in this situation.",
+      "smaller_steps": [
+        "Which open choice would matter most if things changed?",
+        "What would the other side want in return for granting this option?"
+      ],
+      "reasoning": "Not every option is worth keeping, and the other side will charge for each one it grants, in price, term or concessions elsewhere. Leverage decides what is achievable: a buyer with good alternatives can often win a termination-for-convenience right (a right to end without showing fault), while a buyer facing high switching costs usually cannot. An experienced counsel ranks options by what they protect against and spends negotiating capital on the one or two that matter most."
+    },
+    {
+      "id": "commitment-timing",
+      "statement": "Treats when to commit as a deliberate choice, deferring when waiting creates value and committing early when commitment creates value.",
+      "nudge": "Ask what waiting would gain and what it would cost.",
+      "smaller_steps": [
+        "What would you learn by waiting that you do not know now?"
+      ],
+      "reasoning": "The timing of a commitment is itself strategic. An experienced counsel asks what waiting would teach, such as pilot results or a regulator's guidance, and what the delay would cost, such as a lost price or a competitor taking the slot. A phased deal often captures both: commit to a first phase now and hold priced options for later ones. Committing too early tends to mean paying for unused capacity; deferring too long can mean losing the deal."
+    },
+    {
+      "id": "adaptation-readiness",
+      "statement": "Sets the signals, decision points and process for adapting in advance, so that a change does not mean starting over.",
+      "nudge": "Look at what would have to happen for the plan to change, and how.",
+      "smaller_steps": [
+        "What signal would tell you the plan needs to change?",
+        "Who on the client side will notice the signal and decide to act on it?"
+      ],
+      "reasoning": "In a contract, prepared adaptation means written triggers and machinery: a change-control procedure, a price review if volumes leave an agreed band, a reopener (a clause that reopens set terms) if a law changes, and renewal notice dates early enough to act on. An experienced counsel checks that each trigger is measurable and that someone on the client side will watch for it. A trigger nobody monitors does no work. She also asks how the other side is likely to respond when it fires."
+    },
+    {
+      "id": "flexibility-commitment-balance",
+      "statement": "Identifies where commitment brings credibility or efficiency and where flexibility brings room to learn, and looks for ways to get commitment's benefits while keeping key options.",
+      "nudge": "Look for a structure that captures some of both.",
+      "smaller_steps": [
+        "Where does a firm commitment earn something here?"
+      ],
+      "reasoning": "Commitment and flexibility each have value, and an experienced counsel seldom chooses one wholesale. She asks where a firm promise earns something concrete, such as a lower price, priority support or the deal itself, and where room to learn matters more. Structures like volume tiers, a committed first phase with priced later phases, or a longer term with a review point capture some of both."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who will watch for signs that this deal should change course?"
+    ],
+    "what": [
+      "What choices in this deal could be reversed later, and which could not be undone?"
+    ],
+    "where": [
+      "Where would adaptability be most valuable here?"
+    ],
+    "how": [
+      "How could this deal adapt to changed conditions without being renegotiated from scratch?"
+    ],
+    "whether": [
+      "Could the other side refuse to grant your client room to change course here, given the alternatives it has?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The plan is tuned to the single expected forecast.",
+      "remedy": "Test it against several plausible scenarios and add ways to adapt."
+    },
+    {
+      "sign": "Every option is kept open regardless of cost.",
+      "remedy": "Let options close that are expensive to keep or worth little."
+    },
+    {
+      "sign": "The triggers for change are vague, and no process for changing exists.",
+      "remedy": "Define the signals, the decision points and the process in advance."
+    },
+    {
+      "sign": "An exit or option is drafted, but its notice window, fees or lack of transition help make it unusable in practice.",
+      "remedy": "Check the option can really be exercised: timing, cost, return of data and help moving to a new provider."
+    },
+    {
+      "sign": "Flexibility is asked for everywhere, which weakens the client's credibility and price.",
+      "remedy": "Commit firmly where commitment earns value, and spend requests on the few options that matter."
+    }
+  ],
+  "levels": {
+    "novice": "Drafts for the expected case only: a fixed term, fixed volumes, no exit or review point, so any later change becomes a renegotiation from scratch.",
+    "competent": "Adds exits and options, but keeps them all open without asking what each costs, who pays for it, or whether the other side would grant it.",
+    "expert": "Names the uncertainties that matter, prices each option against the parties' leverage, commits where that earns value, and builds triggers and a process to adapt."
+  },
+  "examples": [
+    "A company entering a new region leases a small office with an option to expand, instead of buying a building, and sets a date to review how the first year went before deciding.",
+    "Brightwell Clinics wants a new scheduling tool but cannot predict how many sites will adopt it. Counsel proposes one year for two sites, priced options to add sites, an exit if agreed accuracy measures are missed, and a duty to export data in a usable format.",
+    "Harbor Foods renews a payroll service it has used for years. Its needs are steady, so counsel accepts a three-year term with no exit for convenience in return for a lower rate."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-creative-option-generation",
+      "u-multi-dimensional-risk-assessment",
+      "u-negotiation-resource-management",
+      "u-scenario-construction-contingency-planning",
+      "u-strategy-adjustment"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-adaptive-strategy-design",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,194 @@
+{
+  "id": "alternative-solution-generation",
+  "kind": "habit",
+  "name": "Generate alternative deal structures",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When positions collide, find each side's interests and build several structurally different deals that serve both before judging any.",
+  "tags": [
+    "alternative-structures",
+    "option-menu",
+    "deal-creativity",
+    "expand-the-pie",
+    "integrative-bargaining",
+    "interests-vs-positions",
+    "pricing-impasse",
+    "valuation-gap"
+  ],
+  "when_to_use": [
+    "Positions leave no overlap: a budget cap under the vendor's floor, a valuation gap, exclusive against non-exclusive, a long term against a short one.",
+    "The other side has rejected or walked away from the first proposal.",
+    "Before talks open, to prepare more than one structure the client could live with.",
+    "The standard template's structure does not fit the deal, such as an unproven product or a new use of a customer's data."
+  ],
+  "when_not": [
+    "The other side already accepts one option, and more options would only add complexity or reopen settled points.",
+    "The structure needed to close the gap would cost more to run and argue over than the gap is worth.",
+    "The term is fixed by law or firm client policy, or the stronger side signs only its own paper: there is nothing to restructure, only to accept or decline."
+  ],
+  "key_ideas": [
+    "A position is what a party asks for; an interest is why it asks. One interest can usually be met by several different structures.",
+    "The pie is not always fixed: when the sides differ in time horizon, appetite for risk, information, resources or priorities, a trade can leave both better off.",
+    "A first proposal carries unstated assumptions, such as cash payment, a fixed term, one pricing model, all-or-nothing exclusivity and fixed scope, and each can be questioned.",
+    "Generate several options before judging any. The first idea is usually the conventional one.",
+    "A real alternative changes the mechanism, not just the numbers.",
+    "Offer two to four options as a menu, say how each serves both sides' interests, and invite the other side to adjust or combine them."
+  ],
+  "misconceptions": [
+    "Splitting the difference is the fair and efficient way to close a gap.",
+    "Positions that conflict mean the parties' needs conflict.",
+    "Offering several options signals weakness and invites the other side to cherry-pick.",
+    "Once a structure makes the deal worth more, how that extra value is divided stops mattering."
+  ],
+  "criteria": [
+    {
+      "id": "interests-beneath-positions",
+      "statement": "Goes beneath each side's stated position to the interests and constraints behind it, and ranks them by importance and flexibility.",
+      "nudge": "Look past what each side is asking for to why it is asking.",
+      "smaller_steps": [
+        "What problem would the other side's position solve for them if they got it?",
+        "Which of their limits is truly fixed, and which only binds for now?"
+      ],
+      "reasoning": "Asking why a few times usually turns a demand like a long minimum term into something narrower, such as recovering an upfront cost. A budget cap often binds only one year or one budget line. Ranking interests by importance and flexibility shows where a trade is cheap for one side and valuable to the other. Because a stated need is also a bargaining move, the first answer to why is a lead to check against facts, such as who approves the spend, not a settled fact."
+    },
+    {
+      "id": "challenge-built-in-assumptions",
+      "statement": "Names the assumptions built into the first proposal and varies one deal dimension at a time to open new structures.",
+      "nudge": "Look at what the first proposal takes for granted.",
+      "smaller_steps": [
+        "Does payment have to be cash, paid as one annual fee?"
+      ],
+      "reasoning": "First proposals copy templates, so they assume one pricing model, a fixed term, cash payment, full scope and all-or-nothing exclusivity. Varying each dimension in turn (pricing, timing, term, scope, risk) and then combining the variations produces structures nobody proposed. Analogies help: a lease with a purchase option, a royalty, an earnout or a phased rollout can each be adapted to a technology deal."
+    },
+    {
+      "id": "distinct-options-before-judging",
+      "statement": "Generates several structurally different options before evaluating any, rather than numeric tweaks of one structure.",
+      "nudge": "Hold off judging until more than one kind of deal is on the table.",
+      "smaller_steps": [
+        "If the price could not move at all, what else could change?"
+      ],
+      "reasoning": "The first idea is usually the conventional one, and judging it at once ends the search. Generating at least five options before scoring any forces a change of mechanism, not just of numbers. A useful test is whether two options would be billed, measured or ended differently; if not, they are one structure."
+    },
+    {
+      "id": "test-against-interests-and-flaws",
+      "statement": "Checks each option against both sides' ranked interests and screens out options with fatal flaws or needless complexity.",
+      "nudge": "Before offering anything, ask what would make each option unworkable.",
+      "smaller_steps": [
+        "Does this option meet the other side's hardest constraint?",
+        "Can you explain this option in two sentences?"
+      ],
+      "reasoning": "Scoring each option against each side's interests shows which ones only look clever. Fatal flaws come in a few kinds: a regulatory bar, a term that cannot be measured or administered, a policy one side cannot break, bad optics, or economics that fail for one side. Strong options are often refined by combining them, adding a condition, phasing them in or building a fallback, and a plain option both sides understand usually beats an elegant one that needs a spreadsheet."
+    },
+    {
+      "id": "menu-with-interest-rationale",
+      "statement": "Presents a short menu of options, explains how each serves both sides' interests, and invites the other side to adjust or combine them.",
+      "nudge": "Think about how the other side experiences choosing, compared with accepting or rejecting.",
+      "smaller_steps": [
+        "How would you explain what each option does for them?"
+      ],
+      "reasoning": "Two to four options give the other side a choice instead of an ultimatum, and their pick shows what they value most. Tying each option to their stated interest shows you listened and makes it harder to reject them all. Placing a balanced option between one that leans your way and one that leans theirs moves the range of discussion. Their objections and counter-ideas are new information, and an option rebuilt from them often closes the deal."
+    },
+    {
+      "id": "leverage-and-likely-outcomes",
+      "statement": "Weighs who holds leverage and how each option is likely to play out after signing before deciding which options to offer.",
+      "nudge": "Think about what happens if no option is accepted, and what happens a year after one is.",
+      "smaller_steps": [
+        "Which side has the better alternative if talks fail?",
+        "Under which option is a dispute most likely once the deal is running?"
+      ],
+      "reasoning": "Leverage decides how much of the value an option creates each side can claim, so the weaker side's menu leans toward options the stronger side already finds attractive. A structure that closes the gap on paper can open a new fight later: success fees and earnouts invite arguments over measurement and over how the business was run. An expert pictures a bad year under each option and keeps the ones whose bad year both sides could live with."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who would walk away first if talks ended with no deal at all?"
+    ],
+    "what": [
+      "What does the structure on the table, or the one everyone expects, take for granted that could change?",
+      "What are three structurally different ways this deal could be built?",
+      "What fact about the other side, if you learned it, would change which options you offer?"
+    ],
+    "why": [
+      "Why does each side want what it is holding out for, beneath the position it has stated?"
+    ],
+    "how": [
+      "How could a structure serve the other side's most important interest without giving up what the client needs most?"
+    ],
+    "whether": [
+      "Could a plain, simple structure serve both sides here almost as well as an inventive one?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The talk jumps straight to splitting the difference.",
+      "remedy": "Generate at least three alternatives before evaluating any, even when the first answer looks good."
+    },
+    {
+      "sign": "Each side argues for its term and nobody asks why it wants it.",
+      "remedy": "Ask what the term solves for them, then ask what else would solve it."
+    },
+    {
+      "sign": "Every option has the same structure with different numbers.",
+      "remedy": "Give each option a different mechanism: fixed, usage-based, success-based or phased."
+    },
+    {
+      "sign": "An option needs a spreadsheet to explain.",
+      "remedy": "Limit it to two or three moving parts, with round numbers and clear thresholds."
+    },
+    {
+      "sign": "The other side rejects every option as missing its concern.",
+      "remedy": "Map each option to their ranked interests before presenting, and drop any that misses the one they rank highest."
+    }
+  ],
+  "levels": {
+    "novice": "Proposes splitting the difference, or offers numeric tweaks of one structure, without asking why either side holds its position.",
+    "competent": "Maps each side's interests and constraints, builds several structurally different options, and checks each against those interests before proposing.",
+    "expert": "Tests its own read of each side's interests, weighs who holds leverage and how each structure is likely to run after signing, then offers a short menu and invites the other side to refine it."
+  },
+  "examples": [
+    "A software vendor needs to recover a large setup cost; the regional retailer buying from it has a hard first-year budget. Instead of haggling over the annual fee, counsel offers a ramp: a first-year fee inside the budget, rising in later years as agreed usage milestones are met, with an exit right after year one.",
+    "A data startup wants a customer's records to train its models; the customer fears the startup will sell the resulting tool to its rivals. Counsel offers a menu: the startup owns the model but the customer gets an exclusive license in its own industry, or the startup owns it outright and pays the customer a share of licensing revenue.",
+    "A buyer values a software company well below the founders' figure because growth is unproven. Counsel offers part of the price at closing plus a payment tied to revenue targets, a retention pool for the founding team, or buyer stock that vests over time. Counsel also warns that a payment tied to targets invites later argument over how the buyer ran the business, so the targets and the buyer's operating promises need as much care as the price."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "dynamic-legal-framework-construction",
+      "economic-incentive-design-practical-enforceability",
+      "multi-domain-expertise-synthesis",
+      "multi-perspective-legal-analysis",
+      "negotiation-capital-allocation-battle-selection",
+      "situation-framing-stakeholder-identification",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-assumption-surfacing",
+        "adds": "Counsel reads the first proposal as a template's defaults, such as cash payment, one pricing model, a fixed term and all-or-nothing exclusivity, and varies one at a time to open structures nobody proposed.",
+        "reviewed": true
+      },
+      {
+        "card": "u-creative-option-generation",
+        "adds": "Counsel insists each option change the mechanism, not just the numbers, tests that by whether two options would be billed, measured or ended differently, and offers two to four as a menu tied to the other side's interests.",
+        "reviewed": true
+      },
+      {
+        "card": "u-relationship-leverage-analysis",
+        "adds": "Counsel lets leverage shape the menu, so a weaker client offers structures the stronger side already finds attractive, and pictures a bad year under each option to keep only those both sides could live with.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "alternative-solution-generation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,131 @@
+{
+  "id": "non-compete",
+  "kind": "topic",
+  "name": "Non-competes and restrictive covenants",
+  "what_it_is": "Restrictive covenants are promises that limit what a party may do after, and sometimes during, a relationship: a non-compete (no working in or running a competing business), a non-solicitation of customers or of employees (no actively pursuing them), exclusivity (buying from or selling through only one party), and non-interference (no disrupting the other side's business relationships). Each is shaped by four dials: geography, duration, the activity counted as competing, and the customers or people protected. They appear in employment, acquisition, distribution, partnership and services agreements, and whether a court will enforce one depends heavily on the governing state's law and on the kind of relationship.",
+  "why_business_cares": "The business wants to protect what it paid for or built: confidential information and trade secrets, customer relationships and goodwill, its investment in training people, and, in an acquisition, the value of the business it bought. A restriction that is too broad, too long, unsupported by consideration or governed by the wrong state's law may be voided, leaving that value unprotected and giving the business false comfort it may have priced into a deal or a hire. For the restricted person the same clause decides where they can earn a living, so the realistic question for both sides is what the covenant is worth if it is challenged: who would sue, where, how fast, and what a court there would likely do with it.",
+  "usual_positions": [
+    "Employment: roughly 6 to 24 months after termination depending on seniority and state, limited to a substantially similar role at a direct competitor, with narrower scope and ordinary employment as consideration for junior staff and broader scope plus significant pay for executives.",
+    "Acquisition seller: a broad non-compete for about 3 to 5 years covering the business as conducted at closing, recited as a material inducement to the buyer and supported by the purchase price, often with part of the price allocated to it.",
+    "Distribution and reseller: exclusive dealing during the term, then a customer non-solicit for about 6 to 12 months; the supplier may convert the deal to non-exclusive if the distributor misses its minimum purchase commitment.",
+    "Partnership or joint venture: partners do not compete within the venture's territory or solicit its customers and staff during the term and for about 1 to 3 years after dissolution, but remain free to work outside the venture's defined scope.",
+    "Leverage sets the terms: a party with the stronger hand (an employer hiring into a strategic role, a buyer) asks for 18 to 24 months, wider geography, broad activity limits and tolling; a sought-after employee or seller asks for 6 to 12 months, named competitors, garden leave pay, carve-outs and no tolling.",
+    "California employees: California law has long voided most employee non-competes while allowing a seller of a business to agree not to compete. The employer relies on confidentiality, trade secret protection, invention assignment and a narrowly drawn non-solicit instead; check the current code, including its newer provisions on agreements signed outside California.",
+    "Non-solicitation as the narrower alternative: limited to customers the person actually dealt with in a recent look-back period and staff they worked with, with general advertising, unsolicited inquiries and long-departed employees carved out."
+  ],
+  "what_to_ask": [
+    "Do we need a non-compete at all, or would a non-solicit, or both, protect the interest?",
+    "Which state's law governs enforceability, where will the restricted person actually live and work when the clause would be enforced, and has either state changed its rules recently?",
+    "What legitimate business interest does this restriction protect, and could confidentiality, invention assignment or a non-solicit protect it without a non-compete?",
+    "How is a competing business defined: the whole industry, a product area, or named competitors?",
+    "How wide is the geography and how long does the restriction last after the relationship ends?",
+    "Which customers and which employees are covered: all of them, or those the person dealt with?",
+    "What consideration supports the restriction, especially if it is added mid-employment?",
+    "If this were challenged, who would bring the case, in which court, and would that court likely enforce, narrow or strike the covenant as written?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The territory is worldwide or the activity covers the whole industry for a role that touched one product in one region.",
+      "remedy": "Tie geography to where the person worked or had customer responsibility, and activity to the role and product area they actually worked in."
+    },
+    {
+      "sign": "The restriction runs longer than the confidential information or customer relationships stay valuable.",
+      "remedy": "Fit the duration to the context's usual range and to how quickly the protected information goes stale."
+    },
+    {
+      "sign": "Nobody can say what the restriction protects beyond keeping a competitor from hiring someone.",
+      "remedy": "Name the interest (trade secrets, customer goodwill, training investment, deal value) and fit the restriction to it."
+    },
+    {
+      "sign": "A non-compete is introduced mid-employment with nothing new given in exchange.",
+      "remedy": "Provide fresh consideration, such as a raise, bonus, promotion or equity, and recite it; consider garden leave pay for the restricted period."
+    },
+    {
+      "sign": "The governing-law clause names a friendly state, but the person lives and works in a state that voids or limits non-competes.",
+      "remedy": "Check the current statute and income thresholds where the person works, since several states have recently banned or limited non-competes and thresholds are adjusted; add a state-specific carve-out that falls back to non-solicitation and confidentiality. Check too whether any federal rule or Federal Trade Commission enforcement currently reaches non-competes."
+    },
+    {
+      "sign": "\"Competitor\" or \"Competing Business\" is undefined or defined by vague reference.",
+      "remedy": "Define it by product or service category, a revenue test, or a named list in an exhibit."
+    },
+    {
+      "sign": "There is no reformation or severability language, so one overbroad term could void the whole covenant.",
+      "remedy": "Add language asking a court to narrow the term to the maximum enforceable extent, and to sever it if narrowing is not permitted; but draft as if the clause will not save you, since some courts refuse to rewrite a covenant they see as deliberately overbroad."
+    },
+    {
+      "sign": "The clause says nothing about equitable relief, and money damages would come too late to help.",
+      "remedy": "Include an acknowledgment of irreparable harm and the right to seek injunctive relief and specific performance."
+    }
+  ],
+  "check_questions": [
+    "A company seller and a mid-level engineer each sign a five-year nationwide non-compete; why is one far more likely to be enforced than the other?",
+    "An employee works in California under an agreement governed by another state's law; which parts of the restrictive covenant package can the employer still rely on?",
+    "When might a narrow customer non-solicit protect the business better than a broad non-compete?",
+    "What changes when a non-compete is added during employment rather than at hire?",
+    "How does a distributor's exclusivity commitment differ from an employee non-compete in what it protects and how long it lasts?"
+  ],
+  "glossary": [
+    {
+      "term": "Restrictive covenant",
+      "meaning": "A contract promise that limits a party's future business or employment activity, such as a non-compete or non-solicit."
+    },
+    {
+      "term": "Non-solicitation",
+      "meaning": "A promise not to actively pursue the other party's customers or employees; it usually does not bar accepting unsolicited approaches unless it says so."
+    },
+    {
+      "term": "Exclusivity",
+      "meaning": "A commitment to deal only with one party for certain products or in a territory, during the term of a commercial relationship."
+    },
+    {
+      "term": "Non-interference",
+      "meaning": "A promise not to disrupt the other party's relationships with its customers, suppliers or partners."
+    },
+    {
+      "term": "Blue pencil",
+      "meaning": "A court's power to strike out the overbroad parts of a covenant and enforce what remains, without rewriting it. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Reformation",
+      "meaning": "A court rewriting an overbroad covenant to the narrowest scope it will enforce, rather than voiding it. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Garden leave",
+      "meaning": "Pay given to a person during the restricted period, in exchange for staying out of the market."
+    },
+    {
+      "term": "Tolling",
+      "meaning": "Extending the restricted period by however long the person was in breach."
+    },
+    {
+      "term": "Legitimate business interest",
+      "meaning": "The protectable interest, such as trade secrets or customer goodwill, that a court looks for before enforcing a restriction. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Injunctive relief",
+      "meaning": "A court order requiring a party to stop doing something, here to stop competing or soliciting, rather than paying damages."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "business-strategy-implementation-planning",
+      "confidentiality",
+      "context-aware-risk-calibration",
+      "economic-incentive-design-practical-enforceability",
+      "employment-agreement",
+      "multi-domain-expertise-synthesis",
+      "negotiation-capital-allocation-battle-selection",
+      "situation-framing-stakeholder-identification",
+      "strategic-partnerships",
+      "systematic-risk-assessment-regulatory-overlay"
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "non-compete",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

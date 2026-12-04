@@ -1,0 +1,123 @@
+{
+  "id": "ip-licensing-fundamentals",
+  "kind": "topic",
+  "name": "IP licensing fundamentals",
+  "what_it_is": "An intellectual property (IP) license gives permission to use patents, copyrights, trademarks or trade secrets without transferring ownership. Its terms set exclusivity, the grant's scope (which IP, field of use, territory, duration), performance and financial obligations, who owns pre-existing and new IP and improvements, confidentiality, and who enforces against infringers.",
+  "why_business_cares": "The license decides who can commercialize the technology, in which markets, for how long and at what price. Ambiguous scope, silence on improvements, weak termination terms and unassigned patent maintenance are where licensing disputes and lost value come from.",
+  "usual_positions": [
+    "Exclusivity: an exclusive license gives the licensee sole rights, usually shutting out the licensor too, at higher value and cost; a non-exclusive license lets the licensor use and license to others, at lower cost; a sole license gives the licensee exclusivity against other licensees while the licensor keeps its own right to use.",
+    "The grant names the specific IP (identified patents, copyrights or marks), the field of use (industries or applications), the territory and the duration; clear scope identifying specific patents or copyrights is low risk, 'all related technologies' is high risk.",
+    "Money and performance: upfront fees, royalties (a percentage of revenue, per unit or tiered), milestone payments and minimum annual royalties, often paired with development milestones, commercialization duties and reporting.",
+    "Ownership: background IP (what each party brings) stays with its owner; foreground IP (what is created during the relationship) and improvements are allocated expressly, for example the licensee owns improvements and the licensor gets a non-exclusive license back.",
+    "Protection: confidentiality and trade secret measures, usually surviving termination; express allocation of who prosecutes and maintains the patents and at whose cost, who may or must sue infringers, who pays and how recoveries are shared.",
+    "Exit: specific termination triggers, wind-down periods and post-termination use rights, with fair exit rights for both sides.",
+    "Legal overlays: a US patent has a limited term measured from filing, so royalties on expired patents need attention; federal law gives a civil action for trade secret misappropriation, alongside state law. Check the current patent term rules, antitrust guidance on exclusivity and tying, export controls on the technology, and privacy law if licensed tools process personal data."
+  ],
+  "what_to_ask": [
+    "Is ownership clearly documented, with patents issued and assignments recorded?",
+    "Is the scope precisely defined, with the specific IP identified and its boundaries clear?",
+    "Are the financial terms market-reasonable compared with similar deals?",
+    "Who owns improvements and new developments?",
+    "Are the termination provisions balanced, with a fair exit for both sides?",
+    "Which side needs this deal more: does the licensor have other licensees in view, or does the licensee have a design-around or alternative source?",
+    "Are there cross-jurisdictional issues, such as whether the patents exist and can be enforced in each licensed territory?",
+    "If the license is exclusive, what happens when the licensee does not commercialize: do diligence duties, minimums or conversion to non-exclusive protect the licensor?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The grant covers a broad technology label with no specific IP or field named.",
+      "remedy": "Identify the specific patents or works and limit the grant to a defined field of use."
+    },
+    {
+      "sign": "The license is silent on who owns improvements.",
+      "remedy": "Allocate improvements expressly, for example to the licensee with a non-exclusive license back to the licensor."
+    },
+    {
+      "sign": "There are no clear termination rights or consequences.",
+      "remedy": "Set specific termination triggers, a wind-down period and post-termination use rights."
+    },
+    {
+      "sign": "Nobody is responsible for prosecuting and maintaining the patents.",
+      "remedy": "Allocate prosecution duties and costs expressly."
+    },
+    {
+      "sign": "There is no clear expiration or renewal term.",
+      "remedy": "State the duration and how, if at all, the license renews."
+    },
+    {
+      "sign": "One party controls key decisions on its own.",
+      "remedy": "Rebalance decision rights, or add consultation and consent requirements on the decisions that matter."
+    },
+    {
+      "sign": "There are no audit rights, so compliance cannot be verified.",
+      "remedy": "Add regular compliance verification, including the licensor's right to audit the royalty reports and records on which payments are calculated, with the cost shifting to the licensee if an underpayment above an agreed margin is found."
+    },
+    {
+      "sign": "Industry-typical royalty terms are accepted without negotiation.",
+      "remedy": "Test the rates against comparable deals and the value this license actually delivers."
+    }
+  ],
+  "check_questions": [
+    "How does a sole license differ from an exclusive license?",
+    "What is the difference between background IP and foreground IP?",
+    "Why should a license say who maintains the licensed patents?",
+    "Why can an exclusive license draw antitrust attention?",
+    "A startup licensee wants exclusivity worldwide across all fields for a small upfront fee; as licensor's counsel, what would you want to know before answering?"
+  ],
+  "glossary": [
+    {
+      "term": "Exclusive license",
+      "meaning": "A license giving the licensee sole rights, usually excluding even the licensor."
+    },
+    {
+      "term": "Non-exclusive license",
+      "meaning": "A license the licensor may also grant to others while using the IP itself."
+    },
+    {
+      "term": "Sole license",
+      "meaning": "A license excluding other licensees but leaving the licensor free to use the IP."
+    },
+    {
+      "term": "Field of use",
+      "meaning": "The industries or applications within which the licensee may use the IP."
+    },
+    {
+      "term": "Background IP",
+      "meaning": "IP each party owned before the relationship began."
+    },
+    {
+      "term": "Foreground IP",
+      "meaning": "IP created during the relationship."
+    },
+    {
+      "term": "License back",
+      "meaning": "A license the improving party grants to the original licensor over improvements it owns."
+    },
+    {
+      "term": "Minimum annual royalty",
+      "meaning": "A floor payment owed each year whatever the actual sales."
+    },
+    {
+      "term": "Tying",
+      "meaning": "Conditioning a license on the licensee taking other IP or products it does not want."
+    },
+    {
+      "term": "Royalty base",
+      "meaning": "The revenue or units a royalty percentage is applied to, such as net sales of licensed products."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "ip-ownership",
+      "multi-domain-expertise-synthesis"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "ip-licensing-fundamentals",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

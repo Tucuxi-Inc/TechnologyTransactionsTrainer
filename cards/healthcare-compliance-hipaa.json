@@ -1,0 +1,124 @@
+{
+  "id": "healthcare-compliance-hipaa",
+  "kind": "topic",
+  "name": "HIPAA in health tech deals",
+  "what_it_is": "HIPAA is the federal law that protects protected health information (PHI): individually identifiable information about a person's health, care or payment for care. It binds covered entities (health plans, health care clearinghouses, and health care providers that transmit health information electronically in standard transactions) and their business associates: anyone who creates, receives, maintains or transmits PHI on a covered entity's behalf, including a business associate's own subcontractors. Three rules do the work: the Privacy Rule (how PHI may be used and disclosed, and patients' rights), the Security Rule (administrative, physical and technical safeguards for electronic PHI) and the Breach Notification Rule (who must be told when PHI is compromised). The regulations and the guidance of the HHS Office for Civil Rights change; check the current text before relying on any detail.",
+  "why_business_cares": "A technology vendor that stores, processes or transmits PHI for a hospital, clinic or health plan becomes a business associate with its own legal duties and its own exposure to enforcement. Health care customers will not send PHI without a signed business associate agreement (BAA), so the BAA's terms on breach reporting, liability, audits and subcontractors become part of every sale. A product sold straight to consumers may sit outside HIPAA altogether, but then other health privacy laws apply.",
+  "usual_positions": [
+    "The rule gives a business associate an outer deadline from discovery to report a breach to the covered entity (check the current rule); covered entities with leverage contract for days, while a small vendor rarely moves a large health system's form.",
+    "Covered entities seek uncapped or very high liability for breaches; business associates seek a cap, such as a year's fees.",
+    "Business associates accept liability only for breaches they caused, not breaches caused by the covered entity.",
+    "Covered entities ask for the right to audit the business associate's security practices.",
+    "Covered entities want advance approval of new subcontractors; business associates offer notice without pre-approval.",
+    "Business associates want the services, and so the permitted uses of PHI, defined clearly rather than left open-ended.",
+    "Large cloud platforms offer a standard BAA, seldom negotiable, covering only the services they list as eligible; the provider secures the infrastructure and the customer secures and configures its own data and applications."
+  ],
+  "what_to_ask": [
+    "Does the vendor create, receive, maintain or transmit PHI for a covered entity, or is the product sold straight to consumers?",
+    "Is the data de-identified by safe harbor (listed identifiers removed and no actual knowledge it could identify anyone) or by a documented expert determination, and can anyone re-link it?",
+    "Is a BAA signed before any PHI flows, and does it contain every required element?",
+    "Do the vendor's subcontractors and cloud providers that touch PHI have their own BAAs?",
+    "Has a documented risk assessment covered administrative, physical and technical safeguards?",
+    "Whose BAA form is used, how replaceable is the vendor, and how much sensitive data is at stake, and so which BAA terms are worth spending leverage on?",
+    "What is the breach process: how is a breach detected and assessed, and who tells whom by when?",
+    "Which other laws apply alongside HIPAA: state health privacy laws, the federal breach rule for health apps outside HIPAA, or the stricter federal rules for substance use treatment records?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "A vendor says it needs no BAA because it only provides IT infrastructure.",
+      "remedy": "Ask whether it stores, accesses or transmits electronic PHI; storage and IT support usually make a vendor a business associate."
+    },
+    {
+      "sign": "A product is accepted as compliant because it is labeled HIPAA-compliant.",
+      "remedy": "Treat the label as meaning the vendor signs a BAA and offers security features; the customer still has to configure access controls, logging and encryption."
+    },
+    {
+      "sign": "Encryption is offered as proof of compliance.",
+      "remedy": "Check all three kinds of safeguards and whether a documented risk assessment was done."
+    },
+    {
+      "sign": "An addressable security safeguard is treated as optional.",
+      "remedy": "Assess whether it is reasonable and appropriate; implement it, or document why not and adopt an equivalent alternative if one is reasonable. Check whether the current Security Rule still allows this."
+    },
+    {
+      "sign": "Data is called de-identified after names are removed.",
+      "remedy": "Check every listed identifier was removed, or that an expert determination was made, and assess the risk of re-identification."
+    },
+    {
+      "sign": "Whole patient records are shared because it is easier.",
+      "remedy": "Apply the minimum necessary standard and send only the part the purpose needs, or consider a limited data set."
+    },
+    {
+      "sign": "A breach affecting a few hundred patients is treated as needing no notice.",
+      "remedy": "Size does not remove the duty: notice to individuals runs on a deadline from discovery, and the number affected decides whether and when HHS and local media must also be told; check the current rule."
+    },
+    {
+      "sign": "A business associate's own subcontractors handle PHI without BAAs.",
+      "remedy": "Require a BAA with every subcontractor that touches PHI, flowing down the same restrictions."
+    }
+  ],
+  "check_questions": [
+    "A fitness app sends a user's data to the user's doctor at the user's request. What facts decide whether the app is a business associate?",
+    "A hospital says its new cloud records system is HIPAA-compliant with no special setup. What would you check before agreeing?",
+    "A device maker receives device readings from hospitals tagged with patient record numbers. Is it handling PHI, and what more would you need to know?",
+    "A vendor finds that a misconfigured storage bucket exposed records of three hundred patients. Who must be told, and in what order?",
+    "A start-up vendor's first hospital customer sends a BAA demanding 48-hour breach reporting and uncapped liability. What would you find out before deciding which terms to resist?"
+  ],
+  "glossary": [
+    {
+      "term": "Covered entity",
+      "meaning": "A health plan, a health care clearinghouse, or a health care provider that transmits health information electronically in standard transactions."
+    },
+    {
+      "term": "Business associate",
+      "meaning": "A person or company that creates, receives, maintains or transmits PHI on behalf of a covered entity, including subcontractors that do so for a business associate."
+    },
+    {
+      "term": "Protected health information (PHI)",
+      "meaning": "Individually identifiable information about a person's past, present or future health, care or payment for care, held by a covered entity or business associate."
+    },
+    {
+      "term": "Electronic PHI (ePHI)",
+      "meaning": "PHI held or sent in electronic form; the Security Rule applies to it."
+    },
+    {
+      "term": "Business associate agreement (BAA)",
+      "meaning": "The contract HIPAA requires before a business associate may handle PHI, limiting its uses and binding it to safeguards, reporting and flow-down duties."
+    },
+    {
+      "term": "Minimum necessary",
+      "meaning": "The standard of using or disclosing only the PHI needed for the purpose at hand."
+    },
+    {
+      "term": "De-identification",
+      "meaning": "Removing identifying information so data is no longer PHI, by removing listed identifiers (safe harbor) or by an expert's documented determination."
+    },
+    {
+      "term": "Addressable specification",
+      "meaning": "A Security Rule safeguard that must be implemented if reasonable and appropriate, or else documented and replaced by an alternative."
+    },
+    {
+      "term": "Breach",
+      "meaning": "An unauthorized acquisition, access, use or disclosure of PHI that compromises its security or privacy; notice duties attach to unsecured PHI, and a documented risk assessment may show a low probability of compromise."
+    },
+    {
+      "term": "OCR",
+      "meaning": "The Office for Civil Rights in the US Department of Health and Human Services, which enforces HIPAA."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "cross-border-data-transfers",
+      "regulatory-guidance-interpretation",
+      "regulatory-risk-frameworks"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "healthcare-compliance-hipaa",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

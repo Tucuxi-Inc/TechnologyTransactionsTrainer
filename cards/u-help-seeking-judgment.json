@@ -1,0 +1,156 @@
+{
+  "id": "u-help-seeking-judgment",
+  "kind": "habit",
+  "name": "Know when to ask",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Decide when your own effort has run its course and asking a person, a reference or a tool will get a better answer faster.",
+  "tags": [
+    "help-seeking",
+    "resource leveraging",
+    "independence calibration",
+    "stuck assessment",
+    "escalation to senior counsel",
+    "specialist consult",
+    "unfamiliar clause"
+  ],
+  "when_to_use": [
+    "You have tried several approaches to a question and are no longer making progress.",
+    "A question falls outside what you know, and someone with the expertise is available.",
+    "Time is short and a colleague or a reference could get you to the answer faster.",
+    "A deal raises an area you do not practice, such as export controls or open-source licensing, and it is open whether to research, escalate or call a specialist."
+  ],
+  "when_not": [
+    "The first obstacle on a problem you could work through, where struggling a bit longer will teach you more than asking.",
+    "Sharing the client's facts with someone outside the matter would raise confidentiality concerns; clear that first or ask in anonymized terms."
+  ],
+  "key_ideas": [
+    "Ask after you have learned what you can from trying, and before you have wasted time you could have saved.",
+    "Asking too early cuts off your learning; asking too late costs time and quality.",
+    "Help comes from people, references and tools, and each has its own cost, availability and quality.",
+    "A good request says exactly what you need and what you have already tried, which makes the helper's job easier.",
+    "Check your motive: pride can keep you from asking, and wanting to skip the hard part can make you ask too soon.",
+    "Bring a proposed answer, not just a question: a senior lawyer can confirm or correct a view in minutes, and the request shows your own thinking."
+  ],
+  "misconceptions": [
+    "Asking for help is a sign of weakness.",
+    "The fastest route is always to ask right away.",
+    "A general question lets the helper work out what you need.",
+    "You are either working on your own or relying on someone else, with nothing in between."
+  ],
+  "criteria": [
+    {
+      "id": "own-effort-first",
+      "statement": "Tries more than one approach before seeking help, and seeks it once those approaches stall.",
+      "nudge": "Look at what you have tried so far.",
+      "smaller_steps": [
+        "How many different approaches have you tried?",
+        "Is this your first obstacle, or have you been stuck through several?"
+      ],
+      "reasoning": "Help is worth more after you have learned from the struggle, because you understand the problem and can ask a sharper question. At the first obstacle, more self-effort usually comes first. Once several approaches have stalled, asking is the efficient move."
+    },
+    {
+      "id": "time-cost-weighed",
+      "statement": "Compares the time help would save with the time working alone would take, and asks when help is faster even if self-effort could get there.",
+      "nudge": "Put a rough time on each route.",
+      "smaller_steps": [
+        "How long would it take you to work this out alone?",
+        "How long would it take someone who knows it to tell you?"
+      ],
+      "reasoning": "Time is a real cost, to you and to the client paying for it. Experienced counsel ask what the deadline is and who is waiting: a counterparty expecting a turn by morning changes the arithmetic. If help would save significant time, they seek it even when they could get there alone; if arranging help takes longer than the work, they continue."
+    },
+    {
+      "id": "productive-struggle",
+      "statement": "Tells struggle that is teaching something apart from spinning wheels, and keeps going only in the first case.",
+      "nudge": "Ask what the last half hour taught you.",
+      "smaller_steps": [
+        "What have you learned since you got stuck?",
+        "Are you trying new things or repeating the same ones?"
+      ],
+      "reasoning": "Productive struggle builds understanding and is worth continuing. Unproductive frustration, going round the same loop, teaches nothing and is the signal to seek help."
+    },
+    {
+      "id": "help-quality-and-cost",
+      "statement": "Lowers or raises the threshold for asking according to how good, available and costly the help is.",
+      "nudge": "Consider who could help and what asking would cost.",
+      "smaller_steps": [
+        "Who or what could answer this well?",
+        "What does it cost to ask that source?"
+      ],
+      "reasoning": "When high-quality help is readily available, the threshold for asking drops; when help is weak or costly, it rises. Experienced counsel also ask what an error would cost: on a point outside their field that could expose the client, such as a tax or privacy question, a consult is worth more than the time saved alone. They weigh the source too, since a colleague's quick view, a treatise and a specialist differ in reliability."
+    },
+    {
+      "id": "request-framed-well",
+      "statement": "Frames the request with the specific question, what was tried, and a proposed answer, so the helper can respond quickly.",
+      "nudge": "Picture the helper reading your request with two minutes to spare.",
+      "smaller_steps": [
+        "What exactly do you need them to answer?",
+        "What is your own best answer so far?"
+      ],
+      "reasoning": "A vague request hands the helper the work of working out the problem. A specific question, with what was tried and a proposed answer, lets a busy senior lawyer confirm or correct in minutes. It also shows your thinking, which builds the trust that makes the next request easier."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has the expertise this question needs?"
+    ],
+    "what": [
+      "What could you try on your own first, and how would you know when it has stopped teaching you anything?",
+      "What would it cost the client if this point were settled without help and turned out to be off?"
+    ],
+    "why": [
+      "Why are you hesitating to ask, if you are?"
+    ],
+    "how": [
+      "How would you phrase the question so it can be answered quickly?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Spending a day on a question a colleague could answer in five minutes.",
+      "remedy": "Set a point in advance at which you will ask if you are still stuck."
+    },
+    {
+      "sign": "Sending a whole document to a senior lawyer and asking for any thoughts.",
+      "remedy": "Name the specific question and what you have tried."
+    },
+    {
+      "sign": "Asking at the first sign of difficulty, before reading the clause closely.",
+      "remedy": "Try at least one approach of your own first."
+    },
+    {
+      "sign": "Applying the answer without understanding why, so the same question comes back next week.",
+      "remedy": "Note what you learned and why, so the next similar question is yours to answer."
+    }
+  ],
+  "levels": {
+    "novice": "Asks at the first difficulty or not until far too late, with vague questions, and treats needing help as a failure.",
+    "competent": "Recognizes when truly stuck and asks a reasonably specific question, though the timing is still uneven.",
+    "expert": "Asks once trying alone stops paying, picks the source by what it knows and costs, brings a precise question with a proposed answer, and keeps what it learned for next time."
+  },
+  "examples": [
+    "A first-year associate reviewing a data processing addendum tries two readings of a confusing audit clause, checks the firm's prior deals, then asks a senior colleague a two-line question naming both readings.",
+    "A junior lawyer who asked a partner about every edit in a simple confidentiality agreement works through the next one alone first and brings only the two points she could not resolve.",
+    "Asked whether a new feature needs a privacy review before launch, a junior counsel writes her own view, then sends the privacy lead the facts, her answer and the one point she is unsure of."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-effort-allocation",
+      "u-feeling-of-knowing",
+      "u-knowledge-boundary-awareness",
+      "u-progress-monitoring",
+      "u-strategy-adjustment"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-help-seeking-judgment",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

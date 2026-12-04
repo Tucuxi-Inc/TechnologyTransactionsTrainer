@@ -1,0 +1,152 @@
+{
+  "id": "u-attention-distribution",
+  "kind": "habit",
+  "name": "Sort what competes for attention",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Map what competes for your attention, focus on what carries the most value, monitor or set aside the rest, and decide in advance what may interrupt you.",
+  "tags": [
+    "attention-management",
+    "resource-allocation",
+    "focus-control",
+    "selective-processing",
+    "review-triage",
+    "closing-day",
+    "risk-based-review"
+  ],
+  "when_to_use": [
+    "Several deals, redlines and client requests landing at once, with no settled answer on which gets focused time today.",
+    "A long agreement to review under deadline where not every clause deserves the same depth.",
+    "Several live deals to watch for signals, such as a new ask or a moved closing date, that should pull you back in.",
+    "A data room or long comment thread too large to read closely, needing a filter for what matters."
+  ],
+  "when_not": [
+    "A single critical task, such as a final check before signing, where every part gets full attention.",
+    "Priorities across your matters have not been set yet; settle what matters most first, then spread attention to match."
+  ],
+  "key_ideas": [
+    "Attention is limited: what you attend to sets what you can notice and work through.",
+    "Attention should follow value, not prominence; items that are loud but of low value are actively set aside.",
+    "Match the mode to the task: focused for depth, spread for breadth, and deliberate alternation when both are needed.",
+    "Set a threshold for interruptions and shift only when a new item clears it.",
+    "Attention wears down over time; rotate, rest and protect it for the critical moments.",
+    "Choosing not to look closely is a decision with risk: name what you are skimming and why, so the choice can be shared and revisited."
+  ],
+  "misconceptions": [
+    "Everything deserves equal attention.",
+    "The most recent or most prominent item is the most important.",
+    "Distraction is beaten by willpower alone.",
+    "The point the client is most worried about is always the one carrying the most risk."
+  ],
+  "criteria": [
+    {
+      "id": "value-over-prominence",
+      "statement": "Gives attention to the items of highest value and deliberately sets aside items that are prominent but of low value.",
+      "nudge": "Separate what is loud from what matters.",
+      "smaller_steps": [
+        "Which of these items would cost the most if missed?",
+        "What are you assuming about the items you plan to skim?"
+      ],
+      "reasoning": "Experienced counsel let value, not prominence, decide where attention goes. An item of high value earns attention; one that is prominent but of low value is actively set aside. They also ask how they know an item is low in value: a clause that looks routine, such as assignment or notices, can hide the term that matters most in this particular deal."
+    },
+    {
+      "id": "depth-or-breadth-matched",
+      "statement": "Uses focused attention for tasks needing depth, spread attention for tasks needing breadth, and alternates deliberately when both are needed.",
+      "nudge": "Ask whether this task needs a deep look or a wide one.",
+      "smaller_steps": [
+        "Does this task need a close reading of a few parts or a scan of many?"
+      ],
+      "reasoning": "The attention mode should match what the task demands. A task requiring depth gets focused attention; one requiring breadth gets spread attention. A common expert sequence on a long agreement is a quick scan of the whole to find where risk sits, then focused reading of those parts."
+    },
+    {
+      "id": "interruption-threshold-set",
+      "statement": "Sets a threshold for what may interrupt current focus and shifts only when a new item clears it.",
+      "nudge": "Decide in advance what is worth breaking focus for.",
+      "smaller_steps": [
+        "What kind of new request would justify stopping this task?"
+      ],
+      "reasoning": "A threshold prevents both rigidity and distraction. Counsel set it by what is at stake and who is waiting: a counterparty's change to signing documents on closing day clears it, while a routine question does not. They ask what would be lost if the new item waited an hour."
+    },
+    {
+      "id": "fatigue-managed",
+      "statement": "Notices when attention is wearing down and rotates focus or rests, keeping capacity for critical tasks ahead.",
+      "nudge": "Consider when your sharpest attention will be needed.",
+      "smaller_steps": [
+        "Which upcoming task most needs you at your sharpest?"
+      ],
+      "reasoning": "Attention runs down with use. When fatigue shows, counsel rotate focus or take a break, and when a critical task is coming they save capacity for it."
+    },
+    {
+      "id": "skipped-items-named",
+      "statement": "Names what is being skimmed or left for later and the risk that carries, and revisits it if a signal suggests it matters.",
+      "nudge": "Take stock of what you have chosen not to look at closely.",
+      "smaller_steps": [
+        "What have you decided not to read closely, and what would happen if it held a problem?"
+      ],
+      "reasoning": "Every allocation leaves something with less attention, and experts treat that as a decision with risk rather than an accident. They tell the client or team what got a lighter review, so the choice is shared and can be revisited. A short note of what was skimmed is also the first place to look when a surprise arrives later."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who is waiting on each item, and what would a delay cost them?"
+    ],
+    "what": [
+      "What is competing for your attention right now?",
+      "What can safely get only a quick look?",
+      "What risk do you take on by giving some parts of this only a quick look?"
+    ],
+    "when": [
+      "When should you stop and switch to something else?"
+    ],
+    "how": [
+      "If you set some items aside for now, how would you notice when one of them needs you?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Reading everything with the same care and running out of time for the parts that matter.",
+      "remedy": "Map the items first, then give depth only to those of highest value."
+    },
+    {
+      "sign": "Letting each new message pull you off the current task.",
+      "remedy": "Set an interruption threshold and check messages at chosen points."
+    },
+    {
+      "sign": "Fighting distraction by willpower alone.",
+      "remedy": "Shape the work setting: block time, silence alerts, use checklists."
+    },
+    {
+      "sign": "Skimming a clause because it looks standard when this deal makes it important.",
+      "remedy": "Before skimming, ask what in this deal could make a usually routine clause carry risk."
+    }
+  ],
+  "levels": {
+    "novice": "Reads every clause with the same care, or jumps to whichever request arrived last.",
+    "competent": "Focuses on purpose and resists obvious distractions.",
+    "expert": "Gives depth to the clauses and matters carrying the most risk or value, names what it chose to skim, and sets signals that would pull it back."
+  },
+  "examples": [
+    "A lawyer facing three redlines due the same day scans each for the clauses that shift risk, gives focused time to the liability and data terms, and leaves the rest for a quick pass.",
+    "On the day an acquisition is set to sign, in-house counsel at an invented company, Larkfield Robotics, mutes routine requests, tells colleagues that only changes to the signing documents will interrupt her, and returns to the queue once the deal closes."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-attention-allocation",
+      "u-cognitive-load-sensing",
+      "u-effort-allocation",
+      "u-progress-monitoring",
+      "u-strategic-priority-setting"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-attention-distribution",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

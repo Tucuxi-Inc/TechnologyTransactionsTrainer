@@ -1,0 +1,17 @@
+{
+  "about": "As point-before-task-54-hashes.json, except that the 'do less' point's own prompt is the one Task 59 gives: its own card's stems, as a point in full is shown them, in place of the device's four of Task 53. The hash was taken from this tree's own build of that prompt, so for the 'own' entries this is a regression pin and not an independent oracle; that the change from the old prompt is the stem lines alone was checked by diffing the two prompts; the look-alike hashes are those of the older file, unchanged, because no point in full changed.",
+  "hashes": {
+    "own|guided": "760e4513ac5f6077f6566214b711c25fa7547187f5263ebc46a996e7c5d01d6d",
+    "look-alike|guided|0": "a65ed55e8a74de8d00e8809947fa4627a27f8d96a19ebbc1aabc1be120b98dba",
+    "look-alike|guided|1": "e96d5b91ec48225b4857649c4fc33686d2dc791122df53a8b4a59a54e82a13bb",
+    "look-alike|guided|2": "3ae40313ad9a0473b1562a7e7219a9b92a787fde08fa773cd3864ec605626688",
+    "own|supported": "760e4513ac5f6077f6566214b711c25fa7547187f5263ebc46a996e7c5d01d6d",
+    "look-alike|supported|0": "a65ed55e8a74de8d00e8809947fa4627a27f8d96a19ebbc1aabc1be120b98dba",
+    "look-alike|supported|1": "e96d5b91ec48225b4857649c4fc33686d2dc791122df53a8b4a59a54e82a13bb",
+    "look-alike|supported|2": "3ae40313ad9a0473b1562a7e7219a9b92a787fde08fa773cd3864ec605626688",
+    "own|independent": "760e4513ac5f6077f6566214b711c25fa7547187f5263ebc46a996e7c5d01d6d",
+    "look-alike|independent|0": "a65ed55e8a74de8d00e8809947fa4627a27f8d96a19ebbc1aabc1be120b98dba",
+    "look-alike|independent|1": "e96d5b91ec48225b4857649c4fc33686d2dc791122df53a8b4a59a54e82a13bb",
+    "look-alike|independent|2": "3ae40313ad9a0473b1562a7e7219a9b92a787fde08fa773cd3864ec605626688"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "id": "multi-jurisdictional-stakeholder-crisis-resolution",
+  "kind": "habit",
+  "name": "Resolving cross-border stakeholder crises",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When a local demand collides with company policy on a deadline, settle who decides, check precedent, and meet the real need without giving up core interests.",
+  "tags": [
+    "multi-jurisdictional-conflict",
+    "stakeholder-mapping",
+    "authority-escalation",
+    "precedent-risk-calibration",
+    "information-stratification",
+    "cross-cultural-negotiation",
+    "policy-exception-request",
+    "cross-border-customer-demand"
+  ],
+  "when_to_use": [
+    "A local team or partner abroad demands something company policy forbids, and the deadline is too close for normal escalation.",
+    "Sales, security, legal or another function each claim the call on the same crisis, and no one has settled who decides.",
+    "An outside party demands disclosure or terms that breach internal governance standards, and refusing could ripple to related relationships.",
+    "A regional deal lead asks counsel to approve a one-off exception for a key customer abroad, citing local practice and a hard signing date."
+  ],
+  "when_not": [
+    "A question with one clear owner and no outside party pressing; route it to that owner instead of running a crisis framework.",
+    "The demand is a binding order from a court or regulator; get the compliance answer first instead of designing a creative alternative.",
+    "The request is for an improper payment or another plainly unlawful step; that calls for stopping and reporting, not balancing stakeholders."
+  ],
+  "key_ideas": [
+    "Behind most stated demands sits an underlying need that a different mechanism can meet, so the choice is rarely just yes or no.",
+    "When several functions claim the decision, take it to the lowest level that has authority over all of the competing interests.",
+    "Past decisions in similar situations set the risk baseline; departing from them needs explicit leadership approval, because today's exception becomes tomorrow's precedent.",
+    "Information can be sorted by sensitivity: share what is not sensitive, protect what is, and offer another route to meet the need for the rest.",
+    "Complying with written policy does not prove leadership agrees; check their risk tolerance explicitly when a fix departs from the usual approach.",
+    "Leverage shapes what is achievable: how much each side needs the deal, and what each can do instead, tells you how firmly a line can be held."
+  ],
+  "misconceptions": [
+    "Disclosure is a choice between full transparency and complete confidentiality.",
+    "If an answer complies with policy on its face, leadership is aligned with it.",
+    "A crisis needs a perfect answer before anything can move.",
+    "If a request reflects common local practice, accommodating it carries no wider risk."
+  ],
+  "criteria": [
+    {
+      "id": "settle-who-decides",
+      "statement": "Recognizes when several functions claim the decision without a clear hierarchy, and takes it to the lowest level able to balance all of their interests.",
+      "nudge": "Look at who is claiming the call, and who sits above all of them.",
+      "smaller_steps": [
+        "Which functions are each claiming authority over this decision?",
+        "What is the lowest level of the organization with authority over all of them?"
+      ],
+      "reasoning": "Negotiating between functions that each believe they own the call tends to stall or end in a weak compromise. An experienced counsel looks for the level where all the competing interests meet under one authority and goes no higher than that. Before escalating, they test their assumption that no owner exists: a delegation-of-authority policy or a short call may show one already does."
+    },
+    {
+      "id": "check-precedent-first",
+      "statement": "Compares the situation with how similar cases were handled, and either stays consistent with that precedent or gets explicit leadership approval to depart from it.",
+      "nudge": "Ask what the organization has done before when this came up.",
+      "smaller_steps": [
+        "What similar situation has the organization handled before, and how was it resolved?",
+        "What precedent would each option set for the next request like this?"
+      ],
+      "reasoning": "Consistency treats similar parties fairly and makes it harder for the next party to win the same concession by pressing. An experienced counsel checks precedent before reacting to pressure, and treats any departure as a decision for leadership rather than for the deal team. They also ask whether the earlier case truly matches: a different market, deal size or rule now in force can make it a poor guide."
+    },
+    {
+      "id": "protect-core-interests",
+      "statement": "Separates non-negotiable interests from tactical preferences and, where a demand hits a core interest, finds another way to meet the other party's need.",
+      "nudge": "Look past the stated demand to what the party actually needs.",
+      "smaller_steps": [
+        "Which of the company's interests here are truly non-negotiable?",
+        "What need is driving the other side's demand?"
+      ],
+      "reasoning": "Giving up a core interest to calm a relationship tends to create a lasting weakness. The expert holds the line on what truly matters and spends creativity on how the other side's real need can be met through timing, sequencing or a different structure. How firmly the line can hold depends on leverage: who needs the deal more, and what each side will do if it fails."
+    },
+    {
+      "id": "stratify-what-is-disclosed",
+      "statement": "When a disclosure demand includes competitively sensitive details, sorts the information by sensitivity and offers another disclosure route for what can be shared.",
+      "nudge": "Ask what exactly is being asked for, and what it will be used for.",
+      "smaller_steps": [
+        "What specific information is the other party asking for, and why?",
+        "Which parts are competitively sensitive and which are not?"
+      ],
+      "reasoning": "A flat refusal damages the relationship, while handing over everything weakens the company's competitive position. The experienced move is to sort the request, release the low-sensitivity parts readily, and offer another route for the rest, such as a summary, an independent assessor's letter, or a supervised review under a confidentiality agreement. Where the requester is a regulator, they first check that a partial answer cannot mislead."
+    },
+    {
+      "id": "confirm-leadership-alignment",
+      "statement": "Before acting, verifies explicitly that a proposed fix fits leadership's risk tolerance when it departs from norms or carries real relationship or reputation risk.",
+      "nudge": "Ask who above you would own this outcome if it went badly.",
+      "smaller_steps": [
+        "Does this fix depart from how the company usually handles such cases?",
+        "How will leadership be briefed so they decide with the facts they need?"
+      ],
+      "reasoning": "A local team acting for leadership can comply with every written policy and still go beyond what leadership would accept. The expert closes that gap by asking, in a short brief, rather than assuming. The brief states the options, the likely outcome of each, and what is not yet known, so the approval covers the real risk."
+    },
+    {
+      "id": "sequence-under-the-deadline",
+      "statement": "Under time pressure, delivers what the deadline truly requires first and keeps options open for the rest.",
+      "nudge": "Ask which pieces actually have to be done by the deadline.",
+      "smaller_steps": [
+        "Which parts of the fix are on the critical path for the deadline?",
+        "Which parts can be deferred without closing off later options?"
+      ],
+      "reasoning": "A good answer on time often beats a perfect one that misses the date. The expert separates what the deadline needs from what can follow, and avoids irreversible commitments made only because the clock is running. They also test the deadline itself: who set it, and what actually happens if it slips."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has veto power over what the company most needs from this situation?",
+      "Who would have to approve it if the company handled this differently from any past request like it?"
+    ],
+    "what": [
+      "What would the next person making a demand like this one expect if the company gave way now?",
+      "What underlying need is driving the demand beyond the form it was stated in?",
+      "What would actually happen if the deadline you were given slipped?"
+    ],
+    "why": [
+      "Why does the other side believe it can insist on what it is demanding?"
+    ],
+    "how": [
+      "How should the choice be put to leadership so that they, not the people pressing for it, own the risk it carries?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The demand is framed as accept or reject.",
+      "remedy": "Explore the need behind it and generate alternatives that meet it while protecting core interests."
+    },
+    {
+      "sign": "Functions negotiate among themselves for days with no one holding authority.",
+      "remedy": "Escalate promptly to the level that can balance the competing interests."
+    },
+    {
+      "sign": "A one-off exception is granted under the day's pressure.",
+      "remedy": "Compare with precedent and weigh what precedent the answer will set."
+    },
+    {
+      "sign": "Disclosure is treated as all or nothing.",
+      "remedy": "Sort the information by sensitivity and offer selective disclosure."
+    },
+    {
+      "sign": "Policy compliance is taken as proof that leadership agrees.",
+      "remedy": "Verify leadership alignment explicitly where relationship risk or departure from norms is significant."
+    }
+  ],
+  "levels": {
+    "novice": "Treats the demand as accept or reject, lets the loudest function decide, and answers the day's pressure without looking at how similar cases were handled.",
+    "competent": "Maps who is affected, escalates to a level that can decide, checks precedent and offers partial disclosure, but assumes leadership agrees.",
+    "expert": "Tests its first read (who truly decides, what precedent it sets, who has leverage), then meets the real need, confirms leadership's appetite, and does first what the deadline needs."
+  },
+  "examples": [
+    "A regional sales lead at Orrin Software asks counsel to let a state-owned bank customer abroad receive full security test reports, which policy restricts, with signing set for Friday; the security and sales teams each insist the decision is theirs.",
+    "Counsel takes the question to the operations executive over both teams, offers the bank an independent assessor's summary plus a supervised review of the full reports, confirms the approach with the general counsel, and lets signing proceed while the review is scheduled."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-authority-boundary-navigation",
+        "adds": "Counsel takes a contested call to the lowest level with authority over every competing function, after first checking whether a delegation policy or a short call shows an owner already exists.",
+        "reviewed": true
+      },
+      {
+        "card": "u-creative-option-generation",
+        "adds": "Counsel holds firm on core interests and spends creativity on how the need is met, such as an assessor's summary or a supervised review in place of full disclosure, with leverage setting how hard the line holds.",
+        "reviewed": true
+      },
+      {
+        "card": "u-systemic-impact-tracing",
+        "adds": "Before granting a one-off exception under deadline pressure, counsel asks what precedent it sets for the next request and treats any departure from past handling as a decision for leadership.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "multi-jurisdictional-stakeholder-crisis-resolution",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

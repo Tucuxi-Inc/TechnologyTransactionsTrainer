@@ -1,0 +1,173 @@
+{
+  "id": "adversarial-perspective-taking",
+  "kind": "habit",
+  "name": "Argue the other side first",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Before relying on a position, argue the other side's strongest case against it, use what competitors do, and shore up the weak points first.",
+  "tags": [
+    "adversarial-thinking",
+    "stress-testing",
+    "competitive-intelligence",
+    "counterarguments",
+    "regulatory-defense",
+    "industry-benchmarking",
+    "red-team"
+  ],
+  "when_to_use": [
+    "A client position is about to face a counterparty, regulator or court that will challenge it.",
+    "A client is weighing whether to compete on a new dimension, such as price or a new channel, where rivals may hold the advantage.",
+    "Competitors have taken public positions on an issue the client must now decide.",
+    "Before a client publishes a claim about its product, such as a privacy or neutrality statement, that a regulator or rival could test."
+  ],
+  "when_not": [
+    "A routine, low-value contract on standard terms the other side is unlikely to contest, where a full stress test costs more than it protects.",
+    "A joint development or partnership talk where both sides gain from a shared solution and treating them as an opponent would cost trust."
+  ],
+  "key_ideas": [
+    "If you cannot argue the other side's position better than they can, you do not yet understand the situation well enough.",
+    "The strongest position is one that survives your own best attack.",
+    "What competitors do and say is information about the market and about what regulators expect.",
+    "Regulators tend to be more comfortable with approaches that match industry practice, so a benchmark of competitors can support a position.",
+    "Choose to compete where you hold an advantage; a new arena that every player can enter equally may not favor you.",
+    "The other side's best argument comes from what it knows and what it wants. Ask what facts it may hold that you do not, and what outcome it can live without."
+  ],
+  "misconceptions": [
+    "A position is strong because you believe in it.",
+    "Competitors' moves are irrelevant to your own strategy.",
+    "It is time to build a defense once the attack arrives.",
+    "If competitors all do something, a regulator will accept it."
+  ],
+  "criteria": [
+    {
+      "id": "states-their-best-argument",
+      "statement": "The answer sets out the other side's strongest argument and tests whether the client's position survives it.",
+      "nudge": "Take the other side's chair and make their case as well as you can.",
+      "smaller_steps": [
+        "What would you argue if you were on the other side?",
+        "What facts might the other side know that your client has not shared with you?"
+      ],
+      "reasoning": "Positions that cannot withstand internal challenge will not survive external challenge. Build the other side's case from the facts it likely holds and the audience that will decide, whether a judge, a regulator or a deal team. Then ask what you are assuming about your own facts, since the weakest point is often something the client has not yet told you."
+    },
+    {
+      "id": "chooses-winnable-arenas",
+      "statement": "The answer asks whether a new competitive dimension favors the client or its rivals, and advises competing only where the client holds an advantage.",
+      "nudge": "Ask who is best placed to win this new game.",
+      "smaller_steps": [
+        "What advantage does the client have here that rivals lack?"
+      ],
+      "reasoning": "Choose battles you can win. If the new dimension favors opponents, avoid that competition; if the client has an advantage others cannot match, compete hard on it."
+    },
+    {
+      "id": "uses-competitor-positions",
+      "statement": "The answer analyzes the reasoning behind positions competitors have taken and uses an industry benchmark where one exists to support the client's position.",
+      "nudge": "Look at what others in the industry have already done on this point.",
+      "smaller_steps": [
+        "What have competitors said or done publicly on this issue?"
+      ],
+      "reasoning": "Competitor behavior is information about market and regulatory expectations, and a benchmark can lend an approach legitimacy. Doubt it before leaning on it: a regulator may be targeting the very practice the industry shares. Gather competitor information from public sources, and bring in antitrust counsel before anyone talks with a competitor about prices or terms."
+    },
+    {
+      "id": "patches-weaknesses-early",
+      "statement": "The answer addresses strong counterarguments before the other side raises them and shores up identified weak points before engaging.",
+      "nudge": "Fix the weak spot you found before the other side finds it.",
+      "smaller_steps": [
+        "Which attack should the client be ready for first?"
+      ],
+      "reasoning": "It is better to patch weaknesses before opponents exploit them. For each one, choose whether to fix it, raise it first on your own terms, or accept it, by what the fix costs and how likely the attack is. Keep a written critique of the client's position inside counsel's advice where possible, since outside privilege it may be seen by the other side."
+    },
+    {
+      "id": "sizes-the-stress-test",
+      "statement": "The answer sets how hard to test the position by the stakes, the opponent's resources and the time available, and sets the adversarial frame aside where a shared solution serves the client better.",
+      "nudge": "Ask how hard this position will really be tested, and by whom.",
+      "smaller_steps": [
+        "Who will challenge this position, and what resources do they have?",
+        "Would treating the other side as an opponent cost more than it protects?"
+      ],
+      "reasoning": "A position headed for a regulator or litigation warrants a full test; a routine deal point warrants a quick look at the one objection most likely to come. Under time pressure, test the single attack that would hurt most. Where the parties need each other, a frame of opposition can harden positions that a shared solution would settle."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who will decide whether the client's position holds, and what will persuade them?"
+    ],
+    "what": [
+      "What is the strongest version of the other side's argument?",
+      "What evidence would undermine the client's position?"
+    ],
+    "how": [
+      "How should the client deal with the weakest point in its position: fix it, raise it first, or accept it?"
+    ],
+    "whether": [
+      "Does the client hold an edge on this point that the other side or its rivals cannot match?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Treating the client's position as strong because the client believes in it.",
+      "remedy": "Attack the position yourself and see whether it holds."
+    },
+    {
+      "sign": "Entering every competitive arena to look comprehensive.",
+      "remedy": "Pick the dimensions where the client has a real advantage."
+    },
+    {
+      "sign": "Waiting for the other side's objection before preparing an answer.",
+      "remedy": "List the likely attacks and prepare for them in advance."
+    },
+    {
+      "sign": "Rebutting a weak version of the other side's case.",
+      "remedy": "Write their argument as their best advocate would, then answer that."
+    }
+  ],
+  "levels": {
+    "novice": "Sees only the client's own perspective and is surprised by the opposition.",
+    "competent": "Recognizes that opposing views exist but answers a weak version of them, without fully inhabiting the other side's facts and incentives.",
+    "expert": "Builds the other side's strongest case from its facts and incentives, finds what would undermine the client, fixes it first, and drops the adversarial frame when collaboration serves better."
+  },
+  "examples": [
+    "A booking app plans to call its search results unbiased. Counsel, arguing the other side, points out that the app's own ranking rules decide which listings appear first, and asks the team to answer that before a regulator does.",
+    "A budgeting app expects a regulator to question how it shows a monthly fee, so counsel compares how rival apps show similar fees and keeps that comparison ready in case it helps."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "behavioral-trajectory-forecasting",
+      "document-lifecycle-intelligence",
+      "epistemic-validation-reconciliation",
+      "post-task-reflection-process-improvement",
+      "precedent-based-reasoning",
+      "recursive-intention-modeling",
+      "stakeholder-mental-model-construction",
+      "stakeholder-mental-state-inference",
+      "strategic-communication-framing",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-adversarial-perspective-taking",
+        "adds": "Counsel builds the other side's case from facts it may hold that the client has not shared, sizes the test to who will challenge and their resources, and fixes, raises first or accepts each weak point by cost.",
+        "reviewed": true
+      },
+      {
+        "card": "u-competitive-position-assessment",
+        "adds": "Before the client competes on a new dimension such as price or a new channel, counsel asks whether rivals are better placed to win it and advises competing hard only where the client holds an edge others cannot match.",
+        "reviewed": true
+      },
+      {
+        "card": "u-standards-based-positioning",
+        "adds": "Counsel gathers what rivals have done publicly as a benchmark a regulator may accept, doubts it in case the shared practice is the target, and brings in antitrust counsel before anyone talks with a competitor.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "adversarial-perspective-taking",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

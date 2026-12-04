@@ -1,0 +1,162 @@
+{
+  "id": "u-cross-functional-decision-coordination",
+  "kind": "habit",
+  "name": "Coordinate decisions across functions",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "When a launch or nonstandard deal needs sign-off from several teams, sequence their input, settle who decides, and steer each to the whole.",
+  "tags": [
+    "cross-functional",
+    "decision coordination",
+    "stakeholder coordination",
+    "organizational",
+    "nonstandard deal approval",
+    "product launch review",
+    "decision rights",
+    "escalation path"
+  ],
+  "when_to_use": [
+    "A large customer wants nonstandard terms that need sign-off from finance, security, product and support before the deal can close.",
+    "A product launch needs privacy, security, marketing and legal review, and each team works to its own calendar.",
+    "Two teams give the customer conflicting answers, such as sales promising a feature date that product has not committed to.",
+    "A decision also needs the other side's legal, procurement and security teams, each with its own process."
+  ],
+  "when_not": [
+    "A routine contract inside an approved playbook, where counsel can decide alone and no other team is affected.",
+    "An emergency with a named incident lead; follow the response plan's chain of command instead of convening a consensus.",
+    "The decision is a legal requirement with no business discretion; inform the functions, but do not put the requirement up for negotiation."
+  ],
+  "key_ideas": [
+    "Cross-functional decisions fail when each function optimizes for itself; coordination means getting everyone to optimize for the whole.",
+    "Start by mapping which functions or parties need to be involved in the decision.",
+    "Each function has its own decision process and timeline; learn them before trying to synchronize.",
+    "Disagreement between functions is expected and needs a way to be handled.",
+    "Coordination continues past the decision: track that the functions carry it out together.",
+    "Coordination needs a named decider: settle early who decides, who must be consulted and who only needs to be told, and when a disagreement goes to a more senior person."
+  ],
+  "misconceptions": [
+    "Once the decision is made, each function will carry out its part without further coordination.",
+    "If each function does its own job well, the overall decision will be good.",
+    "Counsel's role in a cross-functional decision is to approve or reject the legal terms and nothing more.",
+    "Every function's objection carries the same weight."
+  ],
+  "criteria": [
+    {
+      "id": "functions-are-mapped",
+      "statement": "Identifies which functions or parties need to be involved in the decision.",
+      "nudge": "List everyone this decision touches.",
+      "smaller_steps": [
+        "Which teams or parties does this decision affect?",
+        "Which team would have to carry out each promise in this contract?"
+      ],
+      "reasoning": "A team left out finds the decision late and resists it, often after the customer has been promised something. Counsel asks which teams will have to carry out a promise in the contract, such as support for an SLA, security for an audit right, or finance for unusual payment terms, and brings them in before the term is agreed."
+    },
+    {
+      "id": "processes-are-understood",
+      "statement": "Learns each function's decision process and timeline.",
+      "nudge": "Ask how each team makes decisions like this, and how long it takes.",
+      "smaller_steps": [
+        "How long does each team need to reach its part of the decision?"
+      ],
+      "reasoning": "Teams decide at different speeds and by different routes: a security review may take two weeks while sales needs an answer by Friday. Counsel asks each team what it needs to decide and how long that really takes, because the slowest review sets the deal's real timeline."
+    },
+    {
+      "id": "coordination-is-designed",
+      "statement": "Sets out how the functions' inputs and timelines will be synchronized.",
+      "nudge": "Think about the order in which the pieces must come together.",
+      "smaller_steps": [
+        "Which team's input does another team need before it can act?"
+      ],
+      "reasoning": "Counsel sets the order so each team gets what it needs when it needs it, often settling the terms that cost the most to change first. Counsel then asks what would break the sequence, such as a customer redline arriving late, and builds in a check before the final turn."
+    },
+    {
+      "id": "conflicts-are-managed",
+      "statement": "Has a way to work through disagreements between functions.",
+      "nudge": "Expect the functions to disagree, and plan for it.",
+      "smaller_steps": [
+        "Where are two teams most likely to disagree?",
+        "Is this objection a limit the company cannot move, or a preference it could trade?"
+      ],
+      "reasoning": "Each team sees the decision from its own angle, and disagreement is normal. Counsel asks whether an objection is a firm limit, such as a security control the company cannot provide, or a preference that can be traded. Firm limits shape the deal; preferences get weighed against the whole, and unresolved ones go to the named decider early, not on the day of signing."
+    },
+    {
+      "id": "execution-is-tracked",
+      "statement": "Follows through to make sure the functions carry out the decision together.",
+      "nudge": "Look past the decision to what happens next.",
+      "smaller_steps": [
+        "How will you know each team did its part?"
+      ],
+      "reasoning": "A coordinated decision can still fall apart after signing. Counsel lists what each team promised in the contract, who owns each promise and when it is due, so that a customer audit right or a delivery date does not depend on someone remembering it."
+    },
+    {
+      "id": "decision-rights-are-settled",
+      "statement": "Settles who makes the final call, who must be consulted, and how unresolved disagreement is escalated.",
+      "nudge": "Ask who has the final say if the teams do not agree.",
+      "smaller_steps": [
+        "If finance and sales disagree on this term, who decides?",
+        "What leverage does each team hold over the outcome, and how does that change what you can ask of it?"
+      ],
+      "reasoning": "Coordination without a named decider tends to stall or let the loudest team win. Counsel confirms early who owns the decision, usually the business leader accountable for the deal, and what counsel's own role is: advising on risk, or holding a veto on legal limits. Counsel also weighs each team's leverage, since a team that must perform can quietly block a promise it never agreed to."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who needs to be involved in this decision?",
+      "Who makes the final call when two teams cannot agree, and how does a dispute reach them?"
+    ],
+    "what": [
+      "What does each team need to see before it can say yes?"
+    ],
+    "how": [
+      "How would you line up the different functions behind one decision when their views pull apart?"
+    ],
+    "whether": [
+      "Is each team's position here a firm limit, or a preference that could be traded?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Each function decides its part on its own schedule.",
+      "remedy": "Design the sequence so each input arrives when the next team needs it."
+    },
+    {
+      "sign": "Each function pushes for its own best outcome.",
+      "remedy": "Bring the discussion back to what serves the whole."
+    },
+    {
+      "sign": "The contract promises something a team was never asked about.",
+      "remedy": "Check each nonstandard promise with the team that must perform it before agreeing it."
+    },
+    {
+      "sign": "A disagreement surfaces on signing day with nobody able to decide.",
+      "remedy": "Name the decider at the start and escalate open disagreements as soon as they appear."
+    }
+  ],
+  "levels": {
+    "novice": "Negotiates the legal terms alone, then tells finance, security and sales what was agreed after they can no longer shape it.",
+    "competent": "Brings the right teams in early, but leaves unclear who decides, so disagreements stall the deal or reach the customer unresolved.",
+    "expert": "Settles who decides, sequences each team's input to the deal's real timeline, tests which objections are firm, escalates early, and checks each promise is kept."
+  },
+  "examples": [
+    "Corvale's largest prospect wants a custom uptime credit, an on-site audit right and quarterly invoicing. Counsel confirms the sales leader decides, gets support, security and finance views in a set order, and escalates the audit dispute early.",
+    "Pinehurst Analytics plans a feature that uses customer data to train a model. Counsel lines up privacy, security, product and marketing reviews so the customer notice and contract updates are ready before launch."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-cross-domain-integration",
+      "u-decision-authority-mapping",
+      "u-strategy-to-execution-translation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-cross-functional-decision-coordination",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,197 @@
+{
+  "id": "temporal-factor-integration",
+  "kind": "habit",
+  "name": "Map the deal's clock",
+  "layer": "expert",
+  "tier": 1,
+  "one_line": "Treat time as part of the deal: map deadlines, who controls them, how they cascade, and how timing shifts risk and leverage.",
+  "tags": [
+    "critical-path",
+    "deadline-cascade",
+    "timeline-compression",
+    "timing-leverage",
+    "situation-framing",
+    "renewal-notice-window",
+    "outside-date",
+    "deal-timeline"
+  ],
+  "when_to_use": [
+    "A deal with several outside deadlines you do not control, such as regulatory approvals, contract expirations or court dates.",
+    "One step blocks everything after it, so a slip in diligence or an approval pushes back signing, closing or launch.",
+    "A renewal, launch or closing where a penalty, price change or lost market window is tied to a specific date.",
+    "A vendor or customer contract nears an auto-renewal or non-renewal notice window while a migration, sale or price talk is under way."
+  ],
+  "when_not": [
+    "A one-off agreement with no outside deadline, no notice window and no date-linked price or penalty; a full timeline map costs more than it adds.",
+    "A deadline only hours away: settle the single next action and who takes it, and map the full chain once that date is met.",
+    "The open question is what a clause should say, not when anything happens; timing analysis will not settle the substance."
+  ],
+  "key_ideas": [
+    "Deadlines create dependencies: one miss can cascade through every timeline linked to it.",
+    "The critical path, the longest chain of steps that each wait on the one before, sets the minimum timeline; work off that path has slack, or room to slip.",
+    "Sort each constraint as hard (immovable), soft (negotiable) or conditional (set off by an event).",
+    "Compressing a timeline changes the risk; name what you are giving up and buy it back with contract protections.",
+    "When you negotiate can matter as much as what you negotiate: ask whose clock is ticking faster.",
+    "A timeline is a living document: revisit it at each milestone and outside event, and match the depth of the map to what a slip would cost."
+  ],
+  "misconceptions": [
+    "If the task durations add up to the time available, the timeline works.",
+    "Two deadlines a month apart give a month of buffer.",
+    "A sophisticated team can halve diligence time without changing the risk.",
+    "Once set at the start, the timeline is the plan."
+  ],
+  "criteria": [
+    {
+      "id": "inventory-deadlines-and-control",
+      "statement": "Lists the external and internal deadlines and, for each, who controls it, what a miss costs and whether it can move.",
+      "nudge": "Look past the deal's own dates to the ones other people set.",
+      "smaller_steps": [
+        "Which of these dates could the other side, a regulator or a third party move?",
+        "What happens the day after this deadline passes unmet?"
+      ],
+      "reasoning": "Experienced counsel inventory regulatory, contractual, market, litigation and third-party dates as well as the business's own targets, and ask of each who controls it, what a miss sets off and whether it bends. They read each date in the document rather than trusting memory, checking how notice must be given, when it counts as received and whether days are calendar or business days. A date no one has read at its source is an assumption, and timelines break at assumptions."
+    },
+    {
+      "id": "find-the-critical-path",
+      "statement": "Identifies the longest chain of dependent steps, separates it from parallel work with slack, and puts effort where delay would move the end date.",
+      "nudge": "Ask which steps truly have to wait for another to finish.",
+      "smaller_steps": [
+        "What has to be done before this step can start?",
+        "If this step slips a week, does closing slip a week?"
+      ],
+      "reasoning": "For each activity counsel ask what must come first and what it enables, then follow the dependencies from signing to closing to find the longest chain. They give each step a range rather than a single date, and ask whose estimate it is and what it assumes. The widest-range step someone outside controls, often a regulatory review, is the main timeline risk, so they plan around its slow case. Effort goes to the critical path; parallel work can absorb delay."
+    },
+    {
+      "id": "trace-deadline-cascades",
+      "statement": "Traces forward and backward from each key deadline and shows how deadlines interact rather than treating them as independent.",
+      "nudge": "Follow one missed date all the way down the chain.",
+      "smaller_steps": [
+        "If this deadline is missed, what is the next thing that breaks?",
+        "Does an earlier date change the facts a later one depends on?"
+      ],
+      "reasoning": "Counsel ask of each deadline what it enables and what it requires, and sort it as hard, soft or conditional. The real risk often sits where two deadlines touch: a contract that ends before an approval or closing can change the facts that step rests on, so an apparent buffer is no buffer. The usual fix is to break the dependency by an extension, an interim commitment or a change of structure."
+    },
+    {
+      "id": "price-the-compression",
+      "statement": "When time is short, states what the compressed timeline gives up and proposes protections that offset it.",
+      "nudge": "Compare the time you have with the time the work normally takes.",
+      "smaller_steps": [
+        "Which parts of the review will not get done in the time available?",
+        "What term could shift the risk of what goes unreviewed?"
+      ],
+      "reasoning": "Counsel compare the actual timeline with a normal one and name the cost: skipped diligence, terms accepted under pressure, rushed approvals. They do not pretend a shorter review is as good; they list the gaps. Then they offset them with contract protections such as stronger warranties, longer survival periods, a larger escrow, broader indemnities or a right to walk away after signing."
+    },
+    {
+      "id": "build-in-timing-flexibility",
+      "statement": "Builds contract mechanisms and early-warning checkpoints around the dates no one can control.",
+      "nudge": "Think about what the contract should say if the uncontrollable date slips.",
+      "smaller_steps": [
+        "What should happen under the agreement if the approval comes late?",
+        "At what point would you switch to the backup plan?"
+      ],
+      "reasoning": "For dates no one controls, counsel draft for the slip: an outside date (the last day to close before either side may walk) with an extension right, a price adjustment for delay one side causes, phased performance, or an interim arrangement with a key customer. They set checkpoints with triggers agreed in advance so backup plans start before the deadline, not after it. Flexibility designed early is cheaper than a renegotiation under pressure."
+    },
+    {
+      "id": "read-timing-as-leverage",
+      "statement": "Assesses each side's time pressures, how they could be changed, and what that does to negotiating power.",
+      "nudge": "Look at the other side's calendar as closely as your own.",
+      "smaller_steps": [
+        "What deadline is the other side working toward?",
+        "What would relieve your own time pressure?"
+      ],
+      "reasoning": "Counsel compare whose clock is ticking faster: an expiring license and no ready alternative on one side, a quarter-end or a competitive threat on the other. They look for moves that change the balance, such as a short extension that removes their own urgency or a quick signing offered against a concession. They also test the read, since the other side's pressure is inferred, and a waiting game fails if that pressure is not real or their own fallback is thin."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who controls the deadline that worries you most, and can they move it?"
+    ],
+    "what": [
+      "What is the longest chain of steps that must happen in order before this deal can close?",
+      "What are you assuming about the other side's timing, and how could you check it?"
+    ],
+    "when": [
+      "When would you need to decide to switch to a backup plan for it to still work?"
+    ],
+    "why": [
+      "Why might the deal team's target date be softer, or harder, than it is presented?"
+    ],
+    "how": [
+      "How would the timing of this deal shift if the slowest outside step took its longest plausible time?"
+    ],
+    "whether": [
+      "Would squeezing the review to fit the time left save enough to justify what would go unreviewed?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Adds task durations end to end and declares the timeline feasible.",
+      "remedy": "Map the dependencies, run in parallel what can run in parallel, and add a buffer around the steps you do not control."
+    },
+    {
+      "sign": "Treats deadlines a few weeks apart as independent.",
+      "remedy": "Ask whether missing the earlier one changes the facts behind the later one, and move the earlier date if it does."
+    },
+    {
+      "sign": "Accepts a shortened diligence period without naming what it drops.",
+      "remedy": "List the gaps and offset them with warranties, survival periods, escrow or indemnities."
+    },
+    {
+      "sign": "Sets the timeline once and holds to it as new facts arrive.",
+      "remedy": "Review it at each milestone and outside event, revise it, and tell stakeholders early."
+    },
+    {
+      "sign": "Counts a notice deadline from the calendar without reading how the contract defines delivery and days.",
+      "remedy": "Read the notice clause for method, deemed receipt, calendar or business days and governing time zone, then work back from the last safe day."
+    }
+  ],
+  "levels": {
+    "novice": "Treats time as one fixed window and lists the tasks to fit inside it, as if each runs in turn and none can slip.",
+    "competent": "Sequences the work and finds the longest chain, but takes stated dates at face value and plans for the expected case rather than the slow one.",
+    "expert": "Checks each date against its source, maps who controls it and what a miss sets off, plans for the slow case, drafts for the slip, and reads whose clock runs faster."
+  },
+  "examples": [
+    "A clinic network moving patient records to a new cloud vendor must finish before its busy enrollment season and an audit freeze, and its old vendor contract ends soon after; counsel maps the chain and negotiates a short paid extension of the old contract as a fallback.",
+    "A device startup wants to announce a diagnostic tool with a hospital partner at a spring conference, but clearance timing is uncertain; counsel drafts launch options for a late clearance and starts the partner's exclusivity on clearance, not on the target date.",
+    "A buyer facing several merger reviews of different lengths treats the slowest review as the critical path and lines up a financing extension and an interim deal with a key customer before that review can run past their dates."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "adaptive-strategy-formulation",
+      "business-strategy-implementation-planning",
+      "cross-jurisdictional-complexity-analysis",
+      "hierarchical-due-diligence",
+      "scenario-based-contingency-planning",
+      "situation-framing-stakeholder-identification",
+      "systematic-information-gap-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-contingency-planning",
+        "adds": "For dates no one controls, the fallback is drafted into the deal itself: an outside date with an extension right, phased performance or an interim arrangement, with checkpoints set early enough that the backup can still work.",
+        "reviewed": true
+      },
+      {
+        "card": "u-quality-efficiency-tradeoff-navigation",
+        "adds": "When a timeline is compressed, counsel lists the diligence that will go undone and buys the risk back with stronger warranties, longer survival periods, a larger escrow or a right to walk away.",
+        "reviewed": true
+      },
+      {
+        "card": "u-temporal-strategic-analysis",
+        "adds": "Counsel reads each date at its source, including notice method and calendar or business days, finds the longest chain of steps that wait on each other, and plans for the slow case of the step someone outside controls.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "temporal-factor-integration",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

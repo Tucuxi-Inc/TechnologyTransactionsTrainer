@@ -1,0 +1,127 @@
+{
+  "id": "data-agreements",
+  "kind": "topic",
+  "name": "Data licensing and sharing agreements",
+  "what_it_is": "Contracts that decide who may use a dataset, for what purposes, for how long and on what terms. They come in four basic shapes: a one-way license (one side grants use, usually for a fee), a two-way sharing arrangement (each side grants the other access), an outright purchase (ownership is assigned), and a collection agreement (one party gathers data on another's behalf). Facts are not protected by copyright and many datasets are not secret, so the contract is the main protection, and these agreements are written around rights to use rather than ownership.",
+  "why_business_cares": "Data is now a strategic asset: the quality and volume of training data shape how well a machine-learning model performs, companies sell datasets as a revenue stream, and partners pool data to build products together. The terms decide whether the company keeps what it builds from the data, whether it inherits liability for data someone else collected unlawfully or inaccurately, and whether it can keep using the data and its models when the relationship ends. The risk also runs upstream: the Federal Trade Commission has obtained orders requiring companies to delete not only improperly obtained data but the models and algorithms built from it, so a licensee's investment can be lost if the licensor's collection was flawed.",
+  "usual_positions": [
+    "Quality: the licensor offers the data as is and disclaims warranties; the licensee asks for promises that the data is accurate, lawfully collected and does not infringe; the usual middle ground is a promise of substantial accuracy or industry-standard quality.",
+    "Purpose: the licensor wants a narrow permitted purpose (for example, training one fraud-detection model) to keep control; the licensee wants a broad one, up to any lawful purpose.",
+    "Derived data (analytics, datasets and models built from the licensed data): four common allocations are licensor owns all, licensee owns all, licensee owns with an internal-use license back to the licensor, or ownership split by type, such as models to the licensee and derived datasets held jointly.",
+    "Exclusivity: an exclusive license costs a premium and is usually confined to a field of use or a territory; a non-exclusive license is cheaper, but competitors may buy the same data.",
+    "After the end: the licensee wants to keep using data already received and models already trained; the licensor wants the data returned or destroyed and the models retired; the common compromise is a limited wind-down period or use only for existing customers.",
+    "Audits: the licensor wants to audit how the data is used and how fees are counted; the licensee asks for a once-a-year cap, advance notice, a confidentiality undertaking from the auditor and a scope limited to the licensed data.",
+    "Leverage sets the shape: a holder of a scarce or hard-to-collect dataset can usually insist on a narrow purpose, licensor-owned derivatives and retired models at the end; a licensee with real alternatives (another vendor, public data, synthetic data, collecting its own) can push for broad use, licensee-owned models and survival rights. Before choosing which asks to hold, find out which side can walk away more easily."
+  ],
+  "what_to_ask": [
+    "Which kind of deal is this: a one-way license, a two-way sharing arrangement, an outright purchase, or collection on someone else's behalf?",
+    "What exactly is the licensed data: which fields, which time period, which geography, how much, and does it include updates and documentation?",
+    "Does the data relate to identifiable people, and if it is described as anonymous, has it really been anonymized or only had obvious identifiers removed?",
+    "If personal data is involved, which party decides why and how it is processed, and what legal basis covers the licensee's intended use?",
+    "Who owns what is derived from the data: analytics, new datasets and machine-learning models?",
+    "How often is the data refreshed, and what may the licensee keep using once updates stop?",
+    "How are fees measured, and can that measure be counted and verified?",
+    "Where did the licensor get the data, under what notices or permissions, and does that original permission stretch to the licensee's intended use, including model training?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The licensed data is described only in a loose phrase such as all customer data.",
+      "remedy": "Define it by fields, time period, geography and volume, and say whether updates and documentation are included."
+    },
+    {
+      "sign": "Data labeled anonymous still carries a stable key or detail that could be linked back to people.",
+      "remedy": "Treat it as personal data unless real anonymization is shown: check current EU law and guidance on when pseudonymized data stays personal data. Ask for the method, and bar re-identification and combination with other datasets that would make it possible."
+    },
+    {
+      "sign": "The agreement is silent on who owns analytics and models built from the data.",
+      "remedy": "Choose an allocation expressly, including what each side may keep using after termination."
+    },
+    {
+      "sign": "Nothing limits resale, sublicensing, re-identification or use of the data to compete with the licensor.",
+      "remedy": "Add those restrictions; they are standard and expected."
+    },
+    {
+      "sign": "A usage fee or revenue share rests on an undefined counting unit or an undefined net revenue.",
+      "remedy": "Define the unit and the deductions, require regular reports, and back them with an audit right and a stated remedy for overuse."
+    },
+    {
+      "sign": "The data arrives as is, with no promise that it was lawfully collected.",
+      "remedy": "Ask for a lawful-collection warranty and an indemnity (a promise to cover the other side's losses) for privacy claims and inaccuracy."
+    },
+    {
+      "sign": "The deal is treated as free of privacy rules because the licensee is simply paying for data the licensor already holds.",
+      "remedy": "Under California's privacy law, making personal information available to a third party for money or other valuable consideration can be a sale, which brings opt-out rights and required contract terms; check the current definition, other state privacy laws and sector laws for health, financial and children's data too."
+    },
+    {
+      "sign": "Bulk U.S. health, location, biometric, genetic or financial records are going to, or could be reached by, a party abroad.",
+      "remedy": "Check the Justice Department's current rules that prohibit or restrict giving countries of concern access to bulk U.S. sensitive personal data, including which countries and volume thresholds apply."
+    }
+  ],
+  "check_questions": [
+    "A licensee wants to keep running a model trained on licensed data after the license ends; which clauses decide whether it can?",
+    "When is a licensee an independent decision-maker about personal data rather than a service provider acting on instructions, and what does each role need in the contract?",
+    "Why might a licensee accept an exclusive license confined to one field instead of a broader non-exclusive one?",
+    "What would you want to know before accepting an as-is disclaimer on a dataset?",
+    "The licensor holds the only dataset of its kind and the licensee has no substitute; which of the licensee's asks would you give up first, and which would you hold?"
+  ],
+  "glossary": [
+    {
+      "term": "Licensed data",
+      "meaning": "The dataset the agreement covers, ideally defined by fields, time period, geography, volume, updates and documentation."
+    },
+    {
+      "term": "Derived data",
+      "meaning": "New datasets, analytics, insights or models created by processing the licensed data."
+    },
+    {
+      "term": "Controller",
+      "meaning": "The party that decides why and how personal data is processed (the EU GDPR's controller); many U.S. state laws use a similar idea under the name business. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Processor",
+      "meaning": "A party that processes personal data on a controller's behalf and on its instructions."
+    },
+    {
+      "term": "Data processing agreement (DPA)",
+      "meaning": "The contract a controller must have with a processor setting the processor's duties for personal data under the EU GDPR; California requires comparable terms with service providers (check current terms)."
+    },
+    {
+      "term": "Pseudonymized data",
+      "meaning": "Data with direct identifiers removed that can still be linked back to people with additional information. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Anonymized data",
+      "meaning": "Data processed so that individuals can no longer be identified, even by combining it with other data. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Synthetic data",
+      "meaning": "Artificial data generated to mimic the statistical patterns of real data without describing real people."
+    },
+    {
+      "term": "Provenance",
+      "meaning": "The record of where data came from and under what notices or permissions it was collected; it decides whether the licensor can grant the rights it promises."
+    },
+    {
+      "term": "Algorithmic disgorgement",
+      "meaning": "A regulator's remedy requiring deletion of models or algorithms built with improperly obtained data, not just the data itself."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "api-agreements",
+      "audit-rights",
+      "cloud-infrastructure-agreements",
+      "export-controls",
+      "ml-algorithm-licensing",
+      "saas-agreements"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "data-agreements",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

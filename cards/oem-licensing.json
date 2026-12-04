@@ -1,0 +1,122 @@
+{
+  "id": "oem-licensing",
+  "kind": "topic",
+  "name": "OEM and embedded license clauses",
+  "what_it_is": "The clauses expected in an OEM (original equipment manufacturer) license, where a licensee builds the licensor's software into its own product and passes it on to its customers: definitions of the products, end users, territory and field of use; a grant that includes distribution and sublicensing; branding; who supports end users; royalties and minimums; updates; audit; warranties; indemnity; and optional escrow, exclusivity and most-favored terms. The deal may be embedded in hardware, bundled, white-labeled, a component library, or a runtime.",
+  "why_business_cares": "The licensee's whole product line ships on these rights: if the grant does not clearly cover distribution and end-user sublicensing, the product cannot lawfully ship. For the licensor, royalties, minimums and audit decide whether the channel pays, and the end-user terms decide whether it stays protected from customers it never meets.",
+  "usual_positions": [
+    "The license is usually non-exclusive and non-transferable, sometimes exclusive within a defined field of use, and lets the licensee copy the software for development, distribute it only inside its own product, and sublicense end users on terms at least as protective as the main agreement.",
+    "The software may not be shipped on its own: the licensee's product must add real functionality beyond it, and the licensee must use reasonable copy protection.",
+    "Branding is one of three models: the licensor's brand stays visible, the licensee white-labels it under its own brand, or the two co-brand under usage guidelines; attribution notices go in documentation and about screens.",
+    "Support is tiered: the licensee handles end users first, and the licensor supports only the licensee on technical issues and critical defects.",
+    "Pricing is per unit with volume tiers, a percentage of net revenue, a fixed annual fee, or a hybrid, with periodic royalty reports and an annual audit right; the licensee pays audit costs only past an agreed underpayment threshold. Which side wins these terms tracks leverage: a licensor whose software is hard to replace sets them, while a large OEM channel can push for flat fees and caps.",
+    "Exclusivity is tied to minimum volumes, and missing them for a set period lets the licensor convert the deal to non-exclusive.",
+    "The licensor gives a short conformity warranty and an infringement indemnity that excludes the licensee's modifications and combinations; the licensee indemnifies for its own product, marketing and end-user use."
+  ],
+  "what_to_ask": [
+    "Is the deal exclusive, co-exclusive or non-exclusive, and in what territory and field of use?",
+    "Which pricing model fits how the licensee's product is sold and how its volumes may swing: per unit, a revenue share, a fixed fee, or a hybrid, and who carries the risk if volume falls?",
+    "Is there a minimum volume commitment, and what happens if it is missed?",
+    "Whose brand will end users see, and if the licensee white-labels, who answers a customer or regulator who later learns whose software is inside?",
+    "Who supports end users, and what does the licensor owe the licensee behind that?",
+    "Are updates included, are major upgrades separate, and how much notice comes before a version reaches end of life?",
+    "What must the end-user license say to protect the licensor?",
+    "Is source code escrowed, what events release it, and could the licensee actually maintain the code if it were released?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "The grant licenses use but says nothing about distribution.",
+      "remedy": "Grant reproduction and distribution as part of the licensee's product, and name authorized distributors and resellers."
+    },
+    {
+      "sign": "It is unclear whether end users receive a sublicense.",
+      "remedy": "Grant an express right to sublicense end users and set the minimum end-user terms."
+    },
+    {
+      "sign": "No one is assigned to support end users.",
+      "remedy": "Allocate first-line and escalation support and say what the licensor owes and at what cost."
+    },
+    {
+      "sign": "Royalties are owed but the licensor cannot check them.",
+      "remedy": "Add reporting by unit and territory and an audit right with a cost-shifting threshold."
+    },
+    {
+      "sign": "There is no infringement indemnity.",
+      "remedy": "Have the licensor defend infringement claims about its software, with the usual remedies of modifying, licensing or refunding, and clear exclusions."
+    },
+    {
+      "sign": "The licensee's product will be in customers' hands for years, but the licensor's support and update duties end with the agreement.",
+      "remedy": "Add post-termination rights: continued distribution of existing inventory, support for units already shipped, and an end-of-life notice period long enough to redesign."
+    },
+    {
+      "sign": "The licensed software contains open-source or third-party components, and the agreement is silent about them.",
+      "remedy": "Ask for a component list, require the notices the component licenses demand to pass through to the licensee's product, and confirm the indemnity covers them."
+    },
+    {
+      "sign": "Escrow is the licensee's protection against the licensor failing, but nobody has asked what happens in the licensor's bankruptcy.",
+      "remedy": "Draft the escrow as an agreement supplementary to the license and keep the license's intellectual property terms clear. Bankruptcy law lets a licensee whose licensor rejects the license in bankruptcy elect to keep its rights, including under supplementary agreements, while paying royalties; check current law."
+    }
+  ],
+  "check_questions": [
+    "Why does an OEM agreement insist that the licensee's product add real value beyond the licensed software?",
+    "Who would you expect to answer an end user's call about a crash inside the embedded software, and why?",
+    "How does tying exclusivity to minimum volumes protect the licensor?",
+    "A licensee asks for exclusivity in a field it has never sold into. What would you want to know before agreeing to it, and what minimum would you tie it to?",
+    "Your client is the licensee and plans to white-label the software. Which clauses would you read first, and why those?"
+  ],
+  "glossary": [
+    {
+      "term": "OEM",
+      "meaning": "Original equipment manufacturer: here, a company that builds another's software into its own product and sells the combined product."
+    },
+    {
+      "term": "White label",
+      "meaning": "An arrangement in which the licensee rebrands the licensed software as its own."
+    },
+    {
+      "term": "Field of use",
+      "meaning": "The industry or type of application the license is limited to."
+    },
+    {
+      "term": "End user license agreement",
+      "meaning": "The license the end customer accepts; in an OEM deal it carries the licensor's protections downstream."
+    },
+    {
+      "term": "Minimum commitment",
+      "meaning": "A promised volume or payment floor; a shortfall is usually paid as if the units had shipped."
+    },
+    {
+      "term": "Source code escrow",
+      "meaning": "Deposit of source code with a neutral agent, released to the licensee on defined events such as the licensor failing."
+    },
+    {
+      "term": "Most favored customer",
+      "meaning": "A promise to offer the licensee any better terms given to a comparable licensee."
+    },
+    {
+      "term": "Sell-off period",
+      "meaning": "A period after termination or end of life during which the licensee may keep distributing inventory already built."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "business-strategy-implementation-planning",
+      "context-aware-risk-calibration",
+      "economic-incentive-design-practical-enforceability",
+      "ip-ownership",
+      "multi-domain-expertise-synthesis",
+      "scenario-based-contingency-planning",
+      "software-licensing",
+      "systemic-legal-impact-analysis",
+      "warranties-and-representations"
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "oem-licensing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

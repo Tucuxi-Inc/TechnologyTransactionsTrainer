@@ -1,0 +1,148 @@
+{
+  "id": "u-strategy-adjustment",
+  "kind": "habit",
+  "name": "Change a stalled approach",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Notice when your approach has stopped working, set aside what you have already invested in it, and switch to a better one.",
+  "tags": [
+    "meta-cognitive",
+    "strategy-switching",
+    "flexibility",
+    "approach-selection",
+    "stalled-negotiation",
+    "sunk-cost",
+    "escalation"
+  ],
+  "when_to_use": [
+    "Progress on a task or negotiation has stalled despite continued effort, or each round produces less than the last.",
+    "New information undercuts the current approach, or the problem turns out to be a different one from the one being solved.",
+    "Errors or rework are increasing with the method in use.",
+    "The same clause, such as a liability cap or an indemnity, has gone back and forth in markups for several rounds with neither side moving."
+  ],
+  "when_not": [
+    "The first difficulty with a sound approach: give it a fair trial before deciding it does not fit.",
+    "Holding firm is the plan: the client has leverage and repeating its position is a deliberate signal, not a stall.",
+    "Signing is days away and a new approach would reopen settled terms for a small gain."
+  ],
+  "key_ideas": [
+    "Persisting without progress is not a virtue; flexibility means leaving a good approach for a better one.",
+    "Effort already spent does not change what lies ahead; ask what you would recommend if you were starting fresh.",
+    "Switching has real costs: the more a switch forces a restart, the stronger the case for it must be.",
+    "The choice is not only persist or abandon: a hybrid, a partial pivot, or stepping away for a time are also options.",
+    "When adopting a new approach, decide what would show it is also failing and when you will reassess.",
+    "In a negotiation a stall is information: find out why the other side is not moving before choosing a new approach, because the reason picks it."
+  ],
+  "misconceptions": [
+    "Changing approach is an admission of failure.",
+    "Any difficulty is a reason to drop an approach.",
+    "The only choices are to persist fully or abandon fully.",
+    "Alternatives can wait until you are completely stuck."
+  ],
+  "criteria": [
+    {
+      "id": "recognize-a-real-stall",
+      "statement": "Distinguishes a genuine stall or worsening returns from ordinary slow progress, and checks whether the approach still addresses the actual problem.",
+      "nudge": "Look at what each recent round of effort has actually produced.",
+      "smaller_steps": [
+        "What has changed since the last two attempts?"
+      ],
+      "reasoning": "Experienced counsel set an expectation of progress for an approach and measure against it, rather than reacting to frustration. Slow progress on the right problem is different from steady effort on a problem that has been mischaracterized. In a negotiation they also ask why the other side is not moving: limited authority, a policy it cannot waive, a misunderstanding, or a bet that the client will give in first? Each answer points to a different next move."
+    },
+    {
+      "id": "set-aside-sunk-cost",
+      "statement": "Asks what approach it would recommend if starting fresh, and switches when the only reason to continue is what has already been invested.",
+      "nudge": "Imagine handing this matter to a colleague today with none of its history.",
+      "smaller_steps": [
+        "What would you advise if you were picking this up this morning?",
+        "Whose past investment is keeping this approach alive?"
+      ],
+      "reasoning": "Effort already spent is gone whichever way the decision goes, so it should not weigh in the choice. Counsel notice when a draft, a position or an argument is being defended because of the work behind it rather than its merits. Sunk cost also sits with the client: a business team that has announced a launch date may cling to a deal structure, and counsel may need to set out plainly what continuing will cost from here."
+    },
+    {
+      "id": "switch-only-to-something-better",
+      "statement": "Generates alternatives and switches only when one has a clear advantage for the current obstacle; when alternatives are equal, stays with the current approach.",
+      "nudge": "Consider what someone from a different discipline would try here.",
+      "smaller_steps": [
+        "What is the opposite of what you have been doing?"
+      ],
+      "reasoning": "Alternatives come from asking what has worked on similar problems, what another kind of expert would try, and what the reverse of the current move would be. In a negotiation the usual ones are a call in place of another markup, a different structure such as a separate cap for one risk, a trade on another term, or escalation to the business leads. A switch to an equal alternative only adds cost, so the new approach must beat the old one on the obstacle at hand."
+    },
+    {
+      "id": "weigh-the-cost-of-switching",
+      "statement": "Weighs the cost of switching against the cost of persisting, keeps what transfers from the current approach, and sets exit criteria for the new one.",
+      "nudge": "Think about what a switch would undo and what it would keep.",
+      "smaller_steps": [
+        "What from the current approach carries over if you switch?",
+        "What will the other side read into the change?"
+      ],
+      "reasoning": "A cheap switch deserves a low bar; one that forces a restart deserves a high one. Counsel look for hybrids that keep the progress made, and decide in advance how long the new approach gets and what would show it is failing. In a negotiation a switch also sends a signal: a sudden new structure can read as weakness or as good faith, depending on who proposes it and how it is framed."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who on the client's side is most invested in the current approach?"
+    ],
+    "what": [
+      "What would you recommend if you were starting this fresh?",
+      "What early sign would show that a different approach is not working either?"
+    ],
+    "why": [
+      "Why might the current approach have stopped moving this matter forward?"
+    ],
+    "how": [
+      "How much would it cost to switch now rather than keep going?"
+    ],
+    "whether": [
+      "Has progress actually stalled, or only slowed?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Sending the same markup back for another round with the same reasoning.",
+      "remedy": "Ask whether the approach, not just the wording, needs to change."
+    },
+    {
+      "sign": "Dropping an approach at the first pushback.",
+      "remedy": "Give it a fair trial and decide whether the difficulty is temporary or a sign the approach does not fit."
+    },
+    {
+      "sign": "Waiting until the matter is completely stuck before thinking of alternatives.",
+      "remedy": "Keep alternatives ready while the current approach runs."
+    },
+    {
+      "sign": "Changing approach without telling the client or the business team why.",
+      "remedy": "Explain the switch and what it trades, so the people who own the outcome agree to it."
+    }
+  ],
+  "levels": {
+    "novice": "Keeps pushing the same approach long after it stops working and treats a change as an admission of failure.",
+    "competent": "Switches once clearly stuck, but only then, and still gives weight to the effort already spent.",
+    "expert": "Watches progress, asks whether a stall lies in the approach or in the other side's incentives, keeps alternatives ready, and sets exit criteria for any new approach."
+  },
+  "examples": [
+    "Counsel for a software vendor has traded markups on a customer's liability cap four times, each side restating its position. Counsel stops redlining and asks for a call, learns the customer's real worry is a data breach, and proposes a separate, higher cap for breach claims, which ends the stall.",
+    "An associate has spent a day searching case law on whether a renewal clause is enforceable and is no closer to an answer. Asking what a colleague starting fresh would do, the associate turns to a practice guide that names the leading authority and has the answer within the hour."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-cognitive-load-sensing",
+      "u-effort-allocation",
+      "u-error-detection",
+      "u-goal-decomposition",
+      "u-outcome-assessment",
+      "u-progress-monitoring"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-strategy-adjustment",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,111 @@
+{
+  "title": "Liability Caps in Reseller Agreements",
+  "sizing": {
+    "stakes": 2,
+    "complexity": 2,
+    "reversibility": 2,
+    "time": 2
+  },
+  "ask": {
+    "name": "Sarah",
+    "role": "Senior Associate",
+    "text": "Hey, we're close on the reseller deal with PropTechFlow. They want to include a carve-out for data breaches but they aren't giving us a cap on the liability for those breaches. Can we just let them have the carve-out without a specific dollar amount?"
+  },
+  "brief": "You are representing a real estate tech company entering a reseller arrangement with PropTechFlow. The counterparty wants to ensure they are not capped on liability for data breaches because they handle high-value tenant information. Your client is concerned about uncapped exposure but wants to close the deal quickly to meet a specific internal milestone.",
+  "facts": {
+    "who": {
+      "question": "Who is the primary data controller?",
+      "text": "PropTechFlow is the primary controller; our client is only a processor.",
+      "matters": true,
+      "why": "If our client is only a processor, the risk profile is lower, but we still need a defined cap for insurance purposes.",
+      "who_knows": "Product Team"
+    },
+    "what": {
+      "question": "What is the specific liability carve-out request?",
+      "text": "They want a full carve-out for any 'Security Incident' involving personal data.",
+      "matters": true,
+      "why": "This is the core negotiation point regarding the liability cap.",
+      "who_knows": "Opposing Counsel"
+    },
+    "when": {
+      "question": "When is the hard deadline for signing?",
+      "text": "The client wants to sign by Friday to hit their Q3 growth targets.",
+      "matters": true,
+      "why": "This explains the pressure to concede on certain terms.",
+      "who_knows": "Client Lead"
+    },
+    "where": {
+      "question": "Where is the data being stored?",
+      "text": "On PropTechFlow's proprietary cloud infrastructure.",
+      "matters": false,
+      "why": "Doesn't change the legal necessity of a cap, though it clarifies responsibility.",
+      "who_knows": "Engineering"
+    },
+    "why": {
+      "question": "Why does the client want a cap?",
+      "text": "The client's Cyber Insurance policy requires a defined liability cap to provide coverage.",
+      "matters": true,
+      "why": "This is the critical 'why' that makes a cap mandatory for the client's business.",
+      "who_knows": "Risk Management"
+    },
+    "how": {
+      "question": "How much is the projected annual fee?",
+      "text": "The fees are expected to be $500,000 per year.",
+      "matters": true,
+      "why": "This provides the basis for a 'fees x 2' liability cap.",
+      "who_knows": "Account Manager"
+    }
+  },
+  "most": "why",
+  "points": {
+    "p1": {
+      "question": "Under what conditions would you agree to their request for an uncapped carve-out?",
+      "key": {
+        "label": "framed a conditional agreement",
+        "text": "The learner proposes a 'yes-if' by stating that the carve-out is acceptable only if it is tied to a specific dollar limit."
+      },
+      "second": {
+        "label": "identified a necessary limit",
+        "text": "The learner notes that the cap must be a defined sum to satisfy the client's insurance requirements."
+      },
+      "reveal": "A flat 'no' might stall the deal, but a 'yes' without a cap exposes the client to unlimited liability. A 'yes-if' allows the client to move forward while protecting their insurance eligibility by insisting on a specific sum (e.g., 2x annual fees)."
+    },
+    "p2": {
+      "question": "How would the Risk Management team react to an uncapped breach liability?",
+      "key": {
+        "label": "included external stakeholders",
+        "text": "The learner identifies that the Risk Management team is a key stakeholder who must approve the final liability structure."
+      },
+      "second": {
+        "label": "predicted a stakeholder objection",
+        "text": "The learner anticipates that Risk Management will veto any deal that lacks a defined liability cap."
+      },
+      "reveal": "Negotiators often forget that the person actually paying the claim (or ensuring the insurance covers it) isn't the person sitting in the negotiation room. Mentioning the Risk Management team's requirements helps justify the hard line on a cap."
+    },
+    "p3": {
+      "question": "What is driving the Friday deadline and what would moving it cost?",
+      "key": {
+        "label": "evaluated the deadline source",
+        "text": "The learner asks about the Q3 growth targets to see if there is flexibility in the timeline."
+      },
+      "second": {
+        "label": "balanced the advice depth",
+        "text": "The learner ensures the advice addresses the immediate need to close without over-complicating the technical infrastructure details."
+      },
+      "reveal": "Knowing the deadline is tied to a Q3 target allows the learner to advise on a 'fast' solution (like a pre-set multiple for the cap) rather than a long drawn-out negotiation over the exact dollar amount."
+    }
+  },
+  "advise": {
+    "audience": "Senior Associate (Sarah)",
+    "good_points": [
+      "Offers a conditional 'yes' based on a specific cap amount.",
+      "Links the requirement to the client's insurance policy.",
+      " Identifies Risk Management as a key stakeholder."
+    ]
+  },
+  "variant": {
+    "changed_fact": "why",
+    "still_holds": false,
+    "why": "If the client does not require a defined cap for insurance coverage, the legal advice changes from 'a cap is mandatory' to 'a cap is preferred but negotiable.' The learner would then have more room to concede to a carve-out without a specific sum to close the deal quickly."
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "u-overconfidence-detection",
+  "kind": "habit",
+  "name": "Check your confidence level",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Test whether your confidence in a judgment is earned by evidence, and lower it when ease, a tidy story or unfamiliar ground is inflating it.",
+  "tags": [
+    "overconfidence",
+    "calibration",
+    "epistemic-humility",
+    "bias-recognition",
+    "meta-cognitive",
+    "risk-assessment",
+    "negotiation-predictions",
+    "timeline-estimates"
+  ],
+  "when_to_use": [
+    "Telling a client how likely a risk is, or how a counterparty will respond, when they will act on your confidence",
+    "A feeling of certainty that you cannot trace to specific evidence",
+    "A question that feels easy, or one in an area outside your practice such as tax, export or employment, where you have little feedback",
+    "Promising the business a signing date, a turnaround time or that the other side will accept a fallback position"
+  ],
+  "when_not": [
+    "A routine, reversible call, such as approving a standard template change, where an occasional miss costs less than the check",
+    "When you are already hedging every answer and the business needs a clear recommendation: the risk there is underconfidence"
+  ],
+  "key_ideas": [
+    "Confidence is a feeling, not evidence; ask what is producing it and whether that is evidence or just ease and fluency.",
+    "High confidence that arrives too easily is the most dangerous kind: being unable to imagine being off is when to try hardest.",
+    "A coherent story built from limited facts feels convincing; coherence is not evidence of accuracy.",
+    "Planning and prediction are known overconfidence zones: time and cost estimates run optimistic.",
+    "Being able to explain something in outline can create a false sense of understanding it in depth.",
+    "Experience builds calibration only with feedback: track how your predictions about deals and disputes actually turned out."
+  ],
+  "misconceptions": [
+    "If I feel confident, I am probably right.",
+    "If I cannot see how I could be off, I am probably right.",
+    "More experience automatically means better calibration."
+  ],
+  "criteria": [
+    {
+      "id": "domain-calibration",
+      "statement": "Applies extra skepticism in a domain known to produce overconfidence, and trusts intuition more only where personal judgments have proved well calibrated.",
+      "nudge": "Ask what kind of judgment this is before asking how sure you are.",
+      "smaller_steps": [
+        "Is this a prediction or an estimate, the kind that tends to run optimistic?",
+        "How often have your past calls of this kind turned out as you expected?"
+      ],
+      "reasoning": "Base rates of overconfidence differ by domain. Predictions about timelines, a counterparty's reaction or a regulator's view, and judgments outside one's own field, run high; areas with repeated, clear feedback run closer to true. Ask how many times you have seen a call like this resolved, and what happened."
+    },
+    {
+      "id": "ease-confidence-disconnect",
+      "statement": "Treats high confidence that came easily as a warning sign, and gives more weight to confidence reached through extensive deliberation.",
+      "nudge": "Notice how much work went into reaching this level of confidence.",
+      "smaller_steps": [
+        "How long did it take you to feel sure about this?",
+        "Is this question as simple as it felt?"
+      ],
+      "reasoning": "An easy answer to a hard question suggests shallow processing. Confidence earned through working the problem is more likely to be justified."
+    },
+    {
+      "id": "alternative-generation",
+      "statement": "Tries to construct plausible alternative outcomes; treats failure to find any as a sign of narrow framing, and grows more confident only when alternatives were considered and rejected on evidence.",
+      "nudge": "Picture the world in which your answer turns out to be off.",
+      "smaller_steps": [
+        "What is one plausible way this could turn out differently?",
+        "What evidence led you to set that alternative aside?"
+      ],
+      "reasoning": "Being unable to see alternatives is a red flag, not reassurance. Confidence is warranted when rivals were generated and then ruled out for reasons you can state. A quick test is to imagine the counterparty's counsel, or a skeptical judge, arguing the other side: what would they lead with?"
+    },
+    {
+      "id": "stakes-verification-match",
+      "statement": "Verifies a confident judgment when the stakes are high, and acts on unverified confidence only when the stakes are low.",
+      "nudge": "Weigh what it would cost if this confident call proved off.",
+      "smaller_steps": [
+        "What happens if you act on this and it proves off?",
+        "Would you bet something significant on this judgment?"
+      ],
+      "reasoning": "The cost of overconfidence depends on the stakes. Verification time is well spent where an error is expensive and wasted where it is cheap. Leverage matters too: when the client has little room to walk away, an overconfident read of what the other side will accept costs more."
+    },
+    {
+      "id": "confidence-adjustment-and-follow-up",
+      "statement": "Having found confidence inflated, decides how far to lower it, what action changes as a result, and how the outcome will later be checked against the prediction.",
+      "nudge": "Ask what you would now do differently, not just how sure you are.",
+      "smaller_steps": [
+        "How would you state your view to the client at the lower confidence level?",
+        "How will you find out later whether this call was right-sized?"
+      ],
+      "reasoning": "Lowering confidence matters only if it changes the advice: a softer recommendation, a fallback position ready, a fact to confirm first. Recording the prediction and checking it later is what turns experience into calibration."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has seen how calls like this one usually turn out, and could check yours?"
+    ],
+    "what": [
+      "What is generating your confidence here: evidence, or how easily the view came to mind?",
+      "What would a well-calibrated person put the odds at?",
+      "What facts have you not seen that could change this picture?"
+    ],
+    "how": [
+      "How much evidence would you need to justify the confidence you feel in your first reading?"
+    ],
+    "whether": [
+      "Is this a question type that has made you overconfident before?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Treating a coherent story as proof",
+      "remedy": "List what the story assumes and which of those facts you have actually seen."
+    },
+    {
+      "sign": "Giving a time or cost estimate that assumes everything goes to plan",
+      "remedy": "Treat planning as an overconfidence zone and widen the estimate before giving it."
+    },
+    {
+      "sign": "Answering confidently outside your core expertise",
+      "remedy": "Lower your confidence and look for someone or something that can check it."
+    },
+    {
+      "sign": "Telling the business the other side will accept a position because the argument for it is strong",
+      "remedy": "Separate how good the argument is from how much leverage your side has; the second often decides what is accepted."
+    }
+  ],
+  "levels": {
+    "novice": "States a risk view or a prediction about the other side with full confidence, based on a story that fits the few facts at hand.",
+    "competent": "Hedges when the question is obviously hard, but states easy-seeming conclusions without asking what facts were never seen.",
+    "expert": "Ties stated confidence to the evidence, names what would change the view, and knows which of their own calls have run optimistic before."
+  },
+  "examples": [
+    "Asked whether a customer will accept a lower liability cap, a junior lawyer says yes because the customer accepted it last year. A senior colleague asks what has changed since, and they learn the customer now has a new procurement lead and a competing bid.",
+    "Counsel tells the sales team a contract will be signed by quarter end. Asked to list what must happen first, she finds three approvals outside her control and gives a range instead of a date.",
+    "A product lawyer is sure a new feature needs no privacy review because it 'only uses existing data'. Asked to explain how the data flows step by step, he cannot, and realizes his confidence rested on a summary, not on the facts."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-adversarial-perspective-taking",
+      "u-confidence-calibration",
+      "u-difficulty-estimation",
+      "u-knowledge-boundary-awareness",
+      "u-source-monitoring",
+      "u-uncertainty-tracking"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-overconfidence-detection",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

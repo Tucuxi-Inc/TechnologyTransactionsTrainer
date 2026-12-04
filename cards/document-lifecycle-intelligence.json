@@ -1,0 +1,191 @@
+{
+  "id": "document-lifecycle-intelligence",
+  "kind": "habit",
+  "name": "Know the last agreed version",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Before reviewing a revised draft, fix the last agreed version, verify every change since, and use the history to hold settled positions.",
+  "tags": [
+    "document-management",
+    "version-control",
+    "redline-review",
+    "execution-version",
+    "retrade",
+    "exhibits",
+    "drafting-history"
+  ],
+  "when_to_use": [
+    "A counterparty sends a revised draft, and it is not clear what changed since the last version both sides accepted.",
+    "A deal is about to be signed and the signing copy, exhibits and schedules must match the negotiated terms.",
+    "The other side now takes a position that contradicts one it accepted in an earlier draft.",
+    "The written record is incomplete or out of step with what the parties are actually doing."
+  ],
+  "when_not": [
+    "A first draft with no earlier version to compare against, where the work is drafting rather than tracking changes.",
+    "The earlier draft was only ever your own proposal or an internal draft, so calling it agreed would overstate the record.",
+    "The business deal has genuinely changed since the old draft, so holding earlier language would defend terms nobody needs now."
+  ],
+  "key_ideas": [
+    "Every review starts from a baseline: the last version all parties accepted, not simply the last one sent.",
+    "Tracked changes are a claim about what changed, not proof; run your own comparison against the baseline.",
+    "A draft's history records why terms are shaped as they are, and that reasoning is worth keeping with the file.",
+    "A package is complete only when every exhibit, schedule and cross-reference is present and the signing copy matches the negotiated terms.",
+    "Earlier agreed language is an anchor: pointing to it can hold a position or expose a reversal.",
+    "Earlier drafts persuade at the table, but whether a court will look at them to read the signed contract depends on governing law and the integration clause (a clause saying the signed text is the whole deal); check before relying on them."
+  ],
+  "misconceptions": [
+    "If the other side's redline shows no change to a clause, the clause did not change.",
+    "The current draft is all you need to negotiate from.",
+    "A copy with signatures on it is a complete copy.",
+    "Pointing to an earlier draft always strengthens your hand."
+  ],
+  "criteria": [
+    {
+      "id": "compares-against-the-baseline",
+      "statement": "Before commenting on a revised draft, the answer identifies the last agreed version and compares the new draft against it.",
+      "nudge": "Start one step before the document in front of you.",
+      "smaller_steps": [
+        "Which version did both sides last accept?",
+        "What does a fresh comparison against that version show?"
+      ],
+      "reasoning": "Experienced counsel do not read a revised draft cold. They fix the baseline first and run their own comparison, because a review that starts from the new draft sees only what the sender chose to show. The comparison then becomes the agenda for the review."
+    },
+    {
+      "id": "mines-the-draft-history",
+      "statement": "When preparing to negotiate, the answer draws on how earlier drafts treated the issue and what was already settled.",
+      "nudge": "Look at how this clause got to where it is.",
+      "smaller_steps": [
+        "What did earlier drafts say on this point?",
+        "Which side moved, and in return for what?"
+      ],
+      "reasoning": "History shows what was traded. A point the other side already gave up, or one your side won in exchange for something, carries more weight than a fresh ask. Before leaning on it, experienced counsel check that the earlier text was truly accepted by both sides and that the facts behind it have not moved."
+    },
+    {
+      "id": "verifies-the-signing-copy",
+      "statement": "Before signature, the answer checks that the execution version matches the final negotiated terms exactly.",
+      "nudge": "Treat the signing copy as a new document until a comparison says otherwise.",
+      "smaller_steps": [
+        "What does a comparison between the final agreed draft and the signing copy show?",
+        "Are the parties, dates and signature blocks the ones agreed?"
+      ],
+      "reasoning": "Late changes slip into signing copies: a different signing entity, a stale exhibit, an edit nobody accepted. Experienced counsel compare the signing copy against the final agreed draft, not against memory. A discrepancy found after signature is far harder to fix."
+    },
+    {
+      "id": "challenges-unexpected-changes",
+      "statement": "When it finds a change no one agreed to, the answer raises it, records it and points to the earlier agreed wording.",
+      "nudge": "Work out what the change does before deciding how to raise it.",
+      "smaller_steps": [
+        "Was this change discussed or agreed anywhere?",
+        "What did the earlier agreed text say?"
+      ],
+      "reasoning": "Experienced counsel first ask whether an unflagged change is a drafting slip, a late instruction on the other side, or a retrade, meaning a reopening of a point already settled. A slip is fixed quietly; a retrade is named, with the earlier agreed wording as the reference and the exchange kept on the record. How firmly to push turns on who needs the deal more and how close signing is."
+    },
+    {
+      "id": "halts-on-a-missing-piece",
+      "statement": "When an exhibit, schedule or attachment is missing, the answer stops the process until the package is complete.",
+      "nudge": "Check the package against its own list of contents.",
+      "smaller_steps": [
+        "Which exhibits and schedules does the body of the agreement refer to?",
+        "Is each one attached, and is it the agreed version?"
+      ],
+      "reasoning": "Agreements often put the terms that matter most, such as pricing, service levels and specifications, in exhibits. A missing exhibit can leave a key term undefined. So the package is completed before the process moves on."
+    },
+    {
+      "id": "matches-depth-to-stakes",
+      "statement": "The answer sizes the version check to what a missed change would cost and how many hands the draft has passed through.",
+      "nudge": "Ask what a missed change here would cost before choosing how deep to go.",
+      "smaller_steps": [
+        "What would a missed change in this document cost the client?",
+        "Has the draft passed through hands you cannot account for?"
+      ],
+      "reasoning": "A full lineage review of a routine nondisclosure agreement wastes time, while a skim of the signing copy for a large license invites trouble. Experienced counsel weigh how long since the baseline, how many people edited, and how costly a missed edit would be. Those answers set the depth: a quick comparison, a clause-by-clause check, or a full package audit."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has handled the documents since both sides last agreed, and could any of them have changed something?"
+    ],
+    "what": [
+      "What is the last version both sides agreed to?",
+      "What has changed in the documents since the last point both sides agreed, and how would you check every change?"
+    ],
+    "why": [
+      "Why would it help to know how earlier rounds of this negotiation settled each open point?"
+    ],
+    "how": [
+      "How could what the parties already settled earlier in this deal strengthen the client's hand now?"
+    ],
+    "whether": [
+      "Is everything the agreement refers to actually attached?",
+      "Has anything in the deal changed that makes the earlier agreed language a poor fit now?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Reviewing only the draft just received.",
+      "remedy": "Compare it against the last agreed version first."
+    },
+    {
+      "sign": "Relying on the sender's tracked changes.",
+      "remedy": "Run an independent comparison to confirm they caught every edit."
+    },
+    {
+      "sign": "Filing a final version with no note of why terms changed.",
+      "remedy": "Keep the version history with a short reason for each significant change."
+    },
+    {
+      "sign": "Assuming the signed package is complete.",
+      "remedy": "Check each exhibit, schedule and cross-reference against the body of the agreement."
+    },
+    {
+      "sign": "Citing an earlier draft as agreed when the other side never accepted it.",
+      "remedy": "Confirm the draft was mutually accepted, and describe it accurately if it was not."
+    }
+  ],
+  "levels": {
+    "novice": "Reviews the revised draft on its own terms, misses edits made outside the tracked changes, and loses why earlier wording was chosen.",
+    "competent": "Names the last agreed version, compares the new draft against it, and catches the visible changes.",
+    "expert": "Treats any redline it did not run as unproven, reads the history for what was traded, and decides by stakes and leverage whether to cite it, trade, or let a change go."
+  },
+  "examples": [
+    "A reseller sends the seventh draft of a distribution agreement. Counsel for the vendor, Harlow Systems, compares it against the fifth draft, the last both sides accepted, and finds an untracked change to the territory definition.",
+    "Before signing a hosting agreement, counsel for Pinecrest Health compares the signing copy against the final agreed draft and finds the attached service level exhibit is an earlier version with smaller service credits.",
+    "In a renewal, a customer asks for an uncapped data-breach indemnity. Counsel for the vendor points to the original drafts, where the customer accepted a capped indemnity in exchange for a lower price."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "cross-functional-constraint-synthesis",
+      "epistemic-validation-reconciliation",
+      "information-architecture-flow",
+      "multi-dimensional-risk-architecture",
+      "post-task-reflection-process-improvement",
+      "precedent-based-reasoning",
+      "strategic-communication-framing",
+      "strategic-multi-objective-optimization",
+      "strategic-timing-window-recognition-enhanced",
+      "urgency-driven-coordination"
+    ],
+    "general_moves": [
+      {
+        "card": "u-contradiction-detection",
+        "adds": "Fix the last version both sides accepted as the baseline, run your own comparison instead of trusting the sender's redline, and judge by leverage and timing whether an unflagged change is a slip or a retrade.",
+        "reviewed": true
+      },
+      {
+        "card": "u-depth-calibration",
+        "adds": "Size the version check by how long since the baseline, how many people edited the draft and what a missed edit would cost: a quick compare for a routine NDA, a full package audit for a large license.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "document-lifecycle-intelligence",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

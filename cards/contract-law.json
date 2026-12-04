@@ -1,0 +1,126 @@
+{
+  "id": "contract-law",
+  "kind": "topic",
+  "name": "Practical contract law",
+  "what_it_is": "The rules that decide when a deal becomes binding, what its words mean and what happens on breach, joined with the practical work of choosing which provisions a deal needs, drafting them precisely and negotiating them in light of the deal's risks and the parties' bargaining power.",
+  "why_business_cares": "A contract allocates risk between the parties. Counsel's job is to structure the deal so it succeeds and to manage risk to a level the business accepts, not to remove all risk, and each refusal should come with a way to make the deal work. One careless term, such as a vendor quote that overrides the purchase order or a cap exclusion that reaches a whole section, can leave the company with exposure nobody priced. How far any term actually moves depends less on what is standard than on who needs the deal more, whose form is in use and how close the deadline is.",
+  "usual_positions": [
+    "Limitation of liability: often a mutual cap tied to fees paid over a recent period (commonly twelve months), sometimes with a fixed-dollar floor, plus a waiver of indirect and consequential damages; the waiver removes types of loss first and the cap limits what remains.",
+    "Exclusions from the cap that most parties accept: third-party indemnities, breach of confidentiality obligations, gross negligence or willful misconduct, fraud and the customer's duty to pay; data breach exclusions are common where sensitive personal data is handled.",
+    "IP infringement indemnity: the vendor defends and pays third-party claims that its product infringes, with carve-outs for customer changes, combinations, work built to customer specifications and use after notice, and a license-modify-or-refund remedy that is often the sole remedy.",
+    "Ownership: the customer owns its data and pre-existing IP; the vendor owns its platform and improvements; in services deals the customer usually owns custom deliverables while the vendor keeps its tools and methods.",
+    "Confidentiality: protection during the term plus a set number of years after, and for as long as information remains a trade secret, with standard exclusions; in technology deals it is rarely heavily negotiated.",
+    "Termination: either party may end the deal for material breach not cured within a notice period (often thirty days); vendors resist customer termination for convenience and, when they concede it, ask for longer notice, a termination fee or a minimum term.",
+    "Disputes: a named governing law and an exclusive forum that binds both sides; where arbitration is used, claims for urgent court orders protecting IP or confidential information are usually carved out."
+  ],
+  "what_to_ask": [
+    "What is the business trying to achieve with this deal, and what problem does it solve?",
+    "Are we offering our own form or reviewing the other side's?",
+    "What is the deal worth over its life, and is it a one-time purchase or an ongoing relationship?",
+    "What could go wrong, what would it cost, and which party is best placed to prevent or insure against it?",
+    "Who needs this deal more, and what is each side's best alternative if it does not happen?",
+    "When must it close, and what does a delay cost compared with an imperfect term?",
+    "Are there regulatory requirements, such as rules for health or payment data, that the contract must meet?",
+    "What has already been exchanged or done (a quote, a purchase order, a click-through, emails, work begun) that may already bind us to someone's terms?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "A purchase order or agreement incorporates a vendor quote by reference.",
+      "remedy": "Take only the commercial terms (product, price, quantity) from the quote, reject its other terms in writing, and state an order of precedence among attached documents."
+    },
+    {
+      "sign": "The cap is said not to apply to a whole numbered section.",
+      "remedy": "Read that section in full and exclude only the specific obligation, such as the confidentiality duty in one subsection, not everything under the heading."
+    },
+    {
+      "sign": "Cap exclusions for ordinary negligence, any violation of law or any material breach.",
+      "remedy": "Push back: each can swallow the cap. Limit exclusions to gross negligence, willful misconduct and other narrow, named categories."
+    },
+    {
+      "sign": "An indemnity covering all claims arising from the agreement.",
+      "remedy": "Limit the trigger to named third-party claims, so ordinary breach claims between the parties do not become uncapped exposure."
+    },
+    {
+      "sign": "A received redline is trusted to show every change.",
+      "remedy": "Run your own comparison against your last version, and compare the signature copy with the final negotiated text before anyone signs."
+    },
+    {
+      "sign": "Duties stated as 'promptly' or 'reasonable efforts' with no measure.",
+      "remedy": "Replace them with a number of days, a measurable service level or a defined list of actions."
+    },
+    {
+      "sign": "The limitation of liability sits in a buried subsection, under a vague heading, or in the same section as a term that may be unenforceable.",
+      "remedy": "Give it its own top-level section with a plain heading and conspicuous formatting."
+    },
+    {
+      "sign": "A high cap or an uncapped indemnity is treated as protection without asking whether the other side could pay it.",
+      "remedy": "Check the counterparty's size and finances, and require insurance of a stated type and amount with proof of coverage; a promise is worth what stands behind it."
+    }
+  ],
+  "check_questions": [
+    "A vendor's cap excludes its whole confidentiality section; what do you read before accepting that exclusion?",
+    "A customer seeks termination for convenience of a system it cannot easily replace; which facts decide how hard the vendor resists?",
+    "Your client pays a small annual fee for a service its revenue depends on; what makes a cap of twelve months' fees too low here?",
+    "The business has agreed price and scope and believes the deal is done; which legal issue do you raise first?",
+    "You are a small customer on a large vendor's form with no other vendor available; which one issue do you spend your leverage on?"
+  ],
+  "glossary": [
+    {
+      "term": "Consideration",
+      "meaning": "The bargained-for exchange that makes a promise binding; a promise to do what you already must do, or a promise given for something already done, does not count. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Mirror image rule",
+      "meaning": "The common-law rule that an acceptance must match the offer; a reply that changes material terms is a rejection and a new offer."
+    },
+    {
+      "term": "Battle of the forms",
+      "meaning": "For sales of goods, the UCC battle-of-the-forms rule (check the governing state's enacted version): a definite acceptance can form a contract though it adds or changes terms, unless expressly conditioned on assent to them; between merchants, added terms join unless the offer limits acceptance to its terms, they materially alter it, or the offeror objects."
+    },
+    {
+      "term": "Promissory estoppel",
+      "meaning": "Enforcing a promise without consideration where the promisee foreseeably and actually relied on it to their harm and only enforcement avoids injustice; recovery is usually limited to the reliance loss. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Parol evidence rule",
+      "meaning": "Where a writing is the parties' final and complete agreement, often signaled by an entire-agreement (merger) clause, earlier or side agreements cannot contradict or add to it, though they may explain an ambiguity or show fraud or mistake. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Contra proferentem",
+      "meaning": "The canon that an ambiguous term is read against the party that drafted it."
+    },
+    {
+      "term": "Consequential damages",
+      "meaning": "Losses that flow from a breach through the injured party's particular circumstances, such as lost profits or business interruption; recoverable only if foreseeable when the contract was made, and commonly waived. Check how it differs in your jurisdiction."
+    },
+    {
+      "term": "Defend versus indemnify",
+      "meaning": "The duty to defend means the indemnitor hires counsel and runs the defense of a claim; the duty to indemnify means it pays the resulting losses, judgments or settlements."
+    },
+    {
+      "term": "Click-wrap and browse-wrap",
+      "meaning": "Online terms accepted by clicking 'I agree' versus terms only linked on a page with no act of assent; courts ask whether the user had clear notice and took a clear act of assent, and results vary, so check the governing state's recent cases."
+    },
+    {
+      "term": "BATNA",
+      "meaning": "Best alternative to a negotiated agreement: what you will do if this deal fails, which sets your walk-away point."
+    }
+  ],
+  "links": {
+    "works_with": [
+      "dispute-resolution",
+      "indemnification",
+      "limitation-of-liability",
+      "termination",
+      "warranties-and-representations"
+    ]
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "contract-law",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "id": "u-stakeholder-ecosystem-mapping",
+  "kind": "habit",
+  "name": "Map everyone with a stake",
+  "layer": "universal",
+  "tier": 1,
+  "one_line": "Before acting, identify every party affected by or able to affect the matter, what each wants, who holds power, and how they connect.",
+  "tags": [
+    "stakeholder mapping",
+    "situation analysis",
+    "power dynamics",
+    "ecosystem thinking",
+    "internal approvals",
+    "deal blockers",
+    "third-party dependencies"
+  ],
+  "when_to_use": [
+    "A deal or product launch needs sign-off from groups beyond the business sponsor, such as security, finance, procurement or privacy.",
+    "A product or contract change will reach people outside the deal: end users, data subjects, resellers, subprocessors.",
+    "A deal has stalled and nobody can say who is holding it up or why.",
+    "A contested term or launch decision is about to be proposed, and support across teams or companies is not yet lined up."
+  ],
+  "when_not": [
+    "A routine matter where an abbreviated list of the parties involved is enough.",
+    "The parties and their interests are already known and stable; the open question is a point of contract wording or law."
+  ],
+  "key_ideas": [
+    "The parties you leave off the map are often the ones who derail the matter: look past the people at the table to those affected, those who supply what the deal depends on, and those who could step in.",
+    "Map interests, not just positions: what each party says it wants can differ from what it needs and the constraints it works under.",
+    "Power comes in several forms: formal authority, informal influence, control of a resource, the ability to veto or block, and better information.",
+    "Not every party needs equal attention: those with high power and high interest are engaged closely, those with little of either are watched.",
+    "The map changes as the matter moves: update it, and anticipate parties who may join later.",
+    "A map is a set of guesses until checked: ask the people closest to the matter who else must approve or will be affected, before relying on it."
+  ],
+  "misconceptions": [
+    "Only the parties at the table matter.",
+    "Every party deserves the same attention.",
+    "A party map drawn at the start of a matter stays accurate to the end.",
+    "The person with the title is the one who decides."
+  ],
+  "criteria": [
+    {
+      "id": "no-party-forgotten",
+      "statement": "Accounts for every affected party, including indirect ones, before moving to analysis.",
+      "nudge": "Look for the party who would later say nobody thought of them.",
+      "smaller_steps": [
+        "Who is affected by this outcome but not taking part in the discussion?",
+        "Who supplies something this deal depends on?"
+      ],
+      "reasoning": "Experienced counsel check the map by asking whether any party could fairly say it was forgotten. They run through the usual blind spots in tech deals: internal approvers, the other side's security and procurement teams, vendors whose terms flow through, regulators, and end users. Where they are unsure, they ask the deal owner rather than guess. Missing parties create blind spots and late surprises."
+    },
+    {
+      "id": "depth-matched-to-stakes",
+      "statement": "Matches the depth of the mapping to how much the decision matters.",
+      "nudge": "Weigh what turns on this before deciding how far to map.",
+      "smaller_steps": [
+        "How costly would it be if a missed party objected late?"
+      ],
+      "reasoning": "A high-stakes matter justifies a deep analysis of the parties. A routine one can be handled with a short list. The depth of the analysis should match the importance of the decision, and the map comes first because risk, scenario and negotiation work all need to know who is involved."
+    },
+    {
+      "id": "future-parties-anticipated",
+      "statement": "Where the landscape may shift, names parties who may become involved later.",
+      "nudge": "Think about who might join the picture as the matter unfolds.",
+      "smaller_steps": [
+        "Who is not involved today but could be within the life of this deal?"
+      ],
+      "reasoning": "The set of parties around a matter changes over time. When the landscape may shift, experienced counsel map who may come in later: an acquirer of either party, a new regulator, a successor executive, a customer's own customers. When it is static, the current map is enough."
+    },
+    {
+      "id": "attention-set-by-priority",
+      "statement": "Ranks parties by power and interest and spends engagement accordingly.",
+      "nudge": "Sort the parties by how much they can do and how much they care.",
+      "smaller_steps": [
+        "Which parties both care about this and can change the outcome?",
+        "Which parties need only to be watched?"
+      ],
+      "reasoning": "A party with high power and high interest gets close engagement. One with low power and low interest is monitored. Attention is a limited resource and goes where it changes the outcome."
+    },
+    {
+      "id": "map-used-to-plan-moves",
+      "statement": "Uses the map to decide whom to engage, in what order and with what, and to forecast how each party is likely to respond.",
+      "nudge": "Ask what the map tells you to do first.",
+      "smaller_steps": [
+        "Whose early support would make the others easier to win?",
+        "Which party is likely to object, and when would it be cheapest to hear from it?"
+      ],
+      "reasoning": "A map earns its keep only when it changes the plan. Experienced counsel use it to sequence: raise an issue with a likely blocker early, when change is cheap, and win over a party others defer to before going wider. They also ask what each party will probably do if left out, which shows where silence is a risk and where it is safe."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who is affected by this decision but not part of the discussion?",
+      "Who could block this, formally or informally?",
+      "Who inside your own company must approve this before it is final?"
+    ],
+    "what": [
+      "What does each party need, as distinct from what it is asking for?",
+      "What do you not yet know about the parties here that would change how much power or interest you think each one has?"
+    ],
+    "when": [
+      "When would it cost least to hear an objection from a party who could still block this matter?"
+    ],
+    "how": [
+      "How do the parties to this matter depend on one another?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The list of parties matches the signature blocks and nothing more.",
+      "remedy": "Ask who is affected, who supplies inputs, who receives the results, and who could intervene."
+    },
+    {
+      "sign": "Every party gets the same time and attention.",
+      "remedy": "Rank parties by power and interest and engage the high-high ones closely."
+    },
+    {
+      "sign": "The map was drawn once at the start and never revisited.",
+      "remedy": "Update it when the matter changes course or a new party appears."
+    },
+    {
+      "sign": "A late objection from an internal team, such as security or finance, stalls a deal everyone thought was done.",
+      "remedy": "Ask early which internal teams must approve, and bring their likely concerns into the first draft."
+    }
+  ],
+  "levels": {
+    "novice": "Names only the signatories, misses those affected indirectly and the internal approvers, and says nothing about who can block.",
+    "competent": "Names a broader set of parties and what each wants, with some sense of power, but does not check who is missing or what it does not yet know.",
+    "expert": "Maps parties by power and interest, traces how they depend on each other, tests the map for missing parties, and plans engagement and timing around it."
+  },
+  "examples": [
+    "Counsel for Quillon Health, a software vendor, maps a hospital software deal. Beyond the two signatories she lists the hospital's security team, which can hold up signing, the vendor's hosting provider, whose terms the vendor's commitments depend on, and the patients whose data the system will hold. The security team ranks highest for engagement, so she sends its questionnaire answers before the first redline.",
+    "A product team at Ferrow Labs wants to switch on a feature that shares usage data with an advertising partner. Counsel maps beyond the team: users who agreed to the old privacy notice, enterprise customers whose contracts limit data sharing, the partner, and the sales team holding renewals. Seeing that enterprise customers can block renewal, he proposes launching only for consumer users first."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-coalition-formation-analysis",
+      "u-multi-dimensional-risk-assessment",
+      "u-multi-perspective-analysis",
+      "u-scenario-construction-contingency-planning",
+      "u-stakeholder-assessment-validation",
+      "u-stakeholder-influence-mapping",
+      "u-systemic-impact-tracing"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-stakeholder-ecosystem-mapping",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

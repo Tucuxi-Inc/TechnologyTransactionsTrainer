@@ -1,0 +1,149 @@
+{
+  "id": "u-resource-pre-allocation",
+  "kind": "habit",
+  "name": "Reserve capacity for peak demands",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Forecast when a task will need the most time and attention, and reserve that capacity in advance instead of scrambling when the peak arrives.",
+  "tags": [
+    "resource-management",
+    "anticipatory-control",
+    "planning",
+    "preparation",
+    "deal-closing-timeline",
+    "quarter-end-crunch",
+    "specialist-review-booking",
+    "workload-triage"
+  ],
+  "when_to_use": [
+    "A deal is set to sign at quarter end and the last redline turns, approvals and signature logistics will all land in the same days.",
+    "A contract needs privacy, security, tax or export review, and those reviewers must be booked before the draft is final.",
+    "Counsel is asked to take on a new matter while a large negotiation is about to reach its hardest round.",
+    "A multi-phase project, such as a vendor migration or a contract-template rollout, has a known launch date."
+  ],
+  "when_not": [
+    "A routine, familiar matter, such as a standard NDA, where demand is predictable and a large buffer would waste time.",
+    "A true emergency, such as a breach notice or a court deadline, where the job is triage now rather than planning ahead."
+  ],
+  "key_ideas": [
+    "Plan backward from the peak demand, not forward from where you are now; capacity not reserved for the critical moment will not be there.",
+    "Forecast demand first: what the task will need, when the peaks fall, which phases are heaviest, and what could raise demand unexpectedly.",
+    "Assess capacity honestly, including what is already committed, and count the capacity of others the task depends on, such as reviewers, approvers and the other side.",
+    "Size buffers to uncertainty: larger for novel or uncertain work, tighter for familiar work.",
+    "Every new commitment consumes future capacity, so take on less before a high-demand period.",
+    "Watch whether actual demand matches the plan, and flag early when reserves start to be used up."
+  ],
+  "misconceptions": [
+    "Resources will be there when needed if you take tasks as they come.",
+    "Committing fully to the current task and dealing with the next one when it arrives is efficient.",
+    "Allocating based on what is available now is enough.",
+    "Maximum use of time at all times is the goal."
+  ],
+  "criteria": [
+    {
+      "id": "peak-demand-preparation",
+      "statement": "Reduces load before a known peak, and keeps a larger buffer when the timing of the peak is uncertain.",
+      "nudge": "Consider when this task will ask the most of you.",
+      "smaller_steps": [
+        "When will the heaviest phase of this task fall?"
+      ],
+      "reasoning": "Peak performance requires prepared resources. An experienced counsel asks where the peak really falls: usually not at signing but in the last two rounds of redlines, when the hard points are traded. She clears load before that, and she asks what the other side's timetable is, since a counterparty racing to its own quarter end may compress the peak or give leverage to whoever has time to spare."
+    },
+    {
+      "id": "buffer-sizing",
+      "statement": "Sizes buffers to how uncertain the task is, allowing more slack for novel work and less for familiar work.",
+      "nudge": "Ask how well you can predict what this task will need.",
+      "smaller_steps": [
+        "Have you done a task like this before, and how long did it take?",
+        "What unknown about this deal could add a full extra round of work?"
+      ],
+      "reasoning": "Uncertainty requires slack, while predictability allows a tighter plan. An experienced counsel treats a new counterparty, a new deal type or an unfamiliar regulator as uncertain, whatever the business team estimates. She asks what she does not yet know about the deal that could add a round of work, and pads the plan there."
+    },
+    {
+      "id": "commitment-management",
+      "statement": "Limits new commitments ahead of a high-demand period and accepts new demands only when real slack exists.",
+      "nudge": "Think about what saying yes now does to next week.",
+      "smaller_steps": [
+        "What is already committed in the period when this peak falls?"
+      ],
+      "reasoning": "Commitments consume future resources, and accepting new work just before a peak erodes the reserve the peak needs. An experienced counsel says when she can take a new matter rather than simply yes or no, and asks the requester what happens if it waits a week. Often it can."
+    },
+    {
+      "id": "depletion-prevention",
+      "statement": "Notices when consumption runs ahead of plan or reserves are being used, and adjusts or seeks help early.",
+      "nudge": "Compare where you are with where the plan said you would be.",
+      "smaller_steps": [
+        "Are actual demands matching what you predicted?",
+        "Who needs to know now that the plan is slipping?"
+      ],
+      "reasoning": "Running out partway through is costly, so trends are caught early. When consumption exceeds the plan, an experienced counsel tells the business owner and her manager early, with a choice: more help, a later date, or a narrower review. Raised early, these choices cost little; raised on signing day, they cost the deal's terms or its timing."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who else must review or approve this, and when are they available?"
+    ],
+    "what": [
+      "What will this task require, and when will the demand peak?",
+      "What can be deferred to protect capacity for the critical point?"
+    ],
+    "how": [
+      "How should time be spread across the phases of this task?"
+    ],
+    "whether": [
+      "Is the timing of this peak fixed by a real constraint, or is someone pulling it earlier than it needs to be?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Tasks are taken as they come on the assumption that time will be there.",
+      "remedy": "Forecast demand and reserve capacity before the peak."
+    },
+    {
+      "sign": "Every hour is filled, leaving no slack.",
+      "remedy": "Keep deliberate slack for peaks and surprises."
+    },
+    {
+      "sign": "Consumption runs ahead of plan and nobody notices until reserves are gone.",
+      "remedy": "Check actual demand against the plan and flag drift early."
+    },
+    {
+      "sign": "A specialist reviewer is first contacted the week the deal must sign.",
+      "remedy": "Identify required reviews at the start and book them when the draft is scoped."
+    },
+    {
+      "sign": "The plan assumes the other side will turn drafts as fast as you do.",
+      "remedy": "Ask about their review cycle and build their delays into the timeline."
+    }
+  ],
+  "levels": {
+    "novice": "Works matters in the order they arrive and discovers at the deadline that reviewers, approvers or its own time are not available.",
+    "competent": "Blocks time for the obvious crunch, such as signing day, but underestimates late-round turns and forgets reviewers who must be booked ahead.",
+    "expert": "Plans backward from the deadline, books reviewers and approvers early, holds slack for the other side's surprises, and tracks drift against the plan."
+  },
+  "examples": [
+    "A student with three exams in one week moves other commitments out of that week a month ahead and reserves extra review time for the subject they know least.",
+    "Counsel at Northgate Software learns a large customer deal must sign by quarter end in three weeks. She books the privacy reviewer for week two, moves two internal requests to the following month, and tells the sales lead the last day a new issue can be raised."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-break-resumption-management",
+      "u-cognitive-load-sensing",
+      "u-contingency-planning",
+      "u-effort-allocation",
+      "u-goal-decomposition",
+      "u-strategic-priority-setting"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-resource-pre-allocation",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

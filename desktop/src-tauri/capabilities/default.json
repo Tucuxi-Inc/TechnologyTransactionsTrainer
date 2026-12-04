@@ -1,0 +1,17 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "The main window may call the app's own nine commands and nothing else: open_outside (the releases page or the Mapper, through the opener plugin, refused for any other address), save_file (the export's Save As, through the dialog plugin), key_pending_set, key_pending_clear, key_commit, key_present and key_delete (the provider key: held natively during setup, put in the Keychain only by key_commit; none returns it), and native_fetch and native_cancel (every provider call, to the provider hosts only, with the key added natively). The page holds no plugin permission and no core permission of its own.",
+  "windows": ["main"],
+  "permissions": [
+    "allow-open-outside",
+    "allow-save-file",
+    "allow-key-pending-set",
+    "allow-key-pending-clear",
+    "allow-key-commit",
+    "allow-key-present",
+    "allow-key-delete",
+    "allow-native-fetch",
+    "allow-native-cancel"
+  ]
+}

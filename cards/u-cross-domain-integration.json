@@ -1,0 +1,154 @@
+{
+  "id": "u-cross-domain-integration",
+  "kind": "habit",
+  "name": "Integrate across disciplines",
+  "layer": "universal",
+  "tier": 1,
+  "one_line": "Combine the limits and insights of every discipline a problem touches into one solution that works for all of them.",
+  "tags": [
+    "strategic-assessment",
+    "domain-synthesis",
+    "integration",
+    "multi-disciplinary",
+    "cross-functional-review",
+    "data-use-clause",
+    "constraint-tradeoffs"
+  ],
+  "when_to_use": [
+    "A problem spans legal, technical, financial and operational expertise, and each discipline's limits must be met.",
+    "Teams describe the same issue in their own terms and their views must be reconciled before a decision.",
+    "A decision needs technical, business and operational alignment before it can go ahead.",
+    "Security, finance and sales each mark up the same clause, such as data use, uptime or audit rights, with asks that pull in different directions."
+  ],
+  "when_not": [
+    "The question sits inside one discipline, such as a pure point of contract interpretation, and no other team's limit is in play.",
+    "A deal on the approved template where every team's position is already settled and no term moves outside it.",
+    "One blocking risk needs an urgent yes or no from its owner; escalate that limit first and integrate once it is decided."
+  ],
+  "key_ideas": [
+    "What is best in one discipline may be impossible in another; integration finds what works well enough everywhere and excels where it matters most.",
+    "A solution is viable only if it meets every discipline's limits at once; one unmet limit means revise before going ahead.",
+    "Integration is a skill of its own, separate from depth in any one field: it needs enough breadth to understand the others.",
+    "Concepts do not carry across disciplines unchanged; check that each team recognizes your translation of its concern before building on it.",
+    "Integration continues into carrying out the deal: where teams depend on each other, plan the coordination.",
+    "Not every stated limit is fixed: ask whether it comes from law, a promise already made, an internal policy someone can waive, or a preference."
+  ],
+  "misconceptions": [
+    "If each team gets its own part right, the parts will fit together.",
+    "One discipline's view, usually the loudest, can stand in for the rest.",
+    "A term means the same thing to every team that reads it.",
+    "Taking each team's input in turn is enough, even though the first team then frames the problem for the others."
+  ],
+  "criteria": [
+    {
+      "id": "check-every-limit-is-met",
+      "statement": "Tests the proposed solution against each discipline's limits and treats any unmet limit as a reason to revise, not to proceed.",
+      "nudge": "Go back over each team with a stake and ask whether the proposal still works for it.",
+      "smaller_steps": [
+        "Which team's limit does this proposal come closest to breaking?"
+      ],
+      "reasoning": "Experienced counsel list each team's limits before judging a proposal, then walk the proposal past each one. A solution that drafts well but breaks a security or revenue limit is not viable, however clean the clause. They also test each limit: is it law, a promise already made, a policy someone can waive, or a preference? The answer decides whether to design around it or ask its owner to bend it."
+    },
+    {
+      "id": "choose-where-to-excel",
+      "statement": "Identifies which discipline is the strategic priority for this decision and optimizes there, accepting good enough elsewhere; balances only when priorities are truly equal.",
+      "nudge": "Consider which outcome this decision exists to serve for the client.",
+      "smaller_steps": [
+        "What matters most to the client in this particular decision?",
+        "Who on the client's side can confirm that priority?"
+      ],
+      "reasoning": "Nothing can be optimized everywhere at once. Counsel find the outcome the decision exists to serve, spend effort and negotiating capital there, and accept adequate terms on the rest. Leverage shapes the choice: a counterparty that needs the deal less will hold on its own priority, so excel where the client can actually win."
+    },
+    {
+      "id": "verify-the-translation",
+      "statement": "Translates each discipline's concern into the terms of the decision and confirms with that discipline that the translation is accurate before integrating it.",
+      "nudge": "Think about whether the team that raised a concern would recognize it in your draft.",
+      "smaller_steps": [
+        "How would the engineer who raised this describe what your clause now requires?"
+      ],
+      "reasoning": "Words like availability, deletion or personal data mean different things to engineers, finance staff and lawyers. Counsel read the drafted term back to the team in that team's own language and fix any distortion before the term is built into the deal."
+    },
+    {
+      "id": "plan-the-hand-offs",
+      "statement": "Decides whether carrying out the solution needs coordination between teams and, if it does, plans who does what and when.",
+      "nudge": "Look past signing to who has to act for each promise to be kept.",
+      "smaller_steps": [
+        "Which commitment depends on a team other than the one that negotiated it?"
+      ],
+      "reasoning": "A contract term often commits a team that was not at the table, such as support for response times or engineering for deletion on exit. Counsel find those dependencies and confirm the owning team can deliver before signing."
+    },
+    {
+      "id": "find-the-unheard-team",
+      "statement": "Asks whether a discipline with a stake has not yet been heard, and learns its limits before settling the solution.",
+      "nudge": "Consider who would be surprised to learn of this decision after it is made.",
+      "smaller_steps": [
+        "Which team will have to live with this term but has not seen it?"
+      ],
+      "reasoning": "Integration fails more often through an absent discipline than a misread one: tax on a cross-border license, accounting on a refund right, security on a data-access clause. Counsel keep a short list of teams that each deal type touches and ask the cheapest question that would reveal an unseen limit. A limit found after the term is agreed costs more, because reopening it spends goodwill."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who will be bound by this decision but has not yet been heard on it?"
+    ],
+    "what": [
+      "What does each team with a stake need any solution here to do?",
+      "What limit does each team place on the solution?"
+    ],
+    "why": [
+      "Why would each team here treat its limit as fixed rather than open to trade?"
+    ],
+    "how": [
+      "How would each team with a stake describe this issue in its own terms?"
+    ],
+    "whether": [
+      "Could one approach here meet the limits of every team that has a stake in it?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Drafting the legal terms first and sending them to the other teams to fit around.",
+      "remedy": "Gather each team's limits before drafting, and revise with them rather than after them."
+    },
+    {
+      "sign": "Accepting one team's position as the whole answer.",
+      "remedy": "List every affected team's limits and check the proposal against each."
+    },
+    {
+      "sign": "Assuming a team's word means what it would mean in a contract.",
+      "remedy": "Read the drafted term back to that team and confirm the meaning."
+    },
+    {
+      "sign": "Designing around every limit a team states, including ones that are only preferences.",
+      "remedy": "Ask where each limit comes from and who could waive it before treating it as fixed."
+    }
+  ],
+  "levels": {
+    "novice": "Treats the problem as purely legal and does not see that other disciplines' limits shape the answer.",
+    "competent": "Names the other disciplines involved but struggles to translate their concerns into the terms of the contract or decision.",
+    "expert": "Translates each team's concern and checks it with that team, tests which limits are truly fixed, finds any team not yet heard, and excels where the client's priority lies."
+  },
+  "examples": [
+    "A customer asks for the right to inspect a vendor's data centers. Security will not allow outside visitors in the facility and finance cannot absorb the cost of repeated visits. Counsel offers an independent auditor's report each year plus a paid on-site visit only after a security incident, and each team accepts it.",
+    "A product team at Brightwell Software wants to use customer usage data to improve a feature. Engineering needs the data, the privacy team needs a lawful basis for the use, and sales has told customers their data will not be reused. Counsel builds the solution around aggregated data and a contract term that sales confirms matches what it promised."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-constraint-reconciliation",
+      "u-cross-functional-decision-coordination",
+      "u-multi-perspective-analysis",
+      "u-multi-system-complexity-navigation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-cross-domain-integration",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

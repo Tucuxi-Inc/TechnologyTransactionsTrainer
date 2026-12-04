@@ -1,0 +1,134 @@
+{
+  "id": "u-uncertainty-tracking",
+  "kind": "habit",
+  "name": "Keeping an uncertainty map",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Keep a running map of what you know firmly, what you only believe, and what you do not know, and let it shape decisions and advice.",
+  "tags": [
+    "uncertainty",
+    "confidence levels",
+    "incomplete information",
+    "probabilistic thinking",
+    "epistemic humility",
+    "risk assessment",
+    "legal risk memo",
+    "enforceability question"
+  ],
+  "when_to_use": [
+    "A decision or piece of advice is due on incomplete information, and some inputs are firmer than others.",
+    "You are drawing a conclusion from limited evidence or from sources of uneven reliability.",
+    "You are about to tell someone what you know, and they will act on how sure you sound.",
+    "A business owner wants a yes or no on whether a clause is enforceable or a feature is lawful, and the honest answer is a likelihood."
+  ],
+  "when_not": [
+    "The facts are settled and the rule is clear; tracking uncertainty would add hedges with nothing behind them.",
+    "The open question is whether you are equipped to answer at all; settle that first, then map the uncertainty inside your answer."
+  ],
+  "key_ideas": [
+    "Carry a map of what you are unsure of alongside what you know: false certainty does more harm than acknowledged ignorance.",
+    "Some uncertainty can be reduced by finding something out; some is inherent and no research will remove it. The two call for different responses.",
+    "Uncertainty in the inputs carries through to the conclusion, and several modest doubts can compound into a large one.",
+    "Precision should match what is actually known: a range stated honestly serves better than a precise figure that is not warranted.",
+    "Words like likely, possible or low risk mean different things to different readers. Pair them with what drives the doubt, and a rough range where you can, so the business can act on them."
+  ],
+  "misconceptions": [
+    "Admitting uncertainty makes my advice look weak.",
+    "Everything I believe is about equally certain.",
+    "A precise number sounds more credible, so I should give one."
+  ],
+  "criteria": [
+    {
+      "id": "weight-conclusions-by-certainty",
+      "statement": "Relies less on conclusions that rest on high uncertainty, and more on those that are firmly supported, when making a decision.",
+      "nudge": "Look at which conclusions your decision leans on most.",
+      "smaller_steps": [
+        "Which of your conclusions is the decision resting on, and how firm is it?"
+      ],
+      "reasoning": "Not every conclusion deserves the same weight. An expert lets firm conclusions carry the decision and treats shaky ones as tie-breakers or open questions."
+    },
+    {
+      "id": "match-doubt-to-stakes",
+      "statement": "Gathers more information when the uncertainty is too high for the stakes, and proceeds when it is acceptable for them.",
+      "nudge": "Ask whether the stakes can tolerate the doubt that remains.",
+      "smaller_steps": [
+        "What happens if the uncertain part turns out the other way?",
+        "Who could tell you the missing fact, and how long would it take to ask?"
+      ],
+      "reasoning": "The stakes decide how much doubt is acceptable. A low-stakes, reversible step can proceed on a reasonable guess; a signature, a public statement or a regulator filing may need more first. Weigh the cost of waiting too, since a counterparty or a launch date may not hold still while you research. Say which way you went and what you are still watching."
+    },
+    {
+      "id": "carry-uncertainty-into-advice",
+      "statement": "Includes the level of uncertainty when communicating conclusions, and adds a hedge where precision is implied but not warranted.",
+      "nudge": "Read your conclusion as the person receiving it will.",
+      "smaller_steps": [
+        "Which sentence sounds more certain than you actually are?"
+      ],
+      "reasoning": "Responsible advice says how sure it is. Where a statement implies more precision than the evidence supports, the expert adds a hedge; where the point is firm, they say so plainly."
+    },
+    {
+      "id": "reduce-what-matters",
+      "statement": "Invests in reducing uncertainty that can be reduced and matters to the outcome, and accepts uncertainty that is irreducible or low-stakes.",
+      "nudge": "Sort your unknowns by whether they can be resolved and whether they matter.",
+      "smaller_steps": [
+        "Which unknown here could you resolve with a phone call or a document?"
+      ],
+      "reasoning": "Not all uncertainty is worth reducing. In legal work, separate facts you can find out, such as what was signed, what notice was sent or where data flows, from how a court or regulator would decide, which research narrows but rarely closes. Chase the findable facts that would change the decision first, then accept and note the rest."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who will act on what you tell them here, and how will they hear a word like likely?"
+    ],
+    "what": [
+      "What could you be mistaken about here?",
+      "What evidence would make you more or less sure of how this matter is likely to turn out?",
+      "What single unknown here, if resolved, would most change the view you are forming?"
+    ],
+    "how": [
+      "How would you bet on this if you had to?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "A conclusion is stated as fact although it rests on an assumption no one checked.",
+      "remedy": "Label the assumption and say what would confirm it."
+    },
+    {
+      "sign": "A figure is given with precision the evidence does not support.",
+      "remedy": "Give the range and say what drives it."
+    },
+    {
+      "sign": "A long list of caveats that the reader cannot rank, so the advice gives no direction.",
+      "remedy": "Lead with the conclusion and the one or two uncertainties that matter most, then give the rest briefly."
+    }
+  ],
+  "levels": {
+    "novice": "States conclusions as simply true or false, with no sign of which parts are firm and which are guesses.",
+    "competent": "Names the major unknowns but treats the remaining beliefs as equally firm, and rarely says how sure it is.",
+    "expert": "Separates firm, believed and unknown points, says how sure each is and what would change it, chases the unknowns that would move the decision, and words the advice to match."
+  },
+  "examples": [
+    "An associate at Northgate Robotics is asked whether a former supplier can stop the company using a design tool. She sorts what she has: the contract text is in hand; whether the supplier ever sent a termination notice is unknown but checkable; how a court would read an unclear license clause stays uncertain however much she researches. She chases the notice first and gives the business a range of outcomes on the clause."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-assumption-surfacing",
+      "u-confidence-calibration",
+      "u-knowledge-boundary-awareness",
+      "u-overconfidence-detection",
+      "u-source-monitoring"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-uncertainty-tracking",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

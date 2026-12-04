@@ -1,0 +1,186 @@
+{
+  "id": "standards-recalibration-under-performance-pressure",
+  "kind": "habit",
+  "name": "Test what a credential really predicts",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "When pressure builds to lower a bar, find what the bar really was and what it predicts, then design an equal direct test before changing it.",
+  "tags": [
+    "standards recalibration",
+    "lowering the bar",
+    "policy-practice gap",
+    "proxy criteria",
+    "competency assessment",
+    "senior oversight",
+    "review delegation",
+    "backlog pressure"
+  ],
+  "when_to_use": [
+    "Someone objects that a proposed change to a screening rule or review step is lowering the bar.",
+    "A categorical screen, such as a credential cutoff, may be shutting out people or matters that would meet the real requirement.",
+    "Demands for speed or volume collide with keeping quality, and quality, efficiency, training and access must be balanced at once.",
+    "A business lead facing a contract backlog asks legal to let juniors or contract managers handle a review the written policy reserves for senior counsel."
+  ],
+  "when_not": [
+    "The standard is set by law or regulation and the organization has no discretion to recalibrate it.",
+    "The pressure is one deal with a one-time deadline; a documented, approved exception fits better than redesigning the standard.",
+    "An error under the new standard would be severe and hard to undo, and there is no data yet to test the old criterion."
+  ],
+  "key_ideas": [
+    "Stated policy and actual practice often differ; a change that looks like lowering the bar may only bring the written policy into line with what was already done.",
+    "A credential or category is often a proxy, a stand-in that correlates with the real requirement without measuring it; test whether it predicts performance before treating it as the standard.",
+    "An equivalent standard applied to a wider pool is not a lower standard when it tests the required competency directly.",
+    "A process change reaches beyond efficiency: it shifts quality, the training juniors get from the current process, and who carries the workload.",
+    "Senior review at the critical evaluation points holds quality during a transition, and is reduced as others build the skill to assess.",
+    "A recalibrated standard is not a fixed adjustment; evaluators need ongoing calibration and the results need monitoring."
+  ],
+  "misconceptions": [
+    "Any change to a screening criterion lowers the standard.",
+    "Categorical exclusions are needed to keep quality.",
+    "The efficiency gained by consolidating a process is the whole measure of the change.",
+    "Once recalibrated, a standard can be left alone."
+  ],
+  "criteria": [
+    {
+      "id": "check-practice-against-policy",
+      "statement": "Compares what was actually done in past decisions with what the stated policy requires before treating a proposed change as a lowered standard.",
+      "nudge": "Look at what was actually done, not only at what was written.",
+      "smaller_steps": [
+        "How often did past decisions actually meet the stated requirement?",
+        "Which stated requirements were routinely waived?"
+      ],
+      "reasoning": "If actual practice already departs from the stated policy, the change may only align the policy with what has been working. An experienced counsel doubts that conclusion before relying on it: a waiver that was granted is not proof it worked, so they check how the exceptions turned out. Where the exceptions did as well, the evidence answers the worry about lowering the bar."
+    },
+    {
+      "id": "test-the-proxy",
+      "statement": "Asks whether the existing screening criterion predicts the outcome it is meant to protect and, where it does not, replaces it with a direct test of the competency.",
+      "nudge": "Ask what the criterion is standing in for.",
+      "smaller_steps": [
+        "What does success in this role or task actually require?",
+        "Did those who met the criterion do better than those who did not?"
+      ],
+      "reasoning": "A proxy credential can exclude capable candidates while giving false confidence in the quality of selection. When it shows little link to performance, a direct test of the competency, such as a practical exercise, does better. Counsel stays cautious with small samples: a handful of past results can suggest a link that more data would not bear out, so the new test starts with a margin of safety."
+    },
+    {
+      "id": "weigh-every-affected-goal",
+      "statement": "Identifies every goal the change touches, such as quality, efficiency, training and workload, and weighs them together rather than optimizing one.",
+      "nudge": "Look past the goal that is creating the pressure.",
+      "smaller_steps": [
+        "What training opportunity is built into the current process?",
+        "Who carries more work after the change?"
+      ],
+      "reasoning": "Optimizing a single criterion tends to create unintended consequences elsewhere in the organization. Listing the affected goals and giving each a weight makes the trade-offs visible and arguable."
+    },
+    {
+      "id": "place-senior-checks-in-transition",
+      "statement": "Puts senior review at the evaluation points where an error matters most, intensive at first and reduced as others build the capability.",
+      "nudge": "Think about where a mistake would be hardest to catch later.",
+      "smaller_steps": [
+        "At which evaluation point is senior judgment most needed?",
+        "What result would show the oversight can be reduced?"
+      ],
+      "reasoning": "Where senior expertise is available, using it intensively during the transition keeps quality steady while the change takes hold. Tapering it on stated readiness measures frees that time once the new assessment proves itself."
+    },
+    {
+      "id": "calibrate-the-evaluators",
+      "statement": "Where the new direct assessment must be reliable, builds calibration and training so that different evaluators judge alike over time.",
+      "nudge": "Consider whether the new test gives the same answer whoever applies it.",
+      "smaller_steps": [
+        "Would two evaluators score the same answer the same way?",
+        "How will you learn whether the new threshold lets problems through?"
+      ],
+      "reasoning": "A direct competency assessment asks more of the evaluator than a categorical screen does. Calibration exercises and feedback on outcomes keep the standard consistent across people and over time."
+    },
+    {
+      "id": "read-the-pressure-and-leverage",
+      "statement": "Identifies who is pressing for the change, what result they actually need, and whether the pressure will last, before deciding how far to recalibrate.",
+      "nudge": "Start with the source of the pressure before the standard itself.",
+      "smaller_steps": [
+        "Would the pressure ease if the current backlog cleared?",
+        "What would the person pressing accept short of changing the standard?"
+      ],
+      "reasoning": "A passing surge may call for temporary help or a recorded exception, while a lasting change in volume justifies redesign. The person pressing often needs speed, not a lower bar, and may accept a narrower fix. Who carries the risk of an error, and who can overrule legal, shapes what is achievable."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who ends up carrying more work if this change to the standard goes ahead?"
+    ],
+    "what": [
+      "What did past decisions actually require, as opposed to what the stated rule says?",
+      "What competency is this criterion standing in for?",
+      "What would a mistake cost if the standard changed, and how late could it still be caught?"
+    ],
+    "why": [
+      "Why is this pressure arising now, and will it last?"
+    ],
+    "how": [
+      "How would you know whether a changed standard still holds quality?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The stated requirement is simply dropped, or held rigidly, because the pressure is high.",
+      "remedy": "Analyze what the role or task actually requires and design an equivalent way to assess it."
+    },
+    {
+      "sign": "The case for the change rests only on the time or cost it saves.",
+      "remedy": "Set out its effects on quality, training and workload alongside the efficiency gain."
+    },
+    {
+      "sign": "A categorical exclusion is defended as necessary for quality without evidence.",
+      "remedy": "Test whether the criterion predicts performance and replace it with a direct assessment if it does not."
+    },
+    {
+      "sign": "The change is applied the same way at every evaluation point.",
+      "remedy": "Concentrate senior oversight at the critical points and build assessment capability elsewhere."
+    },
+    {
+      "sign": "The new standard is treated as settled once adopted.",
+      "remedy": "Build in calibration and monitoring so the standard can be adjusted as results come in."
+    }
+  ],
+  "levels": {
+    "novice": "Lowers the stated requirement to relieve the pressure, or holds the old criterion rigidly, without asking what it measures.",
+    "competent": "Compares stated policy with actual practice and asks whether the old criterion predicts results, but weighs mainly one goal, often speed.",
+    "expert": "First asks who is pressing and why now, then tests what the old criterion predicts, designs an equal direct test, weighs quality, speed and training, and stages senior checks."
+  },
+  "examples": [
+    "A growing in-house legal team is told it must fill two roles quickly, and a manager objects that dropping a law-school ranking cutoff would lower the bar. Counsel finds that several strong past hires never met the cutoff, proposes a short contract-markup exercise as the screen, and asks a senior lawyer to review every exercise for the first hiring round.",
+    "A sales lead with a quarter-end backlog asks legal to let contract managers approve customer NDAs, which policy reserves for lawyers. Counsel finds lawyers had been approving template NDAs unchanged, gives the managers a short checklist test for off-template terms, has a senior lawyer spot-check the first month, and tapers the checks as results hold."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-assumption-surfacing",
+        "adds": "Counsel asks what a credential or category is standing in for and whether those who met it actually did better, and replaces a screen that does not predict results with a direct test of the skill.",
+        "reviewed": true
+      },
+      {
+        "card": "u-precedent-based-assessment",
+        "adds": "Counsel compares what past decisions actually required with the written policy and checks how waived cases turned out, since a waiver that was granted is not proof that it worked.",
+        "reviewed": true
+      },
+      {
+        "card": "u-quality-efficiency-tradeoff-navigation",
+        "adds": "Counsel looks past the speed the pressure is about to the training juniors get from the current process and who carries more work, and places senior review where an error would be hardest to catch.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "standards-recalibration-under-performance-pressure",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

@@ -1,0 +1,150 @@
+{
+  "id": "u-comprehension-monitoring",
+  "kind": "habit",
+  "name": "Check you really understand",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Test your understanding as you take information in, spot where it fails, and repair that specific gap before acting on it.",
+  "tags": [
+    "comprehension",
+    "monitoring",
+    "understanding-assessment",
+    "learning",
+    "technical-diligence",
+    "engineer-interviews",
+    "counterparty-markup",
+    "self-explanation"
+  ],
+  "when_to_use": [
+    "An engineer or product manager explains how a feature collects, stores or shares data, and the advice will turn on how it really works.",
+    "Reading an unfamiliar statute, regulation or industry standard for the first time before advising on it.",
+    "The other side's markup or a long clause has just arrived and must be understood before you respond to it.",
+    "Facts from a sales team, a security questionnaire and the contract do not line up, and you need one picture before advising."
+  ],
+  "when_not": [
+    "The material is already well understood and can be paraphrased, applied and explained without help, so further checking adds nothing.",
+    "A rushed call where a quick decision is needed and depth is not; note what you did not understand and come back to it.",
+    "The question is what the parties meant, not what you understand; that is contract interpretation, a different task."
+  ],
+  "key_ideas": [
+    "Familiarity is not understanding. Being unable to put something in your own words is the clearest sign that you only recognize it.",
+    "Before reading, decide what understanding this would let you do or answer, and how deep the task needs it to go.",
+    "Test as you go: paraphrase it, connect it to what you know, produce an example, and explain it to someone else.",
+    "Locate the gap precisely: is it a word, a single point, the whole framework, or missing background knowledge?",
+    "Match the repair to the gap: look up a term, reread a specific passage, seek a different explanation, or go back to the foundations.",
+    "An explanation from someone who wants an approval can be fluent and still incomplete. Check your understanding against the documents and the system itself, not only against the explainer's account."
+  ],
+  "misconceptions": [
+    "Reading or hearing something once means you understand it.",
+    "If it sounds right, you have understood it.",
+    "Confusion will clear up if you keep going.",
+    "When confused, reread the whole thing."
+  ],
+  "criteria": [
+    {
+      "id": "paraphrase-test",
+      "statement": "The answer restates the material in its own words rather than repeating it, and treats an inability to do so as a sign of inadequate understanding.",
+      "nudge": "Try saying it without any of the original's key phrases.",
+      "smaller_steps": [
+        "How would you say this point without using its original wording?",
+        "Who could you read your paraphrase back to for correction?"
+      ],
+      "reasoning": "True understanding allows flexible re-expression. A restatement that repeats the source shows surface processing only. An experienced counsel paraphrases back to the person who explained, since their correction is the fastest test of whether the understanding is accurate."
+    },
+    {
+      "id": "fresh-example",
+      "statement": "The answer applies the material to a new case of its own, rather than only repeating the examples it was given.",
+      "nudge": "Picture a situation the material did not mention where it would still apply.",
+      "smaller_steps": [
+        "What new situation would this rule or idea apply to?"
+      ],
+      "reasoning": "Deep understanding allows application to new cases. If the only examples available are the ones supplied, transfer has not yet happened. An experienced counsel picks the case where the advice would change, such as the edge case where a feature behaves differently, since that is where shallow understanding fails."
+    },
+    {
+      "id": "pieces-fit-together",
+      "statement": "The answer checks that the parts fit together and, where they contradict each other or what was already known, repairs that before going on.",
+      "nudge": "Look for any point that sits uneasily with another one.",
+      "smaller_steps": [
+        "Which two statements here seem hard to reconcile?",
+        "Does the team's account match what the contract and the documentation say?"
+      ],
+      "reasoning": "Genuine comprehension is coherent. A contradiction left unresolved means the understanding has not come together, so it is repaired before proceeding. An experienced counsel treats a mismatch between what the team says and what the contract or the documentation says as a signal to ask, not a detail to smooth over."
+    },
+    {
+      "id": "explain-it-to-another",
+      "statement": "The answer can explain the material to someone else without constant reference back to the source, and treats failure to do so as a gap.",
+      "nudge": "Imagine explaining it to a colleague who has not read it.",
+      "smaller_steps": [
+        "How would you explain this to someone hearing it for the first time?"
+      ],
+      "reasoning": "Robust understanding supports teaching. Needing to keep checking the source while explaining shows the material is not yet internalized. An experienced counsel separates understanding the idea, which should not need the page, from quoting operative contract words, which always should."
+    },
+    {
+      "id": "gap-closed-before-acting",
+      "statement": "The answer names the specific point it does not yet understand, says how much the advice depends on it, and either closes it or states the advice as conditional on it.",
+      "nudge": "Ask whether your advice would still stand if you have this point backwards.",
+      "smaller_steps": [
+        "Which part of your advice rests on the point you are least sure you understand?",
+        "What one question would close that point?"
+      ],
+      "reasoning": "Not every gap must be closed before acting, but every gap should be known. An experienced counsel weighs how much the advice rests on the unclear point; where it rests heavily, the counsel asks before advising, and where it does not, the counsel advises and flags the assumption."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who could tell you whether your understanding of this is accurate?"
+    ],
+    "what": [
+      "What should you be able to do once you understand this?",
+      "What exactly is the point where your understanding stops?",
+      "What would you tell the client differently if the piece you understand least turned out to mean the reverse?"
+    ],
+    "whether": [
+      "Is any uncertainty you have here confined to one point, rather than spread across everything you have taken in?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Reads straight through and moves on because nothing felt unfamiliar.",
+      "remedy": "Stop at intervals and paraphrase what you have just read."
+    },
+    {
+      "sign": "Rereads the whole document whenever something is unclear.",
+      "remedy": "Find the specific gap first, then choose the repair that fits it."
+    },
+    {
+      "sign": "Accepts a confident technical explanation and drafts advice from it without a single test question.",
+      "remedy": "Ask the explainer to walk through one concrete case, then check it against the documentation."
+    }
+  ],
+  "levels": {
+    "novice": "Takes a technical or legal explanation at face value, repeats its terms back, and finds the gap only when someone asks a follow-up question.",
+    "competent": "Notices obvious confusion and asks about it, but accepts a fluent explanation without testing it on a new case or against the documents.",
+    "expert": "Restates the point in plain words, tests it on a fresh case and against the documents, names exactly where understanding stops, and asks the one question that closes it."
+  },
+  "examples": [
+    "A junior lawyer finishes a vendor's description of how its software stores customer files, tries to explain it in two sentences, cannot, and sees that the confusion is one term, \"tenant isolation,\" which the lawyer then looks up.",
+    "Reviewing the other side's markup, a counsel cannot say what a newly defined term changes; tracing where the term is used, the counsel sees it quietly narrows the warranty."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-confidence-calibration",
+      "u-error-detection",
+      "u-help-seeking-judgment",
+      "u-knowledge-boundary-awareness",
+      "u-progress-monitoring",
+      "u-uncertainty-tracking"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-comprehension-monitoring",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

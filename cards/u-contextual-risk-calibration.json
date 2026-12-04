@@ -1,0 +1,149 @@
+{
+  "id": "u-contextual-risk-calibration",
+  "kind": "habit",
+  "name": "Calibrating risk to context",
+  "layer": "universal",
+  "tier": 2,
+  "one_line": "Set how much risk to accept from the situation (capacity to absorb loss, strategy, reversibility, environment) instead of one fixed standard.",
+  "tags": [
+    "risk tolerance",
+    "risk calibration",
+    "company stage",
+    "context awareness",
+    "liability caps",
+    "uncapped indemnity",
+    "startup deals",
+    "risk escalation"
+  ],
+  "when_to_use": [
+    "Deciding whether to accept a liability cap, indemnity or warranty position where the client's stage or the deal's importance should move the answer",
+    "A business team wants to accept a risk that legal's standard playbook would reject, or the reverse, and someone must decide",
+    "Conditions have changed since a risk standard was set, or you are judging a risk position someone else took",
+    "The client's situation has shifted (new funding, an acquisition, a regulator's inquiry) and old risk positions may no longer fit"
+  ],
+  "when_not": [
+    "The risk would exceed what the organization could survive, so the answer is to reduce it whatever the context",
+    "The point is a legal requirement the client cannot contract around, so tolerance does not decide it",
+    "Low-value deals on approved terms, where a set standard saves more time than calibrating each one would"
+  ],
+  "key_ideas": [
+    "Risk tolerance is not fixed: the same risk can be reckless for one organization and fittingly bold for another.",
+    "Never accept a risk you cannot survive; above the organization's capacity to absorb loss, reduce it whatever the upside.",
+    "Losses you can recover from justify more tolerance than losses that cannot be undone.",
+    "Being conservative is not always safer: an opportunity lost is a risk too. Lawyers see the losses from deals that went badly but rarely the deals that never happened, which pulls their tolerance low.",
+    "Tolerance is recalibrated as the context changes, and checked for drift, rather than set once.",
+    "Whose tolerance governs is a question too: counsel advises on the risk and its size, and the business owner with authority makes the call, on the record."
+  ],
+  "misconceptions": [
+    "Risk tolerance is a matter of personal preference rather than a choice grounded in the context.",
+    "The most conservative position is always the safest one.",
+    "Once a risk standard is set, it holds until someone changes the policy.",
+    "Calibrating to context means accepting whatever the business team wants."
+  ],
+  "criteria": [
+    {
+      "id": "fit-within-capacity",
+      "statement": "Checks whether the risk fits within the organization's capacity to absorb loss, and reduces any risk that exceeds it regardless of upside.",
+      "nudge": "Start from what the organization could absorb if this went badly.",
+      "smaller_steps": [
+        "If this risk came true at its worst, could the organization carry the loss?",
+        "What insurance or other backstop would actually respond to this loss?"
+      ],
+      "reasoning": "An experienced counsel separates risks that hurt from risks that end things. Capacity sets an outer limit that no upside justifies crossing. They test capacity with facts rather than impressions: the revenue at stake, the cash on hand, and what insurance actually covers."
+    },
+    {
+      "id": "match-the-strategic-situation",
+      "statement": "Raises tolerance where the strategic situation calls for taking risk and lowers it where the situation calls for protection.",
+      "nudge": "Consider what the organization is trying to achieve right now.",
+      "smaller_steps": [
+        "Is this organization trying to grow quickly or protect what it has?",
+        "Who needs this deal more, and how does that change what you can ask for?"
+      ],
+      "reasoning": "Strategy shapes what risk is worth taking. A company winning its market accepts different risks from one defending an established position. Leverage matters too: when the client needs the deal more than the other side does, the achievable position is narrower, so counsel saves the push for the risks that exceed capacity."
+    },
+    {
+      "id": "weigh-recovery",
+      "statement": "Allows more tolerance where recovery from a loss is feasible and less where the loss would be irreversible.",
+      "nudge": "Ask what happens the day after the risk comes true.",
+      "smaller_steps": [
+        "Could this be undone or repaired if it went badly?"
+      ],
+      "reasoning": "Reversibility changes what a risk is worth. A loss that can be repaired can be traded for speed; one that cannot be undone earns caution. In technology deals the irreversible losses are often handing over ownership of intellectual property, a disclosed trade secret or data used to train another's model, so those earn the closest look."
+    },
+    {
+      "id": "read-the-environment",
+      "statement": "Considers higher tolerance for the sake of speed in a volatile environment, and accepts lower tolerance in a stable one.",
+      "nudge": "Think about how fast the conditions around the decision are changing.",
+      "smaller_steps": [
+        "Would waiting to reduce this risk cost more than the risk itself?"
+      ],
+      "reasoning": "In a fast-moving environment, delay has a cost of its own. In a stable one, there is time to take the cautious path."
+    },
+    {
+      "id": "watch-for-drift",
+      "statement": "Names the signals that should prompt recalibration and checks whether the tolerance in use still fits the current situation.",
+      "nudge": "Look at when this risk position was last set, and what has happened since.",
+      "smaller_steps": [
+        "What has changed for this client since the standard was set?"
+      ],
+      "reasoning": "Tolerance drifts quietly: positions set for one stage of a company outlast it. An experienced counsel ties a position to the facts it was set on, so that a change in those facts prompts a fresh look."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who has the authority to accept this risk for the business?"
+    ],
+    "what": [
+      "What could this organization absorb if the risk came true?",
+      "What would have to change for your risk tolerance here to change?"
+    ],
+    "how": [
+      "How does this risk compare with what the client could tolerate given where it stands today?"
+    ],
+    "whether": [
+      "Could this loss be undone if it happened?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "The same risk position is taken for every client and every deal.",
+      "remedy": "Set tolerance from this client's capacity, strategy and the reversibility of the loss."
+    },
+    {
+      "sign": "A tolerance set months ago is still applied after the company's situation changed.",
+      "remedy": "Name the signals that should prompt recalibration and check them."
+    },
+    {
+      "sign": "The lawyer's own comfort sets the tolerance, and no one with authority signs off.",
+      "remedy": "Present the risk, its size and the options, and record who accepted it."
+    }
+  ],
+  "levels": {
+    "novice": "Applies one fixed risk standard whatever the context, so positions can be too cautious or too bold for the situation.",
+    "competent": "Notices that context matters, but does not turn it into a reasoned tolerance for the decision at hand.",
+    "expert": "Sets tolerance from capacity, strategy, reversibility and environment, tests each with facts (insurance, revenue at stake, alternatives), and names what would change it."
+  },
+  "examples": [
+    "Counsel at Quillfeather, an early-stage software company racing to sign its first enterprise customer, accepts a broader service-level commitment than a mature company would, because winning the account matters to its strategy and missed service levels lead to credits it can absorb. Counsel still refuses an uncapped indemnity, because a loss there could exceed what the company could survive.",
+    "Counsel at Harrowgate, a large established payments company, rejects a vendor's request to use transaction data to improve its products, though a startup might accept it: Harrowgate's position rests on customer trust, and the loss could not be undone once data was used."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-confidence-calibration",
+      "u-multi-dimensional-risk-assessment",
+      "u-opportunity-qualification",
+      "u-precedent-based-assessment"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-contextual-risk-calibration",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

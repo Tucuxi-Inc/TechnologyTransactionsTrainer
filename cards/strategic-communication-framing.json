@@ -1,0 +1,184 @@
+{
+  "id": "strategic-communication-framing",
+  "kind": "habit",
+  "name": "Frame it for their goals",
+  "layer": "expert",
+  "tier": 3,
+  "one_line": "Shape a message around the listener's own goals, answer their likely objection first, and leave room to change position without losing face.",
+  "tags": [
+    "framing",
+    "persuasion",
+    "difficult-conversations",
+    "face-saving",
+    "executive-briefing",
+    "internal-buy-in",
+    "channel-choice"
+  ],
+  "when_to_use": [
+    "You need a business leader, board or counterparty to approve or accept a proposal they may resist.",
+    "There is unwelcome news to deliver, such as a deal term the client cannot get or a launch that will slip.",
+    "A stakeholder has publicly opposed a position and now needs a way to change it.",
+    "One update must reach several audiences, such as sales, engineering and leadership, each with its own concerns."
+  ],
+  "when_not": [
+    "The listener needs plain directness more than a crafted frame, such as an urgent risk they must not misread.",
+    "The point is a legal requirement the listener must follow whatever their goals; state it plainly and frame only how to comply.",
+    "You do not yet know what the listener counts as success; find that out before shaping any message."
+  ],
+  "key_ideas": [
+    "Frame a proposal in terms of what the listener wants to achieve, in their language and by their measures of success.",
+    "An objection you raise and answer first feels acknowledged; one the listener has to raise puts you on the defensive.",
+    "People change position more easily when the change does not feel like defeat, so give them new information or changed circumstances to point to.",
+    "Order matters: lead with what you agree on, build agreement, then introduce the friction when the listener is most receptive.",
+    "Match the channel to the message: complex or sensitive points go in person or live, then a written summary fixes what was agreed.",
+    "A frame chooses emphasis and order; it never changes the facts. One that works only by leaving a false impression costs more trust than it wins once the facts come out."
+  ],
+  "misconceptions": [
+    "Transparency means giving every detail at once.",
+    "A point you won is best presented as a win for your side.",
+    "Objections are best handled once the other side raises them.",
+    "A carefully framed message always beats a plain one."
+  ],
+  "criteria": [
+    {
+      "id": "leads-with-shared-goals",
+      "statement": "The answer opens with the objectives the listener shares with the proposal and, where goals conflict, finds a broader goal both sides hold.",
+      "nudge": "Start from what the listener is trying to achieve.",
+      "smaller_steps": [
+        "What does this listener count as success?",
+        "If your goals conflict, what larger goal do you both share?"
+      ],
+      "reasoning": "Alignment before advocacy builds receptivity. Experienced counsel translate their analysis into the listener's goals and measures, so the proposal reads as a route to what the listener already wants. They also check stated goals against what the listener is actually rewarded for, since the two can differ, and when goals clash they look for a broader aim both sides hold."
+    },
+    {
+      "id": "answers-objections-first",
+      "statement": "When a predictable objection exists, the answer raises and addresses it before the listener does.",
+      "nudge": "Picture the first worry the listener will voice.",
+      "smaller_steps": [
+        "What will this listener worry about first?",
+        "What evidence or assurance would settle that worry?"
+      ],
+      "reasoning": "A concern you raise first feels acknowledged; one the listener has to raise puts you on the defensive. Experienced counsel name the predictable worry, accept what is legitimate in it, and offer evidence or an assurance."
+    },
+    {
+      "id": "offers-a-face-saving-path",
+      "statement": "When a stakeholder has taken a public opposing position, the answer gives them a graceful way to change it, such as new information or changed circumstances.",
+      "nudge": "Think about what the listener will have to say to their own people.",
+      "smaller_steps": [
+        "What has this person already said in front of others?",
+        "What new fact would let them change course without seeming to back down?"
+      ],
+      "reasoning": "Face preservation makes it possible to move. People who have committed in public defend the commitment unless they can point to something new. Experienced counsel supply that reason and avoid framing the change as the other side's defeat, but the new information must be real: a pretext is easily seen through and spends the credibility of everyone who repeats it."
+    },
+    {
+      "id": "matches-the-channel",
+      "statement": "For a complex or sensitive message, the answer chooses a richer channel and follows it with a written summary where a record is needed.",
+      "nudge": "Ask how this message could be misread.",
+      "smaller_steps": [
+        "Would this land better in a conversation than in writing?",
+        "What written record should follow, and who will read it?"
+      ],
+      "reasoning": "Channel richness should match the message. Sensitive or complex points are delivered in person, by video or by phone, where tone and questions can be handled. A short written summary then fixes what was agreed, written knowing it may later be read by people it was not addressed to."
+    },
+    {
+      "id": "calibrates-to-leverage",
+      "statement": "The answer sets the ask and the tone by the parties' relative leverage, not by framing alone.",
+      "nudge": "Ask what the listener can afford to say no to.",
+      "smaller_steps": [
+        "What happens to the listener if they say no?",
+        "Which outcome can a good frame realistically reach here?"
+      ],
+      "reasoning": "Framing moves a listener within the range their interests allow; it does not create leverage that is not there. Experienced counsel ask what the listener loses by refusing and frame for the best outcome inside that range. When the listener holds the stronger hand, a frame that pretends otherwise reads as bluff and hardens them."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who else will read or hear this message after the person you send it to?"
+    ],
+    "what": [
+      "What does this listener want to achieve that the outcome you need could help with?",
+      "What objection will they raise first?"
+    ],
+    "why": [
+      "Why might a plain, direct message serve better here than a crafted one?"
+    ],
+    "how": [
+      "How could you order what you need to say so agreement comes before friction?",
+      "How could the listener move toward what you need without appearing to back down from anything they have said?"
+    ],
+    "whether": [
+      "Would framing this around the listener's goals still keep the facts and the risk as they stand?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Presenting the analysis in your own priorities and terms.",
+      "remedy": "Translate it into the listener's goals and measures."
+    },
+    {
+      "sign": "Waiting for objections and then answering defensively.",
+      "remedy": "Raise and address the predictable ones first."
+    },
+    {
+      "sign": "Presenting a change of position as a win for your side.",
+      "remedy": "Frame the outcome so every party can claim success or at least save face."
+    },
+    {
+      "sign": "Giving every detail at once in the name of transparency.",
+      "remedy": "Sequence the information and ask how much detail the listener wants."
+    },
+    {
+      "sign": "Sending one undifferentiated message to several audiences, or different versions that do not agree.",
+      "remedy": "Give each audience its own section while keeping the core facts identical in every one."
+    }
+  ],
+  "levels": {
+    "novice": "Presents the analysis in counsel's own terms and priorities, and is surprised when the listener resists.",
+    "competent": "Borrows some of the listener's language and goals, but the framing is uneven and objections are handled only once raised.",
+    "expert": "Builds the message on the listener's goals and leverage, answers likely objections first, offers a graceful path to yes, and chooses plain directness when a crafted frame would cost trust."
+  },
+  "examples": [
+    "Counsel for a payments startup, Corvane, must tell the head of sales that a customer's demand for an uncapped indemnity cannot be accepted. She opens with his goal of closing the quarter, shows the capped offer that can still close it, and only then explains why the cap matters.",
+    "A product leader at Tessaro has told her team a launch will include a new data feature. Counsel's review shows a revised privacy notice is needed first, and counsel presents it as new information that lets the leader announce a short, planned delay rather than a reversal.",
+    "Counsel briefing a vendor's executives about a customer dispute speaks with the chief executive first by phone, then sends the wider group a short written summary of what was agreed."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "behavioral-trajectory-forecasting",
+      "cross-functional-constraint-synthesis",
+      "emotional-contagion-management",
+      "information-revelation-strategy",
+      "multi-dimensional-risk-architecture",
+      "stakeholder-mental-model-construction",
+      "strategic-communication-architecture",
+      "strategic-timing-window-recognition-enhanced"
+    ],
+    "general_moves": [
+      {
+        "card": "u-adversarial-perspective-taking",
+        "adds": "Counsel names the listener's most predictable objection before they voice it, grants what is legitimate in it, and brings the evidence or assurance that would settle it.",
+        "reviewed": true
+      },
+      {
+        "card": "u-multi-perspective-analysis",
+        "adds": "Counsel recasts the analysis in the listener's own measures of success, checks those against what the listener is actually rewarded for, and looks for a broader goal both share when aims clash.",
+        "reviewed": true
+      },
+      {
+        "card": "u-relationship-leverage-analysis",
+        "adds": "Counsel asks what the listener loses by saying no and frames for the best outcome inside that range, since a frame that pretends to leverage the client lacks reads as bluff.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "strategic-communication-framing",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

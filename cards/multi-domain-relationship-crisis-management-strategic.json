@@ -1,0 +1,182 @@
+{
+  "id": "multi-domain-relationship-crisis-management-strategic",
+  "kind": "habit",
+  "name": "Disputes with a many-sided counterparty",
+  "layer": "expert",
+  "tier": 2,
+  "one_line": "Before acting in a dispute with a counterparty you deal with in several ways, map every relationship with them and protect the ones worth most.",
+  "tags": [
+    "relationship-portfolio",
+    "cross-domain-impact",
+    "cascade-risk",
+    "escalation-orchestration",
+    "legal-technical-mapping",
+    "option-preservation",
+    "patent-license-dispute",
+    "supplier-also-partner"
+  ],
+  "when_to_use": [
+    "One counterparty is at once your supplier, licensor or partner in several deals, and a dispute in one could spill into the others.",
+    "A patent, supply or regulatory dispute with a company you also partner with needs legal, technical and business input before anyone responds.",
+    "Several internal teams each own part of the same counterparty relationship and want to escalate on their own timetable.",
+    "A business unit wants to terminate, sue or withhold payment against a counterparty that also licenses you key patents or technology."
+  ],
+  "when_not": [
+    "A dispute confined to one contract, or a routine vendor negotiation, where the relationship can easily be kept apart from any others.",
+    "Every relationship with the counterparty is minor or easy to replace, so spillover would cost little.",
+    "A contract or court deadline to preserve a right is about to run out; preserve the right first, then do the wider analysis."
+  ],
+  "key_ideas": [
+    "Relationships with one counterparty behave like a portfolio of linked assets: a move in one can trigger a response in another.",
+    "Protect the most valuable relationship, even at the cost of a smaller tactical win in another one.",
+    "Whether a dispute can be kept separate depends on the counterparty's structure; shared decision-makers make spillover more likely.",
+    "When the technology has changed since the contract was signed, map what the product now does against the contract's defined terms before taking a position.",
+    "Escalation across several relationships should be sequenced and its messages kept consistent, especially when one executive decides for the counterparty.",
+    "The counterparty runs the same analysis: ask which of your relationships it values most and how much it needs you, because that shows where any retaliation will land."
+  ],
+  "misconceptions": [
+    "Each business unit can manage its own piece of the relationship independently.",
+    "The strongest move in today's dispute is the best move overall.",
+    "A contract dispute can be settled by what the business needs now or what seems fair, without mapping the wording to the technology.",
+    "If the counterparty's business units are organized separately, any retaliation will stay inside the unit in dispute."
+  ],
+  "criteria": [
+    {
+      "id": "protect-the-higher-value-relationship",
+      "statement": "Ranks the relationships with the counterparty by strategic value and gives up a smaller tactical gain where pursuing it would put a far more valuable relationship at risk.",
+      "nudge": "Compare what each relationship is worth to the company.",
+      "smaller_steps": [
+        "What is each relationship with this counterparty worth to the company?",
+        "Which tactical gain here could put a more valuable relationship at risk?"
+      ],
+      "reasoning": "As a rough guide, once one relationship is worth more than about three times another, protecting it comes ahead of gains in the lesser one. The case is strongest when the two relationships move together, so that harm to one tends to harm the other. Value is seldom measured precisely, so the expert asks who made the estimate and what would change the ranking, such as an upcoming renewal or a ready substitute supplier."
+    },
+    {
+      "id": "insulate-before-acting",
+      "statement": "Where relationships are closely linked and spillover is likely, puts protective measures in place before taking action in the disputed one.",
+      "nudge": "Ask how the counterparty responded the last time one relationship was strained.",
+      "smaller_steps": [
+        "Who on the counterparty's side decides across these relationships?",
+        "Can the planned action be reversed if the counterparty responds elsewhere?"
+      ],
+      "reasoning": "As a rough guide, when the relationships are strongly linked and the chance of spillover is about forty percent or more, protect first and act second. Linkage shows in shared decision-makers, shared governance and how the counterparty has reacted before. Insulation can mean separate negotiating teams, a standstill on the other relationships, or confirming that the other contracts' cross-default and termination terms do not let the dispute travel."
+    },
+    {
+      "id": "delegate-with-checkpoints",
+      "statement": "When the decision needs expertise beyond the coordinator's and involves many stakeholders, delegates each piece to the right expert and sets validation checkpoints before anything goes out.",
+      "nudge": "List the kinds of expertise the decision needs.",
+      "smaller_steps": [
+        "Which parts of this analysis need an expert other than you?",
+        "Who must sign off before any message goes to the counterparty?"
+      ],
+      "reasoning": "Once a decision needs knowledge the coordinator lacks and involves more than about five stakeholders, informal coordination tends to break down. The coordinator keeps responsibility for the whole while experts own their pieces, and nothing goes out until it has been checked for accuracy and fit with the strategy. The coordinator also keeps one record of positions taken, so experts do not contradict each other in writing."
+    },
+    {
+      "id": "map-technology-to-the-wording",
+      "statement": "Where a contract dispute turns on terms written before the technology changed, maps what the product now does against the contract's definitions before stating a position.",
+      "nudge": "Look at when the defined terms were written and what the product did then.",
+      "smaller_steps": [
+        "How does the product's current operation map to the contract's defined terms?",
+        "Where has the technology moved beyond what the drafters described?"
+      ],
+      "reasoning": "Technology often outruns the definitions written for it, leaving gaps each side will read in its own favor. The experienced move is to build the position on the plain meaning of the words, matched precisely to how the system actually works, rather than on what the business needs now. They then test that reading against the other side's best one, and check how the governing law treats evidence beyond the text."
+    },
+    {
+      "id": "coordinate-escalation-across-relationships",
+      "statement": "When several relationships need escalation at once and the counterparty decides centrally, coordinates the timing and the messages across all of them.",
+      "nudge": "Ask who on the other side will read every message you send.",
+      "smaller_steps": [
+        "Does one executive on the counterparty's side see all of these disputes?",
+        "In what order should the escalations reach that person?"
+      ],
+      "reasoning": "A counterparty that decides centrally will notice inconsistent messages and can play one team against another. The same centralization creates an opening: one coordinated approach to a single decision-maker can resolve several disputes together. Before moving, the expert sets out the likely response at each step and decides in advance which reply would lead them to slow down or speed up."
+    },
+    {
+      "id": "keep-future-options-open",
+      "statement": "Changes approach when a current action would close off future opportunities worth much more than the immediate gain.",
+      "nudge": "Ask what this action would make impossible later.",
+      "smaller_steps": [
+        "What future deals or access does this relationship make possible?",
+        "Can the immediate gain be captured another way that keeps those open?"
+      ],
+      "reasoning": "As a rough guide, if the future options at risk are worth more than about twice the immediate gain, the approach should change. Future flexibility matters most where the market or the technology is moving fast. The expert also asks how likely the future value really is: a speculative partnership weighs less than a renewal already under discussion."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who on the counterparty's side makes decisions across all of these relationships?"
+    ],
+    "what": [
+      "What are all the distinct relationships the company has with this counterparty?",
+      "What would the counterparty most likely do in the other relationships if this dispute were pressed?",
+      "What do the other contracts allow the counterparty to do if this dispute escalates?"
+    ],
+    "why": [
+      "Why would the counterparty hold back from retaliating, given what it needs from the company?"
+    ],
+    "how": [
+      "How would you find out what the counterparty has done in the past when another dealing with the company came under strain?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Each business unit handles its own piece of the relationship.",
+      "remedy": "Treat the relationships as linked and manage their risk together."
+    },
+    {
+      "sign": "Disputes are escalated one at a time as they arise.",
+      "remedy": "Sequence escalation and align messages across all the relationships."
+    },
+    {
+      "sign": "Each unit relies on its own experts with no shared check.",
+      "remedy": "Delegate analysis to the right experts and validate it centrally before anything goes out."
+    },
+    {
+      "sign": "The contract is read for what the business needs now.",
+      "remedy": "Map the technology to the contract's wording and build the position on plain meaning."
+    },
+    {
+      "sign": "The immediate gain drives the decision.",
+      "remedy": "Weigh how the action changes future options before taking it."
+    }
+  ],
+  "levels": {
+    "novice": "Handles the dispute inside one business unit and escalates as issues arise, without asking how the counterparty might respond in the other relationships.",
+    "competent": "Lists every relationship with the counterparty, ranks their value, brings in legal and technical experts, and aligns messages before escalating.",
+    "expert": "Asks what it does not yet know about the counterparty's decision-makers and leverage, then insulates the valuable relationships and sequences escalation to keep options open."
+  },
+  "examples": [
+    "Halvern Devices buys display panels from Corvo Labs, licenses a key patent from it, and is co-developing a sensor with it; Halvern's procurement team wants to withhold payment over late panel deliveries.",
+    "Before any payment is held back, counsel finds that one Corvo executive oversees both supply and licensing, and that the license can end on a material breach of any agreement between them; Halvern pursues the supply contract's own delay remedies instead."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "context-aware-risk-calibration",
+      "situation-framing-stakeholder-identification",
+      "strategic-deal-qualification-resource-allocation",
+      "systematic-risk-assessment-regulatory-overlay"
+    ],
+    "general_moves": [
+      {
+        "card": "u-relationship-leverage-analysis",
+        "adds": "Counsel ranks every link with the counterparty by value, gives up a smaller win to protect a far larger one, and asks which of your links the counterparty values most, since that is where retaliation lands.",
+        "reviewed": true
+      },
+      {
+        "card": "u-systemic-impact-tracing",
+        "adds": "Counsel follows the dispute into the counterparty's other deals with you, checking shared decision-makers and any cross-default or termination terms, and puts protection in place before acting.",
+        "reviewed": true
+      }
+    ]
+  },
+  "provenance": {
+    "origin": "expert_work",
+    "source_skill": "multi-domain-relationship-crisis-management-strategic",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

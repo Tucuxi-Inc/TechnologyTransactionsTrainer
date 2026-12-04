@@ -1,0 +1,32 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+dist-e2e
+# The Mac app's build (npm run build:desktop), wrapped by desktop/
+dist-desktop
+# The Mac self-test's page (desktop/scripts/selftest-build.sh): test builds only
+dist-selftest
+
+# A vitest JSON reporter's output, written when a run asks for one; never part of the app
+.vitest/

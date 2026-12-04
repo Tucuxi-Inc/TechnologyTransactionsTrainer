@@ -1,0 +1,165 @@
+{
+  "id": "u-post-task-reflection",
+  "kind": "habit",
+  "name": "Reflect after a matter ends",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "After a significant task, pause to reconstruct what happened, find the causes, test alternatives and turn lessons into cues you will use next time.",
+  "tags": [
+    "meta-cognitive",
+    "evaluation",
+    "reflection",
+    "learning-from-experience",
+    "deliberate-analysis",
+    "deal-post-mortem",
+    "negotiation-debrief",
+    "playbook-update"
+  ],
+  "when_to_use": [
+    "A negotiation, deal or product launch you advised on has just closed, and the next matter is already waiting.",
+    "The other side accepted a term you expected to fight over, or held firm on one you expected to win.",
+    "You are about to start a contract or review much like one you handled before, with no notes from that one.",
+    "A deal escalated, slipped its date or needed a late fix, and someone asks what happened."
+  ],
+  "when_not": [
+    "A routine form contract or standard approval that went as expected: a one-line note at most, not a full review.",
+    "The matter is still live and needs a decision now: decide first, and review once there is an outcome to review.",
+    "The matter is in or near a dispute: ask litigation counsel before writing a lessons-learned note about it."
+  ],
+  "key_ideas": [
+    "The same experience can teach a great deal or nothing; the difference is a deliberate review of it.",
+    "Successes deserve review as much as failures: you need to know why something worked to do it again.",
+    "How firmly you hold a lesson should match how clear its cause is.",
+    "A lesson does not transfer by itself; plan where it applies and what cue will bring it back to mind.",
+    "Reflection costs time, so spend it on significant or novel matters and keep routine ones light.",
+    "In a negotiation, separate what your drafting and argument achieved from what the parties' leverage would have produced anyway."
+  ],
+  "misconceptions": [
+    "Only failures need a look back; a win speaks for itself.",
+    "Going over a matter in your head is enough; there is no need to write anything down.",
+    "Once you have learned a lesson, you will apply it automatically next time.",
+    "A good outcome proves the advice behind it was good."
+  ],
+  "criteria": [
+    {
+      "id": "match-depth-to-significance",
+      "statement": "Decides how much reflection a matter deserves from how significant or novel it was, going deep on unusual matters and staying light on routine ones.",
+      "nudge": "Think about what this matter had that your usual work does not.",
+      "smaller_steps": [
+        "What about this matter was new or unusual compared with your routine work?"
+      ],
+      "reasoning": "Reflection costs time that could go to the next matter. An experienced counsel spends it where the return is highest: novel deals, surprising results, costly mistakes. Routine work that went as expected gets a quick note or nothing."
+    },
+    {
+      "id": "match-lesson-to-cause",
+      "statement": "Holds a lesson firmly only when its cause is clear, and treats a lesson whose cause is unclear as a hypothesis to test.",
+      "nudge": "Look at how sure you are about why it turned out this way.",
+      "smaller_steps": [
+        "What else, besides what I did, could explain this outcome?",
+        "Would this term have landed the same way if the other side had not been under time pressure?"
+      ],
+      "reasoning": "The strength of a lesson should track how clear its cause is. The expert asks what they controlled, what the parties' leverage or the other side's internal pressures decided, and what was luck: a term won because the buyer had a deadline teaches little about drafting. When the cause stays murky, hold the lesson as a hypothesis the next matter can test."
+    },
+    {
+      "id": "mark-where-lessons-stop",
+      "statement": "States how far a lesson reaches, applying general principles broadly and noting the limits of lessons tied to one setting.",
+      "nudge": "Consider what was special about the setting where this lesson arose.",
+      "smaller_steps": [
+        "Would this lesson hold with a different counterparty, deal size or product?"
+      ],
+      "reasoning": "Overgeneralizing turns a sound lesson into a misapplied one. A principle learned in one setting may depend on features of that setting. Naming the boundary keeps the lesson useful without letting it spread where it does not fit."
+    },
+    {
+      "id": "turn-lessons-into-action",
+      "statement": "Turns an actionable lesson into a specific change in practice, and records a change in outlook as a mindset to carry forward.",
+      "nudge": "Ask what you will actually do differently, and when.",
+      "smaller_steps": [
+        "What concrete step, document or habit would carry this lesson into the next matter?"
+      ],
+      "reasoning": "Lessons change behavior only when they are made operational. An actionable one becomes a plan: a checklist item, a template edit, a question to ask at intake. A shift in outlook cannot be scheduled, but naming it makes it easier to notice when it applies."
+    },
+    {
+      "id": "hear-the-other-seats",
+      "statement": "Tests its account of what happened against people who saw other parts of the matter before settling on a lesson.",
+      "nudge": "Think about whose view of this matter you have not heard.",
+      "smaller_steps": [
+        "Who on the business side saw a part of this matter that I did not?"
+      ],
+      "reasoning": "Counsel sees only part of a deal: the business owner knows why the price moved, sales knows what was promised, and opposing counsel sometimes says afterward what really mattered. A lesson drawn from one seat tends to credit or blame the lawyering for what was decided elsewhere. A short debrief with one or two of them is often the cheapest way to separate cause from coincidence."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who watched this matter from a different seat than yours, and what would they name as the cause of the result?"
+    ],
+    "what": [
+      "What actually happened, step by step, and where were the key decision points?",
+      "What did you control here, and what was outside your control?",
+      "What would you have concluded if the same choices had produced the opposite outcome?"
+    ],
+    "where": [
+      "Where else would a lesson drawn from this matter be likely to apply?"
+    ],
+    "how": [
+      "How might this matter have turned out if a different choice had been made at the moment that mattered most?"
+    ],
+    "whether": [
+      "Would any lesson from this matter come from the judgment used, or from circumstances here that might not be there next time?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Closing one matter and opening the next the same afternoon, with no review at all.",
+      "remedy": "Set a short, fixed review step at the close of any significant matter before moving on."
+    },
+    {
+      "sign": "Reviewing only the deals that went badly.",
+      "remedy": "Review surprising wins too, and ask what made them work so you can repeat it."
+    },
+    {
+      "sign": "Lessons kept only in memory.",
+      "remedy": "Write the lesson down where you will look for it next time, such as a playbook note or a checklist."
+    },
+    {
+      "sign": "Assuming a lesson will surface on its own when a similar matter arrives.",
+      "remedy": "Name the cue that should recall it: the clause type, the kind of counterparty, the deal stage."
+    },
+    {
+      "sign": "A frank written post-mortem about a matter that is heading toward a dispute.",
+      "remedy": "Ask litigation counsel first whether and how to record it; whether such a note could be disclosed in a later dispute is a point to check, not assume."
+    }
+  ],
+  "levels": {
+    "novice": "Moves to the next matter without looking back; a past misstep recurs because nothing from the last matter was examined.",
+    "competent": "Reviews what went badly and draws a lesson or two, but leaves successes unexamined and the lesson tied to one matter.",
+    "expert": "Separates what counsel controlled from leverage and luck, holds unclear lessons as hypotheses, and turns clear ones into a playbook or checklist change."
+  },
+  "examples": [
+    "After a software license deal closes, counsel at Harbor Lane Analytics spends twenty minutes listing the three points where the negotiation turned and why each turned the way it did.",
+    "A vendor accepted a broad confidentiality indemnity without pushback. Instead of filing it as a win, counsel at Pinecrest asks why, and notes the vendor was racing to close before its quarter ended.",
+    "After a product launch slipped because a privacy review started late, counsel at Fernbrook adds a question to the product intake form so the review starts at design, and notes the lesson holds for consumer products, not internal tools."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-approach-selection",
+      "u-contingency-planning",
+      "u-goal-decomposition",
+      "u-learning-extraction",
+      "u-outcome-assessment",
+      "u-strategy-adjustment",
+      "u-strategy-effectiveness-evaluation",
+      "u-transfer-evaluation"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-post-task-reflection",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}

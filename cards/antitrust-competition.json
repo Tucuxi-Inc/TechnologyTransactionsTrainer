@@ -1,0 +1,120 @@
+{
+  "id": "antitrust-competition",
+  "kind": "topic",
+  "name": "Antitrust in technology deals",
+  "what_it_is": "The law that protects competition. In the United States, the Sherman Act bars agreements that restrain trade (Section 1) and monopolization (Section 2); the Clayton Act reaches mergers that may substantially lessen competition, exclusive dealing and tying; and the FTC Act bars unfair methods of competition. In the European Union, Articles 101 and 102 of the Treaty on the Functioning of the European Union cover anticompetitive agreements and abuse of a dominant position, and a merger regulation requires approval of large mergers.",
+  "why_business_cares": "Agreements among competitors on price, bids or markets can lead to criminal prosecution, and private plaintiffs can recover three times their damages (treble damages). Distribution terms, exclusive deals, bundles, standard-essential patent licensing and acquisitions can all draw investigation or be blocked. Much of the risk is created by business teams, in meetings and emails, before a lawyer sees the deal.",
+  "usual_positions": [
+    "Agreements among competitors to fix prices, rig bids, divide markets or customers, or jointly refuse to deal with someone are treated as illegal without any look at their effects (per se), and can be prosecuted as crimes.",
+    "Collaborations among competitors, such as joint ventures, joint research or standard setting, are judged by weighing their effects on competition (the rule of reason). They are usually lawful when they have a real business purpose, carry no price or market-division terms, and, for a standard, license the needed patents on fair, reasonable and non-discriminatory (FRAND) terms.",
+    "Supplier-distributor terms are mostly judged on their effects. Exclusive territories and maximum resale prices are generally lawful; minimum resale prices are judged on their effects under federal law but closely examined when enforced, and some states may treat them more strictly, so check state law; a minimum advertised price policy is lower risk when the supplier announces it on its own rather than negotiating it with distributors; and exclusive dealing becomes a problem when it shuts rivals out of a substantial part of the market.",
+    "Tying, requiring a buyer to take one product to get another, is a problem when the seller has market power in the first product and forecloses a substantial part of the market for the second. A bundle discount that still lets the buyer purchase each product separately is generally lawful.",
+    "Monopolization requires both monopoly power, usually shown by a large and durable market share, and conduct that excludes rivals rather than simply a better product. Gaining a dominant position through innovation or efficiency is lawful.",
+    "Mergers that may substantially lessen competition are prohibited, whether or not they must be notified. Hart-Scott-Rodino premerger notification applies above a minimum deal size that changes every year, and other tests decide some deals; check the current thresholds. Notified deals wait out a review that a second request can extend; check the agencies' current merger guidelines for concentration thresholds; and the parties may not combine operations before clearance.",
+    "European Union law is stricter on distribution terms, such as bans on online sales or on sales to customers outside a territory who come unasked, finds dominance at lower market shares than U.S. law finds monopoly power, and treats more conduct as abuse of dominance. Check current European Commission guidance before relying on any of these points for a deal with EU effects."
+  ],
+  "what_to_ask": [
+    "Is the other party an actual or potential competitor, or a supplier or customer?",
+    "Does any term touch price, output, bids, customers or territories between competitors?",
+    "What competitively sensitive information will be shared, with whom, and with what safeguards such as aggregation, a time lag or an independent intermediary?",
+    "Does either party have market power in a product the deal touches, and what share of the market would an exclusive term tie up?",
+    "Is a resale or advertised price policy announced by the supplier alone, or negotiated with distributors?",
+    "For an acquisition, does the deal value cross the notification threshold, and how much do the parties' products overlap?",
+    "How would a regulator or rival likely define the market, and would the risk look different if the market were drawn more narrowly?",
+    "What do the business team's own emails and slides say the term is for, since those documents are read as evidence of its purpose?"
+  ],
+  "pitfalls": [
+    {
+      "sign": "Competitors, including at a trade association meeting, discuss current prices, costs, capacity, bids or customers.",
+      "remedy": "Stop the discussion, have antitrust counsel review agendas in advance, and record that the topic was refused."
+    },
+    {
+      "sign": "A joint venture between competitors has no clear business purpose beyond the parties' existing products.",
+      "remedy": "Document the efficiency or research purpose and keep the collaboration's terms limited to it."
+    },
+    {
+      "sign": "A minimum advertised price policy is negotiated with distributors, or resale prices are monitored with no stated policy.",
+      "remedy": "Keep the policy unilateral and written, and route any minimum resale price term to antitrust counsel."
+    },
+    {
+      "sign": "An exclusive dealing term ties up a large part of the market with no stated reason.",
+      "remedy": "Shorten or narrow it, and document the efficiency or quality-control reason for it."
+    },
+    {
+      "sign": "Merging parties start combining operations or coordinating customers before clearance.",
+      "remedy": "Keep the businesses separate and operating independently until the review period ends."
+    },
+    {
+      "sign": "Business emails use phrases such as coordinating pricing with a competitor.",
+      "remedy": "Train sales and business development staff on what may never be agreed, and how to write about competitors."
+    },
+    {
+      "sign": "An information exchange is approved because it fits a numerical safe harbor remembered from older agency guidance.",
+      "remedy": "Check the agencies' current guidance, and judge the exchange on what is shared, how fresh it is and who can see it."
+    },
+    {
+      "sign": "A deal below the notification threshold is treated as free of antitrust risk.",
+      "remedy": "Assess overlap and foreclosure anyway, since a deal that need not be notified can still be challenged."
+    }
+  ],
+  "check_questions": [
+    "Why is a price agreement between competitors treated differently from a supplier setting a maximum resale price?",
+    "What makes a minimum advertised price policy lower risk?",
+    "When does tying a second product to a first become a problem?",
+    "Why must merging parties not combine operations before clearance?",
+    "If your client's market share looks small, what market definition would make it look large, and who would argue for that definition?"
+  ],
+  "glossary": [
+    {
+      "term": "per se rule",
+      "meaning": "Treatment of certain conduct, such as price fixing among competitors, as illegal without examining its actual effects."
+    },
+    {
+      "term": "rule of reason",
+      "meaning": "Weighing a restraint's harm to competition against its benefits before deciding whether it is lawful."
+    },
+    {
+      "term": "resale price maintenance",
+      "meaning": "A supplier setting the price, minimum or maximum, at which a distributor may resell."
+    },
+    {
+      "term": "minimum advertised price (MAP) policy",
+      "meaning": "A supplier's rule that distributors not advertise below a set price, while leaving them free to sell below it."
+    },
+    {
+      "term": "exclusive dealing",
+      "meaning": "An agreement that a buyer purchases only from one supplier, or a supplier sells only to one buyer."
+    },
+    {
+      "term": "tying",
+      "meaning": "Selling one product only on condition that the buyer also takes another."
+    },
+    {
+      "term": "standard-essential patent and FRAND",
+      "meaning": "A patent needed to practice an industry standard, whose holder has committed to license it on fair, reasonable and non-discriminatory terms."
+    },
+    {
+      "term": "HHI (Herfindahl-Hirschman Index)",
+      "meaning": "A measure of market concentration, the sum of the squares of each firm's market share, used to judge mergers."
+    },
+    {
+      "term": "gun jumping",
+      "meaning": "Combining or coordinating merging businesses before the antitrust review period has ended."
+    },
+    {
+      "term": "second request",
+      "meaning": "A U.S. agency's demand for more documents and data in a merger review, which extends the waiting period."
+    }
+  ],
+  "links": {
+    "works_with": []
+  },
+  "provenance": {
+    "origin": "model_drafted",
+    "source_skill": "antitrust-competition",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  }
+}

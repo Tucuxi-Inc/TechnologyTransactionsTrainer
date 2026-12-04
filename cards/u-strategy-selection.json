@@ -1,0 +1,151 @@
+{
+  "id": "u-strategy-selection",
+  "kind": "habit",
+  "name": "Choose the approach deliberately",
+  "layer": "universal",
+  "tier": 3,
+  "one_line": "Before working a problem, list the approaches that could work, match one to the task and your capacity, and commit with checkpoints and a fallback.",
+  "tags": [
+    "strategy-selection",
+    "method-choice",
+    "approach-matching",
+    "cognitive-toolbox",
+    "negotiation-approach",
+    "redline-or-issues-list",
+    "escalation-choice"
+  ],
+  "when_to_use": [
+    "A contract issue that could be handled several ways (redline, side letter, call, escalation) where the choice changes what the client gets.",
+    "Reaching for your usual playbook move on a deal whose size, counterparty or leverage is unlike the deals that move was built for.",
+    "A new kind of problem with no settled approach, calling for a deliberate choice.",
+    "A tight deadline where a full markup is unaffordable, and the leanest approach that still protects the key points is not yet chosen."
+  ],
+  "when_not": [
+    "A routine task with one settled approach that has worked on like tasks, where deliberating costs more than it saves.",
+    "The client or a policy has already fixed the approach, such as a mandatory template or set fallback positions, and only execution is left.",
+    "You do not yet know what the client wants from the deal; settle the goal before choosing how to reach it."
+  ],
+  "key_ideas": [
+    "Expertise lies less in knowing one approach deeply than in knowing several and which fits which situation; choosing well often matters more than executing well.",
+    "Fit comes first: match the approach to what the task demands, including its structure and its limits on time and accuracy.",
+    "An approach is only an option if you can carry it out with the time, attention and skill you actually have.",
+    "When much is uncertain, prefer an approach that keeps options open; when the situation is well understood, commit to the best one.",
+    "Commit with checkpoints and a trigger for switching, and keep a backup approach ready.",
+    "Leverage limits the menu: an approach the other side has the power and reason to refuse is not a real option, however well it suits the problem."
+  ],
+  "misconceptions": [
+    "A favorite approach can be used for every problem of a type.",
+    "The first approach that comes to mind is good enough.",
+    "Once chosen, an approach should be followed to the end whatever happens.",
+    "An approach that worked on the last deal will work here, even when the counterparty, the stakes or the leverage differ."
+  ],
+  "criteria": [
+    {
+      "id": "fit-to-the-task",
+      "statement": "Names the task's key demands and picks an approach whose strengths match them, considering others where it falls short.",
+      "nudge": "Look at what the task asks for before deciding how to do it.",
+      "smaller_steps": [
+        "What does this task most need: speed, precision, or persuasion?",
+        "What is the client trying to get from this, and by when?"
+      ],
+      "reasoning": "Experienced counsel start from what the task requires rather than from their usual method. They ask what they are assuming about the goal: a client who needs signature this week calls for a different approach from one seeking the best terms. Where an approach misses a key demand, they look for another before investing in it. They also ask which fact, if learned, would change the choice."
+    },
+    {
+      "id": "track-record-weighed",
+      "statement": "Weighs how each approach has worked on similar tasks, favoring proven ones and discounting those that have failed.",
+      "nudge": "Think back to how this approach has gone before.",
+      "smaller_steps": [
+        "When did you last use this approach on a similar task, and how did it turn out?",
+        "What is different between that earlier task and this one?"
+      ],
+      "reasoning": "Past results are evidence about future ones. An approach that has worked on similar tasks earns preference, and one that has failed earns a discount. The expert then checks how similar the earlier task really was: a different counterparty, deal size or balance of leverage can turn a proven approach into a poor one."
+    },
+    {
+      "id": "resources-checked",
+      "statement": "Checks that the approach can be carried out with the time, attention and skill available, and treats one that exceeds them as risky.",
+      "nudge": "Ask whether you can actually carry this out.",
+      "smaller_steps": [
+        "How much time and effort does this approach need, and do you have it?"
+      ],
+      "reasoning": "An approach that cannot be carried out is not an option, however well it fits. Each one has a cost in time, attention and skill. Counsel count the client's and the other side's capacity too: a full rewrite sent to a counterparty with no lawyer on hand may stall the deal rather than improve it."
+    },
+    {
+      "id": "flexibility-kept-under-uncertainty",
+      "statement": "Prefers approaches that keep options open when much is unknown, and commits fully only when the situation is well understood.",
+      "nudge": "Consider how much you still do not know.",
+      "smaller_steps": [
+        "What important fact about this situation is still unknown?"
+      ],
+      "reasoning": "Uncertainty favors flexibility. When the facts are unclear, an approach that can be adjusted costs less if it proves a poor fit. When the situation is well understood, counsel can commit to the best approach."
+    },
+    {
+      "id": "leverage-and-paths-weighed",
+      "statement": "Considers who holds leverage and where each approach is likely to lead before committing, and names what would trigger a switch to a backup.",
+      "nudge": "Picture how the other side will respond to each approach.",
+      "smaller_steps": [
+        "How is the other side likely to react to this approach?",
+        "What signal would tell you it is time to switch to your backup?"
+      ],
+      "reasoning": "An approach that fits the problem can still fail if the other side has the power to refuse it. Experienced counsel play each path forward a step or two: what response it invites, what it costs in time and goodwill, and where it likely ends. They commit with a checkpoint and a named signal for switching, so a stalled approach is dropped early instead of defended."
+    }
+  ],
+  "question_stems": {
+    "who": [
+      "Who outside your control has the most say over whether any approach to this problem can succeed?"
+    ],
+    "what": [
+      "What approaches could you take to this problem?",
+      "What does this task specifically require?",
+      "What fact, if you learned it tomorrow, would change your choice of approach?"
+    ],
+    "why": [
+      "Why would the approach that first comes to mind fit this task better than the alternatives?"
+    ],
+    "how": [
+      "How would you know early that an approach you pick here is not working?"
+    ]
+  },
+  "pitfalls": [
+    {
+      "sign": "Using the same approach on every task of a type.",
+      "remedy": "Look for what makes this instance different and adjust the approach to it."
+    },
+    {
+      "sign": "Committing fully with no plan for the approach failing.",
+      "remedy": "Set a checkpoint and a switch trigger, and prepare a backup."
+    },
+    {
+      "sign": "Choosing an approach the client's timeline or budget cannot support.",
+      "remedy": "Confirm the client's deadline and appetite for cost before deciding how thorough to be."
+    }
+  ],
+  "levels": {
+    "novice": "Marks up every agreement the same way, whatever the deal, the deadline or the counterparty.",
+    "competent": "Names two or three ways to handle the issue and picks the one that fits the deadline and the stakes.",
+    "expert": "Picks an approach after testing what it assumes about leverage and facts, says what would make it switch, and keeps a fallback ready."
+  },
+  "examples": [
+    "Asked to review a vendor's standard software license, a lawyer weighs marking up the whole form, sending a short issues list, or proposing the client's own form, and picks the issues list because the deal is small and the deadline close.",
+    "Counsel for a small startup buying from a dominant cloud provider expects a full redline to be ignored, so she seeks two targeted changes through the account team and sets a date after which she will advise the client on the risk of signing as is."
+  ],
+  "links": {
+    "comes_after": [],
+    "works_with": [
+      "u-approach-selection",
+      "u-representation-choice",
+      "u-strategy-adjustment",
+      "u-strategy-effectiveness-evaluation",
+      "u-tool-method-selection"
+    ],
+    "general_moves": []
+  },
+  "provenance": {
+    "origin": "research",
+    "source_skill": "u-strategy-selection",
+    "reviewed": true,
+    "reviewer": "Kevin Keller",
+    "reviewed_on": "2026-11-26",
+    "model_additions": true
+  },
+  "depth": "teaching"
+}
