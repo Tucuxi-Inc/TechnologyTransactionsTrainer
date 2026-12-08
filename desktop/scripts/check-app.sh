@@ -25,7 +25,7 @@ identifier=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$plist")
 has() { LC_ALL=C grep -aqF -- "$1" "$bin"; }
 
 # Never pass by looking at nothing: the app's own command names must be found the same way.
-for own in native_fetch native_cancel key_commit open_outside save_file; do
+for own in native_fetch native_cancel key_commit open_outside save_file save_document; do
   has "$own" || { echo "FAIL: the binary does not name the app's own command $own, so this search cannot see command names" >&2; exit 1; }
 done
 
@@ -55,4 +55,4 @@ if [ "$identifier" != com.tucuxi.technologytransactionstrainer ]; then
   fail=1
 fi
 [ $fail -eq 0 ] || exit 1
-echo "check-app: $identifier holds no self-test code (none of ${#forbidden[@]} strings; the app's own 5 command names found)"
+echo "check-app: $identifier holds no self-test code (none of ${#forbidden[@]} strings; the app's own 6 command names found)"

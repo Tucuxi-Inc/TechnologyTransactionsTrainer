@@ -683,3 +683,178 @@ test('a scenario whose planned count is below its points still loads', async () 
   await s.importAll(JSON.parse(JSON.stringify(await s.exportAll())));
   expect(ScenarioSchema.safeParse(await s.getScenario<Scenario>(odd.id)).success).toBe(true);
 });
+
+// ---- Draft triage (Task 4): the `triages` store, database version 4. ----
+import { TRIAGE } from '@/engine/triage/triage-test-kit';
+import type { Triage } from '@/engine/triage/types';
+
+const idbOnly = () => {};
+const memoryOnly = () => vi.stubGlobal('indexedDB', undefined);
+
+/** A triage whose first issue went into depth on scenario `scenarioId` in session `sessionId`. */
+const withDepth = (id: string, scenarioId: string, sessionId: string, updatedAt = 5_000): Triage => ({
+  ...TRIAGE,
+  id,
+  updatedAt,
+  issues: [{ ...TRIAGE.issues[0], depth: { scenarioId, sessionId } }, TRIAGE.issues[1]],
+});
+const triageEvidence = (sessionId: string, scenarioId: string, quote: string) => ({ sessionId, scenarioId, at: 1, outcome: 'unaided', help: [], quote });
+
+/** The checks the memory backend runs too: each takes a fresh store. */
+const TRIAGE_CHECKS: Record<string, (st: Store) => Promise<void>> = {
+  async 'saved triages read back, newest first'(st) {
+    expect(await st.allTriages()).toEqual([]);
+    await st.saveTriage({ ...TRIAGE, id: 'old', updatedAt: 1 });
+    await st.saveTriage({ ...TRIAGE, id: 'new', updatedAt: 9 });
+    await st.saveTriage({ ...TRIAGE, id: 'mid', updatedAt: 5 });
+    expect((await st.allTriages<Triage>()).map((t) => t.id)).toEqual(['new', 'mid', 'old']);
+    expect(await st.getTriage<Triage>('mid')).toEqual({ ...TRIAGE, id: 'mid', updatedAt: 5 });
+    expect(await st.getTriage('nope')).toBeUndefined();
+  },
+  async 'erase everything removes triages'(st) {
+    await st.saveTriage(TRIAGE);
+    await st.eraseAll();
+    expect(await st.allTriages()).toEqual([]);
+    expect(await st.getTriage(TRIAGE.id)).toBeUndefined();
+  }, // fails if replaceAll leaves `triages` out
+  async 'export carries triages and an export with none still imports'(st) {
+    await st.saveTriage(TRIAGE);
+    const f = await st.exportAll();
+    expect(f.triages).toHaveLength(1);
+    // Whole records, hidden reading included: the learner's backup of their own device.
+    expect(f.triages![0]).toEqual(TRIAGE);
+    await st.eraseAll();
+    await st.importAll(JSON.parse(JSON.stringify(f)));
+    expect(await st.getTriage(TRIAGE.id)).toEqual(TRIAGE);
+    const { triages: _, ...old } = f;
+    await st.importAll(old);
+    expect(await st.allTriages()).toEqual([]);
+    // With none, the export is the file this app has always written.
+    expect('triages' in (await st.exportAll())).toBe(false);
+    // A triage without an id is not one: the file is refused and nothing changes.
+    await st.saveTriage(TRIAGE);
+    await expect(st.importAll({ ...f, triages: [{ title: 'no id' }] })).rejects.toThrow();
+    expect(await st.getTriage(TRIAGE.id)).toEqual(TRIAGE);
+  }, // fails if ExportSchema's triages has no default of [], or exportAll or importAll leaves them out
+  async 'deleteTriage removes the triage, its depth scenarios and sessions, and blanks their quotes'(st) {
+    await st.saveScenario({ id: 'depth-1', source: 'own' } as { id: string });
+    await st.saveSession({ id: 'ds-1', stage: 'done', updatedAt: 1, scenarioId: 'depth-1' } as never);
+    await st.saveSession({ id: 'ds-2', stage: 'analyse', updatedAt: 2, scenarioId: 'depth-1' } as never);
+    expect(await st.saveCardCopy('ds-1', [])).toBe(true);
+    await st.saveTriage(withDepth('tri-x', 'depth-1', 'ds-1'));
+    await st.saveHabits([
+      {
+        habit: 'why-now',
+        state: 'practised',
+        evidence: [
+          triageEvidence('ds-1', 'depth-1', 'From the depth session.'),
+          triageEvidence('ds-2', 'elsewhere', 'Its session is gone.'),
+          triageEvidence('none', 'triage:tri-x', 'From the sort itself.'),
+          triageEvidence('none', 'triage:tri-other', 'Another triage.'),
+        ],
+      },
+    ] as never);
+    await st.deleteTriage('tri-x');
+    expect(await st.getTriage('tri-x')).toBeUndefined();
+    expect(await st.getScenario('depth-1')).toBeUndefined();
+    expect(await st.getSession('ds-1')).toBeUndefined();
+    expect(await st.getSession('ds-2')).toBeUndefined();
+    expect(await st.getCardCopy('ds-1')).toBeUndefined();
+    const why = (await st.getHabits<{ habit: string; state: string; evidence: { quote: string }[] }>())[0];
+    expect(why.state).toBe('practised');
+    expect(why.evidence.map((e) => e.quote)).toEqual(['', '', '', 'Another triage.']);
+    expect(await st.allTriages()).toEqual([]);
+    const all = JSON.stringify(await st.exportAll());
+    for (const gone of ['From the depth session.', 'Its session is gone.', 'From the sort itself.', TRIAGE.issues[0].reason]) expect(all).not.toContain(gone);
+  }, // fails if deleteTriage leaves a depth scenario, its sessions, their copies, or a quote behind
+  async 'deleteTriage leaves an own scenario not linked from it untouched'(st) {
+    await st.saveScenario({ id: 'own-1', source: 'own' } as { id: string });
+    await st.saveSession({ id: 'own-s', stage: 'done', updatedAt: 1, scenarioId: 'own-1' } as never);
+    expect(await st.saveCardCopy('own-s', [])).toBe(true);
+    await st.saveScenario({ id: 'depth-2', source: 'own' } as { id: string });
+    await st.saveTriage(withDepth('tri-y', 'depth-2', 'ds-9'));
+    await st.saveTriage({ ...withDepth('tri-z', 'own-1', 'own-s'), id: 'tri-z' });
+    await st.saveHabits([{ habit: 'why-now', state: 'met', evidence: [triageEvidence('own-s', 'own-1', 'Mine.')] }] as never);
+    await st.deleteTriage('tri-y');
+    expect(await st.getScenario('depth-2')).toBeUndefined();
+    expect(await st.getScenario('own-1')).toBeDefined();
+    expect(await st.getSession('own-s')).toBeDefined();
+    expect(await st.getCardCopy('own-s')).toEqual([]);
+    expect(await st.getTriage('tri-z')).toBeDefined();
+    expect((await st.getHabits<{ evidence: { quote: string }[] }>())[0].evidence[0].quote).toBe('Mine.');
+  }, // fails if deleteTriage removes by anything wider than the triage's own depth links
+};
+
+describe('triages (database version 4)', () => {
+  test('a v3 database opens as v4 with a triages store and its scenarios intact', async () => {
+    vi.stubGlobal('indexedDB', new IDBFactory());
+    const old = await openDB('ttt', 3, {
+      upgrade(d) {
+        d.createObjectStore('settings');
+        d.createObjectStore('sessions', { keyPath: 'id' }).createIndex('updatedAt', 'updatedAt');
+        d.createObjectStore('habits', { keyPath: 'habit' });
+        d.createObjectStore('scenarios', { keyPath: 'id' });
+        d.createObjectStore('cardCopies', { keyPath: 'sessionId' });
+      },
+    });
+    await old.put('scenarios', { id: 'sc3', source: 'own' });
+    await old.put('sessions', { id: 's3', stage: 'done', updatedAt: 1, scenarioId: 'sc3' });
+    old.close();
+    const store = await openStore();
+    expect(await store.getScenario('sc3')).toEqual({ id: 'sc3', source: 'own' });
+    expect(await store.getSession('s3')).toMatchObject({ id: 's3' });
+    await store.saveTriage(TRIAGE);
+    expect(await store.getTriage(TRIAGE.id)).toEqual(TRIAGE);
+    const raw = await openDB('ttt');
+    expect(raw.version).toBe(4);
+    const tx = raw.transaction('triages');
+    expect(tx.store.keyPath).toBe('id');
+    expect([...tx.store.indexNames]).toEqual(['updatedAt']);
+    await tx.done;
+    raw.close();
+  }); // fails if the upgrade does not create `triages` from version 3, or drops a store it already had
+
+  for (const [name, check] of Object.entries(TRIAGE_CHECKS)) {
+    test(`${name} (IndexedDB)`, async () => {
+      idbOnly();
+      await check(await openStore());
+    });
+  }
+
+  test('the memory backend does the same as IndexedDB for every triage method', async () => {
+    memoryOnly();
+    for (const [name, check] of Object.entries(TRIAGE_CHECKS)) {
+      const st = await openStore();
+      expect(st.persistent, name).toBe(false);
+      await check(st);
+    }
+  });
+
+  test('a deleteTriage that fails changes nothing', async () => {
+    await s.saveScenario({ id: 'depth-1', source: 'own' } as { id: string });
+    await s.saveSession({ id: 'ds-1', stage: 'done', updatedAt: 1, scenarioId: 'depth-1' } as never);
+    await s.saveTriage(withDepth('tri-x', 'depth-1', 'ds-1'));
+    await s.saveHabits([{ habit: 'why-now', state: 'met', evidence: [triageEvidence('ds-1', 'depth-1', 'Kept on failure.')] }] as never);
+    const put = IDBObjectStore.prototype.put;
+    const spy = vi.spyOn(IDBObjectStore.prototype, 'put').mockImplementation(function (this: IDBObjectStore, ...args: Parameters<IDBObjectStore['put']>) {
+      if (this.name === 'habits') throw new Error('disk full');
+      return put.apply(this, args);
+    });
+    await expect(s.deleteTriage('tri-x')).rejects.toThrow('disk full');
+    spy.mockRestore();
+    expect(await s.getTriage('tri-x')).toBeDefined();
+    expect(await s.getScenario('depth-1')).toBeDefined();
+    expect(await s.getSession('ds-1')).toBeDefined();
+    expect((await s.getHabits<{ evidence: { quote: string }[] }>())[0].evidence[0].quote).toBe('Kept on failure.');
+  }); // fails if deleteTriage's stores are not all in one transaction
+
+  test('this tab closes its connection when another tab opens a newer version than 4, so that open is not blocked (M10)', async () => {
+    vi.stubGlobal('indexedDB', new IDBFactory());
+    await openStore();
+    const blocked = vi.fn();
+    const newer = await openDB('ttt', 5, { blocked });
+    expect(blocked).not.toHaveBeenCalled();
+    expect(newer.version).toBe(5);
+    newer.close();
+  }); // the M10 test above opens version 4, which is now this build's own: this keeps its property one version on
+});

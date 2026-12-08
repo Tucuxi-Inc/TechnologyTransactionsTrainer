@@ -85,6 +85,10 @@ const FORCE_LESS_MARKER = 'ttt-force-less-dev-6e1b';
 // The development record of a played session's model calls (src/dev/call-record.ts, reached only through a dynamic import behind
 // import.meta.env.DEV): a string of that module alone. A build that holds it shipped the module.
 const CALL_RECORD_MARKER = 'ttt-call-record-dev-4d27';
+// The draft-triage PDF library (pdfjs-dist, src/doc/pdf.ts, reached only through loadReader's dynamic import): a string of its core
+// (the fake-worker message) and one of its worker module (a parser error). Neither may be in the entry chunk: a learner who never reads
+// a PDF never loads them.
+const PDF_LIBRARY_MARKERS = ['Setting up fake worker', 'Invalid PDF structure'];
 
 // A card's body text that must not be in the entry chunk: a run of plain words from one criterion's
 // reasoning of a habit card the sample scenario does not name (the sample's cards are held from the
@@ -286,6 +290,14 @@ try {
         found++;
       }
     }
+    if (f === entry) {
+      for (const marker of PDF_LIBRARY_MARKERS) {
+        if (text.includes(marker)) {
+          console.error(`FAIL: ${nameOf(f)} is the entry chunk and holds the PDF library (marker "${marker}"); it is loaded only through loadReader`);
+          found++;
+        }
+      }
+    }
     if (text.includes(TEST_CONTENT_MARKER)) {
       console.error(`FAIL: ${nameOf(f)} contains the test content (marker ${TEST_CONTENT_MARKER})`);
       found++;
@@ -368,6 +380,40 @@ let mapRequired = false;
 const jsChunks = all.filter((f) => f.endsWith('.js')).map((f) => ({ name: nameOf(f), text: readFileSync(f, 'utf8') }));
 const mapProblems = mapChunkProblems(jsChunks, nameOf(entry), { required: mapRequired });
 for (const problem of mapProblems) {
+  console.error(`FAIL: ${problem}`);
+  found++;
+}
+// zod and its jitless setting (src/zod-config.ts) in one chunk (Task 21, from Task 20's deferred minor). vite.config.ts groups them
+// by the file's name, so the setting runs as soon as zod loads, before any chunk builds a schema; renamed, the setting would land in
+// another chunk and nothing would say so. A chunk holds zod's core when it reads the setting before probing (`jitless||`), and the
+// configuration when it sets it (`jitless:!0`, or `jitless: true` unminified). Kept here, not in a module of its own: the bundle
+// check's path tests run this script from a folder holding only the modules it already imports.
+const ZOD_CORE = /jitless\s*\|\|/;
+const ZOD_CONFIG = /jitless\s*:\s*(?:!0|true)\b/;
+function zodChunkProblems(chunks) {
+  const cores = chunks.filter((c) => ZOD_CORE.test(c.text));
+  const configs = chunks.filter((c) => ZOD_CONFIG.test(c.text));
+  if (cores.length === 0 && configs.length === 0) return [];
+  const names = (cs) => cs.map((c) => c.name).join(', ') || 'none';
+  const problems = [];
+  if (cores.length !== 1) problems.push(`zod's core is in ${cores.length} chunks (${names(cores)}); it is one chunk`);
+  if (configs.length !== 1) problems.push(`zod's jitless setting is in ${configs.length} chunks (${names(configs)}); it is set once, beside zod's core`);
+  if (cores.length === 1 && configs.length === 1 && cores[0].name !== configs[0].name)
+    problems.push(`zod's jitless setting is in ${configs[0].name}, not beside zod's core in ${cores[0].name}: a schema could be built before it is set`);
+  return problems;
+}
+for (const problem of zodChunkProblems(jsChunks)) {
+  console.error(`FAIL: ${problem}`);
+  found++;
+}
+// The lead's placeholder wording for the upload notice (src/legal/upload.ts): no file of a build may hold it. Turning draft triage on
+// in a release build before his text replaces the placeholders therefore fails here.
+const AWAITING_LEAD_MARKER = 'Awaiting the lead';
+const awaitingLeadProblems = (builtFiles) =>
+  builtFiles
+    .filter((f) => f.text.includes(AWAITING_LEAD_MARKER))
+    .map((f) => `${f.name} holds the lead's placeholder wording ("${AWAITING_LEAD_MARKER}"): replace it before this build ships`);
+for (const problem of awaitingLeadProblems(all.map((f) => ({ name: nameOf(f), text: readFileSync(f, 'utf8') })))) {
   console.error(`FAIL: ${problem}`);
   found++;
 }

@@ -30,9 +30,11 @@ export const RECOMMENDED_ANTHROPIC_MODEL = 'claude-opus-5-5';
 /**
  * Tokens added to every request's max_tokens for the model's thinking, which current models do
  * whether asked or not and which counts against max_tokens. Doubled on the one re-ask after a
- * truncated reply. Even doubled, the largest request stays well under the SDK's non-streaming
- * limit (it refuses a non-streaming call whose max_tokens implies more than ten minutes, about
- * 21,333 tokens, and checks that only when no per-request timeout is given; we always give one).
+ * truncated reply. The largest request is above the SDK's non-streaming limit: read_issues asks
+ * 17,680 + 6,000 = 23,680 tokens, and 29,680 on the re-ask, against the SDK's about 21,333 (it
+ * refuses a non-streaming call whose max_tokens implies more than ten minutes). That check runs
+ * only when no per-request timeout is given, and `options()` always gives one, so these calls are
+ * not refused: the safety rests on that timeout. A model whose own cap is lower is held to it.
  */
 export const ANTHROPIC_THINKING_HEADROOM = 6_000;
 

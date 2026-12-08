@@ -52,6 +52,8 @@ export interface ScriptedOptions {
   gates?: ScriptGates;
   /** Told of every call as it arrives, before its reply. */
   onCall?: (call: ScriptedCall) => void;
+  /** The model it names: the end-to-end build's, as Settings saved it (e2e-harness.ts). "scripted" when none is given. */
+  model?: string;
 }
 
 const isHang = (reply: unknown): boolean =>
@@ -79,12 +81,13 @@ function failOf(reply: unknown): FailReason | undefined {
 /** A provider that replays a fixed script. Used by every test; never touches a network. */
 export class ScriptedProvider implements Provider {
   readonly id = 'scripted' as const;
-  readonly model = 'scripted';
+  readonly model: string;
   calls: ScriptedCall[] = [];
   private script: ScriptEntry[];
   private options: ScriptedOptions;
 
   constructor(script: ScriptEntry[], options: ScriptedOptions = {}) {
+    this.model = options.model ?? 'scripted';
     this.script = [...script];
     this.options = options;
   }

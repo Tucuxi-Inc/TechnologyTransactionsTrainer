@@ -218,3 +218,29 @@ export async function saveFile(name: string, text: string): Promise<boolean> {
   setTimeout(() => URL.revokeObjectURL(url), 2000);
   return true;
 }
+
+/** The kinds of document `saveDocument` offers, and each one's type on the web. The Mac's filters are its own (main.rs). */
+const DOCUMENT_TYPES: Record<'md' | 'docx', string> = {
+  md: 'text/markdown',
+  docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+};
+
+/**
+ * Offer `bytes` (the issues list, draft triage) to the learner as a file named `name` of `kind`. On the Mac a native Save As
+ * through the app's `save_document` command, which picks the filter from the kind: resolves false when the learner dismissed it.
+ * On the web a download link, pressed and removed: resolves true. Any other kind rejects, and nothing is sent or offered.
+ */
+export async function saveDocument(name: string, kind: 'md' | 'docx', bytes: Uint8Array): Promise<boolean> {
+  if (!Object.hasOwn(DOCUMENT_TYPES, kind)) throw new Error('saveDocument: not a kind of document the app saves');
+  if (isDesktop()) return invoke<boolean>('save_document', { name, kind, bytes: Array.from(bytes) });
+  const url = URL.createObjectURL(new Blob([new Uint8Array(bytes)], { type: DOCUMENT_TYPES[kind] }));
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = name;
+  a.style.display = 'none';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+  return true;
+}

@@ -81,7 +81,15 @@ export type Purpose =
   /** Teach-back: the simulated first-year writes a short look-alike case and asks one question about it (engine/teachback.ts). */
   | 'teachback_question'
   /** Teach-back: the mentor reads the learner's explanation and answer, quoting the learner's words, and writes one note. */
-  | 'teachback_read';
+  | 'teachback_read'
+  /** Draft triage: reading an uploaded document's kind, parties or product, main parts and, for a product document, its own answers to the product questions (engine/triage/structure.ts). */
+  | 'read_structure'
+  /** Draft triage: the mentor's hidden reading of a chunk of the document's sections. */
+  | 'read_issues'
+  /** Draft triage: coaching the learner's sweep of the document. */
+  | 'coach_sweep'
+  /** Draft triage: pressing on a call the learner made on an issue. */
+  | 'press_call';
 
 export interface StructuredRequest<T> {
   purpose: Purpose;
@@ -90,6 +98,12 @@ export interface StructuredRequest<T> {
   schema: z.ZodType<T>;
   /** The size of the reply the engine wants. Each provider adds its own room for thinking. */
   maxTokens: number;
+  /**
+   * Where `maxTokens` is a ceiling far above any real reply: the size a reply that keeps to the prompt's own limits needs. A provider
+   * whose output limit bounds the wait rather than the spend (Ollama, where a runaway reply would otherwise run to the call's timeout)
+   * sizes its reply by it (`replyTokens`), so a runaway is cut off early and re-asked. Absent: `maxTokens`.
+   */
+  expectedTokens?: number;
   /** Aborting it cancels the call, which then fails as `cancelled`. */
   signal?: AbortSignal;
   /** Set only on the one re-ask after a `truncated` reply; a provider may give it more room. */
@@ -133,6 +147,13 @@ export const REASK_REASONS = [
   'opens with praise',
   'another script',
   'internal term',
+  // Draft triage (engine/triage/): the device's checks on the triage calls' replies.
+  'states a rule',
+  'says what it would do',
+  'presumes the call',
+  'names a section',
+  'states a finding',
+  'proposes the alternative',
 ] as const;
 export type ReAskReason = (typeof REASK_REASONS)[number];
 
@@ -148,4 +169,13 @@ export interface Provider {
   listModels(): Promise<CallResult<ModelInfo[]>>;
   structured<T>(req: StructuredRequest<T>): Promise<CallResult<T>>;
   text(req: TextRequest): Promise<CallResult<string>>;
+}
+
+/**
+ * The reply size a provider that bounds the wait by its output limit asks for: `expectedTokens` when given, doubled on the one re-ask
+ * after a `truncated` reply (so a real reply that ran past it still fits), and never above `maxTokens`; `maxTokens` otherwise.
+ */
+export function replyTokens(req: Pick<StructuredRequest<unknown>, 'maxTokens' | 'expectedTokens' | 'afterTruncation'>): number {
+  if (req.expectedTokens === undefined) return req.maxTokens;
+  return Math.min(req.maxTokens, req.expectedTokens * (req.afterTruncation ? 2 : 1));
 }

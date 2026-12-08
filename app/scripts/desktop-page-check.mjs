@@ -1,5 +1,5 @@
 // `npm run check:desktop-page`, after `npm run build:desktop`: the Mac app's page (dist-desktop) in WebKit, the engine of the Mac
-// app's window, under its own policy (tauri.conf.json's, which the build wrote into the page). It goes from Welcome to the
+// app's window, under its own policy (tauri.conf.json's, which the build wrote into the page). It agrees to the agreement, then goes from Welcome to the
 // explainer, its map in 3D and flat, then the whole map with one place's panel open, in the flat view and in 3D. It fails on any
 // Content-Security-Policy violation (a `securitypolicyviolation` event) and on any console error or uncaught page error.
 // The page is served by `vite preview`, so this is WebKit under the Mac policy, not Tauri's own window and protocol; there is no
@@ -64,8 +64,15 @@ try {
     steps.push(name);
   };
 
-  await step('Welcome', async () => {
+  // The agreement before first use (M4 Task 7) is in front of every screen until "I agree": a fresh page opens on it, so the walk
+  // agrees first, with the keyboard, and goes on once it is gone (Task 21; the check had waited for Welcome behind it).
+  await step('the agreement', async () => {
     await page.goto(BASE);
+    const agreement = page.getByRole('dialog', { name: 'Before you begin' });
+    await agreement.getByRole('button', { name: 'I agree' }).press('Enter');
+    await agreement.waitFor({ state: 'detached' });
+  });
+  await step('Welcome', async () => {
     await page.getByRole('link', { name: 'See how the mentor was built' }).waitFor();
   });
   const explainMap = page.getByRole('region', { name: 'The habit map' });

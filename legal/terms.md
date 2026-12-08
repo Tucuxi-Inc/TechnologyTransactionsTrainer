@@ -2,6 +2,8 @@
 
 **IMPORTANT: NOT LEGAL ADVICE. The Technology Transactions Trainer is an educational tool for practising professional judgment. It does not provide legal advice, and nothing in it is a substitute for advice from a qualified lawyer licensed where you practise. Using the app does not create an attorney-client relationship, or any other professional relationship, between you and Tucuxi, Inc. or between you and anyone else. Do not rely on anything in the app for any real legal matter.**
 
+The Technology Transactions Trainer is free to use on these terms. In short: it is yours for your own personal, non-commercial, educational use, including to educate yourself on real work, but not to produce work product for anyone else; it is not legal advice; what you send goes to the provider you choose, under your agreement with them; it is provided as it is, with no warranty; and Tucuxi is not liable for what comes of using it. You must be 18 or older. Tucuxi collects no personal information through the app; the privacy notice is published separately, in privacy.md. Please read them.
+
 ## What this is
 
 The Technology Transactions Trainer is software made by Tucuxi, Inc. ("Tucuxi"). This agreement is between you and Tucuxi. By choosing "I agree" you accept it. If you do not agree, do not use the app.
@@ -10,7 +12,9 @@ You must be 18 or older to use the app.
 
 ## What you may do
 
-Tucuxi lets you use the app, free of charge, for your own personal, non-commercial use: to practise, to learn, and to try it out. This permission is yours alone, can be withdrawn, and cannot be passed on or sold.
+Tucuxi lets you use the app, free of charge, for your own personal, non-commercial, educational use: to practise, to learn, and to try it out. That includes educating yourself on real work, paid or pro bono, by bringing a real document or question into the app. This permission is yours alone, can be withdrawn, and cannot be passed on or sold.
+
+Where your own education ends and your duties begin is for you to decide: your duties of confidentiality and privilege to your client, your employer and anyone else, including whether the provider you choose meets them.
 
 The app's source is published under the Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0). That licence, not this agreement, governs what you may do with the source itself.
 
@@ -18,6 +22,7 @@ The app's source is published under the Creative Commons Attribution-NonCommerci
 
 You may not:
 
+- use the app, or anything it produces, to generate work product that is provided to anyone else, such as a client or an employer, for any kind of consideration. Use the app to inform and educate yourself, and produce your work product without its output;
 - sell, rent or charge for the app or for access to it;
 - use it to provide a service to others for a fee;
 - remove this notice or any credit;
@@ -31,13 +36,13 @@ The app, its code, its design, its words and its name belong to Tucuxi or to tho
 
 Some parts were made by others and come under their own terms, which apply to those parts. They are listed in the app's notices.
 
-What you write in the app is yours. It stays on your device unless you choose to send it to a provider or to export it.
+What you write in the app is yours, and a document you upload stays whoever's it was. Both stay on your device unless you choose to send them to a provider or to export them.
 
 ## What it is not
 
 Tucuxi is not a law firm. The app gives no legal advice. Using it does not create an attorney-client relationship between you and Tucuxi, or between you and anyone else.
 
-The app is practice with an AI mentor built from an expert's reviewed habits. Its scenarios are invented or generated, and they may be wrong on the law. Its feedback is written by an AI model and may be wrong. Do not rely on anything in it for a real matter. Check the current law where you practise.
+The app is practice with an AI mentor built from an expert's reviewed habits. Its scenarios are invented or generated, and they may be wrong on the law. Its feedback is written by an AI model and may be wrong. Do not rely on anything in it for a real matter: use it to inform your own thinking, and check the current law where you practise.
 
 The app does not measure your competence, and nothing in it is a certification, an assessment for any employer, or a statement about your fitness to practise.
 
@@ -46,6 +51,8 @@ The app does not measure your competence, and nothing in it is a certification, 
 The mentor works only through a provider you choose: Anthropic, or Ollama, with a model on this computer or in Ollama's cloud. What you send goes to that provider under your own agreement with them, not under this one. That includes how long they keep it and whether they use it. Checking their terms is your responsibility.
 
 If you bring a real matter into the app, protecting confidentiality and legal privilege is your responsibility, not Tucuxi's. The app does not remove names or details from what you write.
+
+A document you upload is sent only after the app shows where it will go and you confirm you may share it. Whether you may is for you to decide, under your duties to your employer, your client and anyone else.
 
 ## No warranty
 
@@ -73,4 +80,4 @@ This agreement is governed by the laws of the State of California, without regar
 
 The privacy notice says what the app keeps and what it does not collect. This agreement and that notice are the whole agreement between you and Tucuxi about the app.
 
-Terms of 2026-12-03. © 2026 Tucuxi, Inc. All rights reserved.
+Terms of 2026-12-07. © 2026 Tucuxi, Inc. All rights reserved.

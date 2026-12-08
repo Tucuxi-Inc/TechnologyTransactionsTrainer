@@ -1,0 +1,46 @@
+[
+  {
+    "purpose": "read_structure",
+    "reply": {
+      "docKind": "product",
+      "agreement": "",
+      "product": "Order status texts",
+      "parties": [],
+      "parts": [
+        { "title": "What it is and who uses it", "sections": ["s1", "s2", "s3"] },
+        { "title": "How it works and what it collects", "sections": ["s4", "s5"] },
+        { "title": "The launch", "sections": ["s6"] }
+      ],
+      "stated": [
+        { "field": "dataFlow", "quote": "The feature collects the shopper's phone number, order number, delivery address and delivery times" }
+      ]
+    }
+  },
+  {
+    "purpose": "read_issues",
+    "reply": {
+      "areas": [
+        { "section": "s5", "kind": "privacy", "quote": "collects the shopper's phone number", "why": "Hidden reading: the phone number is personal data the texts depend on." }
+      ],
+      "answers": [
+        { "topic": "data_collected", "section": "s5", "quote": "The feature collects the shopper's phone number, order number, delivery address and delivery times", "says": "the shopper's phone number, order number, delivery address and delivery times" }
+      ]
+    }
+  },
+  {
+    "purpose": "coach_sweep",
+    "reply": { "question": "What would you want to ask the team about whether shoppers have given permission to receive these texts?" }
+  },
+  {
+    "purpose": "coach_sweep",
+    "reply": { "question": "What would you want to ask the team about where the data is kept, and for how long?" }
+  },
+  {
+    "purpose": "coach_sweep",
+    "reply": { "question": "What would you want to ask the team about how the data will be used beyond these texts?" }
+  },
+  {
+    "purpose": "press_call",
+    "reply": { "weighs": "cost", "question": "What would still let the team reach its aim, given about a week of work on checkout?" }
+  }
+]

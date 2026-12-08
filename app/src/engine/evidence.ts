@@ -17,6 +17,8 @@ export interface EvidenceRow {
   /** The learner's words, as kept; '' when a delete blanked them. */
   quote: string;
   sessionId: string;
+  /** Where it came from: 'triage' for a triage's call. Absent on a session's row (a session, as before), so a session row is unchanged. */
+  kind?: 'session' | 'triage';
 }
 
 /**
@@ -36,6 +38,7 @@ export function evidenceRows(
       return {
         at: e.at, scenarioId: e.scenarioId, title: t?.title ?? null, unreadable: t === undefined && unreadable.has(e.scenarioId),
         own: t?.own ?? false, outcome: e.outcome, quote: e.quote, sessionId: e.sessionId,
+        ...(e.source === 'triage' ? { kind: 'triage' as const } : {}),
       };
     })
     .sort((a, b) => b.at - a.at);

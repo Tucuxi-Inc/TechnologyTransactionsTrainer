@@ -30,6 +30,8 @@ export interface Evidence {
   call?: true;
   /** The point's follow-ups that drift chose, by index in `help` (PointState.drifted). Absent when none, and on evidence stored before it existed. */
   drifted?: number[];
+  /** Where the evidence came from: a draft triage's call. Absent on a session's evidence, and on all evidence stored before it existed. */
+  source?: 'triage';
 }
 /** One part of the mentor's reading of a teach-back: whether the explanation did it, and the learner's own words that show it. */
 export interface Shown {
@@ -59,6 +61,12 @@ export interface HabitRecord {
   state: HabitState;
   evidence: Evidence[];
   teachBacks?: TeachBack[];
+  /**
+   * Set by a triage's pruning (Task 21's second wave) on a record it left with no evidence: the record is kept (updated, not deleted;
+   * the store cannot drop one), and the store reads a record so marked, while it holds no evidence, as no record, so the habit is
+   * not met again. Evidence added later makes it read as before.
+   */
+  emptied?: true;
 }
 
 const QUOTE_MAX = 200;
@@ -105,7 +113,7 @@ const driftedOf = (point: PointState): Pick<Evidence, 'drifted'> => (point.drift
 const OUTCOME_RANK: Record<Outcome, number> = { unaided: 3, with_help: 2, shown: 1 };
 const strength = (e: Evidence): number => (practised(e) ? 10 : 0) + (e.outcome ? OUTCOME_RANK[e.outcome] : 0);
 
-function stateFrom(evidence: Evidence[]): Exclude<HabitState, 'taught_back'> {
+export function stateFrom(evidence: Evidence[]): Exclude<HabitState, 'taught_back'> {
   const scenarios = new Set(evidence.filter(practised).map((e) => e.scenarioId));
   if (scenarios.size >= 2) return 'repeated';
   return scenarios.size === 1 ? 'practised' : 'met';

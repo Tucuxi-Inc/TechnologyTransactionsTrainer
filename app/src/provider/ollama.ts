@@ -2,7 +2,7 @@ import { z } from 'zod';
 import { isDesktop, nativeFetch } from '@/platform/desktop';
 import { callDeadline } from './deadline';
 import { readReply, refusalOf } from './reply-text';
-import type { CallResult, FailReason, ModelInfo, Provider, StructuredRequest, TextRequest } from './types';
+import { replyTokens, type CallResult, type FailReason, type ModelInfo, type Provider, type StructuredRequest, type TextRequest } from './types';
 
 /** Ollama runs on this computer. There is no other host in this build. */
 export const OLLAMA_URL = 'http://localhost:11434';
@@ -182,7 +182,9 @@ export function createOllamaProvider(opts: { model: string; fetchImpl?: typeof f
           { role: 'user', content: req.user },
         ],
         format: z.toJSONSchema(req.schema),
-        options: { num_predict: req.maxTokens + OLLAMA_HEADROOM },
+        // The reply a prompt-keeping reply needs (`expectedTokens`, when the engine gives one), not the parse ceiling: a runaway reply is
+        // then cut off early, and re-asked, rather than run to the call's timeout.
+        options: { num_predict: replyTokens(req) + OLLAMA_HEADROOM },
       };
       const ctl = callControl(req.signal, req.timeoutMs);
       try {

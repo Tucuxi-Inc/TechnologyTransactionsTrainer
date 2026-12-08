@@ -14,12 +14,13 @@ The app keeps on your own device what it needs to work the next time:
 - your sessions (what you wrote, what the mentor wrote, how each point ended, and the mentor's readings of your answers);
 - the evidence on your habit map, and your teach-back tries;
 - scenarios you brought yourself;
+- documents you upload, the text read from them, your triages and their issues lists;
 - a copy of the cards a finished session used, so it opens without the internet;
 - which version of these terms you agreed to, and when.
 
 None of this is sent to Tucuxi.
 
-**Export** saves all of it to a file wherever you choose. **Import** restores it from such a file. **Erase everything** removes it from the app, along with your key.
+**Export** saves all of it to a file wherever you choose, uploaded documents included. **Import** restores it from such a file. **Erase everything** removes it from the app, along with your key.
 
 ## Your key
 
@@ -33,13 +34,13 @@ If you choose Remember on this device, your key is stored in this browser, encry
 
 Nothing leaves your device until you choose a provider. The practice sample at the start is scripted and sends nothing.
 
-Once you choose a provider, what the mentor needs is sent only to that provider: the scenario, your answers, your explanations, and scenarios you bring yourself. It goes under that provider's terms and privacy policy. Tucuxi does not receive it.
+Once you choose a provider, what the mentor needs is sent only to that provider: the scenario, your answers, your explanations, scenarios you bring yourself, and the text of documents and questions you bring to work through. It goes under that provider's terms and privacy policy. Tucuxi does not receive it.
 
 With Anthropic, it goes to Anthropic's service.
 
 With Ollama, it goes to the Ollama program on this computer. If you choose one of Ollama's cloud models, Ollama sends it on to Ollama's cloud, and the app says which kind of model you picked.
 
-Before a scenario you bring yourself is sent, the app shows a notice each time, naming the provider it will go to.
+Before a scenario you bring yourself is sent, the app shows a notice each time, naming the provider it will go to. A document you upload is read on your device, and its file is never sent. Before its text is first sent, the app shows a notice naming the provider and the model, and shows it again if either has changed before anything more is sent.
 
 The app does not remove names or details from what you write. What you send is up to you.
 

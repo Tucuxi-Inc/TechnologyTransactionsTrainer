@@ -47,7 +47,7 @@ test('a fresh browser opens on the agreement: T0 first in bold, focus on its bod
   const body = dialog.locator('[data-terms-body]');
   await expect(body).toBeFocused();
   await expect(body.locator(':scope > p').first().locator('strong')).toHaveText(T0);
-  await expect(dialog.getByText('Terms of 2026-12-03. © 2026 Tucuxi, Inc. All rights reserved.')).toBeVisible();
+  await expect(dialog.getByText('Terms of 2026-12-07. © 2026 Tucuxi, Inc. All rights reserved.')).toBeVisible();
   // Tab: I agree, I do not agree, the body again; Shift+Tab from the body, I do not agree.
   await page.keyboard.press('Tab');
   await expect(dialog.getByRole('button', { name: 'I agree' })).toBeFocused();
@@ -68,7 +68,7 @@ test('a fresh browser opens on the agreement: T0 first in bold, focus on its bod
   await agree(page);
   await expect(page.getByRole('heading', { name: WELCOME })).toBeVisible();
   const settings = (await storeRows(page)).settings[0] as { termsAccepted: { version: string; at: string } };
-  expect(settings.termsAccepted.version).toBe('2026-12-03');
+  expect(settings.termsAccepted.version).toBe('2026-12-07');
   expect(Number.isNaN(Date.parse(settings.termsAccepted.at))).toBe(false);
   expect([...seen]).toEqual([new URL(baseURL!).origin]);
 });
@@ -105,9 +105,9 @@ test('a new terms version asks again on the next open and keeps every stored rec
   await expect(page.getByRole('heading', { name: HOME })).toBeVisible();
   const after = await storeRows(page);
   expect(without(after)).toEqual(without(before));
-  expect((after.settings[0] as { termsAccepted: { version: string } }).termsAccepted.version).toBe('2026-12-03');
+  expect((after.settings[0] as { termsAccepted: { version: string } }).termsAccepted.version).toBe('2026-12-07');
   // An agreement stored before the date was kept (the version alone) still counts for its version.
-  await storeAgreement(page, '2026-12-03');
+  await storeAgreement(page, '2026-12-07');
   await page.reload();
   await expect(page.getByRole('heading', { name: HOME })).toBeVisible();
   await expect(agreement(page)).toHaveCount(0);

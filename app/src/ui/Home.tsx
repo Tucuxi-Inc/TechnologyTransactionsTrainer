@@ -1,7 +1,7 @@
 import { Fragment, useEffect, useId, useLayoutEffect, useRef, useState, type KeyboardEvent } from 'react';
 import type { Catalog, Selection } from '@/content/catalog';
 import type { Level, Scenario } from '@/content/schema';
-import { adjustment, deleteKeepingDecline, oneLess, withLevel } from '@/engine/levels';
+import { adjustment, deleteKeepingDecline, deleteTriageKeepingDecline, oneLess, withLevel } from '@/engine/levels';
 import type { HabitRecord } from '@/engine/progress';
 import { cardTakesAgain, pickLookAlike, pickNext, type PickInput, type Plan } from '@/engine/picker';
 import type { SessionState } from '@/engine/session';
@@ -15,6 +15,13 @@ import { FOCUS } from '@/ui/focus';
 import { HabitChips } from '@/ui/HabitChips';
 import { DELETE_FAILED_LINE, DELETE_OWN_LINE, DeleteAsk, DeleteConfirm } from '@/ui/own/DeleteOwn';
 import { CONTINUE_OWN, OPEN_OWN } from '@/ui/own/finished-copy';
+import { depthSessionCount } from '@/engine/triage/depth';
+import { ISSUES_LIST_FROM, TriageSchema, type Triage } from '@/engine/triage/types';
+import {
+  DELETE_TRIAGE_FAILED, EXPORT_FAILED, TRIAGE_CONTINUE, TRIAGE_DELETE, TRIAGE_DOOR, TRIAGE_DOOR_LINE, TRIAGE_EXPORT, YOUR_TRIAGES,
+} from '@/ui/copy-batch-13';
+import { DELETE_TRIAGE_CONFIRM, DOCUMENT_REMOVED, KEEP_TRIAGE, QUESTION_REMOVED, TRIAGE_FAILED } from '@/ui/copy-batch-14';
+import { OfflineLine } from '@/ui/OfflineLine';
 import { heldForLookAlike, scenarioTitle } from '@/ui/session/sessionContent';
 
 const CARD = { border: '1.5px solid var(--line)', background: 'var(--sheet)', color: 'var(--ink)' };
@@ -41,7 +48,24 @@ interface Loaded {
   offer: Level | null;
   /** Id of the newest finished session: what Keep it as it is records. */
   newest: string | null;
+  /** The learner's triages, newest first (draft triage); read only when Home offers the third door, else empty. */
+  triages: TriageRow[];
 }
+
+/** A triage as Home lists it: Continue, Export once the sort has begun, and Delete, which says first how many depth sessions go with it. */
+interface TriageRow {
+  id: string;
+  title: string;
+  exportable: boolean;
+  depthSessions: number;
+}
+
+/** The steps from which a triage's issues list can be exported (spec §6.8: once the sort has begun), the same as the list's own. */
+const EXPORTABLE: ReadonlySet<Triage['step']> = ISSUES_LIST_FROM;
+
+/** The scenario ids the triages' issues went into depth on: Home lists those under their triage, not under "Your own scenarios". */
+export const linkedScenarios = (triages: readonly Pick<Triage, 'issues'>[]): Set<string> =>
+  new Set(triages.flatMap((t) => t.issues.flatMap((i) => (i.depth ? [i.depth.scenarioId] : []))));
 
 export const RAISED_LINE = 'Your last two sessions leaned on being shown the answer, so the next ones come with more help. You can change this in Settings.';
 export const OFFER_LESS_LINE = 'Your last two sessions needed little help. Would you like less of it next time?';
@@ -66,9 +90,17 @@ const unseenRaise = (s: Pick<Settings, 'levelHistory'> | undefined): boolean => 
   return last?.why === 'raised' && !last.seen;
 };
 
-/** The learner's own scenarios among the stored ones, by id and title, in the store's order: the rows Home lists. */
-export function ownRows(scenarios: { id?: unknown; title?: unknown; source?: unknown }[]): { id: string; title: string }[] {
-  return scenarios.flatMap((s) => (s.source === 'own' && typeof s.id === 'string' && typeof s.title === 'string' ? [{ id: s.id, title: s.title }] : []));
+/**
+ * The learner's own scenarios among the stored ones, by id and title, in the store's order: the rows Home lists. `leaveOut`: ids not
+ * to list (the scenarios a triage went into depth on, which belong to their triage).
+ */
+export function ownRows(
+  scenarios: { id?: unknown; title?: unknown; source?: unknown }[],
+  leaveOut: ReadonlySet<string> = new Set(),
+): { id: string; title: string }[] {
+  return scenarios.flatMap((s) =>
+    s.source === 'own' && typeof s.id === 'string' && typeof s.title === 'string' && !leaveOut.has(s.id) ? [{ id: s.id, title: s.title }] : [],
+  );
 }
 
 /** Where focus goes on Home once a step has finished (ruling T26-f for a delete). */
@@ -82,7 +114,10 @@ export type HomeFocus =
   /** Back from the explainer opened from Home: its link (X31). */
   | { to: 'explain' }
   /** Back from a finished view opened from Past sessions: that session's row (PastSessions gives it focus once its list is read). */
-  | { to: 'past'; id: string };
+  | { to: 'past'; id: string }
+  /** A triage's row (draft triage): its Keep it or its Delete, during and after the delete's second step; its list's heading. */
+  | { to: 'triageKeep' | 'triageDelete'; id: string }
+  | { to: 'triages' };
 
 /** Where focus goes once the row `id` has been deleted from `own`: the next row's Delete, else the section's heading, else Home's. */
 export function focusAfterDelete(own: { id: string }[], id: string): HomeFocus {
@@ -90,12 +125,31 @@ export function focusAfterDelete(own: { id: string }[], id: string): HomeFocus {
   return next ? { to: 'delete', id: next.id } : own.length > 1 ? { to: 'heading' } : { to: 'main' };
 }
 
-/** `raise: false`: the reload after a delete, which applies no raise (Home's next ordinary load does). */
-async function load(store: Store, catalog: Catalog, { raise = true }: { raise?: boolean } = {}): Promise<Loaded> {
+/** The learner's triages as Home lists them, each checked against its schema (one that does not read is left out). */
+async function triageRows(store: Store): Promise<{ rows: TriageRow[]; linked: Set<string> }> {
+  const all = (await store.allTriages<unknown>()).flatMap((raw) => {
+    const parsed = TriageSchema.safeParse(raw);
+    return parsed.success ? [parsed.data] : [];
+  });
+  const rows = all.map((t) => ({
+    id: t.id,
+    title: t.title,
+    exportable: EXPORTABLE.has(t.step),
+    depthSessions: depthSessionCount(t),
+  }));
+  return { rows, linked: linkedScenarios(all) };
+}
+
+/**
+ * `raise: false`: the reload after a delete, which applies no raise (Home's next ordinary load does). `triages`: Home offers the third
+ * door, so the learner's triages are read too; without it they are not read at all, and Home is as it was before them.
+ */
+async function load(store: Store, catalog: Catalog, { raise = true, triages = false }: { raise?: boolean; triages?: boolean } = {}): Promise<Loaded> {
   const warn = (what: string) => (e: unknown) => {
     console.warn(`Could not read ${what}; Home shows what it can.`, e);
     return undefined;
   };
+  const triaged = triages ? await triageRows(store).catch(warn('your triages')) : undefined;
   // The store's scenarios are read once: for the learner's own list, and for the written ones a look-alike may be built on.
   const rows = store.allScenarios<unknown>();
   const [read, habits, open, done, scenarios, held] = await Promise.all([
@@ -121,7 +175,7 @@ async function load(store: Store, catalog: Catalog, { raise = true }: { raise?: 
   // lists them newest first; Pick up passes over a marked one the same way).
   const resumable = new Map<string, string>();
   for (const s of open ?? []) if (!s.cannotOpen && !resumable.has(s.scenarioId)) resumable.set(s.scenarioId, s.id);
-  const own = ownRows(scenarios ?? []).map((o) => ({ ...o, finished: finishedIds.has(o.id), resumeId: resumable.get(o.id) }));
+  const own = ownRows(scenarios ?? [], triaged?.linked).map((o) => ({ ...o, finished: finishedIds.has(o.id), resumeId: resumable.get(o.id) }));
   // The newest unfinished session that is not marked unable to open and that Home can title; one it cannot
   // open or title is passed over for the next. Nothing is marked here and no card is loaded: the title comes
   // from the catalog's index (bundled) or the store (kept on the device, checked against the index).
@@ -156,6 +210,7 @@ async function load(store: Store, catalog: Catalog, { raise = true }: { raise?: 
     raised: unseenRaise(settings),
     offer: suggested?.kind === 'offer_less' ? suggested.to : null,
     newest: (done ?? []).reduce<SessionState | null>((n, s) => (!n || s.updatedAt >= n.updatedAt ? s : n), null)?.id ?? null,
+    triages: triaged?.rows ?? [],
   };
 }
 
@@ -252,6 +307,11 @@ export function Home({
   onOpenMap,
   onOpenSession,
   onExplain,
+  onTriage,
+  onOpenTriage,
+  onExportTriage,
+  triageDeleteLine,
+  triageRemoved,
 }: {
   store: Store;
   /** Names, seeds and whether all is reviewed: read from the catalog, so Home loads no card. */
@@ -281,6 +341,25 @@ export function Home({
   onOpenSession?: (sessionId: string) => void;
   /** Opens How the mentor was built (X31). Without it Home offers no link. It needs no provider. */
   onExplain?: () => void;
+  /**
+   * The third door, "Work through my draft or question" (draft triage): opens its start screen; resolves false when it could not. Home
+   * draws the door, and reads and lists the learner's triages, only when it is given: without it Home is as it was before the feature.
+   */
+  onTriage?: () => Promise<boolean> | void;
+  /** Continue on a triage's row: opens that triage where it was left; resolves false when it could not (TRIAGE_FAILED is said). */
+  onOpenTriage?: (id: string) => Promise<boolean> | void;
+  /**
+   * Export on a triage's row, offered once its sort has begun: resolves false when the learner dismissed the save (nothing is said),
+   * and rejects when the issues list could not be saved (EXPORT_FAILED).
+   */
+  onExportTriage?: (id: string) => Promise<boolean>;
+  /**
+   * The words of a triage's delete for a triage with this many depth sessions: the triage's own `deleteTriageLine`, the lead's sentence
+   * with it, reached through the triage's chunk (the design session's call on A6). Without it no row offers Delete.
+   */
+  triageDeleteLine?: (sessions: number) => Promise<string>;
+  /** A new triage was removed at its first notice, nothing sent: Home says what went (DOCUMENT_REMOVED or QUESTION_REMOVED). */
+  triageRemoved?: 'document' | 'question';
 }) {
   const [data, setData] = useState<Loaded | null>(null);
   const [starting, setStarting] = useState(false);
@@ -300,6 +379,20 @@ export function Home({
   const [choiceFailed, setChoiceFailed] = useState(false);
   const levelLineId = useId();
   const [focusTo, setFocusTo] = useState<HomeFocus | null>(focusOn ?? null);
+  // The third door and the triages' rows (draft triage): its failure line, the row whose delete is asking, one that could not delete,
+  // and one whose export could not be saved.
+  const withTriage = onTriage !== undefined;
+  const [triageFailed, setTriageFailed] = useState(false);
+  /** Which control last tried to open a triage ('door' or a triage's id): the offline line, if one comes, is said beside it. */
+  const [offlineAt, setOfflineAt] = useState<string | null>(null);
+  const [triageConfirming, setTriageConfirming] = useState<string | null>(null);
+  const [triageDeleteFailed, setTriageDeleteFailed] = useState<string | null>(null);
+  // The asking row's delete words: the triage's own `deleteTriageLine` (with the lead's sentence), read when Delete is pressed.
+  const [triageLine, setTriageLine] = useState('');
+  const [exportFailed, setExportFailed] = useState<string | null>(null);
+  // A new triage removed at its first notice: said once Home has loaded, where the third door's line is (a live region).
+  const [removedLine, setRemovedLine] = useState<string | null>(null);
+  const triageLineId = useId();
   const sectionRef = useRef<HTMLElement>(null);
   // One start at a time: a double press must not create two sessions.
   const busy = useRef(false);
@@ -337,11 +430,17 @@ export function Home({
   const shownAt = useRef(reread);
   useEffect(() => {
     let live = true;
-    load(store, catalog, { raise: !(afterDelete && reread === shownAt.current) }).then((d) => live && setData(d));
+    load(store, catalog, { raise: !(afterDelete && reread === shownAt.current), triages: withTriage }).then((d) => live && setData(d));
     return () => {
       live = false;
     };
   }, [store, catalog, reread]);
+
+  // A new triage removed at its first notice: said once Home is drawn, into the third door's live region, so it is heard.
+  const loaded = data !== null;
+  useEffect(() => {
+    if (loaded && withTriage && triageRemoved) setRemovedLine(triageRemoved === 'question' ? QUESTION_REMOVED : DOCUMENT_REMOVED);
+  }, [loaded]);
 
   // Focus after a step of Delete, in the commit that shows the step's result, so it never rests on nothing.
   useLayoutEffect(() => {
@@ -357,6 +456,9 @@ export function Home({
       : focusTo.to === 'chip' ? root?.querySelector<HTMLElement>(`[data-chip="${CSS.escape(focusTo.id)}"]`)
       : focusTo.to === 'keep' ? root?.querySelector<HTMLElement>(`[data-own-row="${CSS.escape(focusTo.id)}"] [data-keep]`)
       : focusTo.to === 'open' ? root?.querySelector<HTMLElement>(`[data-own-row="${CSS.escape(focusTo.id)}"] [data-open]`)
+      : focusTo.to === 'triages' ? root?.querySelector<HTMLElement>('[data-triages-heading]')
+      : focusTo.to === 'triageKeep' ? root?.querySelector<HTMLElement>(`[data-triage-row="${CSS.escape(focusTo.id)}"] [data-keep]`)
+      : focusTo.to === 'triageDelete' ? root?.querySelector<HTMLElement>(`[data-triage-row="${CSS.escape(focusTo.id)}"] [data-delete]`)
       : root?.querySelector<HTMLElement>(`[data-own-row="${CSS.escape(focusTo.id)}"] [data-delete]`);
     if (el) {
       el.focus({ preventScroll: true });
@@ -365,7 +467,7 @@ export function Home({
       // A row that is no longer here (deleted elsewhere): Home's own heading already has focus; nothing waits.
       setFocusTo(null);
     }
-  }, [focusTo, data, confirming]);
+  }, [focusTo, data, confirming, triageConfirming]);
 
   // The heading is there from the first commit, before what Home reads has arrived, so the screen that hands over
   // to Home (Cancel on the waiting screen, Done for now) never leaves focus resting on the page.
@@ -454,7 +556,7 @@ export function Home({
       return;
     }
     // A raise the delete made possible is not applied in the middle of it; Home's next ordinary load applies it.
-    const fresh = await load(store, catalog, { raise: false });
+    const fresh = await load(store, catalog, { raise: false, triages: withTriage });
     deleting.current = false;
     if (!mounted.current) return;
     setConfirming(null);
@@ -467,6 +569,73 @@ export function Home({
     setConfirming(null);
     setDeleteFailed(null);
     setFocusTo({ to: 'delete', id });
+  };
+
+  /**
+   * A triage's delete, confirmed: the document, the triage, its issues list and its depth sessions go in one step (`deleteTriage`);
+   * Home reads again, and focus moves to the next row's Delete, else the list's heading, else Home's.
+   */
+  const confirmTriageDelete = async (id: string) => {
+    if (deleting.current) return;
+    deleting.current = true;
+    const rows = data.triages;
+    const next = rows[rows.findIndex((r) => r.id === id) + 1];
+    const after: HomeFocus = next ? { to: 'triageDelete', id: next.id } : rows.length > 1 ? { to: 'triages' } : { to: 'main' };
+    try {
+      // A declined offer of less help stays declined when the session it was declined at is one of the triage's depth sessions.
+      await deleteTriageKeepingDecline(store, id);
+    } catch (e) {
+      console.warn('Could not delete the triage; nothing was removed.', e);
+      deleting.current = false;
+      if (mounted.current) {
+        setTriageDeleteFailed(id);
+        setFocusTo({ to: 'triageKeep', id });
+      }
+      return;
+    }
+    const fresh = await load(store, catalog, { raise: false, triages: true });
+    deleting.current = false;
+    if (!mounted.current) return;
+    setTriageConfirming(null);
+    setTriageDeleteFailed(null);
+    setData(fresh);
+    setDeletes((n) => n + 1);
+    setFocusTo(after);
+  };
+  const keepTriage = (id: string) => {
+    setTriageConfirming(null);
+    setTriageDeleteFailed(null);
+    setFocusTo({ to: 'triageDelete', id });
+  };
+  /**
+   * A triage's Delete: its words are read first (`deleteTriageLine`, through the triage's chunk), then the row asks with them. Words that
+   * could not be had ask nothing: the delete is never asked without the lead's sentence. The row's failure slot says the triage could
+   * not be deleted (a stale chunk or no connection), so the press is not silent; focus stays on its Delete, for another try.
+   */
+  const askTriageDelete = async (id: string, sessions: number, lineOf: (sessions: number) => Promise<string>) => {
+    setTriageDeleteFailed(null);
+    let line: string;
+    try {
+      line = await lineOf(sessions);
+    } catch (e) {
+      console.warn("Could not load the triage delete's words; nothing is asked.", e);
+      if (mounted.current) setTriageDeleteFailed(id);
+      return;
+    }
+    if (!mounted.current) return;
+    setTriageLine(line);
+    setTriageConfirming(id);
+    setFocusTo({ to: 'triageKeep', id });
+  };
+  const exportTriage = async (id: string) => {
+    if (!onExportTriage) return;
+    setExportFailed(null);
+    // Resolving false is a dismissed save panel, which says nothing; only a save that failed (a rejection) shows the line.
+    const failed = await onExportTriage(id).then(
+      () => false,
+      (e: unknown) => (console.warn('Could not export the issues list.', e), true),
+    );
+    if (mounted.current && failed) setExportFailed(id);
   };
   /**
    * The raised line's Got it, and the offer's two answers: each writes the settings read afresh, then the line or the offer goes
@@ -579,7 +748,7 @@ export function Home({
         </button>
       )}
 
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className={`grid gap-4 ${onTriage ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
         <div className="rounded p-4" style={CARD}>
           <p className="mb-3 text-sm" style={{ color: 'var(--muted)' }}>
             About ten minutes. Picked for where you are.
@@ -646,6 +815,37 @@ export function Home({
             {ownFailed ? OWN_FAILED_LINE : ''}
           </p>
         </div>
+        {onTriage && (
+          <div className="rounded p-4" style={CARD}>
+            <p className="mb-3 text-sm" style={{ color: 'var(--muted)' }}>
+              {TRIAGE_DOOR_LINE}
+            </p>
+            <button
+              type="button"
+              onClick={async () => {
+                if (busy.current) return;
+                busy.current = true;
+                setTriageFailed(false);
+                setRemovedLine(null);
+                // The last line goes at once; this press's is said under it once its answer is in.
+                setOfflineAt(null);
+                const ok = await onTriage();
+                busy.current = false;
+                if (mounted.current) setOfflineAt('door');
+                if (mounted.current && ok === false) setTriageFailed(true);
+              }}
+              disabled={starting}
+              className={`rounded px-4 py-2 font-semibold disabled:opacity-50 ${FOCUS}`}
+              style={PRIMARY}
+            >
+              {TRIAGE_DOOR}
+            </button>
+            <p aria-live="polite" className="mt-2 text-sm">
+              {triageFailed ? TRIAGE_FAILED : (removedLine ?? '')}
+            </p>
+            <OfflineLine show={offlineAt === 'door'} />
+          </div>
+        )}
       </div>
       {!catalog.allReviewed() && (
         <p className="mt-3 text-sm" style={{ color: 'var(--muted)' }}>
@@ -670,6 +870,95 @@ export function Home({
             Try the look-alike
           </button>
         </div>
+      )}
+
+      {onTriage && data.triages.length > 0 && (
+        <>
+          <h3 data-triages-heading="" tabIndex={-1} className={`mt-8 mb-2 text-lg font-semibold rounded ${FOCUS}`}>
+            {YOUR_TRIAGES}
+          </h3>
+          <ul aria-label={YOUR_TRIAGES} className="grid gap-2">
+            {data.triages.map((t) => (
+              <li
+                key={t.id}
+                data-triage-row={t.id}
+                className="rounded p-3"
+                style={CARD}
+                onKeyDown={
+                  triageConfirming === t.id
+                    ? (e: KeyboardEvent) => {
+                        if (e.key !== 'Escape') return;
+                        e.preventDefault();
+                        keepTriage(t.id);
+                      }
+                    : undefined
+                }
+              >
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <span>{t.title}</span>
+                  {triageConfirming !== t.id && (
+                    <span className="flex flex-wrap items-center gap-2">
+                      {onOpenTriage && (
+                        <button
+                          type="button"
+                          aria-label={`${TRIAGE_CONTINUE} ${t.title}`}
+                          onClick={async () => {
+                            if (busy.current) return;
+                            busy.current = true;
+                            setTriageFailed(false);
+                            setOfflineAt(null);
+                            const ok = await onOpenTriage(t.id);
+                            busy.current = false;
+                            if (mounted.current) setOfflineAt(t.id);
+                            if (mounted.current && ok === false) setTriageFailed(true);
+                          }}
+                          className={`rounded px-3 py-1 ${FOCUS}`}
+                          style={SECONDARY}
+                        >
+                          {TRIAGE_CONTINUE}
+                        </button>
+                      )}
+                      {t.exportable && onExportTriage && (
+                        <button
+                          type="button"
+                          aria-label={`${TRIAGE_EXPORT} ${t.title}`}
+                          onClick={() => void exportTriage(t.id)}
+                          className={`rounded px-3 py-1 ${FOCUS}`}
+                          style={SECONDARY}
+                        >
+                          {TRIAGE_EXPORT}
+                        </button>
+                      )}
+                      {triageDeleteLine && (
+                        <DeleteAsk
+                          label={TRIAGE_DELETE}
+                          name={`${TRIAGE_DELETE} ${t.title}`}
+                          onAsk={() => void askTriageDelete(t.id, t.depthSessions, triageDeleteLine)}
+                        />
+                      )}
+                    </span>
+                  )}
+                </div>
+                <p aria-live="polite" className="text-sm">
+                  {/* An export that failed; a Delete that could not ask (its words did not load). The confirm shows its own failure. */}
+                  {[exportFailed === t.id ? EXPORT_FAILED : '', triageConfirming !== t.id && triageDeleteFailed === t.id ? DELETE_TRIAGE_FAILED : '']
+                    .filter((x) => x !== '')
+                    .join(' ')}
+                </p>
+                <OfflineLine show={offlineAt === t.id} className="mt-1 text-sm" />
+                {triageConfirming === t.id && (
+                  <DeleteConfirm
+                    lineId={triageLineId}
+                    failed={triageDeleteFailed === t.id}
+                    onDelete={() => void confirmTriageDelete(t.id)}
+                    onKeep={() => keepTriage(t.id)}
+                    words={{ line: triageLine, confirm: DELETE_TRIAGE_CONFIRM, keep: KEEP_TRIAGE, failed: DELETE_TRIAGE_FAILED }}
+                  />
+                )}
+              </li>
+            ))}
+          </ul>
+        </>
       )}
 
       {data.own.length > 0 && (

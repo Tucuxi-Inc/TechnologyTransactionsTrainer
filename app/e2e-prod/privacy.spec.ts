@@ -21,8 +21,25 @@
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { expect, test, type Page, type Route } from '@playwright/test';
-import { OWN_ANSWER, OWN_TEXT, OWN_TITLE, withoutLessOrAsk } from '../e2e/helpers';
-import { agree, cardChunks, fakeNetwork, firstRunToHome, installed, OLLAMA_ORIGIN, requireDrivable, scenarios } from './helpers';
+import { strFromU8, unzipSync } from 'fflate';
+import {
+  addIssue,
+  exportIssues,
+  HOME_HEADING,
+  issueRow,
+  OWN_ANSWER,
+  OWN_TEXT,
+  OWN_TITLE,
+  saveDraftCall,
+  sendTriageNotice,
+  startTriage,
+  storedTriages,
+  triageNotice,
+  withoutLessOrAsk,
+} from '../e2e/helpers';
+import { WORDS } from '../e2e/triage-words';
+import { UPLOAD_LEGAL } from '../src/legal/upload';
+import { agree, cardChunks, FAKE_MODEL, fakeNetwork, firstRunToHome, installed, OLLAMA_ORIGIN, requireDrivable, scenarios } from './helpers';
 
 test.skip(({ browserName }) => browserName !== 'chromium' || !installed('chromium'), 'Chromium only');
 test.beforeEach(async ({ page, browserName }) => {
@@ -237,4 +254,91 @@ test('the production build contacts no other host through first run, a session, 
   // provider and is answered by this spec; Anthropic's host is never contacted without a key.
   expect([...hosts].sort(), `requests: ${seen.join(', ')}`).toEqual([own, ollama].sort());
   expect(seen.some((u) => new URL(u).host === 'api.anthropic.com')).toBe(false);
+});
+
+// Draft triage on the release build (Task 22, the lead's text in): upload, the notice, the triage's calls to the learner's provider, the
+// sweep, the sort, both exports and the delete from Home. The model's replies are e2e/scripts/triage-draft.json's, given back by the
+// Ollama fake by the shape each call asks for (as the own session's are above). What this shows: no host but the app's own and Ollama's
+// local address is contacted; nothing is sent before the notice, and the notice is the lead's, naming the provider and the model; the
+// document's file itself never leaves the page, only text read from it; the exports carry the lead's export line; and the delete
+// says the lead's delete line. What it does not: what a real model says, or the Mac window.
+test('the production build runs a draft triage from upload to delete, sending only text, only to the chosen provider, after the notice', async ({ page, context, baseURL }) => {
+  const d = WORDS.draft;
+  const [A] = d.issues;
+  const own = new URL(baseURL!).host;
+  const ollama = new URL(OLLAMA_ORIGIN).host;
+  const hosts = new Set<string>();
+  const forbidden: string[] = [];
+  const bodies: Buffer[] = [];
+  let chats = 0;
+  context.on('request', (r) => {
+    const u = new URL(r.url());
+    if (u.origin === OLLAMA_ORIGIN && u.pathname === '/api/chat' && r.method() === 'POST') chats += 1;
+    if (u.protocol === 'data:' || u.protocol === 'blob:' || u.protocol === 'about:') return;
+    hosts.add(u.host);
+    const body = r.postDataBuffer();
+    if (body) bodies.push(body);
+  });
+  context.on('serviceworker', (w) => forbidden.push(`service worker ${w.url()}`));
+  page.on('websocket', (ws) => forbidden.push(`WebSocket ${ws.url()}`));
+  page.on('worker', (w) => forbidden.push(`worker ${w.url()}`));
+  await context.exposeFunction('reportViolation', (directive: string, url: string) => forbidden.push(`CSP violation of ${directive}: ${url}`));
+  await context.addInitScript(() => {
+    document.addEventListener('securitypolicyviolation', (e) => {
+      (window as unknown as { reportViolation(d: string, u: string): void }).reportViolation(e.effectiveDirective, e.blockedURI);
+    });
+  });
+  const net = await fakeNetwork(page, baseURL!, cardChunks());
+  const replies = new Replies();
+  await scriptSession(page, replies);
+
+  await firstRunToHome(page);
+  replies.load('triage-draft');
+  const chatsBefore = chats;
+
+  // The file is read on the device and the notice shown: not one call is made before Send.
+  await startTriage(page, d.file);
+  await expect(triageNotice(page)).toBeVisible();
+  await expect(triageNotice(page).getByText(UPLOAD_LEGAL.notice('Ollama', FAKE_MODEL), { exact: true })).toBeVisible();
+  await expect(triageNotice(page)).toContainText(FAKE_MODEL);
+  expect(chats, 'calls before the notice was answered').toBe(chatsBefore);
+  await sendTriageNotice(page);
+
+  await page.getByRole('button', { name: 'Go on to the context' }).click();
+  await page.getByRole('radiogroup', { name: 'Which side are you on?' }).getByRole('radio', { name: 'The customer' }).check();
+  await page.getByRole('radiogroup', { name: 'What is at stake?' }).getByRole('radio', { name: d.stakesLine }).check();
+  await page.getByRole('radiogroup', { name: 'How much leverage do you have?' }).getByRole('radio', { name: d.leverageLine }).check();
+  await page.getByRole('button', { name: 'Go on to the sweep' }).click();
+  await expect(page.getByText('The mentor is still reading the document. You can keep going.')).toHaveCount(0);
+  await addIssue(page, { title: A.title, area: 'Liability', quote: A.quote });
+  await page.getByRole('button', { name: 'Done with the sweep' }).click();
+  await page.getByRole('button', { name: 'Go on to the sort' }).click();
+  await saveDraftCall(page, A);
+  await expect(issueRow(page, A.title).getByRole('radio', { name: 'Trade', exact: true })).toBeChecked();
+  expect(chats, 'the triage sent its text to the provider after Send').toBeGreaterThan(chatsBefore);
+  expect(replies.answered, 'the reading, the issues and the sweep were answered from the script').toBeGreaterThanOrEqual(3);
+
+  // Both exports carry the lead's export line.
+  const { md, docx } = await exportIssues(page);
+  expect(md.bytes.toString('utf8')).toContain(UPLOAD_LEGAL.exportLine);
+  const parts = unzipSync(new Uint8Array(docx.bytes));
+  expect(strFromU8(parts['word/document.xml'])).toContain(UPLOAD_LEGAL.exportLine);
+
+  // Deleted from Home, with the lead's delete line after M259.
+  await page.getByRole('button', { name: 'Back to Home' }).first().click();
+  await expect(page.getByRole('heading', { name: HOME_HEADING })).toBeVisible();
+  await page.getByRole('button', { name: `Delete this triage ${d.title}` }).click();
+  await expect(page.getByText(new RegExp(`${UPLOAD_LEGAL.deleteLine.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`))).toBeVisible();
+  await page.getByRole('button', { name: 'Yes, delete it' }).click();
+  expect(await storedTriages(page)).toEqual([]);
+  await page.waitForLoadState('networkidle');
+
+  // The document's file never left the page: no request body holds its bytes, only text read from it.
+  const file = readFileSync(fileURLToPath(new URL(`../e2e/fixtures/${d.file}`, import.meta.url)));
+  const head = file.subarray(0, 64);
+  expect(bodies.filter((b) => b.includes(head) || b.includes(Buffer.from('%PDF-'))), 'a request body holding the file').toEqual([]);
+  expect(replies.unmatched, 'model calls the script had no reply of that shape for').toEqual([]);
+  expect(forbidden, 'the app used something it has none of').toEqual([]);
+  expect(net.unexpected, 'requests to any other host, aborted before they were sent').toEqual([]);
+  expect([...hosts].sort()).toEqual([own, ollama].sort());
 });

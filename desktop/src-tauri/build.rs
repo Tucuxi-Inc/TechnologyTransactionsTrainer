@@ -1,9 +1,10 @@
-// The app's own commands, named here so each needs a permission (capabilities/default.json grants exactly these nine).
+// The app's own commands, named here so each needs a permission (capabilities/default.json grants exactly these ten).
 // The self-test's four (src/selftest.rs) are named only when cargo builds with the `selftest` feature (the test build); a release
-// build's manifest has the nine and no more.
+// build's manifest has the ten and no more.
 const SELFTEST: &[&str] = &[
     "open_outside",
     "save_file",
+    "save_document",
     "key_pending_set",
     "key_pending_clear",
     "key_commit",
@@ -44,6 +45,7 @@ fn main() {
     tauri_build::try_build(tauri_build::Attributes::new().app_manifest(tauri_build::AppManifest::new().commands(&[
         "open_outside",
         "save_file",
+        "save_document",
         "key_pending_set",
         "key_pending_clear",
         "key_commit",

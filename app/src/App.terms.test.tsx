@@ -306,7 +306,7 @@ test('an agreement to the terms of 2026-12-02, before the licence changed, is as
   await aLearnersStore({ version: '2026-12-02', at: '2026-12-02T09:00:00.000Z' });
   app();
   const dialog = await agreement();
-  expect(within(dialog).getByText(`${TERMS_OF('2026-12-03')} ${COPYRIGHT}`)).toBeInTheDocument();
+  expect(within(dialog).getByText(`${TERMS_OF('2026-12-07')} ${COPYRIGHT}`)).toBeInTheDocument();
   expect(screen.queryByRole('heading', { name: HOME })).toBeNull();
 }, 20_000);
 

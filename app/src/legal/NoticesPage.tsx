@@ -59,6 +59,7 @@ export function NoticesPage({ onBack }: { onBack: () => void }) {
         {failed ? OUTSIDE_LINK_FAILED : ''}
       </p>
       {notices && <Groups groups={notices.npm} />}
+      {notices && <Groups groups={notices.npmVendored} />}
       {notices && isDesktop() && <Groups groups={notices.crates} />}
       {notices && isDesktop() && <Standard {...notices.standardTexts} />}
     </LegalPage>

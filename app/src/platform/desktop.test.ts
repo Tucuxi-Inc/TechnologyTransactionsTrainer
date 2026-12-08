@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { mockIPC } from '@tauri-apps/api/mocks';
 import { MAPPER_URL } from '@/ui/explain/Story';
 import { desktopCsp, withDesktopCsp } from '../../vite-desktop.ts';
-import { isDesktop, openOutside, OUTSIDE_URLS, RELEASES_URL, saveFile } from './desktop';
+import { isDesktop, openOutside, OUTSIDE_URLS, RELEASES_URL, saveDocument, saveFile } from './desktop';
 
 const DESKTOP = join(import.meta.dirname, '..', '..', '..', 'desktop');
 const TAURI = join(DESKTOP, 'src-tauri');
@@ -101,12 +101,12 @@ test('tauri.conf.json: macOS 13, the identifier, no updater, and only the opener
   expect([...main.matchAll(/\.plugin\((tauri_plugin_\w+)::init\(\)\)/g)].map((m) => m[1]).sort()).toEqual(['tauri_plugin_dialog', 'tauri_plugin_opener']);
 });
 
-test("the capability file grants only the app's commands, the opener and the dialog", () => {
+test('the app has ten commands: the nine and save_document', () => {
   // One capability file, for the main window. The opener and the dialog are reached only through the app's own commands, which
   // use them on the page's behalf, so the page is granted the commands and no plugin permission (and no core one) of its own.
   // Task 2's seven (the key's five and the provider calls' two) are the app's commands too; none returns the key, and none but
-  // key_commit writes the Keychain.
-  const commands = ['key_commit', 'key_delete', 'key_pending_clear', 'key_pending_set', 'key_present', 'native_cancel', 'native_fetch', 'open_outside', 'save_file'];
+  // key_commit writes the Keychain. Draft triage's Task 14 adds the tenth, save_document (the issues list's Save As, in bytes).
+  const commands = ['key_commit', 'key_delete', 'key_pending_clear', 'key_pending_set', 'key_present', 'native_cancel', 'native_fetch', 'open_outside', 'save_document', 'save_file'];
   expect(readdirSync(join(TAURI, 'capabilities'))).toEqual(['default.json']);
   const cap = JSON.parse(read(TAURI, 'capabilities', 'default.json'));
   expect(cap.windows).toEqual(['main']);
@@ -182,4 +182,64 @@ test('saveFile on the Mac goes through the dialog command, and on the web throug
   expect(clicked).toEqual(['b.json']);
   expect(calls).toHaveLength(1);
   expect(document.querySelector('a[download]')).toBeNull();
+});
+
+// Draft triage, Task 14: the issues list leaves the page as Markdown or a Word document. On the Mac through the tenth command,
+// save_document, which takes bytes; save_file stays text-only with its JSON filter.
+
+test('saveDocument on the Mac sends name, kind and bytes to save_document and nothing else', async () => {
+  const made = vi.fn((_b: Blob) => 'blob:test/2');
+  URL.createObjectURL = made as unknown as typeof URL.createObjectURL;
+  URL.revokeObjectURL = vi.fn();
+  const click = vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(() => {});
+  onMac((cmd) => (cmd === 'save_document' ? true : null));
+  const bytes = new Uint8Array([0x50, 0x4b, 0, 255, 7]);
+  expect(await saveDocument('issues-list-2026-12-07.docx', 'docx', bytes)).toBe(true);
+  expect(await saveDocument('issues-list-2026-12-07.md', 'md', new Uint8Array([35, 32, 105]))).toBe(true);
+  expect(calls).toEqual([
+    { cmd: 'save_document', args: { name: 'issues-list-2026-12-07.docx', kind: 'docx', bytes: [0x50, 0x4b, 0, 255, 7] } },
+    { cmd: 'save_document', args: { name: 'issues-list-2026-12-07.md', kind: 'md', bytes: [35, 32, 105] } },
+  ]);
+  // A kind the app does not save is refused before anything is sent.
+  await expect(saveDocument('x.json', 'json' as 'md', bytes)).rejects.toThrow();
+  expect(calls).toHaveLength(2);
+  // The learner dismissing the Save As is false.
+  onMac((cmd) => (cmd === 'save_document' ? false : null));
+  expect(await saveDocument('issues-list-2026-12-07.md', 'md', bytes)).toBe(false);
+  expect(made).not.toHaveBeenCalled();
+  expect(click).not.toHaveBeenCalled();
+});
+
+test('saveDocument on the web offers the bytes as a download of their own type', async () => {
+  const blobs: Blob[] = [];
+  URL.createObjectURL = vi.fn((b: Blob) => {
+    blobs.push(b);
+    return `blob:test/${blobs.length}`;
+  }) as unknown as typeof URL.createObjectURL;
+  URL.revokeObjectURL = vi.fn();
+  const clicked: string[] = [];
+  vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(function (this: HTMLAnchorElement) {
+    clicked.push(this.download);
+  });
+  expect(isDesktop()).toBe(false);
+  const docx = new Uint8Array([0x50, 0x4b, 3, 4, 200]);
+  expect(await saveDocument('issues-list-2026-12-07.docx', 'docx', docx)).toBe(true);
+  expect(await saveDocument('issues-list-2026-12-07.md', 'md', new TextEncoder().encode('# Issues'))).toBe(true);
+  expect(clicked).toEqual(['issues-list-2026-12-07.docx', 'issues-list-2026-12-07.md']);
+  expect(blobs.map((b) => b.type)).toEqual(['application/vnd.openxmlformats-officedocument.wordprocessingml.document', 'text/markdown']);
+  expect([...new Uint8Array(await blobs[0].arrayBuffer())]).toEqual([...docx]);
+  expect(new TextDecoder().decode(await blobs[1].arrayBuffer())).toBe('# Issues');
+  expect(document.querySelector('a[download]')).toBeNull();
+  await expect(saveDocument('x.json', 'json' as 'md', docx)).rejects.toThrow();
+  expect(blobs).toHaveLength(2);
+});
+
+test('save_document takes the app, a name, a kind and the bytes, never a path', () => {
+  // Read from main.rs, as save_file's are: the dialog picks the path, and the filter comes from the kind through a fixed native
+  // table. main.rs's own tests hold the parameter types and the refusal of any other kind.
+  const main = read(TAURI, 'src', 'main.rs');
+  const params = /async fn save_document\(([^)]*)\)/.exec(main)?.[1];
+  expect(params?.split(',').map((p) => p.trim()).filter(Boolean)).toEqual(['app: tauri::AppHandle', 'name: String', 'kind: String', 'bytes: Vec<u8>']);
+  // save_file is untouched by it: still the name and the text, with its JSON filter.
+  expect(/async fn save_file\([^)]*\)[^{]*\{[^}]*\.add_filter\("JSON", &\["json"\]\)/.exec(main)).not.toBeNull();
 });

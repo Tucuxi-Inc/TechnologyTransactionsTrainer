@@ -1,0 +1,106 @@
+[
+  {
+    "purpose": "read_structure",
+    "reply": {
+      "docKind": "agreement",
+      "agreement": "Master services agreement",
+      "product": "",
+      "parties": [
+        { "name": "Northwind Analytics, Inc.", "role": "Provider" },
+        { "name": "Harbor Retail LLC", "role": "Customer" }
+      ],
+      "parts": [
+        { "title": "Opening and definitions", "sections": ["s1", "s2", "s3", "s4"] },
+        { "title": "Services, fees and term", "sections": ["s5", "s6", "s7", "s8", "s9", "s10", "s11", "s12", "s13"] },
+        { "title": "Protections", "sections": ["s14", "s15", "s16", "s17", "s18", "s19", "s20", "s21", "s22", "s23", "s24", "s25"] },
+        { "title": "Liability and general terms", "sections": ["s26", "s27", "s28", "s29", "s30", "s31", "s32", "s33", "s34", "s35", "s36"] }
+      ],
+      "stated": []
+    }
+  },
+  {
+    "purpose": "read_issues",
+    "reply": {
+      "areas": [
+        { "section": "s13", "kind": "term_and_exit", "quote": "Either party may terminate for a material breach", "why": "Hidden reading: ending the agreement turns on an uncured breach alone." },
+        { "section": "s22", "kind": "warranties", "quote": "the Services are provided as is", "why": "Hidden reading: beyond the one promise, the services come with none." },
+        { "section": "s28", "kind": "liability", "quote": "total liability is capped at the fees paid", "why": "Hidden reading: the cap decides how much of a loss can be recovered." }
+      ],
+      "answers": [
+        { "topic": "scope", "section": "s3", "quote": "the analytics services described in an Order Form", "says": "the analytics services described in an Order Form" },
+        { "topic": "money", "section": "s9", "quote": "Customer will pay the fees stated in each Order Form", "says": "Customer will pay the fees stated in each Order Form" },
+        { "topic": "term_and_exit", "section": "s12", "quote": "This Agreement lasts until every Order Form under it has ended", "says": "This Agreement lasts until every Order Form under it has ended" },
+        { "topic": "liability", "section": "s28", "quote": "capped at the fees paid in the twelve months before the claim", "says": "capped at the fees paid in the twelve months before the claim" },
+        { "topic": "warranties", "section": "s21", "quote": "the Services will perform materially as described", "says": "the Services will perform materially as described" },
+        { "topic": "ip", "section": "s24", "quote": "third-party claims that the Services infringe", "says": "third-party claims that the Services infringe" },
+        { "topic": "data", "section": "s18", "quote": "process Customer Data only to provide the Services", "says": "process Customer Data only to provide the Services" },
+        { "topic": "confidentiality", "section": "s15", "quote": "protect the other party's Confidential Information with reasonable care", "says": "protect the other party's Confidential Information with reasonable care" }
+      ]
+    }
+  },
+  {
+    "purpose": "coach_sweep",
+    "reply": { "question": "What do you make of how either party may end the agreement in Section 4.2?" }
+  },
+  {
+    "purpose": "coach_sweep",
+    "reply": { "question": "Who will do this work on the other side, and what would you want to ask about their staff and subcontractors?" }
+  },
+  {
+    "purpose": "press_call",
+    "reply": { "weighs": "stakes", "question": "What in this deal makes the exposure on the cap one you would trade on?" }
+  },
+  {
+    "purpose": "read_own",
+    "reply": {
+      "thin": false,
+      "title": "A cap on liability that may be too low",
+      "restated": "We act for the customer on a services agreement whose cap on liability may be too low for a breach of our data. The lawyer has to decide what to trade for.",
+      "stated": ["The cap is set by the fees paid in the twelve months before the claim.", "We are the customer."],
+      "counsel": [
+        { "word": "what", "question": "What would a breach of our data cost us?", "why": "The cost sets how far the cap falls short." },
+        { "word": "who", "question": "Who else would carry the loss above the cap?", "why": "They live with whatever is agreed." }
+      ],
+      "audience": "business colleague",
+      "sizing": { "stakes": 2, "complexity": 1, "reversibility": 1, "time": 1 },
+      "hypothetical": "The other side will not move the cap at all.",
+      "cards": [
+        { "id": "who-else-is-affected", "why": "Others carry the loss the cap leaves." },
+        { "id": "why-now", "why": "The timing of the deal shapes what can be asked." },
+        { "id": "offer-a-yes-if", "why": "A higher cap for data alone sits between yes and no." }
+      ]
+    }
+  },
+  {
+    "purpose": "plan_own",
+    "reply": {
+      "p1": { "question": "Who will carry the loss if a breach costs more than the cap?", "label": "Named those who carry the loss" },
+      "p2": { "question": "What is the timing of this deal tied to for the business?", "label": "Asked what the timing depends on" },
+      "p3": { "question": "What would have to be true before we accept this cap?", "label": "Offered the cap on a condition" }
+    }
+  },
+  {
+    "purpose": "read_answer",
+    "reply": {
+      "specifics": [{ "shown": true, "quote": "the store teams and finance would carry the loss" }],
+      "gap": "none",
+      "touched": []
+    }
+  },
+  {
+    "purpose": "acknowledge",
+    "reply": "Scripted depth acknowledgement: you named the store teams and finance as the ones who would carry the loss."
+  },
+  {
+    "purpose": "draft_note",
+    "reply": { "note": "Scripted depth margin note: the draft leads with what the cap leaves us holding and stays short." }
+  },
+  {
+    "purpose": "reflect_narrative",
+    "reply": "Scripted depth narrative: your answers were strongest on who would carry the loss above the cap."
+  },
+  {
+    "purpose": "variant",
+    "reply": { "note": "Scripted depth hypothetical note: a cap that will not move bears on what you would trade for." }
+  }
+]

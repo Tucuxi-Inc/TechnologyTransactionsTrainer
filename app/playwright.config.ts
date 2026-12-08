@@ -54,10 +54,14 @@ export default defineConfig({
     // the 3D view as Chromium's software WebGL draws it, and WebKit's WebGL is not that renderer, so its pixels and context figures
     // would not hold there.
     // M4 Task 9: the accessibility pass and the unusable-reply spec run in WebKit too, and in Firefox (its own project, below).
+    // Draft triage Task 2: the document reader's spec (triage-read.spec.ts) runs in WebKit too, under its policy. (Not yet in the
+    // firefox project: scripts/e2e-projects.test.mjs pins that project to the two specs above, and only the lead may change that test.)
+    // Draft triage Task 20: the triage specs with an accessibility pass (draft, product document, question) run in WebKit too, for that
+    // pass only: each of their other tests skips itself outside Chromium. Not in Firefox, for the reason above.
     {
       name: 'webkit',
       testDir: './e2e',
-      testMatch: [/(less-point|m3|live-view|narrow-session)\.spec\.ts$/, E2E_EVERY_BROWSER],
+      testMatch: [/(less-point|m3|live-view|narrow-session)\.spec\.ts$/, E2E_EVERY_BROWSER, /triage-read\.spec\.ts$/, /triage-(draft|product|question)\.spec\.ts$/],
       use: { ...devices['Desktop Safari'], baseURL: `http://localhost:${PORT}` },
     },
     { name: 'firefox', testDir: './e2e', testMatch: E2E_EVERY_BROWSER, use: { ...devices['Desktop Firefox'], baseURL: `http://localhost:${PORT}` } },
@@ -74,7 +78,7 @@ export default defineConfig({
       // can never be mistaken for (or left in place of) the production dist/.
       // One run at a time is held by scripts/e2e.mjs (`npm run e2e`), before this command or the build runs.
       command: serverLogged(
-        `VITE_E2E=1 npx vite build --outDir dist-e2e --emptyOutDir && npx vite preview --outDir dist-e2e --port ${PORT} --strictPort --host localhost`,
+        `VITE_E2E=1 VITE_TTT_TRIAGE=1 npx vite build --outDir dist-e2e --emptyOutDir && npx vite preview --outDir dist-e2e --port ${PORT} --strictPort --host localhost`,
         'preview-e2e.log',
       ),
       url: `http://localhost:${PORT}`,
@@ -82,7 +86,8 @@ export default defineConfig({
       timeout: 180_000,
     },
     {
-      // The production build, built once by the app's own build command (bundle check included).
+      // The production build, built once by the app's own build command (bundle check included), which turns draft triage on
+      // (VITE_TTT_TRIAGE=1, Task 22), so the prod specs walk it as a release build has it.
       command: serverLogged(`npm run build && npx vite preview --outDir dist --port ${PROD_PORT} --strictPort --host localhost`, 'preview-prod.log'),
       url: `http://localhost:${PROD_PORT}`,
       reuseExistingServer: false,

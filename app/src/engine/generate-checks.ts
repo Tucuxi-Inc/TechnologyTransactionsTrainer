@@ -11,7 +11,7 @@ import { assembleScenario, CHANGED_FACT_MIN, CONTRAST_QUESTION, contrastPoint, d
 import { castOf } from '@/engine/look-alike';
 import type { Situation, WrittenPoint } from '@/engine/generate-shape';
 import { ENDING_FOR_MODEL, type Ending } from '@/engine/ladder';
-import { LEAD_OPENING, tipIn } from '@/engine/less-point';
+import { LEAD_OPENING, LESS_REVEAL_MAX, tipIn } from '@/engine/less-point';
 import { realNameIn } from '@/engine/names';
 import { otherScriptProblem } from '@/engine/script-check';
 import { COLLEAGUE_NAMES, COLLEAGUE_ROLES } from '@/engine/variety';
@@ -1950,8 +1950,8 @@ function loaderFinding(problem: string, p: Point, at: string): Finding {
   return { path: j >= 0 ? `${at}.notices.${j}.label` : at, problem, says };
 }
 
-/** The longest reveal a "do less" point's reply may hold: the reason in this context; the app adds the rest (`lessReveal`). */
-export const LESS_REVEAL_MAX = 300;
+// The longest reveal a "do less" point's reply may hold, defined in less-point (an import-free module) and exported here as before.
+export { LESS_REVEAL_MAX };
 /** What the device tells the model of a "do less" point's question that hints at the call: quoting nothing of the reply. */
 export const TIPS_SAYS = "hints at how far to take the point; ask the habit's question and leave that to the learner";
 

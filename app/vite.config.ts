@@ -26,7 +26,17 @@ export default defineConfig(({ command, mode }) => ({
     ...(mode === 'desktop' ? [desktopPage(new URL(TAURI_CONF, import.meta.url))] : []),
   ],
   // The Mac app's build goes to its own folder, so the web build in dist/ is never overwritten by it.
-  ...(mode === 'desktop' ? { build: { outDir: 'dist-desktop' } } : {}),
+  build: {
+    ...(mode === 'desktop' ? { outDir: 'dist-desktop' } : {}),
+    // zod and its configuration (src/zod-config.ts: jitless, so it never probes `new Function` under the page's policy) share one
+    // chunk, so the configuration runs as soon as zod is loaded, before any chunk builds a schema. Left to the bundler, a shared chunk
+    // that builds schemas at load (the triage's, for one) is evaluated before the entry chunk, where main.tsx's configuration sits.
+    rolldownOptions: {
+      output: {
+        codeSplitting: { groups: [{ name: 'zod', test: /[\\/]node_modules[\\/]zod[\\/]|[\\/]src[\\/]zod-config\.ts$/ }] },
+      },
+    },
+  },
   define: {
     // The developer's own key from .env.local, under `npm run dev` only; '' everywhere else.
     __TTT_DEV_ANTHROPIC_KEY__: JSON.stringify(devAnthropicKey(command, mode, loadEnv(mode, here, 'TTT_'))),

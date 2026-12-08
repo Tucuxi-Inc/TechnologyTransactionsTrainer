@@ -13,6 +13,8 @@ import type { MapLayout, NodeKind } from '@/content/map-layout';
 import { sourceLine } from '@/content/provenance';
 import type { Card } from '@/content/schema';
 import { evidenceRows, type EvidenceRow } from '@/engine/evidence';
+import { triageIdOf } from '@/engine/triage/evidence';
+import { EVIDENCE_TRIAGE } from '@/ui/copy-batch-13';
 import { ENDING_TEXT } from '@/engine/ladder';
 import { teachBackOffered, type HabitRecord, type TeachBack } from '@/engine/progress';
 import type { Store } from '@/store/db';
@@ -43,6 +45,7 @@ import { formatDay } from '@/ui/dates';
 import { CARDS_FAILED } from '@/ui/failures';
 import { FocusHeading } from '@/ui/FocusHeading';
 import { FOCUS } from '@/ui/focus';
+import { OfflineLine } from '@/ui/OfflineLine';
 import { scenarioLabel } from '@/ui/session/sessionContent';
 import { STATE_NAME } from '@/ui/state-names';
 import { CardSection, WholeCard } from './WholeCard';
@@ -90,7 +93,8 @@ function useTitles(catalog: Catalog, store: Store, record: HabitRecord | undefin
   useEffect(() => {
     let live = true;
     // A lookup that fails in any other way is a read that could not be made: its row says M85, and the rest of the panel is drawn.
-    Promise.all(ids.map((id) => scenarioLabel(catalog, store, id).catch(() => 'unreadable' as const))).then((found) => {
+    // A triage's evidence (draft triage) is named by the triage's own title.
+    Promise.all(ids.map((id) => (triageIdOf(id) !== null ? triageLabel(store, triageIdOf(id)!) : scenarioLabel(catalog, store, id)).catch(() => 'unreadable' as const))).then((found) => {
       if (!live) return;
       const m = new Map<string, { title: string; own: boolean }>();
       const unreadable = new Set<string>();
@@ -108,9 +112,35 @@ function useTitles(catalog: Catalog, store: Store, record: HabitRecord | undefin
   return titles;
 }
 
-function EvidenceItem({ row, onOpenSession }: { row: EvidenceRow; onOpenSession?: (sessionId: string) => void }) {
+/** A triage's title, by its id (draft triage): null when it is gone; 'unreadable' when its record holds no title. */
+async function triageLabel(store: Pick<Store, 'getTriage'>, triageId: string): Promise<{ title: string; own: boolean } | null | 'unreadable'> {
+  const raw = await store.getTriage<{ title?: unknown }>(triageId);
+  if (raw === undefined) return null;
+  return typeof raw.title === 'string' ? { title: raw.title, own: false } : 'unreadable';
+}
+
+function EvidenceItem({
+  row,
+  onOpenSession,
+  onOpenTriage,
+}: {
+  row: EvidenceRow;
+  onOpenSession?: (sessionId: string) => void;
+  onOpenTriage?: (triageId: string) => void;
+}) {
+  // A triage's call (draft triage, M261): named as from a triage, and opening it goes to the triage, never to a session.
+  const triageId = triageIdOf(row.scenarioId);
   // M85 where the scenario's record could not be read; M24 where there is none to name (deleted, or imported without it).
-  const title = row.title === null ? (row.unreadable ? SCENARIO_UNREADABLE : EVIDENCE_SCENARIO_GONE) : row.own ? EVIDENCE_OWN(row.title) : row.title;
+  const title =
+    row.title === null
+      ? row.unreadable
+        ? SCENARIO_UNREADABLE
+        : EVIDENCE_SCENARIO_GONE
+      : triageId !== null
+        ? EVIDENCE_TRIAGE(row.title)
+        : row.own
+          ? EVIDENCE_OWN(row.title)
+          : row.title;
   const body = (
     <>
       <span className="block text-sm" style={{ color: 'var(--muted)' }}>
@@ -124,13 +154,15 @@ function EvidenceItem({ row, onOpenSession }: { row: EvidenceRow; onOpenSession?
     </>
   );
   // A row whose scenario is gone (M24) or cannot be read (M85) has nothing to open, so it is no control (as in Past sessions).
-  const openable = onOpenSession !== undefined && row.title !== null && !row.unreadable;
+  // A session's row opens its session; a triage's row opens its triage, and only when the app gives a way to.
+  const open = triageId !== null ? (onOpenTriage ? () => onOpenTriage(triageId) : undefined) : onOpenSession ? () => onOpenSession(row.sessionId) : undefined;
+  const openable = open !== undefined && row.title !== null && !row.unreadable;
   return (
     <li>
       {openable ? (
         <button
           type="button"
-          onClick={() => onOpenSession!(row.sessionId)}
+          onClick={open}
           className={`block w-full rounded px-3 py-2 text-left ${FOCUS}`}
           style={{ border: '1px solid var(--line)', background: 'var(--sheet)', color: 'var(--ink)' }}
         >
@@ -156,6 +188,7 @@ export function NodePanel({
   onGoTo,
   onTeachBack,
   onOpenSession,
+  onOpenTriage,
 }: {
   id: string;
   kind: NodeKind;
@@ -173,6 +206,8 @@ export function NodePanel({
   onTeachBack?: (habit: string) => void;
   /** An evidence row opens its finished session to read (Task 8; the map gives it). Until it is given, an evidence row is plain text. */
   onOpenSession?: (sessionId: string) => void;
+  /** A triage's evidence row opens its triage, at its issues list (draft triage; the app gives it when the triage is built in). */
+  onOpenTriage?: (triageId: string) => void;
 }) {
   const headingId = useId();
   const dialogRef = useRef<HTMLDivElement>(null);
@@ -313,7 +348,7 @@ export function NodePanel({
         </Linked>
         <Linked heading={PANEL_TOPIC_CARDS}>{goItems(node?.topics ?? [], 'topic')}</Linked>
         {readCard}
-        {evidence && <Evidence rows={rows} tries={record?.teachBacks ?? []} onOpenSession={onOpenSession} />}
+        {evidence && <Evidence rows={rows} tries={record?.teachBacks ?? []} onOpenSession={onOpenSession} onOpenTriage={onOpenTriage} />}
         {records !== null &&
           (teachBackOffered(record) ? (
             onTeachBack && (
@@ -436,11 +471,21 @@ function TeachBackItem({ t }: { t: TeachBack }) {
  * M22 and its rows, newest first, the teach-back tries among them by their day; M23 when there are none of either. Nothing but the
  * tries is drawn in the list while the titles are read.
  */
-function Evidence({ rows, tries, onOpenSession }: { rows: EvidenceRow[] | null; tries: TeachBack[]; onOpenSession?: (sessionId: string) => void }) {
+function Evidence({
+  rows,
+  tries,
+  onOpenSession,
+  onOpenTriage,
+}: {
+  rows: EvidenceRow[] | null;
+  tries: TeachBack[];
+  onOpenSession?: (sessionId: string) => void;
+  onOpenTriage?: (triageId: string) => void;
+}) {
   const id = useId();
   // Merged by day, newest first; on a tie the evidence row comes first.
   const items = [
-    ...(rows ?? []).map((r) => ({ at: r.at, node: <EvidenceItem key={`${r.sessionId}\0${r.scenarioId}\0${r.at}`} row={r} onOpenSession={onOpenSession} /> })),
+    ...(rows ?? []).map((r) => ({ at: r.at, node: <EvidenceItem key={`${r.sessionId}\0${r.scenarioId}\0${r.at}`} row={r} onOpenSession={onOpenSession} onOpenTriage={onOpenTriage} /> })),
     ...tries.map((t) => ({ at: t.at, node: <TeachBackItem key={`teach\0${t.id}`} t={t} /> })),
   ].sort((a, b) => b.at - a.at);
   return (
@@ -448,6 +493,8 @@ function Evidence({ rows, tries, onOpenSession }: { rows: EvidenceRow[] | null; 
       <h3 id={id} className="mb-1 font-semibold">
         {PANEL_EVIDENCE}
       </h3>
+      {/* Said here, beside the row just pressed, when that row's triage could not be opened offline. */}
+      <OfflineLine className="mb-2 text-sm" />
       {rows !== null && rows.length === 0 && tries.length === 0 ? (
         <p>{PANEL_NO_EVIDENCE}</p>
       ) : (

@@ -1,6 +1,7 @@
 import { useId, useLayoutEffect, useRef, type FocusEvent, type KeyboardEvent, type MouseEvent } from 'react';
 import { createPortal } from 'react-dom';
 import type { Confirmed } from '@/engine/own/confirmed';
+import type { Cleared } from '@/engine/triage/consent';
 import { OWN_SEND_BODY, OWN_SEND_HEADING } from '@/legal/provider-notice';
 import type { Provider } from '@/provider/types';
 import { FOCUS } from '@/ui/focus';
@@ -15,6 +16,14 @@ export type { Confirmed };
  */
 function confirm(text: string): Confirmed {
   return text as Confirmed;
+}
+
+/**
+ * The second way to a `Confirmed`: the text of a depth session seeded from a triage, whose own notice the learner accepted
+ * (a `Cleared`, which only that notice makes). It calls the private `confirm`; there is no second cast.
+ */
+export function confirmForTriage(_cleared: Cleared, text: string): Confirmed {
+  return confirm(text);
 }
 
 // The lead's words, approved 2026-11-23, character for character, are written once in legal/provider-notice.ts.
@@ -36,6 +45,8 @@ export const PROVIDER_NAME: Record<Provider['id'], string> = { anthropic: 'Anthr
 export function SendNotice({
   provider,
   text,
+  note,
+  estimate,
   onSend,
   onBack,
 }: {
@@ -43,6 +54,16 @@ export function SendNotice({
   provider: Provider;
   /** The text as typed (cut at the limit): what Send confirms. */
   text: string;
+  /**
+   * A line read before the body, inside the notice (so a screen reader hears it with the body): why the notice shows again, for a
+   * triage's question whose provider or model changed. Absent for Bring my own.
+   */
+  note?: string;
+  /**
+   * A line read after the body, inside the notice: how many calls working through a triage's typed question takes (Task 21's second
+   * wave, QUESTION_CALLS_ESTIMATE). Absent for Bring my own and at the depth gate.
+   */
+  estimate?: string;
   onSend: (text: Confirmed) => void;
   onBack: () => void;
 }) {
@@ -132,9 +153,17 @@ export function SendNotice({
         <h2 ref={headingRef} id={ids.heading} tabIndex={-1} className={`mb-3 text-xl font-semibold ${FOCUS}`}>
           {OWN_SEND_HEADING}
         </h2>
-        <p id={ids.body} className="mb-5">
-          {OWN_SEND_BODY(PROVIDER_NAME[provider.id])}
-        </p>
+        {note === undefined && estimate === undefined ? (
+          <p id={ids.body} className="mb-5">
+            {OWN_SEND_BODY(PROVIDER_NAME[provider.id])}
+          </p>
+        ) : (
+          <div id={ids.body} className="mb-5">
+            {note !== undefined && <p className="mb-3">{note}</p>}
+            <p className={estimate !== undefined ? 'mb-3' : ''}>{OWN_SEND_BODY(PROVIDER_NAME[provider.id])}</p>
+            {estimate !== undefined && <p>{estimate}</p>}
+          </div>
+        )}
         <div className="flex flex-wrap gap-3">
           <button ref={sendRef} type="button" onClick={send} className={PRIMARY_CLASS} style={PRIMARY}>
             {OWN_SEND_CONFIRM}

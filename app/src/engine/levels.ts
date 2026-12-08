@@ -69,19 +69,58 @@ export async function deleteKeepingDecline(
   store: Pick<Store, 'deleteScenario' | 'getSettings' | 'saveSettings' | 'finishedSessions'>,
   scenarioId: string,
 ): Promise<void> {
+  await removeKeepingDecline(store, async () => new Set([scenarioId]), () => store.deleteScenario(scenarioId));
+}
+
+/**
+ * Deletes a triage (store.deleteTriage, which throws as before, and takes the scenarios its issues went into depth on with their
+ * sessions), keeping a declined offer of less help declined as `deleteKeepingDecline` does: when the session it was declined at is on
+ * one of those scenarios, the decline moves to the newest finished session that remains and had finished by then; with none, nothing
+ * is declined.
+ */
+export async function deleteTriageKeepingDecline(
+  store: Pick<Store, 'getTriage' | 'deleteTriage' | 'getSettings' | 'saveSettings' | 'finishedSessions'>,
+  triageId: string,
+): Promise<void> {
+  await removeKeepingDecline(store, async () => depthScenarioIds(await store.getTriage<unknown>(triageId)), () => store.deleteTriage(triageId));
+}
+
+/** The scenario ids a triage record's issues went into depth on, read as the store's delete reads them (a record it cannot read: none). */
+function depthScenarioIds(raw: unknown): Set<string> {
+  const ids = new Set<string>();
+  const issues = (raw as { issues?: unknown } | undefined)?.issues;
+  if (!Array.isArray(issues)) return ids;
+  for (const issue of issues as { depth?: { scenarioId?: unknown } | null }[]) {
+    const sc = issue?.depth?.scenarioId;
+    if (typeof sc === 'string') ids.add(sc);
+  }
+  return ids;
+}
+
+/**
+ * The rule both deletes share: `remove` takes the scenarios `going` names with their sessions; a decline made at one of those sessions
+ * moves to the newest finished session that remains and had finished by then (none: nothing is declined). A failure to read before
+ * the delete is warned of and leaves the decline alone; `remove` throws as it does; a decline that could not be moved is warned of.
+ */
+async function removeKeepingDecline(
+  store: Pick<Store, 'getSettings' | 'saveSettings' | 'finishedSessions'>,
+  going: () => Promise<ReadonlySet<string>>,
+  remove: () => Promise<void>,
+): Promise<void> {
   let moveTo: string | null | undefined;
   try {
     const s = await store.getSettings();
     const done = s.lessDeclined === null ? [] : await store.finishedSessions<SessionState>();
     const declined = done.find((x) => x.id === s.lessDeclined);
-    if (declined && declined.scenarioId === scenarioId) {
-      const before = done.filter((x) => x.scenarioId !== scenarioId && x.updatedAt <= declined.updatedAt);
+    const gone = declined ? await going() : new Set<string>();
+    if (declined && gone.has(declined.scenarioId)) {
+      const before = done.filter((x) => !gone.has(x.scenarioId) && x.updatedAt <= declined.updatedAt);
       moveTo = before.reduce<SessionState | null>((n, x) => (!n || x.updatedAt >= n.updatedAt ? x : n), null)?.id ?? null;
     }
   } catch (e) {
     console.warn('Could not read the declined offer of less help before deleting.', e);
   }
-  await store.deleteScenario(scenarioId);
+  await remove();
   if (moveTo !== undefined) {
     await store.saveSettings({ lessDeclined: moveTo }).catch((e: unknown) => console.warn('Could not keep the declined offer of less help.', e));
   }

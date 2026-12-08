@@ -60,7 +60,9 @@ cat > "$conf" <<JSON
 }
 JSON
 
-(cd "$desktop" && CARGO_TARGET_DIR="$target" npx tauri build --bundles app --features selftest --config "$conf" >"$out/tauri-build.log" 2>&1) || {
+# The same PATH as build-desktop.sh: /usr/bin first (Tauri's bundler needs the system `xattr`), and cargo found even when
+# ~/.cargo/bin is not on the inherited PATH.
+(cd "$desktop" && PATH="/usr/bin:$HOME/.cargo/bin:$PATH" CARGO_TARGET_DIR="$target" npx tauri build --bundles app --features selftest --config "$conf" >"$out/tauri-build.log" 2>&1) || {
   tail -30 "$out/tauri-build.log" >&2
   echo "FAIL: the self-test build failed (log: $out/tauri-build.log)" >&2
   exit 1

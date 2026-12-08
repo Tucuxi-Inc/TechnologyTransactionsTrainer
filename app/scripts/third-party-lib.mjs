@@ -46,7 +46,7 @@ function licenceField(pkg) {
 
 /**
  * Every package the app's runtime `dependencies` pull in, found as node resolves them from node_modules: `{ name, version, licence,
- * dir }`, once each, in name order. devDependencies are never in it. Throws, naming the package, when one cannot be found.
+ * dir }`, once each, in name order (the optional ones of the lockfile have `dir: null`). devDependencies are never in it. Throws, naming the package, when one cannot be found.
  */
 export function dependencyClosure(appDir) {
   const found = new Map();
@@ -61,6 +61,31 @@ export function dependencyClosure(appDir) {
   };
   const top = JSON.parse(readFileSync(join(appDir, 'package.json'), 'utf8'));
   for (const name of Object.keys(top.dependencies ?? {})) walk(name, appDir, 'package.json');
+  // optionalDependencies (pdfjs-dist's @napi-rs/canvas and its platform packages) are installed only where their platform matches, so
+  // what is installed here would depend on the machine. They are taken from package-lock.json, which lists every platform's, and have
+  // no `dir`. `via` is the package whose optionalDependencies name it (read from the lockfile or the installed host), `root` the
+  // installed package that began the chain.
+  const lockPath = join(appDir, 'package-lock.json');
+  if (existsSync(lockPath)) {
+    const locked = JSON.parse(readFileSync(lockPath, 'utf8')).packages ?? {};
+    const optional = (name, version, licence, deps, via, root) => {
+      const key = `${name}@${version}`;
+      if (found.has(key)) return;
+      found.set(key, { name, version, licence, dir: null, optional: true, via, root });
+      for (const dep of Object.keys(deps ?? {})) {
+        const entry = locked[`node_modules/${dep}`];
+        if (entry) optional(dep, entry.version, entry.license ?? '', entry.optionalDependencies, name, root);
+      }
+    };
+    for (const p of [...found.values()]) {
+      if (!p.dir) continue;
+      const deps = JSON.parse(readFileSync(join(p.dir, 'package.json'), 'utf8')).optionalDependencies;
+      for (const dep of Object.keys(deps ?? {})) {
+        const entry = locked[`node_modules/${dep}`];
+        if (entry) optional(dep, entry.version, entry.license ?? '', entry.optionalDependencies, p.name, p.name);
+      }
+    }
+  }
   return [...found.values()].sort((a, b) => (a.name === b.name ? a.version.localeCompare(b.version) : a.name.localeCompare(b.name)));
 }
 

@@ -30,3 +30,6 @@ dist-selftest
 
 # A vitest JSON reporter's output, written when a run asks for one; never part of the app
 .vitest/
+
+# The load-order test's bundles (src/load-order.test.ts), removed when it ends
+.load-order-*/
