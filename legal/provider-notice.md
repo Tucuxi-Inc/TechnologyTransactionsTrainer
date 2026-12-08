@@ -18,4 +18,10 @@ Everything you enter here will be sent to Anthropic, under the terms you have in
 
 Everything you enter here will be sent to Ollama, under the terms you have in place with them. It is your responsibility to check their terms and decide whether they meet your requirements.
 
+## Before your document is sent
+
+Send a document only if you are allowed to share it. If it belongs to a client or your employer, or holds anyone's personal information, sending it to Anthropic may need their permission, and confidentiality and privilege are yours to protect. Its text goes to Anthropic a part at a time as you work through it, and with any depth session you start from it, under the terms you have in place with them. It is your responsibility to check their terms and decide whether they meet your requirements.
+
+Send a document only if you are allowed to share it. If it belongs to a client or your employer, or holds anyone's personal information, sending it to Ollama may need their permission, and confidentiality and privilege are yours to protect. Its text goes to Ollama a part at a time as you work through it, and with any depth session you start from it, under the terms you have in place with them. It is your responsibility to check their terms and decide whether they meet your requirements.
+
 © 2026 Tucuxi, Inc. All rights reserved.

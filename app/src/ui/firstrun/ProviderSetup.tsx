@@ -20,6 +20,7 @@ import {
 import { OLLAMA_SIZE_LINE, defaultSetupDeps, type SetupDeps } from '@/provider/current';
 import { failMessage } from '@/ui/failures';
 import { FocusHeading } from '@/ui/FocusHeading';
+import { OfflineLine } from '@/ui/OfflineLine';
 
 const FOCUS =
   'focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-[var(--accent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]';
@@ -474,6 +475,8 @@ export function ProviderSetup({
       <div role="status" className="mt-3 text-sm" style={{ minHeight: '1.5em' }}>
         {result}
       </div>
+      {/* Said beside the buttons that finish setup, when the triage setup was for could not be opened offline. */}
+      <OfflineLine />
       {failed && (
         <button ref={checkRetryRef} type="button" onClick={testAndSave} disabled={!canSave} className={`mt-2 rounded px-3 py-1 ${FOCUS}`} style={BOX}>
           Try again

@@ -214,6 +214,12 @@ export interface SessionState {
    * session stored before it existed.
    */
   adviseGiven?: string[];
+  /**
+   * The id of the triage whose issue this session goes into depth on, set once, when the depth session starts (DepthStart; ruling R39).
+   * A depth session carries its triage's document text, so the depth gates hold a marked session back whether or not its triage can be
+   * read. Absent on every other session, and on depth sessions stored before it existed (found then through the triage's issues).
+   */
+  triageId?: string;
   startedAt: number;
   updatedAt: number;
 }

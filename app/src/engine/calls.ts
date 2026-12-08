@@ -179,6 +179,9 @@ export const TEACH_BACK_CALLS = {
   purposes: ['teachback_question', 'teachback_read'],
 } as const satisfies { calls: number; most: number; purposes: readonly Purpose[] };
 
+// Draft triage's calls (engine/triage/: read_structure, read_issues, coach_sweep, press_call) are counted on the triage record
+// (`Triage.calls`), not in a session's estimate: `CALL_TERMS`, `termPurposes` and `estimateCalls` hold none of their purposes.
+
 /** The estimate as the learner reads it (the plan's Estimate copy): plain counts, no price and no currency. */
 export const ESTIMATE_LINE = 'A session at your level usually makes about {typical} model calls, and at most about {most}. Your provider bills you for them. This app cannot see prices.';
 

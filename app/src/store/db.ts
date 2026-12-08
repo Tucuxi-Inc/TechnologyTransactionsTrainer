@@ -75,6 +75,11 @@ export interface ExportFile {
   sessions: unknown[];
   habits: unknown[];
   scenarios: unknown[];
+  /**
+   * Whole triage records (draft triage), hidden reading included: the full export is the learner's backup of their own device. Written
+   * only when there are any, so a device with none exports the file it always has; an import reads a file without it as [].
+   */
+  triages?: unknown[];
 }
 
 /**
@@ -134,6 +139,17 @@ export interface Store {
    * when it finished. Copies go with an erase, an import, or the delete of their session's scenario.
    */
   deleteCardCopy(sessionId: string): Promise<void>;
+  /** Keeps a triage (engine/triage/types.ts), replacing any with its id. */
+  saveTriage(t: { id: string; updatedAt: number }): Promise<void>;
+  getTriage<T>(id: string): Promise<T | undefined>;
+  /** Every triage, newest first by updatedAt. */
+  allTriages<T>(): Promise<T[]>;
+  /**
+   * Removes a triage, every scenario its issues went into depth on (`issues[].depth.scenarioId`), their sessions and those sessions' kept
+   * cards, and blanks the quote of each habit evidence entry left by those sessions, on those scenarios, or on the triage itself
+   * (`scenarioId` 'triage:<id>'). One step: a failure leaves all of it as it was.
+   */
+  deleteTriage(id: string): Promise<void>;
   /** Development builds: keeps `value` under `key` in the settings store, beside the one settings key (store/attempt-record.ts). */
   putDevRecord(key: string, value: unknown): Promise<void>;
   /** The development records whose key starts with `prefix`, by key. */
@@ -169,6 +185,7 @@ const SettingsSchema = z.object({
 const SessionSchema = z.looseObject({ id: z.string(), stage: z.string(), updatedAt: z.number() });
 const HabitSchema = z.looseObject({ habit: z.string() });
 const ScenarioSchema = z.looseObject({ id: z.string() });
+const TriageRecordSchema = z.looseObject({ id: z.string() });
 
 const ExportSchema = z.object({
   app: z.literal('technology-transactions-trainer'),
@@ -178,12 +195,14 @@ const ExportSchema = z.object({
   sessions: z.array(SessionSchema),
   habits: z.array(HabitSchema),
   scenarios: z.array(ScenarioSchema).default([]),
+  triages: z.array(TriageRecordSchema).default([]),
 });
 
 type SessionRecord = { id: string; stage: string; updatedAt: number };
 type HabitRecord = { habit: string };
 type ScenarioRecord = { id: string };
 type CopyRecord = { sessionId: string; cards: CardCopy[] };
+type TriageRecord = { id: string; updatedAt?: unknown; issues?: unknown };
 
 /** The raw storage underneath a Store: IndexedDB, or memory when that is unavailable. */
 interface Backend {
@@ -206,12 +225,18 @@ interface Backend {
   devRecords(prefix: string): Promise<{ key: string; value: unknown }[]>;
   /** deleteScenario, in one atomic step. */
   deleteScenario(id: string): Promise<void>;
+  getTriage(id: string): Promise<TriageRecord | undefined>;
+  allTriages(): Promise<TriageRecord[]>;
+  putTriage(t: TriageRecord): Promise<void>;
+  /** deleteTriage, in one atomic step. */
+  deleteTriage(id: string): Promise<void>;
   /** Replace everything in one atomic step. */
   replaceAll(data: {
     settings: Settings | null;
     sessions: SessionRecord[];
     habits: HabitRecord[];
     scenarios: ScenarioRecord[];
+    triages: TriageRecord[];
   }): Promise<void>;
 }
 
@@ -223,20 +248,49 @@ type EvidenceRecord = { sessionId?: unknown; scenarioId?: unknown; quote?: unkno
 const sessionsOn = (sessions: SessionRecord[], id: string): Set<string> =>
   new Set(sessions.filter((s) => (s as SessionRecord & { scenarioId?: unknown }).scenarioId === id).map((s) => s.id));
 
+/** The ids of the sessions on any of the scenarios `ids`. */
+const sessionsOnAny = (sessions: SessionRecord[], ids: Set<string>): Set<string> =>
+  new Set(sessions.filter((s) => ids.has((s as SessionRecord & { scenarioId?: unknown }).scenarioId as string)).map((s) => s.id));
+
+/** The scenario ids a triage's issues went into depth on. */
+function depthScenarios(t: TriageRecord | undefined): Set<string> {
+  const ids = new Set<string>();
+  if (!t || !Array.isArray(t.issues)) return ids;
+  for (const issue of t.issues as { depth?: { scenarioId?: unknown } | null }[]) {
+    const sc = issue?.depth?.scenarioId;
+    if (typeof sc === 'string') ids.add(sc);
+  }
+  return ids;
+}
+
+/** The scenarioId a triage's own habit evidence carries (evidence from the sort itself, not a depth session). */
+export const triageScenarioId = (id: string): string => `triage:${id}`;
+
 /**
- * The habit record with the quote of each evidence entry left by `gone` sessions (or on scenario `id`) set to '';
+ * The habit record with the quote of each evidence entry left by `gone` sessions (or on a scenario in `ids`) set to '';
  * null when it has none to blank. Nothing else in the record changes.
  */
-function withoutQuotes(h: HabitRecord, gone: Set<string>, id: string): HabitRecord | null {
+/**
+ * A habit record a triage's pruning left with no evidence (`emptied`, engine/progress.ts; Task 21's second wave): kept in the store
+ * and in the export, and read by `getHabits` as no record, so the habit is not met again. One that holds evidence again, or a
+ * taught-back one, reads as ever.
+ */
+function emptied(h: HabitRecord): boolean {
+  const r = h as HabitRecord & { emptied?: unknown; evidence?: unknown; state?: unknown };
+  return r.emptied === true && Array.isArray(r.evidence) && r.evidence.length === 0 && r.state !== 'taught_back';
+}
+
+function withoutQuotes(h: HabitRecord, gone: Set<string>, ids: Set<string>): HabitRecord | null {
   const evidence = (h as HabitRecord & { evidence?: unknown }).evidence;
   if (!Array.isArray(evidence)) return null;
-  const left = (e: EvidenceRecord) => (typeof e.sessionId === 'string' && gone.has(e.sessionId)) || e.scenarioId === id;
+  const left = (e: EvidenceRecord) =>
+    (typeof e.sessionId === 'string' && gone.has(e.sessionId)) || (typeof e.scenarioId === 'string' && ids.has(e.scenarioId));
   if (!evidence.some((e: EvidenceRecord) => left(e) && e.quote !== '')) return null;
   return { ...h, evidence: evidence.map((e: EvidenceRecord) => (left(e) ? { ...e, quote: '' } : e)) } as HabitRecord;
 }
 
 async function idbBackend(onBlocked?: () => void): Promise<Backend> {
-  const db = await openDB('ttt', 3, {
+  const db = await openDB('ttt', 4, {
     // An older version is open in another tab and has not let go: the screen asks the learner to close it (M10).
     blocked: () => onBlocked?.(),
     // Another tab opens a newer version: this connection closes, so that open is not stalled behind it.
@@ -250,6 +304,8 @@ async function idbBackend(onBlocked?: () => void): Promise<Backend> {
       if (oldVersion < 2) d.createObjectStore('scenarios', { keyPath: 'id' });
       // A session's cards kept beside it, by session id: never exported.
       if (oldVersion < 3) d.createObjectStore('cardCopies', { keyPath: 'sessionId' });
+      // Draft triages (engine/triage/types.ts), by id: exported whole.
+      if (oldVersion < 4) d.createObjectStore('triages', { keyPath: 'id' }).createIndex('updatedAt', 'updatedAt');
     },
   });
   return {
@@ -339,7 +395,7 @@ async function idbBackend(onBlocked?: () => void): Promise<Backend> {
         for (const k of gone) op(sessions.delete(k));
         for (const k of gone) op(tx.objectStore('cardCopies').delete(k));
         for (const h of records) {
-          const next = withoutQuotes(h, gone, id);
+          const next = withoutQuotes(h, gone, new Set([id]));
           if (next) op(habits.put(next));
         }
         await Promise.all([...ops, done]);
@@ -352,20 +408,62 @@ async function idbBackend(onBlocked?: () => void): Promise<Backend> {
         throw e;
       }
     },
-    replaceAll: async ({ settings, sessions, habits, scenarios }) => {
+    getTriage: (id) => db.get('triages', id),
+    allTriages: () => db.getAll('triages'),
+    putTriage: async (t) => {
+      await db.put('triages', t);
+    },
+    deleteTriage: async (id) => {
+      // One transaction across the stores, as deleteScenario: if any step fails, it is aborted and nothing changes.
+      const tx = db.transaction(['triages', 'scenarios', 'sessions', 'habits', 'cardCopies'], 'readwrite');
+      const done = tx.done;
+      done.catch(() => {});
+      try {
+        const sessions = tx.objectStore('sessions');
+        const habits = tx.objectStore('habits');
+        const scenarios = depthScenarios(await tx.objectStore('triages').get(id));
+        const gone = sessionsOnAny(await sessions.getAll(), scenarios);
+        const records = await habits.getAll();
+        const ops: Promise<unknown>[] = [];
+        const op = (r: Promise<unknown>) => {
+          r.catch(() => {});
+          ops.push(r);
+        };
+        op(tx.objectStore('triages').delete(id));
+        for (const k of scenarios) op(tx.objectStore('scenarios').delete(k));
+        for (const k of gone) op(sessions.delete(k));
+        for (const k of gone) op(tx.objectStore('cardCopies').delete(k));
+        const ids = new Set([...scenarios, triageScenarioId(id)]);
+        for (const h of records) {
+          const next = withoutQuotes(h, gone, ids);
+          if (next) op(habits.put(next));
+        }
+        await Promise.all([...ops, done]);
+      } catch (e) {
+        try {
+          tx.abort();
+        } catch {
+          // already finished or aborted
+        }
+        throw e;
+      }
+    },
+    replaceAll: async ({ settings, sessions, habits, scenarios, triages }) => {
       // The kept cards go too: an import brings none (ui/session/cardCopies.ts rebuilds them), and erasing leaves none.
-      const tx = db.transaction(['settings', 'sessions', 'habits', 'scenarios', 'cardCopies'], 'readwrite');
+      const tx = db.transaction(['settings', 'sessions', 'habits', 'scenarios', 'cardCopies', 'triages'], 'readwrite');
       const ops: Promise<unknown>[] = [
         tx.objectStore('settings').clear(),
         tx.objectStore('sessions').clear(),
         tx.objectStore('habits').clear(),
         tx.objectStore('scenarios').clear(),
         tx.objectStore('cardCopies').clear(),
+        tx.objectStore('triages').clear(),
       ];
       if (settings) ops.push(tx.objectStore('settings').put(settings, SETTINGS_KEY));
       for (const s of sessions) ops.push(tx.objectStore('sessions').put(s));
       for (const h of habits) ops.push(tx.objectStore('habits').put(h));
       for (const x of scenarios) ops.push(tx.objectStore('scenarios').put(x));
+      for (const t of triages) ops.push(tx.objectStore('triages').put(t));
       await Promise.all([...ops, tx.done]);
     },
   };
@@ -377,6 +475,7 @@ function memoryBackend(): Backend {
   const habits = new Map<string, HabitRecord>();
   const scenarios = new Map<string, ScenarioRecord>();
   const copies = new Map<string, CopyRecord>();
+  const triages = new Map<string, TriageRecord>();
   const dev = new Map<string, unknown>();
   return {
     persistent: false,
@@ -427,10 +526,33 @@ function memoryBackend(): Backend {
       // Everything is worked out before anything is changed, so a failure changes nothing.
       const gone = sessionsOn([...sessions.values()], id);
       const changed = [...habits.values()].flatMap((h) => {
-        const next = withoutQuotes(h, gone, id);
+        const next = withoutQuotes(h, gone, new Set([id]));
         return next ? [structuredClone(next)] : [];
       });
       scenarios.delete(id);
+      for (const k of gone) sessions.delete(k);
+      for (const k of gone) copies.delete(k);
+      for (const h of changed) habits.set(h.habit, h);
+    },
+    getTriage: async (id) => {
+      const t = triages.get(id);
+      return t ? structuredClone(t) : undefined;
+    },
+    allTriages: async () => [...triages.values()].map((t) => structuredClone(t)),
+    putTriage: async (t) => {
+      triages.set(t.id, structuredClone(t));
+    },
+    deleteTriage: async (id) => {
+      // Everything is worked out before anything is changed, so a failure changes nothing.
+      const linked = depthScenarios(triages.get(id));
+      const gone = sessionsOnAny([...sessions.values()], linked);
+      const ids = new Set([...linked, triageScenarioId(id)]);
+      const changed = [...habits.values()].flatMap((h) => {
+        const next = withoutQuotes(h, gone, ids);
+        return next ? [structuredClone(next)] : [];
+      });
+      triages.delete(id);
+      for (const k of linked) scenarios.delete(k);
       for (const k of gone) sessions.delete(k);
       for (const k of gone) copies.delete(k);
       for (const h of changed) habits.set(h.habit, h);
@@ -442,9 +564,11 @@ function memoryBackend(): Backend {
       habits.clear();
       scenarios.clear();
       copies.clear();
+      triages.clear();
       for (const s of data.sessions) sessions.set(s.id, structuredClone(s));
       for (const h of data.habits) habits.set(h.habit, structuredClone(h));
       for (const x of data.scenarios) scenarios.set(x.id, structuredClone(x));
+      for (const t of data.triages) triages.set(t.id, structuredClone(t));
     },
   };
 }
@@ -499,10 +623,11 @@ function makeStore(b: Backend): Store {
       return open.sort((x, y) => y.updatedAt - x.updatedAt) as T[];
     },
     async getHabits<T>() {
-      return (await b.allHabits()) as T[];
+      return (await b.allHabits()).filter((h) => !emptied(h)) as T[];
     },
     saveHabits: (h, options) => b.putHabits(h, options?.requireScenario),
     async exportAll() {
+      const triages = await b.allTriages();
       return {
         app: 'technology-transactions-trainer',
         version: 2,
@@ -511,6 +636,8 @@ function makeStore(b: Backend): Store {
         sessions: await b.allSessions(),
         habits: await b.allHabits(),
         scenarios: await b.allScenarios(),
+        // Only when there are any, so a file from a device with none is the file this app has always written.
+        ...(triages.length > 0 ? { triages } : {}),
       };
     },
     async importAll(file) {
@@ -520,6 +647,7 @@ function makeStore(b: Backend): Store {
         sessions: f.sessions as SessionRecord[],
         habits: f.habits as HabitRecord[],
         scenarios: f.scenarios as ScenarioRecord[],
+        triages: (f.triages ?? []) as TriageRecord[],
       });
     },
     saveCardCopy: (sessionId, cards) => b.putCardCopy({ sessionId, cards }),
@@ -527,6 +655,16 @@ function makeStore(b: Backend): Store {
       return (await b.getCardCopy(sessionId))?.cards;
     },
     deleteCardCopy: (sessionId) => b.deleteCardCopy(sessionId),
+    saveTriage: (t) => b.putTriage(t),
+    async getTriage<T>(id: string) {
+      return (await b.getTriage(id)) as T | undefined;
+    },
+    async allTriages<T>() {
+      const all = await b.allTriages();
+      const at = (t: TriageRecord) => (typeof t.updatedAt === 'number' ? t.updatedAt : 0);
+      return all.sort((x, y) => at(y) - at(x)) as T[];
+    },
+    deleteTriage: (id) => b.deleteTriage(id),
     putDevRecord: (key, value) => b.putDevRecord(key, value),
     devRecords: (prefix) => b.devRecords(prefix),
     async eraseAll() {
@@ -534,7 +672,7 @@ function makeStore(b: Backend): Store {
       // removed). Then the first failure is reported, so Erase all never says it worked when part of it did not.
       let failure: { error: unknown } | null = null;
       try {
-        await b.replaceAll({ settings: null, sessions: [], habits: [], scenarios: [] });
+        await b.replaceAll({ settings: null, sessions: [], habits: [], scenarios: [], triages: [] });
       } catch (error) {
         failure = { error };
       }

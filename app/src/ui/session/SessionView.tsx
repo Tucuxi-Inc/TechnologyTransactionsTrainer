@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import type { Catalog } from '@/content/catalog';
 import { openPoint } from '@/engine/analyse';
 import { givenFacts, toAnalyse } from '@/engine/session';
@@ -34,6 +34,22 @@ export const SCENARIO_DELETED = 'This scenario was deleted. Nothing more is save
 export const GETTING_READY = 'Getting this scenario ready…';
 
 /**
+ * The session's waiting screen on its own, holding focus from the commit that shows it: what the app shows in place of a session while
+ * something before it is read (draft triage's DepthGate and its chunk, Task 21), so focus never rests on nothing.
+ */
+export function GettingReady() {
+  const line = useRef<HTMLParagraphElement>(null);
+  useLayoutEffect(() => line.current?.focus({ preventScroll: true }), []);
+  return (
+    <section className="mx-auto max-w-xl px-4 py-12" style={{ fontFamily: 'var(--font-ui)' }}>
+      <p ref={line} role="status" tabIndex={-1} className="mt-4 rounded" style={{ color: 'var(--muted)' }}>
+        {GETTING_READY}
+      </p>
+    </section>
+  );
+}
+
+/**
  * In the header of a session on the learner's own scenario, and no other (ruling T26-i; a draft for the lead): what the
  * learner writes from here on is sent as they write it. Its last sentence, about a check for names on the first text, went
  * when the first text came to be sent as written too (2026-11-23).
@@ -44,6 +60,47 @@ const PROVIDER_NAME: Record<Provider['id'], string> = { anthropic: 'Anthropic', 
 /** The destination an own session's text goes to, named beside OWN_SENT_LINE (a draft for the lead). */
 export const ownDestinationLine = (provider: Pick<Provider, 'id' | 'model'>): string =>
   `This session uses ${PROVIDER_NAME[provider.id]}, model ${provider.model}.`;
+
+/** Where a shared waiting line is kept: a way to ask for it (+1) and to let it go (-1). None outside `OneWaitingLine`. */
+const WaitingLineShare = createContext<((change: 1 | -1) => void) | null>(null);
+
+/**
+ * One waiting line for the whole open of a session (Task 21, ruling R43). The screens a session passes through before it is drawn (the
+ * depth gate's chunk loading, the gate's check, the session's own first read) each ask for the line here instead of drawing their own,
+ * so the learner gets one line, drawn once, holding focus from the click until the session, a notice or a refusal is drawn: no line torn
+ * down and drawn again, and no moment with focus on nothing. The line goes once none of them asks for it. With `on` false (a session
+ * opened on a written draft, which has its own hand-over), every screen inside draws its own as before.
+ */
+export function OneWaitingLine({ on, children }: { on: boolean; children: ReactNode }) {
+  const [asking, setAsking] = useState(0);
+  const change = useCallback((by: 1 | -1) => setAsking((n) => n + by), []);
+  return (
+    <WaitingLineShare.Provider value={on ? change : null}>
+      {asking > 0 && <GettingReady />}
+      {children}
+    </WaitingLineShare.Provider>
+  );
+}
+
+/**
+ * Asks for the shared waiting line while `waiting` is true, from the commit that shows this screen's waiting state. True when there is
+ * a shared line (inside `OneWaitingLine` with `on`): the screen then draws no waiting line of its own. A hand-over from one screen to
+ * the next in a single commit lets one go and the next ask in that commit, so the line stays the same node.
+ */
+export function useSharedWaitingLine(waiting: boolean): boolean {
+  const change = useContext(WaitingLineShare);
+  useLayoutEffect(() => {
+    if (!waiting || !change) return;
+    change(1);
+    return () => change(-1);
+  }, [waiting, change]);
+  return change !== null;
+}
+
+/** Waits on the shared waiting line, drawing nothing; on its own, the waiting line itself. (The depth gate's chunk, as it loads.) */
+export function WaitingForLine() {
+  return useSharedWaitingLine(true) ? null : <GettingReady />;
+}
 
 /**
  * One session, from Frame to Reflect. Every state change is saved; Done for now is always here. With `draft`, the
@@ -56,6 +113,7 @@ export function SessionView({
   provider,
   sessionId,
   onExit = () => {},
+  exitLabel = 'Back to Home',
   onStage,
   draft,
   onDraftChange,
@@ -69,6 +127,8 @@ export function SessionView({
   provider: Provider;
   sessionId: string;
   onExit?: () => void;
+  /** The words of the exit on a screen shown in place of the session: Home's unless the exit goes elsewhere (a depth session's triage). */
+  exitLabel?: string;
   /** Told which stage is showing, so the header can offer help only where there are hints. */
   onStage?: (stage: Stage) => void;
   /** The situation the session opens on before its questions are written (only the first value is read). */
@@ -248,6 +308,11 @@ export function SessionView({
   useLayoutEffect(() => {
     if (waitingShown) waiting.current?.focus({ preventScroll: true });
   }, [waitingShown]);
+  // Before the session first shows, the waiting line is the app's shared one where there is one (OneWaitingLine, R43): it held focus
+  // through the depth check, and is the same node here. A Try again's line, under its button, is this screen's own. Focus leaves the
+  // shared line as it leaves this screen's own: the stage's heading, or the screen shown in place of the session, takes it as it shows.
+  const firstWait = !api.scenarioGone && !api.cardsFailed && !api.cardsUnusable && !api.unreadable && !api.missing && (!state || (!content && !api.draft));
+  const sharedLine = useSharedWaitingLine(firstWait);
 
   // Back to Frame from state A or B: focus goes to Frame's home control in the commit that shows Frame again.
   const lastView = useRef(draftView);
@@ -280,7 +345,7 @@ export function SessionView({
         <div ref={goneRegion} role="alert" tabIndex={-1} className={`rounded ${FOCUS}`}>
           <p className="mb-4">{SCENARIO_DELETED}</p>
           <button type="button" onClick={onExit} className={QUIET_CLASS} style={QUIET}>
-            Back to Home
+            {exitLabel}
           </button>
         </div>
       </section>
@@ -299,7 +364,7 @@ export function SessionView({
             Try again
           </button>
           <button type="button" onClick={onExit} className={QUIET_CLASS} style={QUIET}>
-            Back to Home
+            {exitLabel}
           </button>
         </div>
         {api.loading && waitingLine}
@@ -317,7 +382,7 @@ export function SessionView({
           <p>{CARDS_UNUSABLE_DETAIL}</p>
         </div>
         <button ref={backHome} type="button" onClick={onExit} className={QUIET_CLASS} style={QUIET}>
-          Back to Home
+          {exitLabel}
         </button>
       </section>
     );
@@ -334,7 +399,7 @@ export function SessionView({
             Try again
           </button>
           <button type="button" onClick={onExit} className={QUIET_CLASS} style={QUIET}>
-            Back to Home
+            {exitLabel}
           </button>
         </div>
         {api.loading && waitingLine}
@@ -347,12 +412,13 @@ export function SessionView({
       <section className="mx-auto max-w-xl px-4 py-12" style={{ fontFamily: 'var(--font-ui)' }}>
         <p className="mb-4">This session could not be found.</p>
         <button ref={missingHome} type="button" onClick={onExit} className={QUIET_CLASS} style={QUIET}>
-          Back to Home
+          {exitLabel}
         </button>
       </section>
     );
   }
   if (!state || (!content && !api.draft)) {
+    if (sharedLine) return null;
     return (
       <section className="mx-auto max-w-xl px-4 py-12" style={{ fontFamily: 'var(--font-ui)' }}>
         {waitingLine}

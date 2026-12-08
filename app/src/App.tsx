@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { bundledCatalog } from '@/content/bundled';
 import { CardLoadError, type Catalog } from '@/content/catalog';
 import { standingLineFor } from '@/ui/own/finished-copy';
@@ -10,6 +10,7 @@ import type { SessionState } from '@/engine/session';
 import { currentProvider, defaultSetupDeps, type SetupDeps } from '@/provider/current';
 import { isDesktop } from '@/platform/desktop';
 import { KEY_MAC_MISSING, KEY_MAC_READ_FAILED, STORED_KEY_STEP } from '@/ui/copy-batch-9';
+import { BACK_TO_TRIAGE } from '@/ui/copy-batch-13';
 import { OpenStoredKey } from '@/ui/firstrun/OpenStoredKey';
 import { hasStoredKey, keyState } from '@/store/keys';
 import type { Provider } from '@/provider/types';
@@ -45,21 +46,71 @@ import { ReplayScreen } from '@/ui/map/Replay';
 import { TeachBack } from '@/ui/teachback/TeachBack';
 import { ANALYSE_COACH_IDS } from '@/ui/session/AnalyseStage';
 import { CHANGE_PROVIDER_FROM_DRAFT, type DraftStart } from '@/ui/session/Drafting';
-import { SessionView } from '@/ui/session/SessionView';
+import { OneWaitingLine, SessionView, WaitingForLine } from '@/ui/session/SessionView';
+import { DepthHeld } from '@/ui/DepthHeld';
 import { createSession } from '@/ui/session/useSession';
 import { SettingsScreen } from '@/ui/SettingsScreen';
 import { Shell } from '@/ui/Shell';
 import type { Stage } from '@/ui/StageRail';
 import { ErrorBoundary } from '@/ui/ErrorBoundary';
+import { TRIAGE_OFFLINE } from '@/ui/copy-batch-15';
+import { OfflineContext } from '@/ui/OfflineLine';
 import { FocusHeading } from '@/ui/FocusHeading';
 import { FOCUS } from '@/ui/focus';
 import { Writing } from '@/ui/Writing';
+import { TRIAGE_ENABLED } from '@/config/features';
+
+/**
+ * Whether this build holds draft triage's screens at all: a build that turns it on (VITE_TTT_TRIAGE=1), and the unit tests (which turn
+ * it on per test through `features`). Both are known when the app is built, so any other build drops the screens, the document reader
+ * they load and the lead's placeholder wording with them (scripts/check-bundle.mjs fails a build that holds it). It does not drop the
+ * feature's copy: Home and the map's panel import copy batches 13 and 14 statically, so their lines ship as unreachable text. Written out here, as
+ * `currentProvider`'s VITE_E2E is, so the build can see it is false; it is `TRIAGE_ENABLED`'s own test, or the tests' mode.
+ */
+const TRIAGE_BUILT: boolean = import.meta.env.VITE_TTT_TRIAGE === '1' || import.meta.env.MODE === 'test';
+const TriageStart = TRIAGE_BUILT ? lazy(() => import('@/ui/triage/TriageStart').then((m) => ({ default: m.TriageStart }))) : null;
+const TriageScreen = TRIAGE_BUILT ? lazy(() => import('@/ui/triage/TriageFlow').then((m) => ({ default: m.TriageFlow }))) : null;
+/**
+ * A triage's code, asked for before its screen is shown (the learner's click), so a fetch that fails (offline after a reload: no service
+ * worker holds the chunk) fails where Home can say so, as "could not be opened", not inside the screen's lazy load, which reaches the
+ * error page. A chunk already fetched settles at once. Pages first loaded offline stay out of scope.
+ */
+const triageChunk = {
+  start: TRIAGE_BUILT ? () => import('@/ui/triage/TriageStart') : null,
+  flow: TRIAGE_BUILT ? () => import('@/ui/triage/TriageFlow') : null,
+};
+const exportTriageOf = TRIAGE_BUILT ? async (store: Store, id: string) => (await import('@/ui/triage/exportTriage')).exportTriage(store, id) : null;
+/**
+ * The words of a triage's delete, the lead's sentence with them (`deleteTriageLine`): reached through the triage's own chunk, as the
+ * triage's reflect step reaches them, so Home says exactly what that delete says (the design session's call on A6) while the lead's
+ * placeholder stays out of every build without the triage.
+ */
+const deleteTriageLineOf = TRIAGE_BUILT
+  ? async (sessions: number) => (await import('@/ui/triage/DeleteTriage')).deleteTriageLine(sessions)
+  : null;
+/**
+ * The depth gate every session opens through in a triage build. Its chunk is asked for when the app loads, not when a session is first
+ * opened, so a session still opens with no network after the page has loaded (PRD §6.11; ruling R47): the app has no service worker or
+ * precache, and a chunk fetched only at the click fails offline. What the gate decides is unchanged; only when its code arrives.
+ * A page first loaded with no network at all still cannot fetch it (the error page, as for any chunk not yet loaded).
+ */
+const depthGateChunk = TRIAGE_BUILT ? import('@/ui/triage/DepthGate') : null;
+// A failed early fetch (a network blip as the page loads) is not an unhandled rejection now, and is not final: when a session needs the
+// gate, the import is tried afresh, as it was at the click before the early fetch (fix round 1 of Task 22).
+depthGateChunk?.catch(() => undefined);
+const DepthGate = depthGateChunk
+  ? lazy(() => depthGateChunk.catch(() => import('@/ui/triage/DepthGate')).then((m) => ({ default: m.DepthGate })))
+  : null;
 
 export const SETTINGS_UNREADABLE = "The app couldn't read its saved settings. Reload the page to try again.";
 export const KEY_AGAIN = 'Enter your Anthropic key again to continue. It is kept in memory only.';
 
 /** What the learner asked for when setup had to come first: a plan (a seed to start, or a scenario to write), or a session to resume. */
-type Wanted = { kind: 'plan'; plan: Plan } | { kind: 'resume'; id: string };
+type Wanted =
+  | { kind: 'plan'; plan: Plan }
+  | { kind: 'resume'; id: string; /** A depth session's triage, which its exit returns to. */ triage?: string }
+  /** A triage opened, or (no id) a new one started, from a door that found no provider (Task 21): setup goes on to it once done. */
+  | { kind: 'triage'; id?: string };
 
 /** A reviewed scenario as a plan, its points' habits as the targets, as the picker gives a seed. */
 const seedPlanOf = (s: Scenario): Plan => ({
@@ -194,7 +245,13 @@ export type Screen =
   | { name: 'starting' }
   | { name: 'sample' }
   /** `focusOn`: where focus goes when Home first loads, coming back from the finished view. */
-  | { name: 'home'; focusOn?: HomeFocus; afterDelete?: true }
+  | {
+      name: 'home';
+      focusOn?: HomeFocus;
+      afterDelete?: true;
+      /** A new triage was removed at its first notice: Home says what went, and that nothing was sent. */
+      triageRemoved?: 'document' | 'question';
+    }
   /**
    * A finished session on the learner's own scenario, read-only. Everything it shows was read when it was opened and is
    * held here as plain data; no provider is part of it. `own`: the own scenarios in Home's order at that moment.
@@ -232,7 +289,37 @@ export type Screen =
    * `draft`: the session opened on a written scenario's situation (read once, when it opens). `stillDraft`: its work
    * is not kept yet (the questions are written, failed, or their save failed); false once the save has begun.
    */
-  | { name: 'session'; id: string; provider: Provider; key: number; draft?: DraftStart; stillDraft?: boolean }
+  | {
+      name: 'session';
+      id: string;
+      provider: Provider;
+      key: number;
+      draft?: DraftStart;
+      stillDraft?: boolean;
+      /** A depth session started from a triage (draft triage): its exit goes back to that triage, not Home. */
+      triage?: string;
+      /**
+       * The session has been through the depth gate: where the triage is built (on or off), `DepthGate` on this screen's provider (a
+       * depth session's triage consent names it, or the learner accepted its notice again, or no triage links to it); where it is not
+       * built, `DepthHeld` (no triage links to it; a linked one is never passed). Until then the session is not drawn, so it makes no
+       * call. Every way into a session makes a screen without it.
+       */
+      passed?: true;
+    }
+  /**
+   * Draft triage (behind the feature flag): the start screen, on the provider a question's line names; and a triage, on `provider`.
+   * A triage holds no clearance here: the screen makes one from the record (`resumeCleared`), so a triage reopened on another provider
+   * or model (setup, Settings) shows its notice again before the next call. Their Back is Home.
+   */
+  | { name: 'triageStart'; provider: Provider }
+  | {
+      name: 'triage';
+      id: string;
+      provider: Provider;
+      key: number;
+      /** Made moments ago on the start screen: Go back at its first notice removes it (the lead's rulings on A7 and the typed question). */
+      fresh?: true;
+    }
   | { name: 'writing'; plan: GeneratePlan; provider: Provider; key: number }
   | OwnScreen
   /**
@@ -314,6 +401,8 @@ type AppProps = {
    * other module of the app passes it (App.terms.test.tsx asserts both).
    */
   opensOn?: Screen;
+  /** The features built in: draft triage only when the build turns it on (`TRIAGE_ENABLED`), unless a test says otherwise. */
+  features?: { triage: boolean };
 };
 
 /** The app inside an error boundary: an unexpected rendering error never leaves a blank page. */
@@ -331,6 +420,7 @@ function AppScreens({
   deps,
   providerFor = currentProvider,
   opensOn,
+  features = { triage: TRIAGE_ENABLED },
 }: Omit<AppProps, 'onReload'>) {
   const [store, setStore] = useState<Store | null>(given ?? null);
   const [catalog] = useState<Catalog>(() => givenCatalog ?? bundledCatalog());
@@ -379,6 +469,28 @@ function AppScreens({
     setScreenNow(next);
   };
   const opened = useRef(0);
+  /**
+   * The screen a triage's offline line (TRIAGE_OFFLINE, M326) is on: said where the learner is when a triage's code could not be fetched,
+   * and gone once they leave that screen.
+   */
+  const [offlineOn, setOfflineOn] = useState<Screen['name'] | null>(null);
+  useEffect(() => {
+    if (offlineOn !== null && offlineOn !== screen.name) setOfflineOn(null);
+  }, [offlineOn, screen.name]);
+  /** A triage's chunk, fetched ahead of its screen; false (and the offline line said) when it could not be. */
+  const fetchedTriage = async (chunk: (() => Promise<unknown>) | null | undefined): Promise<boolean> => {
+    if (!chunk) return true;
+    // A new attempt clears the last attempt's line.
+    setOfflineOn(null);
+    try {
+      await chunk();
+      return true;
+    } catch (e) {
+      console.warn('Could not fetch the triage.', e);
+      setOfflineOn(screen.name);
+      return false;
+    }
+  };
   // Settings reads Ollama's model list to say which provider notice applies; one function for as long as the setup calls are the same.
   const listOllamaForSettings = useCallback(() => (deps ?? defaultSetupDeps()).listOllamaModels(), [deps]);
   const [sessionStage, setSessionStage] = useState<Stage | null>(null);
@@ -480,9 +592,9 @@ function AppScreens({
     );
   }
 
-  const toSession = (id: string, provider: Provider) => {
+  const toSession = (id: string, provider: Provider, triage?: string) => {
     setSessionStage(null);
-    setScreen({ name: 'session', id, provider, key: ++opened.current });
+    setScreen({ name: 'session', id, provider, key: ++opened.current, ...(triage !== undefined ? { triage } : {}) });
   };
   /** The session, in Frame on a written scenario's situation while its questions are written. Its id is drawn here. */
   const toDraft = (start: DraftStart, provider: Provider) => {
@@ -515,7 +627,14 @@ function AppScreens({
         return true;
       }
       if (wanted.kind === 'resume') {
-        toSession(wanted.id, provider);
+        toSession(wanted.id, provider, wanted.triage);
+        return true;
+      }
+      if (wanted.kind === 'triage') {
+        const fetched = await fetchedTriage(wanted.id === undefined ? triageChunk.start : triageChunk.flow);
+        if (left()) return true;
+        if (!fetched) return true;
+        setScreen(wanted.id === undefined ? { name: 'triageStart', provider } : { name: 'triage', id: wanted.id, provider, key: ++opened.current });
         return true;
       }
       const { plan } = wanted;
@@ -589,6 +708,41 @@ function AppScreens({
       return left();
     }
   };
+
+  /**
+   * Draft triage: Home's third door (the start screen) and a triage's Continue, each on the provider in use, or setup first when none
+   * is usable. Tied to Home, as a start is (see `open`): if the learner has left it meanwhile, nothing changes, and it resolves true.
+   */
+  const toTriage = async (next: (provider: Provider) => Screen, wanted: Wanted, chunk?: (() => Promise<unknown>) | null): Promise<boolean> => {
+    // A new press clears the last line at once, before anything is awaited.
+    setOfflineOn(null);
+    const at = epoch.current;
+    const left = () => epoch.current !== at;
+    try {
+      const provider = await providerFor(store);
+      if (left()) return true;
+      if (!provider) {
+        // Setup's Cancel goes Home; once done, it goes on to the triage asked for (Task 16 M4, fixed in Task 21).
+        const setup = await setupFirst(store, { name: 'home' }, wanted);
+        if (left()) return true;
+        setScreen(setup);
+        return true;
+      }
+      const fetched = await fetchedTriage(chunk);
+      if (left()) return true;
+      // Offline: the learner stays where they are, with the offline line; nothing failed that trying again online cannot mend.
+      if (!fetched) return true;
+      setScreen(next(provider));
+      return true;
+    } catch (e) {
+      console.warn('Could not open the triage.', e);
+      return left();
+    }
+  };
+  const startTriage = () => toTriage((provider) => ({ name: 'triageStart', provider }), { kind: 'triage' }, triageChunk.start);
+  const openTriage = (id: string) => toTriage((provider) => ({ name: 'triage', id, provider, key: ++opened.current }), { kind: 'triage', id }, triageChunk.flow);
+  /** Draft triage is offered when this build holds it and the features turn it on. */
+  const triageOn = features.triage && TRIAGE_BUILT;
 
   /**
    * Home's Open on an own scenario: the stored scenario, its newest finished session, the cards and the habit records,
@@ -748,7 +902,7 @@ function AppScreens({
   /** The replay's Back: to a session through a resume (read from the store again, as Settings' Back does); else the screen it came from. */
   const leaveReplay = async (s: Extract<Screen, { name: 'replay' }>) => {
     if (s.back.name === 'session') {
-      if (!(await open({ kind: 'resume', id: s.back.id }))) setScreen({ name: 'home' });
+      if (!(await open({ kind: 'resume', id: s.back.id, triage: s.back.triage }))) setScreen({ name: 'home' });
       return;
     }
     setScreen(s.back);
@@ -819,7 +973,10 @@ function AppScreens({
       if (!(await open(s.wanted))) setScreen({ name: 'home' });
       return;
     }
-    if (provider && s.back?.name === 'session') return toSession(s.back.id, provider);
+    if (provider && s.back?.name === 'session') return toSession(s.back.id, provider, s.back.triage);
+    // Back to the triage, or its start, on the provider just saved: a triage opens afresh, and shows its notice again if it changed.
+    if (s.back?.name === 'triage') return setScreen(provider ? { ...s.back, provider, key: ++opened.current } : { name: 'home' });
+    if (s.back?.name === 'triageStart') return setScreen(provider ? { ...s.back, provider } : { name: 'home' });
     // Back to teach-back on the provider just saved (it opens afresh: nothing of it was stored); with none, to the map.
     if (s.back?.name === 'teachBack') return setScreen(provider ? { ...s.back, provider, key: ++opened.current } : fromTeachBack(s.back));
     if (s.back?.name === 'own') {
@@ -840,7 +997,14 @@ function AppScreens({
   /** Back to the paste step with the learner's text, and nothing confirmed, read or loaded kept. */
   const toPaste = ({ name, raw, provider, remote, key }: OwnScreen): OwnScreen => ({ name, step: 'paste', raw, provider, remote, key });
   const inApp =
-    screen.name === 'home' || screen.name === 'session' || screen.name === 'writing' || screen.name === 'own' || screen.name === 'settings' || screen.name === 'teachBack';
+    screen.name === 'home' ||
+    screen.name === 'session' ||
+    screen.name === 'writing' ||
+    screen.name === 'own' ||
+    screen.name === 'settings' ||
+    screen.name === 'teachBack' ||
+    screen.name === 'triageStart' ||
+    screen.name === 'triage';
 
   /**
    * Settings, over the screen it is opened from, naming the provider in use now. Tied to that screen, as a start is (see
@@ -854,7 +1018,8 @@ function AppScreens({
     if (epoch.current !== at) return;
     setScreen({ name: 'settings', back, provider });
   };
-  const settingsOffered = screen.name === 'home' || screen.name === 'ownFinished' || screen.name === 'finished' || screen.name === 'session';
+  const settingsOffered =
+    screen.name === 'home' || screen.name === 'ownFinished' || screen.name === 'finished' || screen.name === 'session' || screen.name === 'triage';
   // A session still on its draft: leaving it would drop the scenario being written, so Settings waits (shown, not usable).
   const settingsWaits = screen.name === 'session' && screen.draft !== undefined && screen.stillDraft === true;
   /**
@@ -864,7 +1029,12 @@ function AppScreens({
   const leaveSettings = async (s: Extract<Screen, { name: 'settings' }>) => {
     if (s.imported || s.ownDeleted || s.back.name === 'home') return setScreen({ name: 'home' });
     if (s.back.name === 'session') {
-      if (!(await open({ kind: 'resume', id: s.back.id }))) setScreen({ name: 'home' });
+      if (!(await open({ kind: 'resume', id: s.back.id, triage: s.back.triage }))) setScreen({ name: 'home' });
+      return;
+    }
+    // A triage opens afresh on the provider now chosen (a change of model there shows its notice again); none usable, setup first.
+    if (s.back.name === 'triage') {
+      if (!(await openTriage(s.back.id))) setScreen({ name: 'home' });
       return;
     }
     setScreen(s.back);
@@ -913,12 +1083,15 @@ function AppScreens({
         : screen.name === 'session' && screen.draft && screen.stillDraft
           ? { name: 'setup', back: { name: 'home' }, wanted: { kind: 'plan', plan: screen.draft.plan } }
         : screen.name === 'session'
-          ? { name: 'setup', back: { name: 'session', id: screen.id, provider: screen.provider, key: screen.key } }
+          ? { name: 'setup', back: { name: 'session', id: screen.id, provider: screen.provider, key: screen.key, triage: screen.triage } }
         : screen.name === 'own'
           ? { name: 'setup', back: toPaste(withTyped(screen)) }
         : screen.name === 'teachBack'
           ? // The explanation as typed comes back with it (held in memory, never stored); nothing else of the screen was kept.
             { name: 'setup', back: { ...screen, raw: typedOn(screen.key)?.raw ?? screen.raw } }
+        : screen.name === 'triage' || screen.name === 'triageStart'
+          ? // Back to it on the provider saved (afterSetup): the triage is kept as it goes, and its notice shows again if it changed.
+            { name: 'setup', back: screen }
           : // Home comes back as an ordinary visit: not still the one shown straight after a delete (afterDelete), and with no
             // focus target from then.
             { name: 'setup', back: screen.name === 'home' ? { name: 'home' } : screen },
@@ -930,6 +1103,7 @@ function AppScreens({
     : undefined;
 
   return (
+    <OfflineContext.Provider value={offlineOn === screen.name ? TRIAGE_OFFLINE : ''}>
     <Shell
       store={store}
       onHelp={onHelp}
@@ -941,6 +1115,7 @@ function AppScreens({
       confirmChange={screen.name === 'session' && screen.draft && screen.stillDraft ? CHANGE_PROVIDER_FROM_DRAFT : undefined}
     >
       {screen.name === 'settings' && (
+        <>
         <SettingsScreen
           store={store}
           provider={screen.provider}
@@ -963,7 +1138,10 @@ function AppScreens({
           // X31: the explainer, whose Back is Settings as it is now.
           onExplain={() => void toExplain('settings', settingsAsBack(screen))}
           listOllamaModels={listOllamaForSettings}
+          // Where the triage is on, the export holds uploaded documents and their triages, and Settings says so (the lead's ruling on A8).
+          exportHoldsTriages={triageOn}
         />
+        </>
       )}
       {screen.name === 'broken' && (
         <section className="mx-auto max-w-xl px-4 py-12" style={{ fontFamily: 'var(--font-ui)' }}>
@@ -1072,7 +1250,55 @@ function AppScreens({
           }
           onOpenSession={(id) => void openFinished(id, { name: 'home' })}
           onExplain={() => void toExplain('home')}
+          {...(triageOn && exportTriageOf && deleteTriageLineOf
+            ? {
+                onTriage: startTriage,
+                onOpenTriage: (id: string) => openTriage(id),
+                onExportTriage: (id: string) => exportTriageOf(store, id),
+                triageDeleteLine: deleteTriageLineOf,
+                triageRemoved: screen.triageRemoved,
+              }
+            : {})}
         />
+      )}
+      {screen.name === 'triageStart' && TriageStart && (
+        <>
+        <Suspense fallback={null}>
+          <TriageStart
+            store={store}
+            provider={screen.provider}
+            onStarted={async (id) => {
+              const at = epoch.current;
+              const fetched = await fetchedTriage(triageChunk.flow);
+              if (epoch.current !== at || !fetched) return;
+              setScreen({ name: 'triage', id, provider: screen.provider, key: ++opened.current, fresh: true });
+            }}
+            onCancel={() => setScreen({ name: 'home' })}
+          />
+        </Suspense>
+        </>
+      )}
+      {screen.name === 'triage' && TriageScreen && (
+        <Suspense fallback={null}>
+          <TriageScreen
+            key={screen.key}
+            store={store}
+            catalog={catalog}
+            provider={screen.provider}
+            triageId={screen.id}
+            fresh={screen.fresh === true}
+            onExit={() => {
+              setHomeRead((n) => n + 1);
+              setScreen({ name: 'home' });
+            }}
+            onRemoved={(what) => {
+              setHomeRead((n) => n + 1);
+              setScreen({ name: 'home', triageRemoved: what });
+            }}
+            // A depth session, kept: it opens as any session does, on the triage's provider, and its exit comes back here.
+            onSession={(sessionId) => toSession(sessionId, screen.provider, screen.id)}
+          />
+        </Suspense>
       )}
       {screen.name === 'map' && (
         <MapScreen
@@ -1083,10 +1309,14 @@ function AppScreens({
           noEvidence={screen.explainBack !== undefined && !showsRecords(screen.explainBack.from)}
           // The screen hosts the panel; the place opened is kept as the screen's focus, so the map opens there again.
           onOpen={(id) => setScreenNow((s) => (s.name === 'map' ? { ...s, focus: id } : s))}
+          // The panel opening or closing takes the offline line with it, so it is never said again in the other region.
+          onPanel={() => setOfflineOn(null)}
           onBack={() => void leaveMap(screen)}
           onTeachBack={(habit) => void teachBack(habit, screen)}
           // An evidence row opens its finished session to read; its Back comes back to the map, at the place it was opened from.
           onOpenSession={(id) => void openFinished(id, screen)}
+          // A triage's evidence row opens the triage (its issues list), where the triage is built in and turned on.
+          onOpenTriage={triageOn ? (id) => void openTriage(id) : undefined}
         />
       )}
       {screen.name === 'finished' && (
@@ -1194,21 +1424,74 @@ function AppScreens({
         />
       )}
       {screen.name === 'session' && (
-        <SessionView
-          key={screen.key}
-          store={store}
-          catalog={catalog}
-          provider={screen.provider}
-          sessionId={screen.id}
-          onExit={() => setScreen({ name: 'home' })}
-          onStage={setSessionStage}
-          draft={screen.draft}
-          onDraftChange={(still) => draftChanged(screen.key, still)}
-          onStored={() => setHomeRead((n) => n + 1)}
-          // Reflect's M54: the replay of this session as it stands; its Back resumes the session.
-          onReplay={(scenario, state) => toReplay(scenario, state, { name: 'session', id: screen.id, provider: screen.provider, key: screen.key })}
-        />
+        // One waiting line from the click until the session, a notice or a refusal is drawn (Task 21, ruling R43): the gate's chunk, its
+        // check and the session's first read all wait on this one line, which holds focus throughout. A session opened on a written
+        // draft has its own hand-over from the writing screen, and keeps it.
+        <OneWaitingLine on={screen.draft === undefined}>
+          {screen.name === 'session' && DepthGate && screen.passed !== true && screen.draft === undefined && (
+            // A depth session carries its triage's document text on every call: it opens only once its triage's consent names this provider
+            // and model, or the learner accepts the triage's notice again (spec §4). A depth session reached any way (Home, Settings, the
+            // replay, the map) is found by its triage's link, and its exit goes back to that triage. Wherever the triage is built, whether
+            // or not it is turned on (ruling R37): a depth session can arrive in an imported file.
+            <Suspense fallback={<WaitingForLine />}>
+              <DepthGate
+                key={screen.key}
+                store={store}
+                provider={screen.provider}
+                sessionId={screen.id}
+                onPass={(triage) =>
+                  setScreenNow((s) =>
+                    s.name === 'session' && s.key === screen.key ? { ...s, passed: true, ...(triage !== undefined ? { triage } : {}) } : s,
+                  )
+                }
+                onBack={() => {
+                  setHomeRead((n) => n + 1);
+                  setScreen({ name: 'home' });
+                }}
+              />
+            </Suspense>
+          )}
+          {screen.name === 'session' && !DepthGate && screen.passed !== true && screen.draft === undefined && (
+            // A build without the triage (ruling R37): a session a triage links to (one that came in an imported file) is not continued,
+            // since this build has neither the triage's notice nor its screens; it says so, makes no call, and goes back to Home.
+            <DepthHeld
+              key={screen.key}
+              store={store}
+              sessionId={screen.id}
+              onPass={() => setScreenNow((s) => (s.name === 'session' && s.key === screen.key ? { ...s, passed: true } : s))}
+              onBack={() => {
+                setHomeRead((n) => n + 1);
+                setScreen({ name: 'home' });
+              }}
+            />
+          )}
+          {screen.name === 'session' && (screen.passed === true || screen.draft !== undefined) && (
+            <SessionView
+              key={screen.key}
+              store={store}
+              catalog={catalog}
+              provider={screen.provider}
+              sessionId={screen.id}
+              // A depth session goes back to its triage, opened afresh (its row reads where the session stands); any other, Home.
+              onExit={() => {
+                if (screen.triage === undefined) return setScreen({ name: 'home' });
+                setHomeRead((n) => n + 1);
+                setScreen({ name: 'triage', id: screen.triage, provider: screen.provider, key: ++opened.current });
+              }}
+              exitLabel={screen.triage === undefined ? undefined : BACK_TO_TRIAGE}
+              onStage={setSessionStage}
+              draft={screen.draft}
+              onDraftChange={(still) => draftChanged(screen.key, still)}
+              onStored={() => setHomeRead((n) => n + 1)}
+              // Reflect's M54: the replay of this session as it stands; its Back resumes the session.
+              onReplay={(scenario, state) =>
+                toReplay(scenario, state, { name: 'session', id: screen.id, provider: screen.provider, key: screen.key, triage: screen.triage })
+              }
+            />
+          )}
+        </OneWaitingLine>
       )}
     </Shell>
+    </OfflineContext.Provider>
   );
 }

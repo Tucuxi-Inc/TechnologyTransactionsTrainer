@@ -24,6 +24,13 @@ export const LESS_LEADS: Record<Kind, string> = {
 /** The words every lead opens with: a reply's reveal that holds them is writing the app's own sentence. */
 export const LEAD_OPENING = 'Here an experienced counsel would';
 
+/**
+ * The longest reveal a "do less" point's reply may hold: the reason in this context; the app adds the rest (`lessReveal`). It lives
+ * here, in a module that imports nothing at run time, because the review's prompt reads it at load: from generate-checks, which
+ * sits on an import cycle with the review, a first load from that side would read it before it was set.
+ */
+export const LESS_REVEAL_MAX = 300;
+
 /** A data field as the reveal shows it: trimmed, with a full stop when it has no closing `.`, `!` or `?`. */
 const sentence = (s: string) => {
   const t = s.trim();

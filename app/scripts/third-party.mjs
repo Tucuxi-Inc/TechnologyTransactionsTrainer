@@ -37,11 +37,40 @@ const TAURI = fileURLToPath(new URL('../../desktop/src-tauri/', import.meta.url)
 const OUT = join(APP, 'src/legal/third-party.ts');
 const TARGETS = ['aarch64-apple-darwin', 'x86_64-apple-darwin'];
 
-/** Build `mode` into `outDir` with source maps and read what it holds (see readBundle). */
+/** The package.json script each mode's release build runs. The generator builds with what these scripts set, so it cannot drift. */
+export const RELEASE_SCRIPTS = { web: 'build', desktop: 'build:desktop' };
+
+/**
+ * The environment a release script gives its `vite build`: the `NAME=value` words directly before it, in the script text `scripts`
+ * (package.json's `scripts`). A script with no `vite build` fails, so a renamed script cannot pass quietly.
+ */
+export function releaseBuildEnv(scripts, name) {
+  const script = scripts[name];
+  if (typeof script !== 'string') throw new Error(`package.json has no script ${name}`);
+  const step = script.split('&&').map((s) => s.trim()).find((s) => /(^|\s)vite build(\s|$)/.test(s));
+  if (!step) throw new Error(`The ${name} script runs no vite build`);
+  const env = {};
+  for (const word of step.slice(0, step.indexOf('vite build')).trim().split(/\s+/).filter(Boolean)) {
+    const m = /^([A-Za-z_][A-Za-z0-9_]*)=(.*)$/.exec(word);
+    if (!m) throw new Error(`The ${name} script puts "${word}" before vite build: not a NAME=value`);
+    env[m[1]] = m[2];
+  }
+  return env;
+}
+
+/** The environment mode's release build gets: that of its own package.json script (RELEASE_SCRIPTS), from the package.json `scripts` given. */
+export function modeBuildEnv(mode, scripts) {
+  if (!RELEASE_SCRIPTS[mode]) throw new Error(`No release script is known for the ${mode} build`);
+  return releaseBuildEnv(scripts, RELEASE_SCRIPTS[mode]);
+}
+
+/** Build `mode` into `outDir`, as the release does (the environment its package.json script sets), with source maps, and read what it holds (see readBundle). */
 function bundled(mode, outDir) {
+  const scripts = JSON.parse(readFileSync(join(APP, 'package.json'), 'utf8')).scripts;
+  const env = { ...process.env, ...modeBuildEnv(mode, scripts) };
   const vite = join(APP, 'node_modules/vite/bin/vite.js');
   const args = [vite, 'build', '--sourcemap', '--outDir', outDir, '--emptyOutDir', ...(mode === 'desktop' ? ['--mode', 'desktop'] : [])];
-  execFileSync(process.execPath, args, { cwd: APP, stdio: ['ignore', 'ignore', 'inherit'] });
+  execFileSync(process.execPath, args, { cwd: APP, env, stdio: ['ignore', 'ignore', 'inherit'] });
   return readBundle(outDir);
 }
 
@@ -50,7 +79,10 @@ function bundled(mode, outDir) {
  * only"). A dependency neither build holds and not listed here fails the run, so a source-map read that went wrong cannot pass quietly.
  * The fontsource packages are covered by the fonts path. Empty today: every top-level dependency is in a bundle.
  */
-export const NOT_BUNDLED_REASONS = {};
+export const NOT_BUNDLED_REASONS = {
+  // Empty: the builds are made as the release makes them (with the draft-triage reader, VITE_TTT_TRIAGE=1), so pdfjs-dist and fflate
+  // are in them and carry their licences. A reason for a package that is in a build fails the run.
+};
 
 /**
  * Where the standard text of each licence is taken from, by SPDX id: one file of an exact crate (in the cargo registry cache) or npm
@@ -67,6 +99,58 @@ export const STANDARD_SOURCES = {
   'MPL-2.0': { name: 'cssparser', version: '0.37.0', file: 'LICENSE', sha256: 'c76f740d1521b9bed9ca7a04ad526c310493c62621b1341d623b431736533b30' },
   Zlib: { name: 'foldhash', version: '0.2.0', file: 'LICENSE', standardise: true, sha256: 'b1181a40b2a7b25cf66fd01481713bc1005df082c53ef73e851e55071b102744' },
 };
+
+/**
+ * Code vendored inside a bundled package: it is in the bundle as part of the host package's own files, so no source map names it, and
+ * its licence asks for its notice with every copy (ruling of 2026-12-08). Each entry is a decision, not a default. `files` are the host's
+ * files the app imports; the run fails unless every one still holds this name and version and this copyright line (vendoredProblems),
+ * so an upgrade of the host cannot leave the notice stale. The text is the standard MIT text with `copyright` as its copyright line,
+ * as the bundle states it.
+ */
+export const VENDORED = [
+  {
+    name: 'core-js',
+    version: '3.51.0',
+    licence: 'MIT',
+    host: 'pdfjs-dist',
+    files: ['legacy/build/pdf.min.mjs', 'legacy/build/pdf.worker.min.mjs'],
+    copyright: '© 2013–2025 Denis Pushkarev (zloirock.ru), 2025–2026 CoreJS Company (core-js.io). All rights reserved.',
+  },
+];
+
+/** What of `entry` its host's files no longer hold: each file (read by `readText(relativePath)`) must name the version and the copyright line. */
+export function vendoredProblems(entry, readText) {
+  return entry.files.flatMap((f) => {
+    const text = readText(f);
+    const missing = [`version:"${entry.version}"`, `${entry.name}/blob/v${entry.version}/`, entry.copyright].filter((m) => !text.includes(m));
+    return missing.length === 0 ? [] : [`${entry.host}/${f} no longer holds ${entry.name} ${entry.version} (missing ${missing.map((m) => JSON.stringify(m)).join(', ')})`];
+  });
+}
+
+/** The notice groups of VENDORED: named as included inside the host, in the builds the host is in. */
+export function vendoredNotices(standard, hosts, { vendored = VENDORED, dir: hostDir = (host) => join(APP, 'node_modules', host) } = {}) {
+  return vendored.map((v) => {
+    const host = hosts.find((h) => h.name === v.host);
+    if (!host) throw new Error(`${v.name} is vendored inside ${v.host}, which no build holds: remove it from VENDORED`);
+    const dir = hostDir(v.host);
+    const problems = vendoredProblems(v, (f) => readFileSync(join(dir, f), 'utf8'));
+    if (problems.length > 0) throw new Error(`A vendored notice is stale: ${problems.join('; ')}`);
+    const licence = spdxIds(v.licence);
+    if (licence.length !== 1 || !standard[licence[0]]) throw new Error(`${v.name} is under ${v.licence}, which has no standard text recorded`);
+    const lines = standard[licence[0]].text.split('\n');
+    const at = lines.findIndex((l) => /^\s*Copyright\b/.test(l));
+    if (at < 0) throw new Error(`The standard ${v.licence} text has no copyright line to replace`);
+    lines[at] = v.copyright;
+    return { text: lines.join('\n'), packages: [{ name: `${v.name} (included inside ${v.host})`, version: v.version, licence: v.licence, builds: host.builds }] };
+  });
+}
+
+/** Why a package the runtime dependencies pull in is in neither build: said in the output beside its name. */
+export function notBundledReason(p) {
+  if (p.name.startsWith('@types/')) return 'type definitions only, no code';
+  if (p.optional) return `optional dependency of ${p.via}${p.root && p.root !== p.via ? ` (itself optional for ${p.root})` : ''}, not in a browser or Mac build`;
+  return 'pulled in by a runtime dependency, but no build holds it';
+}
 
 /** The heading the standard texts are reproduced under, in the notices page and in legal/third-party-notices.md. */
 export const STANDARD_HEADING = 'Standard licence texts';
@@ -245,11 +329,10 @@ function npmNotices(standard) {
       return { ...p, licence: supplement.licence, text: [supplement.note, ...texts].join('\n\n') };
     });
     const noticed = new Set(entries.map((e) => `${e.name}@${e.version}`));
-    const notBundled = dependencyClosure(APP)
-      .map((p) => `${p.name}@${p.version}`)
-      .filter((k) => !noticed.has(k))
-      .sort();
-    return { npm: grouped(entries), npmNotBundled: notBundled, fonts };
+    const unbundled = dependencyClosure(APP).filter((p) => !noticed.has(`${p.name}@${p.version}`));
+    const notBundled = unbundled.map((p) => `${p.name}@${p.version}`).sort();
+    const reasons = Object.fromEntries(notBundled.map((k) => [k, notBundledReason(unbundled.find((p) => `${p.name}@${p.version}` === k))]));
+    return { npm: grouped(entries), npmVendored: vendoredNotices(standard, entries), npmNotBundled: notBundled, npmNotBundledReasons: reasons, fonts };
   } finally {
     rmSync(scratch, { recursive: true, force: true });
   }
@@ -351,7 +434,11 @@ export interface StandardText {
 
 export interface ThirdParty {
   npm: (Omit<NoticeGroup, 'packages'> & { packages: (NoticePackage & { builds: ('web' | 'desktop')[] })[] })[];
+  /** Code vendored inside a bundled package, named with its host. */
+  npmVendored: NoticeGroup[];
   npmNotBundled: string[];
+  /** Why each of npmNotBundled is in neither build, by its name@version. */
+  npmNotBundledReasons: Record<string, string>;
   fonts: string[];
   crates: NoticeGroup[];
   cratesNotLinked: string[];

@@ -30,7 +30,7 @@ import {
   standardForm,
   standardTextOf,
 } from './third-party-lib.mjs';
-import { CRATE_NO_LICENCE_FILE, CRATE_TEXT_FROM_SIBLING, crateNoticeText, NOT_BUNDLED_REASONS, sourcesNotShipped, STANDARD_SOURCES, standardSourcePath } from './third-party.mjs';
+import { CRATE_NO_LICENCE_FILE, CRATE_TEXT_FROM_SIBLING, crateNoticeText, NOT_BUNDLED_REASONS, RELEASE_SCRIPTS, modeBuildEnv, notBundledReason, releaseBuildEnv, VENDORED, vendoredNotices, vendoredProblems, sourcesNotShipped, STANDARD_SOURCES, standardSourcePath } from './third-party.mjs';
 
 const APP = fileURLToPath(new URL('..', import.meta.url));
 const LOCK = fileURLToPath(new URL('../../desktop/src-tauri/Cargo.lock', import.meta.url));
@@ -475,5 +475,167 @@ describe('a licence that cannot be found fails and names the package', () => {
     const app = folder();
     writeFileSync(join(app, 'package.json'), '{"dependencies":{"not-installed-anywhere-zz":"1.0.0"}}');
     expect(() => dependencyClosure(app)).toThrow(/not-installed-anywhere-zz/);
+  });
+});
+
+describe('the generator builds each bundle as the release scripts do (1.1.0: the triage reader is in the bundles)', () => {
+  const scripts = JSON.parse(readFileSync(join(APP, 'package.json'), 'utf8')).scripts;
+
+  test('both release scripts set VITE_TTT_TRIAGE=1, and the generator takes it from them', () => {
+    for (const name of Object.values(RELEASE_SCRIPTS)) expect(releaseBuildEnv(scripts, name), name).toEqual({ VITE_TTT_TRIAGE: '1' });
+  });
+
+  test('a release script without the flag gives the generator no flag, and one with no vite build fails', () => {
+    expect(releaseBuildEnv({ build: 'tsc -b && vite build' }, 'build')).toEqual({});
+    expect(releaseBuildEnv({ build: 'VITE_A=1 VITE_B=x vite build --mode desktop && node c.mjs' }, 'build')).toEqual({ VITE_A: '1', VITE_B: 'x' });
+    expect(() => releaseBuildEnv({ build: 'tsc -b' }, 'build')).toThrow(/no vite build/);
+    expect(() => releaseBuildEnv({}, 'build')).toThrow(/no script build/);
+  });
+
+  test('each mode is built with the environment of its own release script: web with build, desktop with build:desktop', () => {
+    const differing = { build: 'VITE_WEB=1 vite build', 'build:desktop': 'VITE_DESKTOP=1 vite build --mode desktop' };
+    expect(modeBuildEnv('web', differing)).toEqual({ VITE_WEB: '1' });
+    expect(modeBuildEnv('desktop', differing)).toEqual({ VITE_DESKTOP: '1' });
+    expect(RELEASE_SCRIPTS).toEqual({ web: 'build', desktop: 'build:desktop' });
+    expect(() => modeBuildEnv('tablet', differing)).toThrow(/tablet/);
+    for (const mode of ['web', 'desktop']) expect(modeBuildEnv(mode, scripts), mode).toEqual({ VITE_TTT_TRIAGE: '1' });
+  });
+
+  test('the draft-triage dependencies are in no reason list: the bundles hold them', () => {
+    expect(Object.keys(NOT_BUNDLED_REASONS)).not.toContain('pdfjs-dist');
+    expect(Object.keys(NOT_BUNDLED_REASONS)).not.toContain('fflate');
+    const names = JSON.stringify(THIRD_PARTY);
+    expect(names).toContain('pdfjs-dist');
+    expect(names).toContain('fflate');
+  });
+});
+
+describe('1.1.0: the optional dependencies the lockfile gained are named, not lost', () => {
+  const lock = (p) => JSON.parse(p).packages;
+  test('every non-dev package the lockfile gained since 8c7f189d is in the notices or named as in no bundle', () => {
+    const now = lock(readFileSync(join(APP, 'package-lock.json'), 'utf8'));
+    let gained;
+    try {
+      const old = lock(execFileSync('git', ['show', '8c7f189d:technology-transactions-trainer/app/package-lock.json'], { cwd: APP, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] }));
+      gained = Object.keys(now).filter((k) => k && !now[k].dev && !old[k]).map((k) => k.slice(k.lastIndexOf('node_modules/') + 'node_modules/'.length));
+      expect(gained).toContain('pdfjs-dist');
+    } catch (e) {
+      if (e?.name === 'AssertionError') throw e;
+      // No git history here (a checkout without 8c7f189d): fall back to the packages known to have been gained for 1.1.0.
+      console.warn('8c7f189d is not available; checking the recorded list of gained packages instead');
+      gained = ['fflate', 'pdfjs-dist', '@napi-rs/canvas', ...Object.keys(now).filter((k) => k.startsWith('node_modules/@napi-rs/canvas-')).map((k) => k.slice('node_modules/'.length))];
+    }
+    const named = new Set([...THIRD_PARTY.npm.flatMap((g) => g.packages.map((p) => `${p.name}@${p.version}`)), ...THIRD_PARTY.npmNotBundled]);
+    expect(gained.length).toBeGreaterThan(3);
+    const missing = gained.filter((name) => !named.has(`${name}@${now[`node_modules/${name}`].version}`));
+    expect(missing, 'a package the lockfile gained has no notice and is not named: run node scripts/third-party.mjs').toEqual([]);
+  });
+
+  test('dependencyClosure takes optional dependencies from the lockfile, so what it finds does not depend on the platform', () => {
+    const names = dependencyClosure(APP).map((p) => p.name);
+    expect(names).toContain('@napi-rs/canvas');
+    expect(names).toContain('@napi-rs/canvas-win32-x64-msvc');
+    expect(names).toContain('@napi-rs/canvas-linux-x64-gnu');
+  });
+});
+
+describe('1.1.0 (ruling of 2026-12-08): code vendored inside a bundled package has its notice, and a stale one fails', () => {
+  const read = (f) => readFileSync(join(APP, 'node_modules/pdfjs-dist', f), 'utf8');
+  const core = VENDORED[0];
+
+  test('the list holds core-js 3.51.0 inside pdfjs-dist, with the copyright line as the bundle states it', () => {
+    expect(VENDORED.map((v) => `${v.name}@${v.version}`)).toEqual(['core-js@3.51.0']);
+    expect(core.host).toBe('pdfjs-dist');
+    expect(core.copyright).toBe('© 2013–2025 Denis Pushkarev (zloirock.ru), 2025–2026 CoreJS Company (core-js.io). All rights reserved.');
+  });
+
+  test('the installed pdfjs-dist files the app imports hold exactly that name, version and copyright', () => {
+    expect(vendoredProblems(core, read)).toEqual([]);
+  });
+
+  test('the guard fails, naming the file, when the host no longer holds the version, the licence link or the copyright', () => {
+    const problems = vendoredProblems(core, (f) => read(f).replaceAll('3.51.0', '3.52.0'));
+    expect(problems).toHaveLength(2);
+    expect(problems[0]).toMatch(/pdfjs-dist\/legacy\/build\/pdf\.min\.mjs no longer holds core-js 3\.51\.0/);
+    expect(problems[1]).toMatch(/pdf\.worker\.min\.mjs/);
+    expect(vendoredProblems(core, (f) => read(f).replaceAll('CoreJS Company', 'Another Company'))).toHaveLength(2);
+    expect(vendoredProblems(core, (f) => (f.endsWith('pdf.min.mjs') ? read(f) : ''))).toHaveLength(1);
+  });
+
+  test('the notices carry it: MIT with that copyright line, named inside pdfjs-dist, in the builds pdfjs-dist is in', () => {
+    const [group] = THIRD_PARTY.npmVendored;
+    const [p] = group.packages;
+    const host = THIRD_PARTY.npm.flatMap((g) => g.packages).find((q) => q.name === 'pdfjs-dist');
+    expect(p).toEqual({ name: 'core-js (included inside pdfjs-dist)', version: '3.51.0', licence: 'MIT', builds: host.builds });
+    expect(p.builds).toEqual(['web', 'desktop']);
+    expect(group.text).toContain(core.copyright);
+    expect(group.text).toContain('Permission is hereby granted, free of charge');
+    expect(group.text).not.toContain('<copyright holders>');
+  });
+});
+
+describe('1.1.0 review: a stale vendored notice fails the run, and the notices give each unbundled name its reason', () => {
+  const standard = { MIT: { text: 'MIT License\n\nCopyright (c) <year> <copyright holders>\n\nPermission is hereby granted' } };
+  const entry = { name: 'dep', version: '1.0.0', licence: 'MIT', host: 'host-pkg', files: ['a.js'], copyright: '© Someone' };
+  const hosts = [{ name: 'host-pkg', version: '2.0.0', builds: ['web'] }];
+  const withHostFile = (content) => {
+    const dir = mkdtempSync(join(tmpdir(), tempPrefix('app')));
+    made.push(dir);
+    writeFileSync(join(dir, 'a.js'), content);
+    return { vendored: [entry], dir: () => dir };
+  };
+
+  test('a host that still holds the name, version and copyright gives the notice, with that copyright line', () => {
+    const [g] = vendoredNotices(standard, hosts, withHostFile('x={version:"1.0.0"};/dep/blob/v1.0.0/ © Someone'));
+    expect(g.text).toContain('© Someone');
+    expect(g.text).not.toContain('<copyright holders>');
+    expect(g.packages).toEqual([{ name: 'dep (included inside host-pkg)', version: '1.0.0', licence: 'MIT', builds: ['web'] }]);
+  });
+
+  test('a host whose file no longer holds it makes the run throw, naming the file', () => {
+    expect(() => vendoredNotices(standard, hosts, withHostFile('version:"1.0.1" dep/blob/v1.0.1/ © Someone'))).toThrow(/vendored notice is stale.*host-pkg\/a\.js no longer holds dep 1\.0\.0/);
+  });
+
+  test('a host that no build holds makes the run throw', () => {
+    expect(() => vendoredNotices(standard, [], withHostFile('version:"1.0.0" dep/blob/v1.0.0/ © Someone'))).toThrow(/no build holds|which no build/);
+  });
+
+  test('each package named as in no bundle has its reason in the notices, and its reason is true to its kind', () => {
+    const reasons = THIRD_PARTY.npmNotBundledReasons;
+    expect(Object.keys(reasons).sort()).toEqual([...THIRD_PARTY.npmNotBundled].sort());
+    for (const [k, why] of Object.entries(reasons)) expect(why.length, k).toBeGreaterThan(10);
+    expect(reasons['@napi-rs/canvas@1.2.1']).toBe('optional dependency of pdfjs-dist, not in a browser or Mac build');
+    expect(reasons['@napi-rs/canvas-win32-x64-msvc@1.2.1']).toBe('optional dependency of @napi-rs/canvas (itself optional for pdfjs-dist), not in a browser or Mac build');
+    expect(reasons['@types/trusted-types@2.0.7']).toBe('type definitions only, no code');
+  });
+
+  test('notBundledReason says what kind each is', () => {
+    expect(notBundledReason({ name: '@types/x' })).toMatch(/type definitions/);
+    expect(notBundledReason({ name: 'y', optional: true, via: 'z', root: 'z' })).toBe('optional dependency of z, not in a browser or Mac build');
+    expect(notBundledReason({ name: 'w' })).toMatch(/no build holds it/);
+  });
+});
+
+describe('the parent of an optional dependency is read from the lockfile, not assumed', () => {
+  test('a package some other host lists in its optionalDependencies is named with that host, and a chain names its root', () => {
+    const dir = mkdtempSync(join(tmpdir(), tempPrefix('app')));
+    made.push(dir);
+    const put = (rel, json) => {
+      mkdirSync(join(dir, rel), { recursive: true });
+      writeFileSync(join(dir, rel, 'package.json'), JSON.stringify(json));
+      writeFileSync(join(dir, rel, 'LICENSE'), 'x');
+    };
+    writeFileSync(join(dir, 'package.json'), JSON.stringify({ dependencies: { 'other-host': '1.0.0' } }));
+    put('node_modules/other-host', { name: 'other-host', version: '1.0.0', license: 'MIT', optionalDependencies: { 'native-a': '^2.0.0' } });
+    writeFileSync(
+      join(dir, 'package-lock.json'),
+      JSON.stringify({ packages: { 'node_modules/native-a': { version: '2.0.0', license: 'MIT', optionalDependencies: { 'native-a-linux': '2.0.0' } }, 'node_modules/native-a-linux': { version: '2.0.0', license: 'MIT' } } }),
+    );
+    const found = Object.fromEntries(dependencyClosure(dir).map((p) => [p.name, p]));
+    expect(found['native-a']).toMatchObject({ via: 'other-host', root: 'other-host', optional: true });
+    expect(found['native-a-linux']).toMatchObject({ via: 'native-a', root: 'other-host' });
+    expect(notBundledReason(found['native-a'])).toBe('optional dependency of other-host, not in a browser or Mac build');
+    expect(notBundledReason(found['native-a-linux'])).toBe('optional dependency of native-a (itself optional for other-host), not in a browser or Mac build');
+    expect(notBundledReason(found['native-a'])).not.toMatch(/pdfjs-dist/);
   });
 });

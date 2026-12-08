@@ -1,0 +1,50 @@
+[
+  {
+    "purpose": "read_own",
+    "reply": {
+      "thin": false,
+      "title": "Coupon texts to shoppers who walk past a store",
+      "restated": "The team wants to text a coupon to shoppers who walk past a store, using the location from their phone, and to launch next month. The lawyer is asked whether it can launch as planned.",
+      "stated": [
+        "The team wants to text a coupon to shoppers who walk past a store.",
+        "It would use the location from their phone.",
+        "The team wants to launch next month in every store."
+      ],
+      "counsel": [
+        { "word": "what", "question": "What have shoppers agreed to when they gave their number?", "why": "What they agreed to sets what the texts may say." },
+        { "word": "who", "question": "Who would answer a complaint about a text?", "why": "They live with whatever is launched." }
+      ],
+      "audience": "business colleague",
+      "sizing": { "stakes": 2, "complexity": 1, "reversibility": 2, "time": 1 },
+      "hypothetical": "The team wants to text shoppers who have never ordered.",
+      "cards": [
+        { "id": "who-else-is-affected", "why": "Shoppers and store staff live with the texts once they are sent." },
+        { "id": "why-now", "why": "The launch date shapes what can be settled first." },
+        { "id": "offer-a-yes-if", "why": "A launch on a condition sits between yes and no." }
+      ]
+    }
+  },
+  {
+    "purpose": "read_issues",
+    "reply": {
+      "areas": [
+        { "section": "question", "kind": "privacy", "quote": "using the location from their phone", "why": "Hidden reading: location from a phone is personal data." }
+      ],
+      "answers": [
+        { "topic": "data_collected", "section": "question", "quote": "using the location from their phone", "says": "using the location from their phone" }
+      ]
+    }
+  },
+  {
+    "purpose": "coach_sweep",
+    "reply": { "question": "What would you want to ask the team about whether shoppers have given permission to receive these texts?" }
+  },
+  {
+    "purpose": "coach_sweep",
+    "reply": { "question": "What would you want to ask the team about where the data is kept, and for how long?" }
+  },
+  {
+    "purpose": "press_call",
+    "reply": { "weighs": "one_way", "question": "What makes it safe here to let this follow after launch, when data already collected stays collected?" }
+  }
+]

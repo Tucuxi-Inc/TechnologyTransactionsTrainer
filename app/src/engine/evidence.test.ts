@@ -38,3 +38,20 @@ test('a habit with no record has no rows, and the record is not changed', () => 
   evidenceRows(record, titles);
   expect(JSON.stringify(record)).toBe(before);
 });
+
+test('evidenceRows names a triage row as triage and gives it the triage title', () => {
+  const r: HabitRecord = {
+    habit: 'h', state: 'practised',
+    evidence: [{ sessionId: 'triage:t1:i1', scenarioId: 'triage:t1', at: 5, outcome: 'unaided', help: [], quote: 'my reason', source: 'triage' }],
+  };
+  const rows = evidenceRows(r, new Map([['triage:t1', { title: 'Northwind services agreement', own: true }]]));
+  expect(rows).toEqual([
+    { at: 5, scenarioId: 'triage:t1', title: 'Northwind services agreement', unreadable: false, own: true, outcome: 'unaided', quote: 'my reason', sessionId: 'triage:t1:i1', kind: 'triage' },
+  ]);
+});
+
+test('a session evidence row is unchanged by this (kind session: no kind key, never triage)', () => {
+  const rows = evidenceRows(record, titles);
+  expect(rows.length).toBe(record.evidence.length);
+  expect(rows.every((x) => x.kind !== 'triage' && !('kind' in x))).toBe(true);
+});

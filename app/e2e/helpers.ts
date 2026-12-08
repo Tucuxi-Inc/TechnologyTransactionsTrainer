@@ -4,8 +4,10 @@
 // model call works. The setup check is also bypassed in this mode, but the screen's own save path
 // (including the in-memory key store) still runs.
 import { readFileSync } from 'node:fs';
-import { expect, type Page } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+import { expect, type Download, type Page } from '@playwright/test';
 import { DRAW_FLOOR } from './draw-floor';
+import { WORDS } from './triage-words';
 
 export const FAKE_KEY = 'sk-test-not-a-real-key';
 
@@ -912,5 +914,229 @@ export async function toSecondCover(page: Page) {
   await page.getByRole('button', { name: /Who pays for the hosting behind this account\?/ }).click();
   await expect(page.getByText('Ashgrove pays a cloud host by usage, and the host raised its rates twice in the last two years.')).toBeVisible();
   await page.getByRole('button', { name: "I'm ready" }).click();
+}
+
+// ---- Draft triage (Task 20): the triage specs' steps, on e2e/scripts/triage-*.json and the files in e2e/fixtures ----
+
+export const TRIAGE_DOOR = 'Work through my draft or question';
+export const HOME_HEADING = 'What would you like to work on?';
+export const MENTOR_STILL_READING = 'The mentor is still reading the document. You can keep going.';
+export const RESUME_NOTICE_LINE =
+  'The provider or model has changed since you last worked on this triage, so the notice shows again before anything more is sent.';
+
+/** The script every scripted provider of this page replays (e2e/scripts/triage-<name>.json), from its first load and after a reload. */
+export async function useTriageScript(page: Page, name: 'draft' | 'product' | 'question') {
+  await useScript(page, `triage-${name}`);
+}
+
+/** Home's third door to the start screen, and `file` (one of e2e/fixtures) chosen through the file chooser's own input. */
+export async function startTriage(page: Page, file: string) {
+  await page.getByRole('button', { name: TRIAGE_DOOR }).click();
+  await expect(page.getByRole('heading', { name: 'What are you bringing?' })).toBeVisible();
+  await page.locator('input[data-triage-file]').setInputFiles(`e2e/fixtures/${file}`);
+}
+
+/** The upload notice (before a document is first sent, and again when the provider or model changed). */
+export const triageNotice = (page: Page) => page.getByRole('dialog', { name: 'Before your document is sent' });
+
+/** Send on the upload notice, and the notice gone. */
+export async function sendTriageNotice(page: Page) {
+  await triageNotice(page).getByRole('button', { name: 'Send', exact: true }).click();
+  await expect(triageNotice(page)).toHaveCount(0);
+}
+
+/** The sweep's document, and the paragraph of its text that holds `quote`. */
+const documentRegion = (page: Page) => page.getByRole('region', { name: 'Your document' });
+
+/**
+ * `quote` selected in the sweep's document as a script would: a range over its words in the section's text, then the mouse-up the
+ * learner's release makes. The pointer's own drag is `dragQuote`'s.
+ */
+export async function selectQuote(page: Page, quote: string) {
+  await expect(documentRegion(page)).toContainText(quote);
+  await page.evaluate((q) => {
+    const p = Array.from(document.querySelectorAll('[data-document] [data-text]')).find((el) => (el.textContent ?? '').includes(q));
+    if (!p || !p.firstChild) throw new Error(`No section holds: ${q}`);
+    const at = (p.textContent ?? '').indexOf(q);
+    const r = document.createRange();
+    r.setStart(p.firstChild, at);
+    r.setEnd(p.firstChild, at + q.length);
+    const sel = document.getSelection()!;
+    sel.removeAllRanges();
+    sel.addRange(r);
+    p.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }));
+  }, quote);
+}
+
+/** `quote` selected by the pointer: pressed at its first letter, dragged to its last, released, as a learner's drag. */
+export async function dragQuote(page: Page, quote: string) {
+  await expect(documentRegion(page)).toContainText(quote);
+  const at = await page.evaluate((q) => {
+    const p = Array.from(document.querySelectorAll('[data-document] [data-text]')).find((el) => (el.textContent ?? '').includes(q));
+    if (!p || !p.firstChild) throw new Error(`No section holds: ${q}`);
+    p.scrollIntoView({ block: 'center' });
+    const start = (p.textContent ?? '').indexOf(q);
+    const rectOf = (i: number) => {
+      const r = document.createRange();
+      r.setStart(p.firstChild!, i);
+      r.setEnd(p.firstChild!, i + 1);
+      return r.getBoundingClientRect();
+    };
+    const a = rectOf(start);
+    const b = rectOf(start + q.length - 1);
+    return { x1: a.left + 1, y1: a.top + a.height / 2, x2: b.right - 1, y2: b.top + b.height / 2 };
+  }, quote);
+  await page.mouse.move(at.x1, at.y1);
+  await page.mouse.down();
+  await page.mouse.move(at.x2, at.y2, { steps: 8 });
+  await page.mouse.up();
+}
+
+/** The quote the sweep's "Add an issue" holds now. */
+export const heldQuote = (page: Page) => page.getByRole('group', { name: 'Add an issue' }).locator('q');
+
+/** One issue added in the sweep: its title and area, and its quote (by selection) or, for a question, its fact. */
+export async function addIssue(page: Page, issue: { title: string; area: string; quote?: string; fact?: string }, how: 'select' | 'drag' = 'select') {
+  const form = page.getByRole('group', { name: 'Add an issue' });
+  if (issue.quote !== undefined) {
+    await (how === 'drag' ? dragQuote(page, issue.quote) : selectQuote(page, issue.quote));
+    await expect(form.locator('q')).toHaveText(issue.quote);
+  }
+  await form.getByRole('textbox', { name: 'The issue, in your words' }).fill(issue.title);
+  await form.getByRole('combobox', { name: 'Its area' }).selectOption({ label: issue.area });
+  if (issue.fact !== undefined) await form.getByRole('combobox', { name: 'The fact it is about' }).selectOption({ label: issue.fact });
+  await form.getByRole('button', { name: 'Add an issue' }).click();
+  await expect(form.getByRole('textbox', { name: 'The issue, in your words' })).toHaveValue('');
+}
+
+/** An issue's row in the sort (or the depth step), by its title. */
+export const issueRow = (page: Page, title: string) => page.getByRole('article', { name: title, exact: true });
+
+/** A draft call on an issue in the sort, saved: the call, the reason, and for a fight or trade the ask and the fallback. */
+export async function saveDraftCall(page: Page, i: { title: string; call: string; reason: string; ask: string; fallback: string }) {
+  const row = issueRow(page, i.title);
+  const names: Record<string, string> = { fight: 'Fight', trade: 'Trade', accept: 'Accept', let_go: 'Let go' };
+  await row.getByRole('group', { name: 'Your call' }).getByRole('radio', { name: names[i.call], exact: true }).check();
+  await row.getByRole('textbox', { name: 'Your reason, in your own words' }).fill(i.reason);
+  await row.getByRole('textbox', { name: 'What you will ask for' }).fill(i.ask);
+  await row.getByRole('textbox', { name: 'What you would settle for' }).fill(i.fallback);
+  await row.getByRole('button', { name: 'Save this call' }).click();
+}
+
+/** The download a press makes, and its bytes. */
+export async function downloaded(page: Page, press: () => Promise<void>): Promise<{ name: string; bytes: Buffer }> {
+  const [d]: [Download, void] = await Promise.all([page.waitForEvent('download'), press()]);
+  const path = await d.path();
+  return { name: d.suggestedFilename(), bytes: readFileSync(path) };
+}
+
+/** The issues list's two exports, each downloaded. */
+export async function exportIssues(page: Page) {
+  const list = page.getByRole('region', { name: 'Your issues list' });
+  const md = await downloaded(page, () => list.getByRole('button', { name: 'Export as Markdown' }).click());
+  const docx = await downloaded(page, () => list.getByRole('button', { name: 'Export as Word' }).click());
+  return { md, docx };
+}
+
+/** Every triage kept in the app's database, read through the page. */
+export async function storedTriages(page: Page): Promise<Record<string, unknown>[]> {
+  return page.evaluate(async () => {
+    const db: IDBDatabase = await new Promise((res, rej) => {
+      const r = indexedDB.open('ttt');
+      r.onsuccess = () => res(r.result);
+      r.onerror = () => rej(r.error);
+    });
+    const rows: Record<string, unknown>[] = Array.from(db.objectStoreNames).includes('triages')
+      ? await new Promise((res, rej) => {
+          const r = db.transaction('triages').objectStore('triages').getAll();
+          r.onsuccess = () => res(r.result);
+          r.onerror = () => rej(r.error);
+        })
+      : [];
+    db.close();
+    return rows;
+  });
+}
+
+/**
+ * A depth session from its reading to its end, on triage-draft.json's replies: That's right, Frame with one question known and one to
+ * find out, the first point answered in the learner's words and the other two shown, Advise, Reflect with the hypothetical answered,
+ * and Done for now, which comes back to the triage's depth step.
+ */
+export async function depthSession(page: Page) {
+  const d = WORDS.draft;
+  await expect(page.getByRole('heading', { name: 'Here is how the mentor reads it' })).toBeVisible();
+  await page.getByRole('button', { name: "That's right" }).click();
+  await expect(frameHeading(page)).toBeVisible();
+  await page.getByRole('textbox', { name: 'Your question' }).fill('What would a breach of our data cost us?');
+  await page.getByRole('textbox', { name: 'What you know' }).fill('The reports hold store sales, not shopper data.');
+  await page.getByRole('button', { name: 'Save what I know' }).click();
+  await page.getByRole('textbox', { name: 'Your question' }).fill('Has the vendor had a breach before?');
+  await page.getByRole('button', { name: "I'd need to find out" }).click();
+  await page.getByRole('button', { name: "I'm ready" }).click();
+
+  await expect(page.getByRole('heading', { name: 'Analyze: Point 1 of 3' })).toBeVisible();
+  await expect(page.getByText(d.depthQuestions[0])).toBeVisible();
+  await page.getByLabel('Your answer', { exact: true }).fill(d.depthAnswer);
+  await page.getByRole('button', { name: 'Send', exact: true }).click();
+  await expect(page.getByRole('region', { name: 'Where it showed' })).toContainText('Scripted depth acknowledgement');
+  await page.getByRole('button', { name: 'Next' }).click();
+  for (const n of [2, 3]) {
+    await expect(page.getByRole('heading', { name: `Analyze: Point ${n} of 3` })).toBeVisible();
+    await page.getByRole('button', { name: 'Show me' }).click();
+    await expect(page.getByText('Here is how an experienced counsel reasons at a point like this.', { exact: false })).toBeVisible();
+    await page.getByRole('button', { name: 'Next' }).click();
+  }
+
+  await expect(page.getByRole('heading', { name: 'Advise: write your advice' })).toBeVisible();
+  await page.getByRole('radio', { name: 'A client' }).check();
+  await page.getByRole('textbox', { name: 'Your advice' }).fill(d.depthAdvice);
+  await page.getByRole('button', { name: 'Send', exact: true }).click();
+  await expect(page.getByText(/Scripted depth margin note/)).toBeVisible();
+  await page.getByRole('button', { name: 'Continue' }).click();
+
+  await expect(page.getByText(/^Scripted depth narrative: /)).toBeVisible();
+  await page.getByRole('textbox', { name: 'Your reply to the hypothetical' }).fill(d.depthVariant);
+  await page.getByRole('button', { name: 'Send', exact: true }).click();
+  await expect(page.getByText(/Scripted depth hypothetical note/)).toBeVisible();
+  await page.getByRole('button', { name: 'Done for now' }).click();
+  await expect(page.getByRole('heading', { name: 'Go deep on the few that matter' })).toBeVisible();
+}
+
+/**
+ * The draft triage, from Home to its sort's start on triage-draft.json: the PDF uploaded, the notice sent, the reading read, the
+ * context set, the hidden reading finished, and `issues` added (each quoted by a script's selection unless `drag` names it).
+ */
+export async function draftToSweep(page: Page) {
+  const d = WORDS.draft;
+  await startTriage(page, d.file);
+  await expect(triageNotice(page)).toBeVisible();
+  await sendTriageNotice(page);
+  await expect(page.getByRole('heading', { name: 'Here is how the mentor reads your document' })).toBeVisible();
+  await page.getByRole('button', { name: 'Go on to the context' }).click();
+  await expect(page.getByRole('heading', { name: 'The deal, before the clauses' })).toBeVisible();
+  await page.getByRole('radiogroup', { name: 'Which side are you on?' }).getByRole('radio', { name: 'The customer' }).check();
+  await page.getByRole('radiogroup', { name: 'What is at stake?' }).getByRole('radio', { name: d.stakesLine }).check();
+  await page.getByRole('radiogroup', { name: 'How much leverage do you have?' }).getByRole('radio', { name: d.leverageLine }).check();
+  await page.getByRole('button', { name: 'Go on to the sweep' }).click();
+  await expect(page.getByRole('heading', { name: 'List the issues you see' })).toBeVisible();
+  await expect(page.getByText(MENTOR_STILL_READING)).toHaveCount(0);
+}
+
+/** The serious and critical axe findings on the page as it stands, in both themes, each named with `screen`. */
+export async function axeFindings(page: Page, screen: string): Promise<string[]> {
+  const found: string[] = [];
+  const was = await page.evaluate(() => document.documentElement.getAttribute('data-theme'));
+  for (const theme of ['dawn', 'lamplight']) {
+    await page.evaluate((t) => document.documentElement.setAttribute('data-theme', t), theme);
+    await page.evaluate(() => new Promise<void>((done) => requestAnimationFrame(() => requestAnimationFrame(() => done()))));
+    const { violations } = await new AxeBuilder({ page }).analyze();
+    for (const v of violations) {
+      if (v.impact !== 'serious' && v.impact !== 'critical') continue;
+      found.push(`${theme}, ${screen}: ${v.id} (${v.impact}) on ${v.nodes.slice(0, 4).map((n) => n.target.join(' ')).join(' | ')}`);
+    }
+  }
+  await page.evaluate((t) => document.documentElement.setAttribute('data-theme', t ?? 'dawn'), was);
+  return found;
 }
 

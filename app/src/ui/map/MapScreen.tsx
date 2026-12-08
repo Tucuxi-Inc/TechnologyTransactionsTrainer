@@ -15,6 +15,7 @@ import { FOCUS } from '@/ui/focus';
 import { HabitMap } from './HabitMap';
 import { loadLayout } from './load-layout';
 import { NodePanel, placeName } from './NodePanel';
+import { OfflineLine } from '@/ui/OfflineLine';
 
 type Loaded = { kind: 'loading' } | { kind: 'failed' } | { kind: 'ready'; layout: MapLayout; records: HabitRecord[] | null };
 
@@ -25,9 +26,11 @@ export function MapScreen({
   catalog,
   focus,
   onOpen,
+  onPanel,
   onBack,
   onTeachBack,
   onOpenSession,
+  onOpenTriage,
   noEvidence = false,
 }: {
   /**
@@ -40,11 +43,15 @@ export function MapScreen({
   focus?: string;
   /** Told of each place whose panel opens (the app keeps it as the screen's focus). */
   onOpen?: (id: string, kind: NodeKind) => void;
+  /** The node panel opened, moved or closed. */
+  onPanel?: () => void;
   onBack: () => void;
   /** A Repeated habit's Teach it back (M31), from its panel. Until it is given, the panel draws no offer. */
   onTeachBack?: (habit: string) => void;
   /** An evidence row on a panel opens its finished session to read (Task 8). Until it is given, the rows are plain text. */
   onOpenSession?: (sessionId: string) => void;
+  /** A triage's evidence row opens its triage (draft triage). Until it is given, a triage's row is plain text. */
+  onOpenTriage?: (triageId: string) => void;
 }) {
   const [loaded, setLoaded] = useState<Loaded>({ kind: 'loading' });
   // Bumped by Try again: the layout (loadLayout tries the import again after a failure) and the records are both read afresh.
@@ -112,11 +119,17 @@ export function MapScreen({
     // A place with no name has no panel: a dialog is never left without its name.
     if (placeName(id, loaded.layout, catalog) === null) return;
     setOpen({ id, kind });
+    onPanel?.();
     onOpen?.(id, kind);
   };
   return (
     <>
-      <HabitMap layout={loaded.layout} records={loaded.records} focus={focus} openId={open?.id} onOpen={openAt} afterHeading={back} />
+      <HabitMap layout={loaded.layout} records={loaded.records} focus={focus} openId={open?.id} onOpen={openAt} afterHeading={
+          <>
+            {back}
+            <OfflineLine show={!open} className="mx-auto max-w-6xl px-4 pt-2" />
+          </>
+        } />
       {open && (
         // Keyed by the place: a link that moves the panel opens a new one, which takes focus as it opens.
         <NodePanel
@@ -127,10 +140,14 @@ export function MapScreen({
           catalog={catalog}
           store={store}
           records={loaded.records}
-          onClose={() => setOpen(null)}
+          onClose={() => {
+            setOpen(null);
+            onPanel?.();
+          }}
           onGoTo={openAt}
           onTeachBack={onTeachBack}
           onOpenSession={onOpenSession}
+          onOpenTriage={onOpenTriage}
         />
       )}
     </>

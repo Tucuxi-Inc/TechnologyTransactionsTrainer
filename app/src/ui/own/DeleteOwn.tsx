@@ -11,11 +11,14 @@ export const DELETE_FAILED_LINE = 'The scenario could not be deleted. Nothing wa
 const QUIET = { border: '1px solid var(--line)', color: 'var(--accent)', background: 'var(--sheet)' };
 const PRIMARY = { background: 'var(--accent)', color: 'var(--sheet)' };
 
-/** The first step: the Delete button of an own scenario. */
-export function DeleteAsk({ onAsk }: { onAsk: () => void }) {
+/**
+ * The first step: the Delete button of an own scenario. A triage's row (draft triage) gives its own `label`, and `name`, the
+ * button's accessible name, to tell its rows apart; without them it is the scenario's button as it always was.
+ */
+export function DeleteAsk({ onAsk, label = 'Delete', name }: { onAsk: () => void; label?: string; name?: string }) {
   return (
-    <button type="button" data-delete="" onClick={onAsk} className={`rounded px-3 py-1 ${FOCUS}`} style={QUIET}>
-      Delete
+    <button type="button" data-delete="" aria-label={name} onClick={onAsk} className={`rounded px-3 py-1 ${FOCUS}`} style={QUIET}>
+      {label}
     </button>
   );
 }
@@ -29,28 +32,31 @@ export function DeleteConfirm({
   failed,
   onDelete,
   onKeep,
+  words,
 }: {
   /** The id the line carries, which both answers are described by. */
   lineId: string;
   failed: boolean;
   onDelete: () => void;
   onKeep: () => void;
+  /** A triage's own words (draft triage): its line, its two answers and its failure line. Absent: the scenario's, as always. */
+  words?: { line: string; confirm: string; keep: string; failed: string };
 }) {
   return (
     <div className="mt-2">
       <p id={lineId} className="mb-2 text-sm">
-        {DELETE_OWN_LINE}
+        {words?.line ?? DELETE_OWN_LINE}
       </p>
       <div className="flex flex-wrap gap-2">
         <button type="button" onClick={onDelete} aria-describedby={lineId} className={`rounded px-3 py-1 font-semibold ${FOCUS}`} style={PRIMARY}>
-          Delete this scenario
+          {words?.confirm ?? 'Delete this scenario'}
         </button>
         <button type="button" data-keep="" onClick={onKeep} aria-describedby={lineId} className={`rounded px-3 py-1 ${FOCUS}`} style={QUIET}>
-          Keep it
+          {words?.keep ?? 'Keep it'}
         </button>
       </div>
       <p aria-live="polite" className="mt-2 text-sm">
-        {failed ? DELETE_FAILED_LINE : ''}
+        {failed ? (words?.failed ?? DELETE_FAILED_LINE) : ''}
       </p>
     </div>
   );

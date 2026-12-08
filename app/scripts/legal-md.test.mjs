@@ -6,7 +6,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, test } from 'vitest';
-import { FILES, loadSources, renderLegal } from './legal-md.mjs';
+import { FILES, loadSources, publishedLead, renderLegal } from './legal-md.mjs';
 
 const APP = fileURLToPath(new URL('..', import.meta.url));
 const LEGAL = join(APP, '../legal');
@@ -87,5 +87,51 @@ describe('what the files say', () => {
 
   test('no file holds an absolute path with a user name', async () => {
     for (const [name, text] of Object.entries(renderLegal(await loadSources()))) expect(text, name).not.toMatch(/\/Users\/|\/home\/[a-z]/);
+  });
+});
+
+describe('post-Task-23: the published pages carry TL1 and the upload notice', () => {
+  test('terms.md carries TL1 word for word, after T0 and before the first section', async () => {
+    const src = await loadSources();
+    const t = renderLegal(src)['terms.md'];
+    const lead = src.terms.TERMS_LEAD;
+    expect(lead.length).toBeGreaterThan(100);
+    const pub = publishedLead(lead); // the published terms.md differs from it by that clause alone (the lead, 2026-12-08)
+    expect(t).toContain(`\n\n${pub}\n\n`);
+    expect(t.indexOf(pub)).toBeGreaterThan(t.indexOf(`**${src.terms.TERMS.notice}**`));
+    expect(t.indexOf(pub)).toBeLessThan(t.indexOf(`## ${src.terms.TERMS.sections[0].heading}`));
+    expect(readFileSync(join(LEGAL, 'terms.md'), 'utf8')).toContain(pub);
+  });
+
+  test('provider-notice.md carries the upload notice for each provider, under its heading, after the Bring-my-own notice', async () => {
+    const src = await loadSources();
+    const f = renderLegal(src)['provider-notice.md'];
+    const heading = `\n## ${src.copy14.NOTICE_HEADING}\n`;
+    expect(f).toContain(heading);
+    expect(f.indexOf(heading)).toBeGreaterThan(f.indexOf(`\n## ${src.provider.OWN_SEND_HEADING}\n`));
+    for (const name of src.provider.OWN_SEND_PROVIDERS) {
+      const text = src.upload.UPLOAD_LEGAL.notice(name, '');
+      expect(text).toContain(name);
+      expect(f).toContain(`\n\n${text}\n\n`);
+      expect(readFileSync(join(LEGAL, 'provider-notice.md'), 'utf8')).toContain(text);
+    }
+  });
+});
+
+describe('TL1 in the published terms.md points to the separate privacy notice (the lead, 2026-12-08)', () => {
+  test("the app's TL1 keeps its original clause; the published terms.md has the new one and not the original", async () => {
+    const { terms } = await loadSources();
+    const terms_md = renderLegal(await loadSources())['terms.md'];
+    expect(terms.TERMS_LEAD).toContain('the privacy notice follows the terms below.');
+    expect(terms_md).toContain('the privacy notice is published separately, in privacy.md.');
+    expect(terms_md).not.toContain('the privacy notice follows the terms below');
+    expect(readFileSync(join(LEGAL, 'terms.md'), 'utf8')).toContain('the privacy notice is published separately, in privacy.md.');
+  });
+
+  test('the rest of TL1 is word for word, and a lead without the clause fails loudly', () => {
+    const lead = 'A. the privacy notice follows the terms below. B.';
+    expect(publishedLead(lead)).toBe('A. the privacy notice is published separately, in privacy.md. B.');
+    expect(() => publishedLead('A. no clause here.')).toThrow(/exactly once/);
+    expect(() => publishedLead(`${lead} ${lead}`)).toThrow(/exactly once/);
   });
 });

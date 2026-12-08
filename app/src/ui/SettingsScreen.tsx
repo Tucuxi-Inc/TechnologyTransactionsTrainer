@@ -41,6 +41,7 @@ import {
   REMEMBER_KEY,
   REMEMBER_KEY_NOTE,
 } from '@/ui/copy-batch-9';
+import { EXPORT_HOLDS_TRIAGES } from '@/ui/copy-batch-14';
 import { failMessage } from '@/ui/failures';
 import { READY_LINE } from '@/ui/firstrun/ProviderSetup';
 import { FocusHeading } from '@/ui/FocusHeading';
@@ -49,6 +50,7 @@ import { OWN_SCENARIOS_HEADING, ownRows } from '@/ui/Home';
 import { DeleteOwn } from '@/ui/own/DeleteOwn';
 import { PROVIDER_NAME } from '@/ui/own/SendNotice';
 import { ThemeChoice, ThemeNow } from '@/ui/Shell';
+import { OfflineLine } from '@/ui/OfflineLine';
 
 export { exportFileName, READY_LINE };
 
@@ -135,6 +137,7 @@ export function SettingsScreen({
   onLegal,
   imported = false,
   listOllamaModels,
+  exportHoldsTriages = false,
 }: {
   store: Store;
   /** The provider in use now; null when none is set up or usable. */
@@ -167,6 +170,11 @@ export function SettingsScreen({
    * says it can be either.
    */
   listOllamaModels?: () => Promise<CallResult<ModelInfo[]>>;
+  /**
+   * Draft triage is on (built in and turned on): the export holds the documents uploaded and their triages, and the line under Export
+   * everything says so (EXPORT_HOLDS_TRIAGES, the lead's ruling on A8). There is no way to leave them out. Off: no line.
+   */
+  exportHoldsTriages?: boolean;
 }) {
   // PRD §9.3: the provider notice for the mentor in use, from the one source. An Ollama model's kind is what Ollama's list says.
   const [ollamaRemote, setOllamaRemote] = useState<{ model: string; remote: boolean } | null>(null);
@@ -215,6 +223,7 @@ export function SettingsScreen({
   const glossId = useId();
   const importLineId = useId();
   const eraseLineId = useId();
+  const exportTriagesId = useId();
   const releasesNoteId = useId();
   // The Mac app (desktop/): a native Save As for the export, and the releases link. The web build shows neither.
   const desktop = isDesktop();
@@ -669,9 +678,21 @@ export function SettingsScreen({
           </div>
         )}
         <div className="mb-4">
-          <button type="button" data-focus="exportButton" onClick={() => void exportAll()} className={BUTTON} style={QUIET}>
+          <button
+            type="button"
+            data-focus="exportButton"
+            aria-describedby={exportHoldsTriages ? exportTriagesId : undefined}
+            onClick={() => void exportAll()}
+            className={BUTTON}
+            style={QUIET}
+          >
             Export everything
           </button>
+          {exportHoldsTriages && (
+            <p id={exportTriagesId} className="mt-2 text-sm">
+              {EXPORT_HOLDS_TRIAGES}
+            </p>
+          )}
           {exported && (
             <p className="mt-2">
               <a href={exported.url} download={exported.name} data-focus="exportLink" className={`underline ${FOCUS}`} style={{ color: 'var(--accent)' }}>
@@ -801,6 +822,8 @@ export function SettingsScreen({
       <button type="button" onClick={onBack} className={BUTTON} style={QUIET}>
         Back
       </button>
+      {/* Said beside Back, the control that opens the triage again. */}
+      <OfflineLine />
     </div>
   );
 }

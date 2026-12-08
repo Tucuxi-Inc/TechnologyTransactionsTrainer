@@ -86,7 +86,7 @@ test('the mentor’s lines come only from the script and the point', () => {
 
 test('starting points map to levels', () => {
   expect(LEVEL_FOR).toEqual({ student: 'guided', new_lawyer: 'guided', not_lawyer: 'guided', practising: 'supported' });
-  expect(TERMS_VERSION).toBe('2026-12-03');
+  expect(TERMS_VERSION).toBe('2026-12-07');
 });
 
 test('a learner line chosen as an answer carries the answer flag; "I\'m not sure" does not', () => {

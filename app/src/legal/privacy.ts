@@ -1,11 +1,12 @@
 // The Privacy notice (M4 Task 7). Approved by the lead as counsel, 2026-12-02: P1 to P20, word for word. Every sentence must stay
 // true of the code: if the app ever collects or sends anything this notice does not say, the notice is wrong and must change first,
 // with `approvedOn` back to null until the lead marks it. The one source of the text, as terms.ts is (Task 8 renders it to
-// legal/*.md). A paragraph that holds a list gives its items on lines of their own, each starting "\n- ", after its opening words.
+// legal/*.md). 2026-12-07: uploads, triages and issues lists, and the upload notice, in the lead's words, approved as written.
+// A paragraph that holds a list gives its items on lines of their own, each starting "\n- ", after its opening words.
 import type { LegalSection } from './terms';
 
 export const PRIVACY: { approvedOn: string | null; sections: LegalSection[] } = {
-  approvedOn: '2026-12-02',
+  approvedOn: '2026-12-07',
   sections: [
     {
       heading: 'In short',
@@ -16,9 +17,9 @@ export const PRIVACY: { approvedOn: string | null; sections: LegalSection[] } = 
     {
       heading: 'What stays on your device',
       paragraphs: [
-        "The app keeps on your own device what it needs to work the next time:\n- your settings;\n- which provider and model you chose;\n- your support level and its history;\n- your sessions (what you wrote, what the mentor wrote, how each point ended, and the mentor's readings of your answers);\n- the evidence on your habit map, and your teach-back tries;\n- scenarios you brought yourself;\n- a copy of the cards a finished session used, so it opens without the internet;\n- which version of these terms you agreed to, and when.",
+        "The app keeps on your own device what it needs to work the next time:\n- your settings;\n- which provider and model you chose;\n- your support level and its history;\n- your sessions (what you wrote, what the mentor wrote, how each point ended, and the mentor's readings of your answers);\n- the evidence on your habit map, and your teach-back tries;\n- scenarios you brought yourself;\n- documents you upload, the text read from them, your triages and their issues lists;\n- a copy of the cards a finished session used, so it opens without the internet;\n- which version of these terms you agreed to, and when.",
         'None of this is sent to Tucuxi.',
-        '**Export** saves all of it to a file wherever you choose. **Import** restores it from such a file. **Erase everything** removes it from the app, along with your key.',
+        '**Export** saves all of it to a file wherever you choose, uploaded documents included. **Import** restores it from such a file. **Erase everything** removes it from the app, along with your key.',
       ],
     },
     {
@@ -33,10 +34,10 @@ export const PRIVACY: { approvedOn: string | null; sections: LegalSection[] } = 
       heading: 'What leaves your device',
       paragraphs: [
         'Nothing leaves your device until you choose a provider. The practice sample at the start is scripted and sends nothing.',
-        'Once you choose a provider, what the mentor needs is sent only to that provider: the scenario, your answers, your explanations, and scenarios you bring yourself. It goes under that provider\'s terms and privacy policy. Tucuxi does not receive it.',
+        'Once you choose a provider, what the mentor needs is sent only to that provider: the scenario, your answers, your explanations, scenarios you bring yourself, and the text of documents and questions you bring to work through. It goes under that provider\'s terms and privacy policy. Tucuxi does not receive it.',
         "With Anthropic, it goes to Anthropic's service.",
         "With Ollama, it goes to the Ollama program on this computer. If you choose one of Ollama's cloud models, Ollama sends it on to Ollama's cloud, and the app says which kind of model you picked.",
-        'Before a scenario you bring yourself is sent, the app shows a notice each time, naming the provider it will go to.',
+        'Before a scenario you bring yourself is sent, the app shows a notice each time, naming the provider it will go to. A document you upload is read on your device, and its file is never sent. Before its text is first sent, the app shows a notice naming the provider and the model, and shows it again if either has changed before anything more is sent.',
         'The app does not remove names or details from what you write. What you send is up to you.',
       ],
     },

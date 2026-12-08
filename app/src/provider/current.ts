@@ -39,9 +39,9 @@ export async function currentProvider(store: Store): Promise<Provider | null> {
   if (!model) return null;
   if (import.meta.env.VITE_E2E === '1') {
     // Dynamic, inside the flag, so a normal build contains neither the scripted provider, its hook nor a script. The
-    // script is the one the page names (e2e-harness.ts), read each time a provider is made.
+    // script is the one the page names (e2e-harness.ts), read each time a provider is made. It names the model Settings saved.
     const { e2eProvider } = await import('./e2e-harness');
-    return e2eProvider();
+    return e2eProvider(window, undefined, model);
   }
   if (provider === 'anthropic') {
     // In the Mac app the key is in the Keychain, never here: the provider is made when the Keychain has it (the native side adds
@@ -56,9 +56,10 @@ export async function currentProvider(store: Store): Promise<Provider | null> {
 
 export function defaultSetupDeps(): SetupDeps {
   if (import.meta.env.VITE_E2E === '1') {
+    // Scripted, and a second scripted model only when a spec asks for one (e2e-harness.ts), so Settings can change the model.
     const one = async (): Promise<CallResult<ModelInfo[]>> => {
-      const { ScriptedProvider } = await import('./scripted');
-      return new ScriptedProvider([]).listModels();
+      const { e2eModels } = await import('./e2e-harness');
+      return { ok: true, value: e2eModels() };
     };
     return {
       listAnthropicModels: one,

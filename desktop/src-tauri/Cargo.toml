@@ -4,7 +4,7 @@
 # No updater. Shape copied from the owner's other Tauri apps.
 [package]
 name = "technology-transactions-trainer"
-version = "1.0.0"
+version = "1.1.0"
 edition = "2021"
 publish = false
 

@@ -10,7 +10,7 @@ import type { Cast } from '@/engine/look-alike';
 import type { Lend, Slot } from '@/engine/budget';
 import { CONTEXT_SAYS } from '@/engine/context';
 import {
-  anchorChoice, anchorLine, CALL_MAX, deviceQuestionExempt, fieldName, LESS_REVEAL_MAX, INSTEAD_SAYS_MAX, STATEMENT_MAX, statementCall, statementWhen, generatedProblems, BEFORE_SHOWN_CHECKS_ON, beforeShownFindings, isLeadIn, keptRefusedFindings, lastSentenceTaken, pointFindings, pointNotMattering, isPremiseSays, pointProblems, refusedRepeatTexts, sentencesOf, shownStems, situationFindings, situationProblems, stemMeant,
+  anchorChoice, anchorLine, CALL_MAX, deviceQuestionExempt, fieldName, INSTEAD_SAYS_MAX, STATEMENT_MAX, statementCall, statementWhen, generatedProblems, BEFORE_SHOWN_CHECKS_ON, beforeShownFindings, isLeadIn, keptRefusedFindings, lastSentenceTaken, pointFindings, pointNotMattering, isPremiseSays, pointProblems, refusedRepeatTexts, sentencesOf, shownStems, situationFindings, situationProblems, stemMeant,
   pointsBackWordsOf, reliedOn, trimTaken, withoutMadeUp, withRelied,
 } from '@/engine/generate-checks';
 import type { AnchorChoice, Finding } from '@/engine/generate-checks';
@@ -20,7 +20,7 @@ import {
 } from '@/engine/generate-shape';
 import type { Colleague, Situation, SituationReply, TitleForm, WrittenPoint } from '@/engine/generate-shape';
 import type { GeneratePlan, Target } from '@/engine/picker';
-import { depthBlockOf } from '@/engine/less-point';
+import { depthBlockOf, LESS_REVEAL_MAX } from '@/engine/less-point';
 import { FIT_MAX_TOKENS, fitChoice, fitDue, fitOffer, fitParts, fitProblems, FitDealSchema, FitSchema, withCarriedFit, withFit } from '@/engine/fit';
 import type { FitReply, FitReport } from '@/engine/fit';
 import { fit } from '@/engine/prompts';
